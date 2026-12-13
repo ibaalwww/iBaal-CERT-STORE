@@ -1,0 +1,21 @@
+name: Clean Old Releases
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+    run: |
+      gh release list --repo "$REPO" --limit 200 --json tagName --jq '.[].tagName' | while read -r tag; do
+        if [ -n "$tag" ]; then
+          echo "Deleting release $tag"
+          gh release delete "$tag" --repo "$REPO" --yes --cleanup-tag || true
+        fi
+      done
