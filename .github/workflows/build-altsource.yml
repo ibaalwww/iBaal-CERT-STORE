@@ -1,0 +1,43 @@
+name: Build AltSource JSON
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "sources.json"
+      - "scripts/build_altsource.py"
+      - ".github/workflows/build-altsource.yml"
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate apps.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_altsource.py
+
+      - name: Commit apps.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update apps.json"
+            git push
+          else
+            echo "Tidak ada update baru"
+          fi
