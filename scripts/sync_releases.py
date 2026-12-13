@@ -23,19 +23,14 @@ def gh_api(url: str, token: str):
         return json.loads(resp.read().decode("utf-8"))
 
 
-def get_existing_tags(own_repo: str, token: str) -> set[str]:
-    tags = set()
-    page = 1
-    while True:
-        url = f"https://api.github.com/repos/{own_repo}/releases?per_page=100&page={page}"
-        releases = gh_api(url, token)
-        if not releases:
-            break
-        for r in releases:
-            if r.get("tag_name"):
-                tags.add(r["tag_name"])
-        page += 1
-    return tags
+def get_release_by_tag(own_repo: str, tag: str, token: str) -> dict | None:
+    url = f"https://api.github.com/repos/{own_repo}/releases/tags/{tag}"
+    try:
+        return gh_api(url, token)
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
 
 
 def sanitize_tag(text: str) -> str:
@@ -65,7 +60,6 @@ def main():
     with open(SOURCES_FILE, "r", encoding="utf-8") as f:
         sources = json.load(f)
 
-    existing_tags = get_existing_tags(own_repo, token)
     DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
 
     for source_repo in sources:
@@ -84,41 +78,70 @@ def main():
 
         ipa_assets = [
             a for a in release.get("assets", [])
-            if a.get("name", "").lower().endswith(".ipa")
+            if a.get("name", "").lower().endswith((".ipa", ".tipa"))
         ]
         if not ipa_assets:
-            print(f"[SKIP] {source_repo}: tidak ada file .ipa di latest release")
+            print(f"[SKIP] {source_repo}: tidak ada file .ipa/.tipa di latest release")
             continue
 
         raw_tag = release.get("tag_name") or "latest"
         repo_short = source_repo.split("/")[-1]
-        target_tag = sanitize_tag(f"{repo_short}-{raw_tag}")
+        # 1 tag per aplikasi agar versi baru menumpuk sebagai aset di release aplikasi yang sama
+        app_tag = sanitize_tag(f"{repo_short}-latest")
 
-        if target_tag in existing_tags:
-            print(f"[UP-TO-DATE] {source_repo} ({target_tag}) sudah ada")
-            continue
+        existing_rel = get_release_by_tag(own_repo, app_tag, token)
+        existing_asset_names = set()
+        if existing_rel:
+            existing_asset_names = {a.get("name", "") for a in existing_rel.get("assets", [])}
 
         downloaded_paths = []
         for asset in ipa_assets:
-            dest = DOWNLOAD_DIR / asset["name"]
-            print(f"[DOWNLOAD] {source_repo} -> {asset['name']}")
+            base_name = asset["name"]
+            stem, ext = os.path.splitext(base_name)
+            versioned_name = sanitize_tag(f"{stem}-{raw_tag}") + ext
+
+            if versioned_name in existing_asset_names or base_name in existing_asset_names:
+                continue
+
+            dest = DOWNLOAD_DIR / versioned_name
+            print(f"[DOWNLOAD] {source_repo} ({raw_tag}) -> {versioned_name}")
             download_file(asset["browser_download_url"], dest, token)
             downloaded_paths.append(str(dest))
 
-        title = f"{repo_short} {raw_tag}"
+        if not downloaded_paths:
+            print(f"[UP-TO-DATE] {source_repo} ({raw_tag}) sudah tersimpan")
+            continue
+
+        title = f"{repo_short} ({raw_tag})"
         notes = (
-            f"Auto-synced dari `{source_repo}` ({raw_tag})\n\n"
+            f"Latest upstream version: `{raw_tag}` dari `{source_repo}`\n\n"
             f"{(release.get('body') or '').strip()[:1500]}"
         )
 
-        cmd = [
-            "gh", "release", "create", target_tag,
-            *downloaded_paths,
-            "--title", title,
-            "--notes", notes,
-        ]
-        subprocess.run(cmd, check=True)
-        print(f"[PUBLISHED] Release baru: {target_tag}")
+        if not existing_rel:
+            cmd = [
+                "gh", "release", "create", app_tag,
+                *downloaded_paths,
+                "--title", title,
+                "--notes", notes,
+            ]
+            subprocess.run(cmd, check=True)
+            print(f"[CREATED] Release baru: {app_tag} ({raw_tag})")
+        else:
+            upload_cmd = [
+                "gh", "release", "upload", app_tag,
+                *downloaded_paths,
+                "--clobber",
+            ]
+            subprocess.run(upload_cmd, check=True)
+
+            edit_cmd = [
+                "gh", "release", "edit", app_tag,
+                "--title", title,
+                "--notes", notes,
+            ]
+            subprocess.run(edit_cmd, check=True)
+            print(f"[UPDATED] Release {app_tag} diperbarui ke {raw_tag}")
 
         for p in downloaded_paths:
             Path(p).unlink(missing_ok=True)
