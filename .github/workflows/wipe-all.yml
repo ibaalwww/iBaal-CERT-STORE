@@ -1,0 +1,75 @@
+name: Wipe All Releases
+
+on:
+  push:
+    paths:
+      - ".github/workflows/wipe-all.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  wipe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete all releases and tags
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, urllib.request, urllib.parse
+
+          repo = os.environ["REPO"]
+          token = os.environ["GITHUB_TOKEN"]
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "Authorization": f"Bearer {token}",
+              "User-Agent": "wipe-releases-script",
+          }
+
+          # 1. Hapus semua Releases
+          while True:
+              url = f"https://api.github.com/repos/{repo}/releases?per_page=100"
+              req = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  rels = json.loads(resp.read().decode("utf-8"))
+              if not rels:
+                  break
+              for r in rels:
+                  rel_id = r["id"]
+                  tag = r.get("tag_name", "")
+                  del_req = urllib.request.Request(
+                      f"https://api.github.com/repos/{repo}/releases/{rel_id}",
+                      headers=headers,
+                      method="DELETE",
+                  )
+                  urllib.request.urlopen(del_req, timeout=30)
+                  print(f"Deleted release: {tag} (id={rel_id})")
+
+          # 2. Hapus semua Git Tags agar bersih total
+          while True:
+              url = f"https://api.github.com/repos/{repo}/git/refs/tags?per_page=100"
+              req = urllib.request.Request(url, headers=headers)
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as resp:
+                      tags = json.loads(resp.read().decode("utf-8"))
+              except Exception:
+                  break
+              if not tags:
+                  break
+              for t in tags:
+                  ref = t["ref"]  # refs/tags/nama-tag
+                  tag_name = ref.replace("refs/tags/", "", 1)
+                  encoded_tag = urllib.parse.quote(tag_name, safe="")
+                  del_req = urllib.request.Request(
+                      f"https://api.github.com/repos/{repo}/git/refs/tags/{encoded_tag}",
+                      headers=headers,
+                      method="DELETE",
+                  )
+                  urllib.request.urlopen(del_req, timeout=30)
+                  print(f"Deleted tag: {tag_name}")
+
+          print("SEMUA RELEASE & TAG BERSIH TOTAL!")
+          EOF
