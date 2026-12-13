@@ -13,9 +13,15 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       REPO: ${{ github.repository }}
     run: |
-      gh release list --repo "$REPO" --limit 200 --json tagName --jq '.[].tagName' | while read -r tag; do
-        if [ -n "$tag" ]; then
-          echo "Deleting release $tag"
-          gh release delete "$tag" --repo "$REPO" --yes --cleanup-tag || true
-        fi
-      done
+      python3 -c '
+      import json, os, subprocess
+      repo = os.environ["REPO"]
+      out = subprocess.check_output(["gh", "release", "list", "--repo", repo, "--limit", "500", "--json", "tagName"], text=True)
+      releases = json.loads(out or "[]")
+      print(f"Total releases ditemukan: {len(releases)}")
+      for r in releases:
+          tag = r.get("tagName")
+          if tag:
+              print(f"Menghapus {tag}...")
+              subprocess.run(["gh", "release", "delete", tag, "--repo", repo, "--yes", "--cleanup-tag"], check=False)
+      '
