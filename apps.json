@@ -3,7 +3,10 @@
   "identifier": "com.ibaal.certstore.repo",
   "subtitle": "Auto-synced iOS IPA Hub",
   "description": "iBaal CERT Store Hub — All-in-one auto-synced iOS IPA collection. Automatically fetches the latest builds every few hours so your Discover feed stays fresh without manual source hunting. Need an Apple Developer Certificate? Visit ibaal.my.id",
-  "iconURL": "https://avatars.githubusercontent.com/u/319320193?v=4",
+  "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
+  "sourceImageURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
+  "imageURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
+  "icon": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
   "website": "https://ibaal.my.id",
   "tintColor": "#007AFF",
   "news": [
