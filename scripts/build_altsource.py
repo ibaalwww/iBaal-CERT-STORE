@@ -31,6 +31,17 @@ def gh_api(url: str, token: str | None):
         return json.loads(resp.read().decode("utf-8"))
 
 
+def fetch_json(url: str, timeout: int = 30):
+    headers = {
+        "Accept": "application/json, text/plain, */*",
+        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15",
+    }
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        raw = resp.read().decode("utf-8", errors="replace")
+        return json.loads(raw)
+
+
 def download_bytes(url: str, token: str | None = None, timeout: int = 60) -> bytes:
     headers = {"User-Agent": "ibaal-altsource-builder"}
     if token and "api.github.com" in url:
@@ -471,6 +482,93 @@ def build_app_entry(
     }
 
 
+def fetch_external_json_source(url: str) -> list[dict]:
+    """Tarik daftar aplikasi langsung dari JSON AltSource eksternal."""
+    data = fetch_json(url)
+    raw_apps = data.get("apps")
+    if not isinstance(raw_apps, list):
+        print(f"[SKIP-EXT] {url}: tidak ada array 'apps'")
+        return []
+
+    source_name = data.get("name") or urllib.parse.urlparse(url).netloc
+    imported = []
+
+    for item in raw_apps:
+        if not isinstance(item, dict):
+            continue
+
+        name = (item.get("name") or "").strip()
+        if not name:
+            continue
+
+        raw_versions = item.get("versions") if isinstance(item.get("versions"), list) else []
+        versions = []
+        for v in raw_versions[:MAX_RELEASES_PER_REPO]:
+            if not isinstance(v, dict) or not v.get("downloadURL"):
+                continue
+            versions.append(
+                {
+                    "version": clean_version(str(v.get("version") or "1.0")),
+                    "date": str(v.get("date") or ""),
+                    "localizedDescription": str(v.get("localizedDescription") or ""),
+                    "downloadURL": str(v["downloadURL"]),
+                    "size": int(v.get("size") or 0),
+                }
+            )
+
+        download_url = item.get("downloadURL") or (versions[0]["downloadURL"] if versions else "")
+        if not download_url:
+            continue
+
+        version_str = clean_version(
+            str(item.get("version") or (versions[0]["version"] if versions else "1.0"))
+        )
+        version_date = str(item.get("versionDate") or (versions[0]["date"] if versions else ""))
+        version_desc = str(
+            item.get("versionDescription")
+            or (versions[0]["localizedDescription"] if versions else "")
+        )
+        size = int(item.get("size") or (versions[0]["size"] if versions else 0))
+
+        if not versions:
+            versions = [
+                {
+                    "version": version_str,
+                    "date": version_date,
+                    "localizedDescription": version_desc,
+                    "downloadURL": str(download_url),
+                    "size": size,
+                }
+            ]
+
+        dev = (item.get("developerName") or source_name).strip()
+        bundle_id = (item.get("bundleIdentifier") or f"com.external.{sanitize_id(dev)}.{sanitize_id(name)}").strip()
+        desc = (item.get("localizedDescription") or version_desc or f"{name} by {dev}").strip()
+        subtitle = (item.get("subtitle") or desc[:90]).strip()
+        icon_url = (item.get("iconURL") or "").strip()
+
+        imported.append(
+            {
+                "name": name,
+                "bundleIdentifier": bundle_id,
+                "developerName": dev,
+                "subtitle": subtitle,
+                "localizedDescription": desc,
+                "iconURL": icon_url,
+                "tintColor": item.get("tintColor") or "#007AFF",
+                "version": version_str,
+                "versionDate": version_date,
+                "versionDescription": version_desc,
+                "downloadURL": str(download_url),
+                "size": size,
+                "versions": versions,
+            }
+        )
+
+    print(f"[EXT-OK] {url} -> {len(imported)} app diambil")
+    return imported
+
+
 def main():
     token = os.environ.get("GITHUB_TOKEN")
     own_repo = os.environ.get("GITHUB_REPOSITORY", "ibaalwww/iBaal-CERT-STORE")
@@ -482,20 +580,42 @@ def main():
         sources = json.load(f)
 
     apps = []
+    seen_bundle_ids = set()
+
     for raw in sources:
-        source_repo = raw.strip() if isinstance(raw, str) else ""
-        if not source_repo or "/" not in source_repo:
+        entry_str = raw.strip() if isinstance(raw, str) else ""
+        if not entry_str:
+            continue
+
+        # 1. Jika berupa URL JSON source eksternal (http:// atau https://)
+        if entry_str.startswith(("http://", "https://")):
+            try:
+                ext_apps = fetch_external_json_source(entry_str)
+                for app in ext_apps:
+                    bid = app["bundleIdentifier"].lower()
+                    if bid not in seen_bundle_ids:
+                        seen_bundle_ids.add(bid)
+                        apps.append(app)
+            except Exception as e:
+                print(f"[SKIP-EXT] {entry_str}: {e}")
+            continue
+
+        # 2. Jika berupa repo GitHub (owner/repo)
+        if "/" not in entry_str:
             continue
         try:
-            entry = build_app_entry(source_repo, own_repo, token, existing_cache)
+            entry = build_app_entry(entry_str, own_repo, token, existing_cache)
             if entry:
-                apps.append(entry)
+                bid = entry["bundleIdentifier"].lower()
+                if bid not in seen_bundle_ids:
+                    seen_bundle_ids.add(bid)
+                    apps.append(entry)
         except urllib.error.HTTPError as e:
-            print(f"[SKIP] {source_repo}: HTTP {e.code}")
+            print(f"[SKIP] {entry_str}: HTTP {e.code}")
         except Exception as e:
-            print(f"[SKIP] {source_repo}: {e}")
+            print(f"[SKIP] {entry_str}: {e}")
 
-    # Download PP iBaal langsung ke folder icons/ agar dibaca mulus di LCSign
+    # Download PP iBaal langsung ke folder icons/
     owner_name = own_repo.split("/")[0]
     store_icon_url = f"https://github.com/{owner_name}.png"
     try:
