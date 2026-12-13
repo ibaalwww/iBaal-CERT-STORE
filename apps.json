@@ -1,0 +1,1325 @@
+{
+  "name": "iBaal CERT Store",
+  "identifier": "com.ibaal.certstore.repo",
+  "subtitle": "Auto-synced iOS IPA Hub",
+  "description": "iBaal CERT Store Hub — All-in-one auto-synced iOS IPA collection. Automatically fetches the latest builds every few hours so your Discover feed stays fresh without manual source hunting. Need an Apple Developer Certificate? Visit ibaal.my.id",
+  "iconURL": "https://github.com/ibaalwww.png",
+  "website": "https://ibaal.my.id",
+  "tintColor": "#007AFF",
+  "news": [
+    {
+      "title": "iBaal CERT Store Hub",
+      "identifier": "ibaal-announcement-1",
+      "caption": "Auto-synced iOS IPA Hub — Need an Apple Developer Certificate? Visit ibaal.my.id",
+      "date": "2026-12-14",
+      "tintColor": "#007AFF",
+      "url": "https://ibaal.my.id",
+      "notify": false
+    }
+  ],
+  "apps": [
+    {
+      "name": "SysMetricMeasurement",
+      "bundleIdentifier": "com.github.abooodix0.sysmetricmeasurement",
+      "developerName": "abooodix0",
+      "subtitle": "CocoaTop-inspired iOS process monitor with live CPU and RAM readings and trace-based proce",
+      "localizedDescription": "CocoaTop-inspired iOS process monitor with live CPU and RAM readings and trace-based process details.",
+      "iconURL": "https://avatars.githubusercontent.com/u/287321399?v=4",
+      "tintColor": "#007AFF",
+      "version": "0.1.0",
+      "versionDate": "2026-12-06T01:48:29Z",
+      "versionDescription": "## Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
+      "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
+      "size": 1333733,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-06T01:48:29Z",
+          "localizedDescription": "## Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
+          "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
+          "size": 1333733
+        }
+      ]
+    },
+    {
+      "name": "feather",
+      "bundleIdentifier": "com.github.claration.feather",
+      "developerName": "claration",
+      "subtitle": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Ap",
+      "localizedDescription": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
+      "iconURL": "https://avatars.githubusercontent.com/u/97859147?v=4",
+      "tintColor": "#007AFF",
+      "version": "2.10.1",
+      "versionDate": "2026-12-09T05:49:34Z",
+      "versionDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iOS information within app details by @Am1nCmd in #721\r\n* Added MikeBuildsApps as a default source.\r\n* Fixed Mac Catalyst importing issues by @Nyasami in #763\r\n* Fixed crash when checking certificate revocation.\r\n* Removed unused settings bundle.\r\n\r\n## New Contributors\r\n* @seomin0610 made their first contribution in https://github.com/claration/Feather/pull/674\r\n\r\n**Full Changelog**: https://github.",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "size": 14207944,
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iOS information within app details by @Am1nCmd in #721\r\n* Added MikeBuildsApps as a default source.\r\n* Fixed Mac Catalyst importing issues by @Nyasami in #763\r\n* Fixed crash when checking certificate revocation.\r\n* Removed unused settings bundle.\r\n\r\n## New Contributors\r\n* @seomin0610 made their first contribution in https://github.com/claration/Feather/pull/674\r\n\r\n**Full Changelog**: https://github.",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944
+        },
+        {
+          "version": "2.9.0",
+          "date": "2026-07-05T02:11:53Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added tweak options in default signing options.\r\n* Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\r\n* Fixed issue in the file enumeration logic, by using the path property instead of method.\r\n* Fixed credit links.\r\n* Fixed duplicate repository in recommended repositories.\r\n\r\n## New Contributors\r\n* @xiangfeidexiaohuo made their first contribution in https://github.com/claration/Feather/pull/634\r\n* @osageling made their first contribution in https://github.com/claration/Feather/pull/642\r\n\r\n**Full Changelog**: https://github.com/claration/Feather/compare/v2.8.2...v2.9.0",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "size": 14241853
+        },
+        {
+          "version": "2.8.2",
+          "date": "2026-04-22T09:18:46Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://github.com/CLARATION/Feather/compare/v2.7.0...v2.8.2",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+          "size": 14242031
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-04-05T16:01:10Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for using remote pairing on 17.4+, for 17.3 and below, use a standard pairing file.\r\n* Added more recommended sources by @CelloSerenity in https://github.com/CLARATION/Feather/pull/585\r\n* Added option to inject into all available extensions within an app by @waruhachi in https://github.com/CLARATION/Feather/pull/592\r\n\r\n## New Contributors\r\n* @waruhachi made their first contribution in https://github.com/CLARATION/Feather/pull/592\r\n\r\n**Full Changelog**: https://github.com/CLARATION/Feather/compare/v2.6.0...v2.7.0",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
+          "size": 14154834
+        },
+        {
+          "version": "2.6.0",
+          "date": "2026-02-04T08:07:54Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Migrated codebase to use the *OS 26 SDK with help from @Nyasami.\r\n* Added Liquid Glass icon.\r\n* Added iOS 26 BackgroundTasks API for background downloads.\r\n* Added appearance options for changing library icon appearance (Light/Dark) on iOS 18.0+ with help from @hugeBlack.\r\n  * Tinting options are available on iOS 18.2+.\r\n* Added appearance options for custom tint color.\r\n* Added success alert when updating SSL certificates by @planeklm.\r\n* Fixed issue where bundle was using outdated SSL certificates, causing common issues regarding being stuck on \"Ready\".\r\n* Fixed incorrect handling of `NSExtension` modifications by @Nyasami.\r\n* Fixed issue where certain app names would not appear in Library by @Nyasami.\r\n* Fixed an is",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
+          "size": 14118478
+        },
+        {
+          "version": "2.5.0",
+          "date": "2025-12-23T01:13:23Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added the ability to choose when to stay active in the background by @Nyasami in https://github.com/khcrysalis/Feather/pull/502\r\n  - It will keep itself active when content is being downloaded or being installed.\r\n* Added ability for signing services to bundle default certificates inside of Feather, by following a set scheme: \r\n  - References in code to how it imports signing-assets can be found [here](https://github.com/khcrysalis/Feather/blob/main/Feather/FeatherApp.swift#L196-L245).\r\n  ```\r\n  Feather.app\r\n   |__ signing-assets\r\n         |__ SuperDuperSign\r\n               |__ file.p12\r\n               |__ file.mobileprovision\r\n               |__ file.txt\r\n         |__ SuperDuperUltraSign\r\n               |__ file.p12\r\n",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.5.0/Feather.ipa",
+          "size": 12720470
+        },
+        {
+          "version": "2.4.0",
+          "date": "2025-09-26T22:49:23Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Fixes some repositories date from incorrectly showing, by adding another `date` key that people may use instead of `dateAdded`\r\n* Added sign & install option, which attempts to install after signing by @Nyasami in https://github.com/khcrysalis/Feather/pull/478\r\n* Added simplified Chinese localisation by @lcp29 in https://github.com/khcrysalis/Feather/pull/486\r\n* Updated turkish localization by @ismailcarlik in https://github.com/khcrysalis/Feather/pull/467\r\n* Updates built-in SSL certificates\r\n\r\n## New Contributors\r\n* @lcp29 made their first contribution in https://github.com/khcrysalis/Feather/pull/486\r\n\r\n**Full Changelog**: https://github.com/khcrysalis/Feather/compare/v2.3.1...v2.4.0",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.4.0/Feather.ipa",
+          "size": 12711617
+        },
+        {
+          "version": "2.3.1",
+          "date": "2025-08-08T08:16:25Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Fixed injection path by @Nyasami in https://github.com/khcrysalis/Feather/pull/461\r\n\r\n\r\n**Full Changelog**: https://github.com/khcrysalis/Feather/compare/v2.3.0...v2.3.1",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.3.1/Feather.ipa",
+          "size": 12633984
+        },
+        {
+          "version": "2.3.0",
+          "date": "2025-08-04T03:04:43Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n\r\n* Adds proper app listings when tapping on an app cell, available for iOS 17+\r\n  * This shows displays `Author`, `Screenshots`, `What's Changed`, etc.\r\n* Adds more icons in the settings tab by @Nyasami in https://github.com/khcrysalis/Feather/pull/418\r\n* When pressing on `Submit Feedback`, we now prefill issue body with metadata with necessary info for debugging, by @castdrian in https://github.com/khcrysalis/Feather/pull/429\r\n* Add bulk deletions for library tab by @Nyasami in https://github.com/khcrysalis/Feather/pull/436\r\n* Add missing Polish localizations by @marcinmajsc\r\n* Add missing Vietnamese localizations by @arm64x\r\n\r\n## Preview\r\n\r\n| <img width=\"414\" height=\"896\" alt=\"IMG_6429\" src=\"https://github.com/user-at",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.3.0/Feather.ipa",
+          "size": 12695588
+        },
+        {
+          "version": "2.2.2",
+          "date": "2025-06-29T13:25:07Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n- Fixed issue regarding a persistent invalid watchOS app, by just deleting it entirely.\r\n\r\n**Full Changelog**: https://github.com/khcrysalis/Feather/compare/v2.2.1...v2.2.2",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.2.2/Feather.ipa",
+          "size": 12474512
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.github.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
+      "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
+      "iconURL": "https://avatars.githubusercontent.com/u/182496942?v=4",
+      "tintColor": "#007AFF",
+      "version": "2.5.0",
+      "versionDate": "2026-12-10T11:15:15Z",
+      "versionDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loo",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+      "size": 12088921,
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "localizedDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loo",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
+          "size": 12088921
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T09:15:00Z",
+          "localizedDescription": "## v2.4.2 fixes\n\n- SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n- Tools › Pairing has an **Import pairing file** button, next to generating and exporting one (#126).\n- When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too.\n- JIT and Location spoofing download the developer disk image from raw.githubusercontent.com or jsDelivr when github.com doesn't answer (#179).\n- IPAs whose files carry setuid or setgid bits no longer stop at \"Sign the app\" with \"Operation not permitted\" (#119).",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
+          "size": 12014652
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "localizedDescription": "## v2.4.1 fixes\n\n- Signing in works with an Apple ID typed with a capital letter (Name@icloud.com used to fail as a wrong password).\n- Every custom IPA is kept, one per app, so My apps and Shortcuts can refresh all your custom apps, not only the last one imported (#192, #194). Settings › Downloaded IPAs lists them.\n- SideInstaller shows in My apps after it installs itself (#194).\n- Apps that carry an Apple Watch app install without deleting its folder by hand, and so do IPAs zipped on a Mac (`._` files).\n- The Device IP set under Settings › Advanced is kept between launches, for example a reflector's over Tailscale (#198).\n\n## siboot 2.1.0\n\n- `siboot refresh` refreshes the apps siboot installed, so a Shortcut can keep them going ([how](https://github.com/FrizzleM/siboot/tree/main/ashell#refreshing-from-shortcuts)).\n- Pairing recovers after the Picture in Picture was closed, and the pairing popup lists what to check when \"Pair with siboot\" doesn't show.\n- Apps that carry an Apple Watch ",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+          "size": 11996821
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30T22:11:26Z",
+          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+          "size": 11989802
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-11-30T08:02:46Z",
+          "localizedDescription": "# Added\n\n* Mobile Data Mode (beta). On mobile data without Wi-Fi, SideInstaller can still reach the iPhone through Airplane Mode: it tells you when to turn it on and off, and keeps the connection it opened. Wi-Fi stays the stable way.\n* Release notes in the app, under About and on the update banner (#173).\n* Routes from KML, GeoJSON, JSON, CSV and plain text files, not only GPX.\n* Pairing compatibility with Ksign, StosDebug and Auto Capture\n\n\n# Changed\n\n* From iOS 26.4, the developer disk image goes on as a cryptex, as StikDebug does, so Location spoofing and JIT work on newer iPhones.\n\n\n# Fixed\n\n* Connections on iOS 27.2 no longer cut each other off.\n* A steadier tunnel (jktcp 0.1.8).\n* Sideloaded StikDebug gets the pairing file where it reads it.\n* An install that has to pair no longer waits for Wi-Fi.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.3.0/SideInstaller.ipa",
+          "size": 11924303
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-11-24T07:55:43Z",
+          "localizedDescription": "# Added\n\n* JIT. Please keep SideInstaller in the background to keep JIT running\n* Sources. Add an AltStore-format source as an https link, an altstore:// or sidestore:// link, or a .json file. Thanks to @TinusTK (#143).\n* Shortcuts actions, such as location spoofing, app installing and app refreshing.\n* Pairing compatibility with ARMSX3\n\n\n# Fixed\n\n* Sign-in reports a current Mac again. 2.1.1 signed in as a Mac on macOS 10.15.7. Apple sometimes answers that Mac with a text-message code it never sends, or with -22410 or -23782. SideInstaller now signs in as the macOS 26.6 Mac it used up to 2.1.0, spelled \\\"Mac OS X\\\", and that Mac gets the code on trusted devices. The first sign-in with a password makes a new anisette identity, so Apple may ask for a code one more time.\n* SideStore gets client info Apple lets through. Since 20 November Apple has answered SideStore's default client info with HTTP 503 (SideStore #1745). After installing SideStore, SideInstaller now sets it to the same Mac,",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.2.0/SideInstaller.ipa",
+          "size": 11642855
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-11-21T12:07:42Z",
+          "localizedDescription": "### Changed\n- **lillq is the first anisette server.** anisette.lillq.me, a pool of anisette servers that checks every hour which clients Apple lets through, is now on the list in Settings › Anisette Server, and a first sign-in starts there. With Auto on, it comes right after the server that signed in last and the others that share its anisette identity, which keep the saved sign-in.\n\n### Fixed\n- **Signing in to Apple works again.** Since 20 November Apple has answered sign-ins through every Mac anisette server with HTTP 503 (#146–#161), turning away any client that calls its system “macOS”. SideInstaller now signs in as a Mac on macOS 10.15.7, the newest that still calls itself “Mac OS X”, which Apple lets through and which is new enough for the accounts that need macOS 10.13 or later.\n- **The device link finds the pairing port when it isn't 49152.** When 49152 refuses and the port the iPhone advertises doesn't answer either, SideInstaller knocks on the iPhone's other ports, 32 at a ti",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.1.1/SideInstaller.ipa",
+          "size": 10958767
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-11-16T18:27:35Z",
+          "localizedDescription": "### Added\n- **Pick the developer team that signs.** An Apple Account on more than one developer team (a paid Apple Developer Program membership or a company's team, besides the free one every account has) is asked once which team signs, each marked Free or Paid. The question starts on the team that signed SideInstaller itself, so a copy siboot installed with another team now refreshes itself in place. The pick is remembered for the Apple ID and used for installs, refreshes, Certificates and Entitlements; swipe the Apple ID in Settings › Account and tap Team to pick again.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.1.0/SideInstaller.ipa",
+          "size": 10860622
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-11-12T20:00:38Z",
+          "localizedDescription": "### Changed\n- **Blue is back.** The greys from 2.0.0 are blues again: night-blue pages, cards and popups under a still navy wash at the top, a solid blue main button, and a lighter blue for progress, links, selections and switches. The app icon and the logo tiles have their colour back, in a brighter blue than before 2.0.0. The Live Activities and sideinstaller.net match.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.0.1/SideInstaller.ipa",
+          "size": 10770716
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-12T16:22:11Z",
+          "localizedDescription": "# The main change\r\nThe reason why I have chosen v2.0.0 for this release is because of the huge change in the way SideInstaller is now installed. Enterprise certs are no longer needed as I have developed a method that is no longer subject to blacklists. Full info is at https://sideinstaller.net/install.html\r\n\r\n# App changes\r\n\r\n### Added\r\n- **AltStore.** AltStore Classic is on the Install tab and in Side by Side, from AltStore's own source, with the download checked against the SHA-256 it lists. Its pairing file goes where AltStore reads it, so setting up Remote AltServer skips pairing.\r\n\r\n### Changed\r\n- **A quieter look.** A still, near-black background with plain cards and an off-white main button. Blue marks only progress, selections and links. The pairing code shows one key per digit, on the Lock Screen too, and nothing pulses, breathes or bounces any more.\r\n- **Setup takes three pages** (the terms, the sideinstaller.net question and your Apple ID) under a progress bar, and picks up ",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.0.0/SideInstaller.ipa",
+          "size": 10634541
+        }
+      ]
+    },
+    {
+      "name": "placard",
+      "bundleIdentifier": "com.github.frs0n.placard",
+      "developerName": "frs0n",
+      "subtitle": "PosterBoard Wallpapers for iOS 26 - 27",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27",
+      "iconURL": "https://avatars.githubusercontent.com/u/222780129?v=4",
+      "tintColor": "#007AFF",
+      "version": "2.0.3",
+      "versionDate": "2026-11-14T07:47:09Z",
+      "versionDescription": "- 修复发布 IPA 未嵌入 App Group 权限声明的问题，便于重签工具识别所需权限。\n- 打包时验证实际签名和最终 IPA 中的 App Group 配置。\n\n本地编译，附带 ad-hoc 临时签名，仍需自行重签安装。",
+      "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
+      "size": 6699817,
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-11-14T07:47:09Z",
+          "localizedDescription": "- 修复发布 IPA 未嵌入 App Group 权限声明的问题，便于重签工具识别所需权限。\n- 打包时验证实际签名和最终 IPA 中的 App Group 配置。\n\n本地编译，附带 ad-hoc 临时签名，仍需自行重签安装。",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
+          "size": 6699817
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-11-13T15:59:56Z",
+          "localizedDescription": "- 加快首次打开 Library 时的壁纸容器定位，找到目标后立即停止扫描。\n- 合并重复扫描，减少权限请求和签名信息读取。\n\n本地编译的未签名 Release IPA。",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.2/placard-v2.0.2-unsigned.ipa",
+          "size": 6695549
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-11-13T15:35:54Z",
+          "localizedDescription": "- 改进壁纸容器定位与缓存失效后的重新检测。\n- 兼容多 App Group 签名，保留并恢复原有缓存目录。\n- 自动识别壁纸存储版本，改善读取、安装和删除的兼容性。\n\n本地编译的未签名 Release IPA。",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.1/placard-v2.0.1-unsigned.ipa",
+          "size": 6697410
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-13T15:00:00Z",
+          "localizedDescription": "Locally built unsigned Release IPA.",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.0/placard-v2.0.0-unsigned.ipa",
+          "size": 6678231
+        },
+        {
+          "version": "1.9.2",
+          "date": "2026-09-26T07:37:42Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/frs0n/placard/compare/v1.9.1...v1.9.2",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v1.9.2/placard-v1.9.2-unsigned.ipa",
+          "size": 9600240
+        },
+        {
+          "version": "1.9.1",
+          "date": "2026-09-26T07:22:51Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/frs0n/placard/compare/v1.9...v1.9.1",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v1.9.1/placard-v1.9.1-unsigned.ipa",
+          "size": 9600366
+        },
+        {
+          "version": "1.9",
+          "date": "2026-09-25T16:03:25Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/frs0n/placard/compare/v1.6.7...v1.9",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v1.9/placard-v1.9-unsigned.ipa",
+          "size": 9596690
+        },
+        {
+          "version": "1.6.7",
+          "date": "2026-08-30T12:18:35Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/frs0n/placard/compare/v1.6.6...v1.6.7",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v1.6.7/placard-v1.6.7-unsigned.ipa",
+          "size": 4032516
+        },
+        {
+          "version": "1.6.6",
+          "date": "2026-08-21T14:27:27Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/frs0n/placard/compare/v1.6.5...v1.6.6",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v1.6.6/placard-v1.6.6-unsigned.ipa",
+          "size": 4032175
+        },
+        {
+          "version": "1.6.5",
+          "date": "2026-08-21T13:27:46Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/frs0n/placard/compare/v1.6.4...v1.6.5",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v1.6.5/placard-v1.6.5-unsigned.ipa",
+          "size": 4031986
+        }
+      ]
+    },
+    {
+      "name": "GoldenNugget-mobile",
+      "bundleIdentifier": "com.github.goldenshq.goldennuggetmobile",
+      "developerName": "GoldensHQ",
+      "subtitle": "Unlock the fullest potential of your device, without PC",
+      "localizedDescription": "Unlock the fullest potential of your device, without PC",
+      "iconURL": "https://avatars.githubusercontent.com/u/334103710?v=4",
+      "tintColor": "#007AFF",
+      "version": "9.7.12",
+      "versionDate": "2026-12-05T20:00:41Z",
+      "versionDescription": "# GoldenNugget Mobile 9.7.12\r\nProbably final release for 9.7.x\r\n## General\r\n- Add Simplified and Traditional Chinese (by @xiaohejs)\r\n- Give Status Bar tweaks place on bar (replaces Media)\r\n- Add option to disable encryption on-device\r\n## Fixes\r\n- Make Status Bar tweak count as tweak (Apply Button)",
+      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.12/GoldenNuggetMobile.ipa",
+      "size": 15863939,
+      "versions": [
+        {
+          "version": "9.7.12",
+          "date": "2026-12-05T20:00:41Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.7.12\r\nProbably final release for 9.7.x\r\n## General\r\n- Add Simplified and Traditional Chinese (by @xiaohejs)\r\n- Give Status Bar tweaks place on bar (replaces Media)\r\n- Add option to disable encryption on-device\r\n## Fixes\r\n- Make Status Bar tweak count as tweak (Apply Button)",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.12/GoldenNuggetMobile.ipa",
+          "size": 15863939
+        },
+        {
+          "version": "9.7.10",
+          "date": "2026-11-26T10:11:07Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.7.10\r\n## General\r\n- Added partial support for GoldenNugget Merged Preset (10.0 preset system)\r\n- Leave version stamp in settings file\r\n- Add work in background support (via geolocation permission)\r\n- Force device to be awake during apply\r\n- Remove useless information in logs\r\n- Deprecate AFC as option to backup/restore media\r\n- Switch to PHPhotoLibrary for media backup/restore\r\n## PosterBoard\r\n- Mark airlift as deprecated\r\n## Fixes\r\n- Update repo pointer\r\n- Fix file picker on paid certs\r\n- Wallet card scanning only accepts anchored Passbook/nfcd log entries as real card IDs, so unrelated syslog tokens no longer create dozens of blank cards. Invalid stored IDs are purged, saves are debounced, and the card list is rendered lazily (issue #17)",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.10/GoldenNuggetMobile.ipa",
+          "size": 16476579
+        },
+        {
+          "version": "9.7.7",
+          "date": "2026-11-14T17:00:44Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.7.7\r\n## Fixes\r\n- An enabled blank-carrier status-bar override now builds a *hiding* cellular\r\n  entry (issue #83). The previous code collapsed an explicitly-set empty name\r\n  into \"no entry\", which folded the override into the reset record and the\r\n  real carrier name came back after a respring. The GUI keeps showing\r\n  \"Hidden\" for it.\r\n- PosterBoard wallpapers: the solid-color image is injected into the coloured\r\n  Background layer instead of the last self-closing CALayer (issue #90), so\r\n  WallpaperKit's depth renderer never force-unwraps a missing image.\r\n- A 5 GB free-disk-space preflight runs before both device backups\r\n  (`ProtectiveBackup.requireFreeSpace`), the same static minimum\r\n  (`MIN_FREE_DISK_GB = 5.0`) desktop enforces.\r\n  (`DLPurgeDiskSpace` → `MBErrorDomain/105`).\r\n- A damaged embedded archive is skipped.\r\n- Failed update checks are shown as a failure, never as \"Up to date!\", and\r\n  hotload rules/releases are written to their cache atomically\r",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.7/GoldenNuggetMobile.ipa",
+          "size": 15736589
+        },
+        {
+          "version": "9.7.5",
+          "date": "2026-11-03T17:15:01Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.7.5\r\n## Fixes\r\nmake «Select Pairing File» and «Pair Wirelessly» not be in same VStack",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.5/GoldenNuggetMobile.ipa",
+          "size": 14891809
+        },
+        {
+          "version": "9.7.4",
+          "date": "2026-10-31T18:03:55Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.7.4\r\n## General\r\nRework setup\r\nRework UI\r\n## Fixes\r\nFix posterboard via protective\r\n\r\n**Full Changelog**: https://github.com/GoldenNugget-Team/GoldenNugget-mobile/compare/9.7.3...9.7.4",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.4/GoldenNuggetMobile.ipa",
+          "size": 14876811
+        },
+        {
+          "version": "9.7.3",
+          "date": "2026-10-27T01:44:16Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.7.3\n\n## HotLoad and updates\n\n- Fixed the installed app version showing 9.7.0 in Settings after updating. The bundled version now correctly reports 9.7.3 (build 6), preventing repeated update prompts for the installed release.\n\n**Full Changelog**: https://github.com/GoldenNugget-Team/GoldenNugget-mobile/compare/9.7.2...9.7.3",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.3/GoldenNuggetMobile.ipa",
+          "size": 15413244
+        },
+        {
+          "version": "9.7.2",
+          "date": "2026-10-26T22:00:44Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.7.2\r\n\r\n## HotLoad and updates\r\n\r\n- Ported the desktop HotLoad safety rules to Swift: remote rules are cached offline and scoped by app version, iOS version and device model. They can warn on or block flagged tweaks, hide a whole feature, force-disable specific daemons, warn about risks on the apply sheet, require an update (badNews) or act as a kill switch.\r\n- GoldenNugget Mobile now checks its own GitHub releases automatically and from Settings, showing release notes with IPA download links. Installation stays in the existing sideloading workflow.\r\n\r\n## General\r\n\r\n- Preference catalog regenerated to desktop 9.7.2 parity: 258 tweaks and 53 daemon groups. Adds the experimental Limit Frame Rate to 60 FPS (ProMotion) and the replacement Hide Home Screen Search Button setting for iOS 27.1+ (the old key stays for earlier versions).\r\n- Removed the obsolete Disable Apple Watch Face Sync, Disable Apple Watch Connection Helpers, Disable Translation Helper, Disable App De",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.2/GoldenNuggetMobile.ipa",
+          "size": 15413242
+        },
+        {
+          "version": "9.7.1",
+          "date": "2026-10-21T21:41:24Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.7.1\r\n# Changelog\r\n## General\r\n- Add experimental Siri AI eligibility overrides for unsupported regions. \r\nExpand the preference catalog to 256 tweaks, including split keyboard controls and additional hardware-specific options.\r\nAdd an option to enable untested preference tweaks on iOS 26. Hardware restrictions and the stricter Siri AI requirements remain enforced.\r\nImprove iOS 27 network badges and cellular signal controls, including separate SIM settings and explicit zero-bar overrides.\r\nPosterBoard\r\n- Fix Full Reset failing with a sqlite_sequence error on empty databases.\r\n- Preserve native PosterBoard snapshots and manifest metadata when applying wallpaper changes.\r\n- Improve handling of damaged or invalid .tendies ZIP archives with readable import errors.\r\n## UI\r\nBrowse tweaks and daemon groups in collapsible categories using the native SwiftUI interface.\r\nShow experimental warnings, hardware requirements, and conflicting-tweak restrictions before applying c",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.1/GoldenNuggetMobile.ipa",
+          "size": 14620896
+        },
+        {
+          "version": "9.6.0",
+          "date": "2026-10-13T22:54:54Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.6.0\r\n## General\r\n- Preset manager page\r\n- Operation history\r\n- Search in tweak and daemon lists\r\n- Conflicting tweak warnings and validation of imported presets.\r\n- Rollback preset and warnings for unsafe device setups.\r\n- Time estimate are shown before applying\r\n## PosterBoard\r\n- Improve converter\r\n## UI\r\n- First run experience",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.6.0/GoldenNuggetMobile.ipa",
+          "size": 16098888
+        },
+        {
+          "version": "9.5.3",
+          "date": "2026-10-04T20:56:58Z",
+          "localizedDescription": "# GoldenNugget Mobile 9.5.3\r\n  ## General\r\n     - Add wallpaper converter to fix depth effect (experimental, except bugs)\r\n     - Now you can download wallpapers right from app\r\n     - Improve stability overall\r\n     - Make logs use custom widget instead of flooding page\r\n   ## Fixes\r\n     - Fix file picker (by @ACOPS1206)",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.5.3/GoldenNuggetMobile.ipa",
+          "size": 16201830
+        }
+      ]
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "com.github.hseons.wqmanager",
+      "developerName": "hseons",
+      "subtitle": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
+      "localizedDescription": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
+      "iconURL": "https://avatars.githubusercontent.com/u/355256034?v=4",
+      "tintColor": "#007AFF",
+      "version": "0.7.1",
+      "versionDate": "2026-12-10T10:02:06Z",
+      "versionDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+      "size": 1725248,
+      "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2026-12-10T10:02:06Z",
+          "localizedDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "size": 1725248
+        },
+        {
+          "version": "0.7.0",
+          "date": "2026-12-08T09:50:08Z",
+          "localizedDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "size": 1343436
+        },
+        {
+          "version": "0.6.2",
+          "date": "2026-12-01T15:15:00Z",
+          "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "size": 1137838
+        },
+        {
+          "version": "0.6.1",
+          "date": "2026-11-29T05:25:27Z",
+          "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
+          "size": 1057835
+        },
+        {
+          "version": "0.6.0",
+          "date": "2026-11-28T13:39:34Z",
+          "localizedDescription": "## 这次多了什么\n\n- **共享容器可以清理了**（issue #4 的后半）：应用工具 →「共享容器」，只有本构建拥有 App Group 的那个容器标「可清理」。选中文件或文件夹 →「移到回收站」→ 确认。项目进入 WQManager 自己的回收站（设置 → 回收站），随时还原；每次移动都记进「记录」。\n- **无法证明归属的容器仍然只读**：其他 App 的 Group 只给浏览和导出，不提供删除。这是刻意的——拆掉别人正在用的数据是找不回来的。\n- **空间变化折线更好读**：涨红、跌绿，右上直接给本次增量，左上给最新大小；长历史自动抽稀，容器变化处才断开。\n\n## 顺手修掉\n\n- 扫描历史里一条日期越界会让整份历史读不出来（无符号乘法回绕写坏了 plist）。现在记录时拒绝越界日期，加载时跳过坏行。\n\n## 安装\n\n未签名包，需要用自己的描述文件重签，**保留 App Group `group.mumu.wqmanager`**（App 与分享扩展都要）。构建号 6，比 5 大，覆盖安装是升级。\n\n## 验证\n\n- 26 个单元测试程序全过；20 个 UI 用例全过（新增清理全流程：可清理标记 → 选择 → 销毁按钮 → 确认 → 文件离开容器 → 空态）。\n- Release 构建主 App 与扩展均为 0.6.0 / 6。\n\n`WQManager-0.6.0-build6-unsigned.ipa` · `WQManager-0.6.0-build6-dSYM.zip`",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
+          "size": 1022757
+        },
+        {
+          "version": "0.5.1",
+          "date": "2026-11-28T12:15:02Z",
+          "localizedDescription": "0.5.1（构建 5）：共享容器总览、目录快照、扫描连续性。\n\n**新增**\n- 共享容器只读总览（应用工具 →「共享容器」）：按容器身份去重，按证据分四段（已验证 / 名称推断 / 归属未知 / 扩展），只读浏览 + 选择性导出，不写入任何共享容器。\n- 目录快照（存储详情 →「文件夹」）：记一份仅元数据的快照，对比最近两次定位目录增长，可跳空间透镜。\n- 首页索引扫描切页后继续，进度胶囊不跟到其他页面、不挡那边的备份/导出。\n\n**修复**\n- 结构化文件按文件头识别格式；取消工作副本真的会停；翻过末页提示最后一页。\n- 存储详情显示最新测量值，趋势在覆盖变化处断开，不再当成增长。\n\n**安装**：未签名，需自行重签；重签必须保留 App Group `group.mumu.wqmanager`。\n\n**验证**：单测 26 个程序、XCUITest 19 例全通过，Release 构建成功。\n\n产物：`WQManager-0.5.1-build5-unsigned.ipa`（1,013,154 字节，sha256 `63db60b9…a06dde`）、`WQManager-0.5.1-build5-dSYM.zip`。",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.1/WQManager-0.5.1-build5-unsigned.ipa",
+          "size": 1013154
+        },
+        {
+          "version": "0.5.0",
+          "date": "2026-11-18T11:48:53Z",
+          "localizedDescription": "显示版本 **0.5**，构建 **1**；内部发布修订 **0.5.0**。\n\n这个版本的主题是「找得到、看得懂、拿得走」：\n\n- **全局文件搜索**：跨 App 搜索用户文件，结果边扫边出；支持文件名 / 相对路径 / App 名、类型与最小大小筛选、路径 / 大小 / 最新排序。结果可原地预览或打开所在目录，扫描中可取消。\n- **空间变化**：按「较上次 / 近 7 天 / 近 30 天」比较，按增长排序并显示合计占用与净变化；新增全部 App 合计趋势图，单 App 详情保留当前大小、较上次、近 7 天与扫描历史。\n- **文件审计与导出**：大文件 / 重复文件按 App 分组，重复项经 SHA-256 确认；清理时每个 App 至少保留一份，删除进入空间透镜回收站。导出中心可分享或存储到「文件」，目标写入完成才记成功，取消 / 失败会清理临时目录。\n- **安全与一致性**：跨 App 的相同文件不再被当成可互相替代；重复清理不能选中某个 App 的最后一份；上次中断的导出在重开后显示「已中断」；清理 14 个无用本地化 key，中英文 813 个 key 对齐。\n- **界面**：修复空间变化页底部被悬浮 Tab Bar 遮挡；补充全局搜索、空间趋势、导出选择面板的中英文文案。\n\n验证：23 个本地测试程序、9 条模拟器 UI 流程、Debug 模拟器与 Release arm64 构建、`xcodebuild analyze` 全部通过，编译警告 0 条。\n\n已知边界：本轮 IPA 未签名，未在真机安装；超大 App 的冷扫描耗时、App Group 签名、分享 / 存储到「文件」以及强制中断场景仍需真机验收。空间趋势样本不足时显示「—」，这是预期行为。\n\n**遇到问题或有建议，欢迎到 [GitHub Issues](https://github.com/hseons/WQManager/issues) 提出**。请尽量附上系统版本、App 名称、复现步骤和截图；崩溃日志可配合附件中的 dSYM 定位。\n\n附件为**未签名 IPA**、SHA-256 和 dSYM，请按项目说明保留 App Group 权限重新签名后安装。",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.0/WQManager-0.5-build1-unsigned.ipa",
+          "size": 952702
+        },
+        {
+          "version": "0.4.4",
+          "date": "2026-11-16T13:47:46Z",
+          "localizedDescription": "显示版本 **0.4**，构建 **16**；内部发布修订 **0.4.4**。\n\n- 修复记录页状态徽标被压缩成一个字：徽标保留完整宽度，空间不足时先压缩副标题；副标题最多两行。\n- 应用页索引失败改为危险色并追加「下拉可重试」，失败不再看起来像普通说明。\n- 清理页没有可清理对象时收起选择计数与快捷筛选，空卡片可点按重新扫描。\n- 备份行时间改为今天/昨天/日期 + 时间，同一 App 的多份备份更容易区分。\n- 记录页与备份页的日期格式化器按语言缓存，去掉逐行创建开销。\n\n验证：22 个本地测试程序、5 条模拟器 UI 流程、Debug 模拟器与 Release arm64 构建均通过，编译警告 0 条。\n\n备份时间与徽标只影响展示，不改变备份、恢复与清理的判定逻辑。真机签名、容器访问和后台中断矩阵仍待验收。\n\n附件为 **未签名 IPA**，适合按项目说明保留 App Group 权限重新签名安装。",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.4.4/WQManager-0.4-build16-unsigned.ipa",
+          "size": 891285
+        },
+        {
+          "version": "0.4.3",
+          "date": "2026-11-16T11:44:35Z",
+          "localizedDescription": "显示版本 **0.4**，构建 **15**；内部发布修订 **0.4.3**。\n\n- App 扫描逐步显示结果，新增单 App 刷新，取消保留原索引。\n- 文件搜索后台筛选并防抖；文本/JSON 与图片解码移到后台，修复截断提示布局和 UTF-8 边界。\n- 批量备份队列持久保存，重开后可明确继续未完成任务，重新校验目标身份与备份范围。\n- App 操作面板及备份/恢复失败提示可直接进入访问能力诊断。\n- 新增二进制/XML plist 树、SQLite 表结构与 100 行分页、用户所选表的 CSV 导出。SQLite 只打开工具工作副本。\n- 新增 GitHub Actions 构建、配置检查、可移植回归及模拟器 UI 测试。\n\n验证：22 个本地测试程序、5 条模拟器 UI 流程、Debug 模拟器/Release arm64 构建与静态分析均完成。新代码无编译/分析警告，已有两条分析提示见发布记录。\n\n文本最多预览 64 KiB，完整文件可分享；plist 上限 8 MiB，数据库与 WAL 合计上限 512 MiB。关闭来源 App 后再制作工作副本。CSV 最多 10000 行/16 MiB，每值最多 4 KiB，BLOB 仅导出大小。后台执行时间由 iOS 决定，进程重启后需明确恢复队列。真机签名、容器访问和后台中断矩阵仍待验收。\n\n附件为 **未签名 IPA**，适合按项目说明保留 App Group 权限重新签名安装。\n\nSHA-256：`f8b5fd1bed114eb5ec7581cfd310358877120c95b126f9710a32302f87226e1d`\n\n[详细发布验证](https://github.com/hseons/WQManager/blob/v0.4.3/docs/RELEASE_0.4.3.md)",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.4.3/WQManager-0.4-build15-unsigned.ipa",
+          "size": 898803
+        },
+        {
+          "version": "0.4.2",
+          "date": "2026-11-16T03:02:25Z",
+          "localizedDescription": "界面版本固定为 **0.4（构建 14）**。本次 GitHub 发布修订为 v0.4.2，供版本追踪和旧版检测更新使用。\n\n新增设置 →「访问能力」：\n\n- 显示设备与系统 build、当前签名的 App Group 证据、共享目录可用性与受保护数据状态。\n- 从已有 App 索引选择一个目标，分别检查 token、容器身份、目录打开／读取和文件读取样本。\n- 区分查询无结果、缺 token、token 消费失败、系统拒绝读取及容器身份变化，给出对应处理建议。\n- 支持停止检查与导出脱敏 JSON；报告去除 App 名、Bundle ID、路径、token、原始日志和文件内容。\n\n诊断每个目录最多检查 64 个直接条目，Documents／Library／tmp 各尝试读取一个普通文件的最多 1 字节；不写入目标 App，不启动全盘扫描。抽样通过不表示整个容器可读。共享 App Groups、扩展、系统容器及写入能力仍标记未验证。\n\n验证：20 组可移植测试通过；Debug 模拟器和 arm64 Release 构建通过，编译日志无警告；新增诊断代码无静态分析提示。iOS 26.0（23A343）模拟器中文浅色／英文深色、选择目标、检查结果和 JSON 分享流程通过，实际报告脱敏检查通过。\n\n静态分析保留两条原有提示：WQAccess 的 NSNumber 指针转 BOOL，以及空间透镜菜单可能加入空对象。真机签名／权限兼容性矩阵尚待安装验证。\n\n安装包为 **WQManager 0.4（14）未签名 IPA**，包含分享扩展；签名安装时请保留 App Group。\n\nSHA-256: `2072acd37e752b6740d295980c1ecbdd98f46dd135e46d1d5495d04c4e16a291`",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.4.2/WQManager-0.4-build14-unsigned.ipa",
+          "size": 873753
+        }
+      ]
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.github.huami1314.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#007AFF",
+      "version": "0.1.10",
+      "versionDate": "2026-12-13T14:09:45Z",
+      "versionDescription": "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)（`hotd0g` 激活助手）导出的沙盒扩展 Token，单显式 App ID 证书下可任意修改 Bundle ID 与其他 `hotd0g` 工具共存。\n- 在「鸣谢与开源许可」及 README 中补充致谢 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
+      "size": 980404,
+      "versions": [
+        {
+          "version": "0.1.10",
+          "date": "2026-12-13T14:09:45Z",
+          "localizedDescription": "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)（`hotd0g` 激活助手）导出的沙盒扩展 Token，单显式 App ID 证书下可任意修改 Bundle ID 与其他 `hotd0g` 工具共存。\n- 在「鸣谢与开源许可」及 README 中补充致谢 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
+          "size": 980404
+        },
+        {
+          "version": "0.1.9",
+          "date": "2026-12-13T10:22:09Z",
+          "localizedDescription": "## What's New in v0.1.9\n\n- **Control Center Widgets (iOS 18+)**: added **Clear Badges & Respring** (configurable for all apps or a single app), **Clear All App Badges**, and **Refresh SpringBoard** buttons.\n- **Shortcuts (App Intents)**: added **Clear Badges & Respring**, **Clear All App Badges**, **Clear App Badge** (pick any single app), and **Refresh SpringBoard** actions.\n- **System Tweaks**: moved **Show seconds in system time (`HH:mm:ss`)** into its own **Date & Time** section and clarified it does not affect the status bar.\n\n### 更新内容\n- **控制中心小组件（iOS 18+）**：新增「清空角标并注销」（支持留空清全部或单独指定单个 App）、「一键清除全部红点角标」与「刷新 SpringBoard」三个按钮。\n- **快捷指令（App Intents）**：新增「清空角标并注销」（支持单个或全部）、「一键清除全部红点角标」、「清除单个应用红点角标」与「刷新 SpringBoard」动作。\n- **系统调整**：将「系统时间显示秒数（`HH:mm:ss`）」移入独立「日期与时间」分组，并注明不含状态栏。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.9/Facet_0.1.9.ipa",
+          "size": 966982
+        },
+        {
+          "version": "0.1.8",
+          "date": "2026-12-12T18:50:49Z",
+          "localizedDescription": "## What's New in v0.1.8\n\n- **App Badges**: customize Home Screen red notification badges (any number or text) or clear all badges at once.\n- **Camera**: dedicated Camera tool with verified customer-build switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video).\n- **System Tweaks**: renamed from SpringBoard Tweaks and added **Show seconds in system time (`HH:mm:ss`)** with force-restart guidance.\n\n### 更新内容\n- **应用红点角标**：支持自定义任意 App 的桌面红点数字或文字，或一键清除全部红点角标。\n- **相机**：独立「相机」入口，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示器 / 快门速度 / 白平衡、前后双摄同时录像）。\n- **系统调整**：原「SpringBoard 调整」更名为「系统调整」，新增「系统时间显示秒数（`HH:mm:ss`）」，并优化应用/还原后的强制重启提示。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.5.ipa",
+          "size": 820975
+        },
+        {
+          "version": "0.1.7",
+          "date": "2026-12-12T14:17:08Z",
+          "localizedDescription": "### Added\n- **Status Bar (iOS 27+)**: cellular **Network type** selector (`5G`, `5GA`, `5G+`, `5G UW`, `5G UC`, `5GE`, `4G`, `LTE`, `LTE-A`, `LTE+`, `3G`, `EDGE`, `GPRS`, `1x`, `Satellite`, `None`), defaulting to `5G`.\n- **Status Bar (iOS 27+)**: **Hide Bluetooth** toggle (`STStatusBarDataBluetoothEntry`).",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.7/Facet_0.1.7.ipa",
+          "size": 787925
+        },
+        {
+          "version": "0.1.6",
+          "date": "2026-12-12T13:28:20Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.1.6/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- **Status Bar Restore**: always remove `StatusBarOverrides.archive` and `statusBarOverrides` directly (with read-back verification) instead of writing back a potentially stale backup from a previous install/re-sign, and keep the restore button always visible.\n- **Disclaimer**: strengthened the first-run risk warning to explicitly call out device backup, Recovery Mode / bootloop risk, and user responsibility.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
+          "size": 752452
+        },
+        {
+          "version": "0.1.5",
+          "date": "2026-12-12T12:59:42Z",
+          "localizedDescription": "- 紧急修复：状态栏隐藏图标（定位/专注模式/静音铃铛）使用系统精确子类编码，修复勾选后导致 SpringBoard 崩溃进恢复模式的问题\n- 备份与还原加固：还原前校验备份完整性、保留原始偏好值（#3）；关闭最后一个隐藏图标时自动恢复原归档（#4）",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.5/Facet_0.1.5.ipa",
+          "size": 752203
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-12-12T12:37:44Z",
+          "localizedDescription": "- 修复：状态栏诊断支持解析二进制归档运营商名称，升级后可直接重新应用已保存配置（#2）\n- 修复：钱包卡面预览窗口缩放时保持裁剪中心点不偏移，优化进度浮层边距（#1）",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.3/Facet_0.1.3.ipa",
+          "size": 731738
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-12-12T12:30:43Z",
+          "localizedDescription": "- 修复：iOS 27 状态栏覆盖（运营商名、电量、Wi-Fi）归档编码类型错误导致不生效的问题",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.2/Facet_0.1.2.ipa",
+          "size": 728075
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-12T12:23:34Z",
+          "localizedDescription": "新增：修改桌面应用图标（支持选择桌面应用、正方形拖动缩放裁剪、自动隐藏原图标并原地替换，以及单条或一键还原原始布局）。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.1/Facet_0.1.1.ipa",
+          "size": 728084
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-12T11:38:23Z",
+          "localizedDescription": "[English](https://github.com/huami1314/Facet/blob/v0.1.0/CHANGELOG.md) | 简体中文\n\n**Facet** 首个正式版本发布（支持 **iOS 16.0 – 27.3 RC**）。\n\n### 功能\n\n- **钱包卡面**：扫描 `.pkpass` 卡面，二级详情页支持一键还原原始卡面与历史备份；选图支持单指拖动、双指缩放裁剪（`1536×969`），写入前自动备份并失效钱包缓存\n- **状态栏覆盖**：支持主/副卡运营商名称、蜂窝信号格数、时钟文字、电量百分比、Wi-Fi 格数；iOS 27+ 走 `StatusBarOverrides.archive` 归档，还原时提示立刻重启避免回写\n- **系统偏好开关**：支持状态栏显示构建号、冻结时钟秒针、Metal 性能 HUD、配件开发者模式，应用/还原后通过 NeoSpring 刷新生效\n- **通话录音提示音**：一键静音通话录音开始/结束提示音，首次修改前自动备份、随时还原\n- **NeoSpring & 多语言**：内置 WebKit 刷新 SpringBoard、运行日志与英/简/繁三语\n\n### 安装说明\n\n- 无需 App Group 或配对文件。\n- 自签名时请确保 **Bundle ID 与描述文件的 App ID 一致**（或使用通配描述文件），也可以直接使用 **SideStore、AltStore 或 LiveContainer** 安装。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.0/Facet_0.1.0.ipa",
+          "size": 605387
+        }
+      ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.github.huami1314.gestaltx",
+      "developerName": "huami1314",
+      "subtitle": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backup",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#007AFF",
+      "version": "1.1.1",
+      "versionDate": "2026-11-13T16:46:05Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the ",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+      "size": 6774794,
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-13T16:46:05Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the ",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-11-12T17:14:29Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.7/CHANGELOG_ZH-CN.md)\r\n\r\nBuild `11130112`.\r\n\r\n### Fixed\r\n\r\n- Fix container discovery on iOS 27.3 so wallpaper and App Launch Images can locate their containers again.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.7/GestaltX_1.0.7.ipa",
+          "size": 3563948
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-11-11T03:45:16Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/144c0c44a762db616089faddfbc0581929ae1a0a/CHANGELOG_ZH-CN.md#105---2026-11-11)\n\nBuild `11111140`.\n\n### Added\n\n- Spanish localization, bringing the app to nine supported locales ([#97](https://github.com/huamidev/GestaltX/pull/97)).\n- iPhone Air model presets ([#92](https://github.com/huamidev/GestaltX/pull/92)) and a Japanese README ([#83](https://github.com/huamidev/GestaltX/pull/83)).\n\n### Changed\n\n- About now lists the supported OS as iOS / iPadOS 27.x. Installation remains\n  available on 26.x, where on-device MobileGestalt access is marked unsupported.\n- Updated Korean translations ([#84](https://github.com/huamidev/GestaltX/pull/84)) and corrected mixed-language text in\n  Traditional Chinese and other locales ([#61](https://github.com/huamidev/GestaltX/pull/61)).\n- Renamed the Chinese Photos Clean Up preset to “照片消除”.\n- Corrected the Internal Build label and added confirmation before enabling\n  this system-wide flag ([#60](",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.5/GestaltX_1.0.5.ipa",
+          "size": 2942882
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-11-10T07:27:47Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.4/CHANGELOG_ZH-CN.md)\n\nBuild `11101436`.\n\n### Added\n\n- WAPI preset under **Device → Presets**: disable the WAPI regulatory flag or\n  restore the recorded original value. The cached Boolean is resolved from the\n  device's own MobileGestalt image instead of a hard-coded slot (#30).\n- Per-device originals for the WAPI flag. The value survives edits, app\n  restarts, journal migration, and is restored together with the other cached\n  options (#30).\n- New display presets: high-luminance Always-On Display, AOD flipbook and its\n  entry count, HDR photo display, wallpaper parallax control, and experimental\n  PWM and DisplayPort capability flags.\n- New device presets: Collision SOS, Audio Mix, and Spatial FaceTime audio.\n- New intelligence presets: on-device Siri, Audio Intelligence, Personal\n  Translator, Photos Clean Up, Handwriting Synthesis, and always-listening Hey\n  Siri. These remain capability flags; hardware and region stil",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.4/GestaltX_1.0.4.ipa",
+          "size": 2865180
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-11-09T16:23:40Z",
+          "localizedDescription": "GestaltX 1.0.3\r\n• 新增分享导入：在“文件”或其他 App 中分享 plist 到 GestaltX，核验后弹窗确认导入。\r\n• 加强设备归属校验，拒绝不匹配或无法核验的文件；本机导出的文件可携带设备校验凭证。\r\n• 优化 MG 控制，支持新增、修改、重命名和删除键值。\r\n• 支持恢复已核验的本机 plist，恢复前自动备份，完成后请重启设备。\r\n\r\n重签时请保留分享扩展，并为主应用和扩展配置同一个 App Group。\r\n\r\nGestaltX 1.0.3\r\n• Added share import: share a plist to GestaltX from Files or another app, then confirm the import after verification.\r\n• Strengthened device ownership checks. Mismatched or unverifiable files are rejected; exports can include a device-bound verification proof.\r\n• Improved MG Control with support for adding, editing, renaming, and deleting keys and values.\r\n• Added restoration of verified device plists, with an automatic backup before restoring. Restart your device afterward.\r\n\r\nWhen re-signing, keep the share extension and configure the same App Group for both the app and extension.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.3/GestaltX_1.0.3.ipa",
+          "size": 2744822
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-11-09T10:06:31Z",
+          "localizedDescription": "GestaltX 1.0.2\r\n\r\n• 修复预设停用逻辑：原本不存在的字段会被删除，原本存在的字段恢复原值和类型，不再统一写入 0。\r\n• 首次没有备份时自动创建备份，并保留修改前的字段状态，重新打开 App 后仍可还原。\r\n• 每个预设新增“还原”按钮，支持单独还原该项，保留其他尚未应用的修改。\r\n• 新增“移除新增字段”，用于清理确认是后来添加的字段。\r\n• 调整 NeoSpring 的加载与触发时机，修正回到前台时提前关闭注销页面的问题。\r\n\r\nGestaltX 1.0.2\r\n\r\n• Fixed preset disabling: originally absent fields are removed; existing fields regain their original values and types instead of being set to 0.\r\n• Added automatic initial backups and persistent original-value records.\r\n• Added a Revert button to each preset, preserving unrelated pending changes.\r\n• Added Remove Added Fields for fields you know were added later.\r\n• Adjusted NeoSpring loading and startup timing, and fixed premature dismissal when returning to the app.\r\n\r\nSupports iOS / iPadOS 27.x. Signing requires at least one usable App Group.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.2/GestaltX_1.0.2.ipa",
+          "size": 2489231
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-11-09T05:28:40Z",
+          "localizedDescription": "GestaltX 1.0.1\r\n\r\n• 新增独立的“地区代码”选项，支持美国、中国大陆、香港、台湾、日本和英国。\r\n• 单独修改地区代码时，保留原有销售地区后缀。\r\n• 修复地区代码与销售地区的组合设置，现在可以同时应用。\r\n• 通常只需修改地区代码即可尝试启用 AI，无需更改销售地区。\r\n\r\n* 之前修改过销售地区的用户，可以先恢复设备原本的销售地区。例如原本为国行 CH/A，可将销售地区选回“中国大陆”并应用，再按需修改地区代码。应用后请重启设备。\r\n\r\n支持 iOS / iPadOS 27.x；iOS / iPadOS 26.x 不支持本机 MobileGestalt 访问。AI 可用性及验机结果因设备与系统而异。\r\n\r\n———\r\n\r\nGestaltX 1.0.1\r\n\r\n• Added a separate Region Code option with presets for the United States, mainland China, Hong Kong, Taiwan, Japan and the United Kingdom.\r\n• Changing Region Code alone preserves the existing sales-region suffix.\r\n• Fixed combined settings: Region Code and Sales Region can now be applied together.\r\n• Usually, changing Region Code is enough to try enabling AI; changing Sales Region is unnecessary.\r\n\r\n* If you previously changed Sales Region, restore your device’s original sales region first. For example, if your device originally had the CH/A suffix, select China (Mainland) under Sales Region and apply it, then adjust Region Code as needed. Restart y",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.1/GestaltX_1.0.1.ipa",
+          "size": 2459454
+        }
+      ]
+    },
+    {
+      "name": "Regitela",
+      "bundleIdentifier": "com.github.ichitaso.regitela",
+      "developerName": "ichitaso",
+      "subtitle": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.",
+      "localizedDescription": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.",
+      "iconURL": "https://avatars.githubusercontent.com/u/980215?v=4",
+      "tintColor": "#007AFF",
+      "version": "1.0.9",
+      "versionDate": "2026-12-06T20:19:06Z",
+      "versionDescription": "## What's New\r\n\r\n- **Restore**: shows a warning when the backup has keychain data, which isn't restored. Some apps may ask you to log in again.\r\n- If an app doesn't look right after restoring over it, delete and reinstall the app, then restore again.\r\n\r\n## Installation\r\n\r\nInstall the IPA with [iLoader](https://github.com/nab138/iloader) or [AltStore Classic](https://altstore.io). Impactor is no longer developed. Sideloadly still doesn't work, because it removes the App Group.",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
+      "size": 3863425,
+      "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2026-12-06T20:19:06Z",
+          "localizedDescription": "## What's New\r\n\r\n- **Restore**: shows a warning when the backup has keychain data, which isn't restored. Some apps may ask you to log in again.\r\n- If an app doesn't look right after restoring over it, delete and reinstall the app, then restore again.\r\n\r\n## Installation\r\n\r\nInstall the IPA with [iLoader](https://github.com/nab138/iloader) or [AltStore Classic](https://altstore.io). Impactor is no longer developed. Sideloadly still doesn't work, because it removes the App Group.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
+          "size": 3863425
+        },
+        {
+          "version": "1.0.8",
+          "date": "2026-12-06T19:29:16Z",
+          "localizedDescription": "## What's New\r\n\r\n- **Restore tab**: restore an app's data and App Groups from a backup made with IconTweak (choose the app's folder), IconTweak2 (.tar) or Apps Manager (.adbk). Apps inside LiveContainer can be restored too.\r\n  - Quit the app before restoring.\r\n  - The keychain isn't restored, so some apps may ask you to log in again.\r\n  - Works on iOS 27, on iOS 17 - 18 after Unlock, and on jailbroken devices.\r\n- **Log tab**: added a share button to send the whole log.\r\n\r\n## Installation\r\n\r\nInstall the IPA with [iLoader](https://github.com/nab138/iloader) or [AltStore Classic](https://altstore.io). Impactor is no longer developed. Sideloadly still doesn't work, because it removes the App Group.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.8/Regitela_1.0.8.ipa",
+          "size": 3859106
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-11-22T13:13:43Z",
+          "localizedDescription": "## What's New\r\n\r\n### Fixes\r\n- **Jailbroken devices (rootless and roothide .deb)**: Charge Limit, Always On Display, Tap to Wake and Region could fail with \"MobileGestalt-original.plist does not exist\" when the Documents folder was missing. Regitela now creates it before saving its backup of the MobileGestalt cache (#8).\r\n\r\n> [!NOTE]\r\n> Tested: the roothide .deb on iPhone 11 Pro (iOS 26.0.1) with the Documents folder removed.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.7/Regitela_1.0.7.ipa",
+          "size": 3785530
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-11-20T20:33:32Z",
+          "localizedDescription": "## What's New\r\n\r\n### Browse\r\n- **Import**: in the ••• menu, pick one or more files in the Files app (including iCloud Drive) to copy them into the folder you are in.\r\n\r\n### Install\r\n- Jailbroken devices: my repo (https://cydia.ichitaso.com) now has a roothide .deb as well as the rootless one.\r\n\r\n> [!NOTE]\r\n> Tested: Import on iPad (7th generation, iOS 18.3.2) after Unlock, and the roothide .deb on iPhone 11 Pro (iOS 26.0.1).",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.6/Regitela_1.0.6.ipa",
+          "size": 3784869
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-11-17T23:07:30Z",
+          "localizedDescription": "iOS 18.7.2 and later no longer offer the kernel Unlock, and the UAE region is added.\r\n\r\n## What's New\r\n\r\n### Fixes\r\n- **iOS 18.7.2 - 18.x**: Unlock is no longer offered. The kernel bug was patched in iOS 18.7.2, so the exploit could hang or panic the device there (#3, #5).\r\n\r\n### Region\r\n- **UAE (AE/A)** is added to the region list. FaceTime may not work with this region on some carriers.\r\n\r\n### Install\r\n- [AltStore Classic](https://altstore.io) works as well as Impactor.\r\n- Jailbroken devices: Regitela is now on my repo (https://cydia.ichitaso.com) as a rootless .deb. It runs without a sandbox, so every feature works.\r\n\r\n> [!IMPORTANT]\r\n> **iOS 27.3 patches worse_query.** Regitela won't work on iOS 27.3 or later, so don't update if you want to keep using it.\r\n\r\n> Install with [Impactor](https://github.com/claration/impactor/releases) or [AltStore Classic](https://altstore.io). Sideloadly strips the App Group entitlement, which breaks every feature.\r\n\r\n## Supported\r\n- iOS 17.0 - 18.7.1",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.5/Regitela_1.0.5.ipa",
+          "size": 3782806
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-11-17T07:11:54Z",
+          "localizedDescription": "Kernel access now reaches iOS 17 and 18: on a supported device without a jailbreak, Unlock once and the Tweaks, Browse and Advanced all work.\r\n\r\n## What's New\r\n\r\n### iOS 17 / 18\r\n- **Kernel Unlock on iOS 17 and 18**: worse_query and geod don't work below iOS 26, so Regitela now routes every path through the kernel after you Unlock. Supervised Mode, Region, the MobileGestalt tweaks, Browse and Advanced all become available.\r\n- Before Unlock, features that can't work yet are hidden instead of failing.\r\n- **Jailbroken devices**: Unlock is turned off, because running the exploit on top of a jailbreak can panic or hang the device. A short note on the Home screen explains this.\r\n- **A10 on iOS 17** is not supported: the exploit hangs on that combination. A10 on iOS 18 works (Unlock takes 1–2 minutes).\r\n\r\n### Fixes\r\n- **iPadOS 18**: Pushed screens no longer shift under the tab bar when you scroll.\r\n- Included a fix from ClearSword that keeps the kernel route from reading past its mapping.\r\n\r\n",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.4/Regitela_1.0.4.ipa",
+          "size": 3782768
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-11-14T16:29:35Z",
+          "localizedDescription": "Regitela v1.0.3\r\n\r\nKernel access for iOS 26.0.x - Supervised Mode and Region now work without iOS 27 or a jailbreak.\r\n\r\nWhat's new\r\n\r\n- Kernel access backend. On iOS 26.0.x, Supervised Mode, Region, and the MobileGestalt tweaks (Charge Limit, Always On Display, Tap to Wake) now work through a one-time kernel unlock. Previously these needed iOS 27 or a jailbreak. Built on darksword-kexploit-fun (https://github.com/wh1te4ever/darksword-kexploit-fun) by wh1te4ever, used with permission.\r\n- Unlock screen. A dedicated screen runs the exploit up front with a live log, so tapping a tweak no longer triggers it silently. Unlock once per launch; the tweaks then apply instantly.\r\n- UI. Larger, rounded icons in the container list; Return now dismisses the keyboard in the Target Path field.\r\n- Localization. The Unlock screen and How to Use are translated into all 17 languages.\r\n\r\nSupported\r\n\r\n- iOS 27: Tweaks and Browse (worse_query).\r\n- iOS 26.0.x: Tweaks after Unlock (kernel). Not on A18 / A18 Pr",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.3/Regitela_1.0.3.ipa",
+          "size": 3777792
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-11-13T12:09:20Z",
+          "localizedDescription": "## What's New\r\n\r\n### Browse\r\n- Long-press a file or folder to rename, copy, move, compress or share it. Zip files can be extracted.\r\n- Paste a copied or moved item from the ••• menu (within the same container).\r\n- Search bar at the top of folders and Containers.\r\n- App containers show the app's icon.\r\n\r\n### Tweaks\r\n- **Charge Limit**, **Always On Display** and **Tap to Wake**: add the option to Settings on devices that don't have it. Reboot to apply. A tweak is hidden when the device already has the feature.\r\n- Region: added Vietnam (VN/A).\r\n\r\n### Fixes\r\n- Advanced: a newline or space at the end of the Target Path no longer breaks it.\r\n\r\n> [!NOTE]\r\n> The new tweaks were tested on iOS 26. On iOS 27, whether they stay after a reboot on a device without the feature hasn't been confirmed yet.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.2/Regitela_1.0.2.ipa",
+          "size": 3584428
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-11-12T06:25:19Z",
+          "localizedDescription": "> [!IMPORTANT]\r\n> Install the IPA with [Impactor](https://github.com/claration/impactor/releases). Regitela does not work when installed with Sideloadly, because Sideloadly signs the app without its App Group.\r\n\r\n- **Region**: choose the target region from a list instead of US only: US, JP, CN, HK, TW, KR, GB, DE, FR, CA, AU, SG and IN (#2). As before, only the RegionInfo key the device already has is changed, and Restore Original returns to the values from before the first change.\r\n\r\nSupports iOS 26.0 - 26.7.2 and 27.0 - 27.2 (Supervised Mode, Region and Browse need iOS 27).\r\n\r\nBased on [worse_query](https://github.com/forcequitOS/worse_query) by forcequit. GPL-3.0.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.1/Regitela_1.0.1.ipa",
+          "size": 3533022
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-10T21:02:46Z",
+          "localizedDescription": "Initial release.\r\n\r\n> [!IMPORTANT]\r\n> Install the IPA with [Impactor](https://github.com/claration/impactor/releases). Regitela does not work when installed with Sideloadly, because Sideloadly signs the app without its App Group.\r\n\r\n- **IPA**: iOS 26.0 - 26.7.2 and 27.0 - 27.2 (Supervised Mode, Region and Browse need iOS 27)\r\n- **.deb**: rootless jailbreak, iOS 17.0 and later\r\n\r\nFeatures: Supervised Mode, Region (US / LL), Browse, Containers and the original worse_query tools. Localized into 17 languages.\r\n\r\nBased on [worse_query](https://github.com/forcequitOS/worse_query) by forcequit. GPL-3.0.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.0/Regitela_1.0.0.ipa",
+          "size": 3528667
+        }
+      ]
+    },
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.github.kianuni.erosioncn",
+      "developerName": "Kianuni",
+      "subtitle": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iO",
+      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
+      "iconURL": "https://avatars.githubusercontent.com/u/354704145?v=4",
+      "tintColor": "#007AFF",
+      "version": "1.0.9",
+      "versionDate": "2026-12-12T13:21:44Z",
+      "versionDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+      "size": 7088180,
+      "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2026-12-12T13:21:44Z",
+          "localizedDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+          "size": 7088180
+        },
+        {
+          "version": "1.0.8",
+          "date": "2026-11-28T02:48:12Z",
+          "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with pair",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+          "size": 7081576
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-11-25T03:13:04Z",
+          "localizedDescription": "## Erosion-CN v1.0.7 (Build 32)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Expanded Built-In Splash Ad Blocker Paths (`AdCacheBlockerView`) / 扩充主流应用内置开屏广告路径识别** *(Thanks to [@oooasis](https://github.com/oooasis) and [@itmubai](https://github.com/itmubai) for testing and sharing in [#58](https://github.com/Kianuni/Erosion-CN/issues/58) / 感谢 [@oooasis](https://github.com/oooasis) 与 [@itmubai](https://github.com/itmubai) 在 [#58](https://github.com/Kianuni/Erosion-CN/issues/58) 实测分享)*\n   - Added curated per-app splash/ad cache paths strictly scoped to 7 popular app containers (excluding generic WebView/networking caches, with full one-tap restore and whitelist support):\n     - **Taobao (`com.taobao.",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
+          "size": 6948364
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-11-19T13:48:12Z",
+          "localizedDescription": "## Erosion-CN v1.0.6 (Build 31)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **General Splash Ad Blocker Whitelist & Manual Manager (`AdWhitelistStore` / `AdWhitelistManagerSheet`) / 去广告应用与路径通用白名单及手动管理面板** *(Thanks to [@appleoner](https://github.com/appleoner) for suggesting [#56](https://github.com/Kianuni/Erosion-CN/issues/56) / 感谢 [@appleoner](https://github.com/appleoner) 在 [#56](https://github.com/Kianuni/Erosion-CN/issues/56) 提出建议)*\n   - **Dedicated Whitelist Manager (`白名单`)**：Added top-bar & Overview card entry points supporting **manual `Bundle ID` / `AppGroup ID` entry**, **quick-picking from installed third-party containers**, **manual container subpath entry**, and one-tap deletion of rul",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa",
+          "size": 6948787
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-11-17T23:33:43Z",
+          "localizedDescription": "## Erosion-CN v1.0.5 (Build 30)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Unresponsive \"Clean Selected\" in Container Cache Cleaner (`CacheCleanerView`) / 修复容器缓存「一键清理已选」不生效** *(Thanks to [@KindLin99](https://github.com/KindLin99) for reporting [#53](https://github.com/Kianuni/Erosion-CN/issues/53) / 感谢 [@KindLin99](https://github.com/KindLin99) 反馈 [#53](https://github.com/Kianuni/Erosion-CN/issues/53))*\n   - **Separated Button Styles in Overview Card**：Assigned `.borderless` to **Rescan** (`重新扫描`) and promoted **Clean Selected** (`一键清理已选`) to a full-width `.borderedProminent` button snapshotting targets prior to confirmation, eliminating SwiftUI `List` multi-button tap hijacking.\n   - **Pr",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.5/Erosion_v1.0.5_Bilingual.ipa",
+          "size": 6875541
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-11-17T14:37:22Z",
+          "localizedDescription": "## Erosion-CN v1.0.4 (Build 29)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Non-Blocking Cold Start in Custom Lock Screen Wallpapers + `Camlo · 开幕` Guide (`PosterBoardView`) / 「自定义锁屏壁纸」零阻塞秒开与 Camlo 动态壁纸引导** *(Special thanks to [@iiichika](https://github.com/iiichika) for the thorough root-cause report in [#51](https://github.com/Kianuni/Erosion-CN/issues/51) / 特别感谢 [@iiichika](https://github.com/iiichika) 在 [#51](https://github.com/Kianuni/Erosion-CN/issues/51) 的详细根因排查)*\n   - **Instant UI & Import Ready**：Removed the full-screen `isReady` gate so the `.tendies` list, bottom import button, and top-right menu load immediately without blocking on cold `PosterBoard` container discovery (fixing the ~3",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.4/Erosion_v1.0.4_Bilingual.ipa",
+          "size": 6857330
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-11-17T12:58:20Z",
+          "localizedDescription": "## Erosion-CN v1.0.3 (Build 28)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**: `iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**: Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Anti-Recreate Sentinel Lock (`0555` + `0444` `.erosion_adlock`) / 防重建占位锁加固**\n   - Locking an ad directory now wipes existing ad files, places a 0-byte `0444` read-only sentinel file (`.erosion_adlock`) inside, and sets `0555` on the directory so ad SDKs cannot remove an empty `0555` folder and recreate a fresh `0755` folder under writable parent directories.\n   - Unlocking (`0755`) removes `.erosion_adlock` automatically, and legacy weak `0555` locks show a one-tap **Harden** (`加固防重建`) action.\n\n2. **`AppGroup` Shared Container Scan & Standalone Ad Config File Lock + Preview / 共享组扫描与单文件配置锁死预览**\n   - Extends scanning to `",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.3/Erosion_v1.0.3_Bilingual.ipa",
+          "size": 6832062
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-11-17T09:44:48Z",
+          "localizedDescription": "## Erosion-CN v1.0.2 (Build 27)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**: `iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**: Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Per-App Splash Ad Cache Blocker (`chmod`) / 开屏广告缓存精准锁死 (`AdCacheBlockerView`)**\n   - Added **「开屏广告缓存精准锁死 / Splash Ad Cache Blocker」** quick entries under **Tweaks → App Saves & Cleanup** (`功能修改 → 应用存档与空间清理`) and **File Browser → Quick Access** (`文件浏览 → 快捷访问`).\n   - Combines curated per-app splash-ad paths (Weibo, Zhihu, NetEase Cloud Music, QQ Music, Bilibili, Xiaohongshu, Taobao/Idlefish, JD, Meituan/Dianping, Amap, Baidu/Tieba/Netdisk, Ximalaya, Hupu, Douban) with shallow POSIX SDK detection (`KSAdSDK`, `BUAdSDK`/`Pangle`, `GDTMobSDK`/`TADCache`, `BaiduMobAd`, `SplashAd`, `LaunchAd`, etc.) — strictly excluding `Splash",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.2/Erosion_v1.0.2_Bilingual.ipa",
+          "size": 6791366
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-11-17T05:26:32Z",
+          "localizedDescription": "## Erosion-CN v1.0.1 (Build 26)\n\n### What's New / 更新内容\n1. **Built-in Interactive APFS Swap & Multi-App Migration Guide / 内置 APFS 换包与多开搬家分步教程 (`APFSVaultGuideSheet`)**\n   - Added a bilingual **Usage Guide (`使用说明`)** button right in the **App & Game Save Manager** toolbar, APFS Swap Vault card, and inside **APFS Swap Vault**.\n   - Clearly explains:\n     - **APFS Zero-Space Stage vs `.zip` Save Backup** (when to use each);\n     - **Same-App Re-sign / Reinstall (6 Steps)**: swipe-close → stage → reinstall → launch once to create fresh container & close → restore → re-login once (Keychain) & release vault;\n     - **Official ↔ Clone Migration** (e.g. `com.tencent.xin` → `com.tencent.wx` with automatic `.plist` renaming);\n     - **3 Critical Safety Rules** (never uninstall Erosion before releasing vault, always close target app first, Keychain re-login behavior).\n2. **UI Layout Polish / 存档列表卡片排版优化**\n   - Fixed the 3-line wrapping on container card link buttons (`Documents` / `Preferences` / `",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.1/Erosion_v1.0.1_Bilingual.ipa",
+          "size": 6696463
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-17T03:49:19Z",
+          "localizedDescription": "## Erosion-CN v1.0.0 (Build 25) — Milestone Release\n\n> [!IMPORTANT]\n> **System Compatibility Notice / 系统兼容性提示**  \n> - **Full MobileGestalt & Container Support**: `iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`). (**`iOS 27.2.1` is recommended** for full generative Apple Intelligence features on CH/A hardware.)  \n> - **Patched in `iOS 27.3 beta 2+` (`24C5049d+`)**: Apple patched `worse_query` starting in `27.3 beta 2`. Version `v1.0.0` detects patched builds automatically and displays clear diagnostics instead of failing silently.\n\n---\n\n### What's New / 更新内容\n\n1. **APFS `clonefile()` Zero-Space App Swap Vault (5-Layer Foolproofing) / APFS 零空间换包暂存舱（五重防呆）**\n   - Stage & restore tens of GBs of app data (`Documents`, `Library/Application Support`, `Library/Preferences`) via kernel Copy-on-Write (`clonefile`) in seconds with near-zero extra disk usage (`AppDataBackupView` / `APFSStagingVault`).\n   - **5 Safety Layers**:\n     1. `embedded.mobileprovision` remaining signing validity g",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.0/Erosion_v1.0.0_Bilingual.ipa",
+          "size": 6671386
+        }
+      ]
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.github.kianuni.wqguard",
+      "developerName": "Kianuni",
+      "subtitle": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具 | 100% Read-Only iOS Sandbox ",
+      "localizedDescription": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具 | 100% Read-Only iOS Sandbox Escape Scanner, IPA Auditor & Firmware CVE Guard",
+      "iconURL": "https://avatars.githubusercontent.com/u/354704145?v=4",
+      "tintColor": "#007AFF",
+      "version": "1.3.6",
+      "versionDate": "2026-11-20T07:45:40Z",
+      "versionDescription": "## WQGuard v1.3.6 (Build 27)\n\n### Highlights / 更新摘要\n\n#### 1. Engine 2 Real-World IPA ZIP Compatibility Fix (Issue #2)\nResolved two real-world IPA scanning failures reported in [Issue #2](https://github.com/Kianuni/WQGuard/issues/2) while keeping strict archive integrity and anti-tampering checks enforced:\n- **Streaming `GPFlag` bit-3 (`0x0008`) without trailing Data Descriptor**: App Store / IPA repackagers frequently keep bit 3 set in Local File Headers even after populating Central Directory sizes and CRCs without emitting a trailing Data Descriptor (`descLen == 0`). `NativeZIPArchiveReader` now supports `descLen == 0` alongside 12/16/20/24-byte descriptors while continuing to reject contradictory non-zero Local Header bit-3 fields (`corruptHeader`).\n- **Deflated empty directories & NUL alignment padding**: Added support for `method == 8` empty directory entries (`uncompSize == 0`, `compSize <= 16`) and up to 64 KB of `0x00` alignment padding between entries.\n- **Uncompacted `.appex`",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+      "size": 2788591,
+      "versions": [
+        {
+          "version": "1.3.6",
+          "date": "2026-11-20T07:45:40Z",
+          "localizedDescription": "## WQGuard v1.3.6 (Build 27)\n\n### Highlights / 更新摘要\n\n#### 1. Engine 2 Real-World IPA ZIP Compatibility Fix (Issue #2)\nResolved two real-world IPA scanning failures reported in [Issue #2](https://github.com/Kianuni/WQGuard/issues/2) while keeping strict archive integrity and anti-tampering checks enforced:\n- **Streaming `GPFlag` bit-3 (`0x0008`) without trailing Data Descriptor**: App Store / IPA repackagers frequently keep bit 3 set in Local File Headers even after populating Central Directory sizes and CRCs without emitting a trailing Data Descriptor (`descLen == 0`). `NativeZIPArchiveReader` now supports `descLen == 0` alongside 12/16/20/24-byte descriptors while continuing to reject contradictory non-zero Local Header bit-3 fields (`corruptHeader`).\n- **Deflated empty directories & NUL alignment padding**: Added support for `method == 8` empty directory entries (`uncompSize == 0`, `compSize <= 16`) and up to 64 KB of `0x00` alignment padding between entries.\n- **Uncompacted `.appex`",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+          "size": 2788591
+        },
+        {
+          "version": "1.3.5",
+          "date": "2026-11-20T03:34:18Z",
+          "localizedDescription": "## WQGuard v1.3.5 (Build 26)\n\n全面推进 **CMS 签名链 / 双槽权限 / Mach-O / ZIP64 / 代理防 Brotli 护盾全链路安全加固**，并针对 **iOS 26 / iOS 27 真机系统注册表特性与内部服务容器组** 完成零误报精细校准；全量 **50 个 XCTest 测试套件（1,019 项测试）**在 Swift 严格并发模式下 100% 通过，且完成 `WQGuard_v1.3.5.ipa` 真机实测验证。\n\n---\n\n### 中文更新说明\n\n* **全栈密码学签名与双槽权限防伪加固（`CSBlobParser` / `ChannelClassifier` / `IPAPackageScanner`）**：\n  * 升级 CMS PKCS#7 证书链时间窗口、叶子扩展（EKU / BasicConstraints）与签名属性绑定校验，强化 `CodeResources` 哈希密封与 Mach-O 全切片一致性核验，封堵双槽 XML/DER 权限遮蔽、离线伪造 TestFlight 与嵌套 `.appex` / `.xpc` / 版本化 `.framework` 越权跳板。\n* **Mach-O / ZIP64 / 容器取证深度防绕过与 DoS 防护（`MachOParser` / `MachOScanner` / `ContainerScanner` / `LockdownInstProxyClient`）**：\n  * 完善跨页边界符号扫描、`LC_DYLD_CHAINED_FIXUPS` / `LC_DYLD_INFO_ONLY` 动态导入还原、多段 `LC_ENCRYPTION_INFO_64` 与自定义 RX 段 `svc #0x80` 精确识别；加固 ZIP64 伪造长度流式解压上限、容器非递归 `O_RDONLY | O_NOFOLLOW` 符号链接取证以及 `lockdownd` 环回套接字超时与并发安全。\n* **iOS 26 / 27 真机系统应用零误报精细校准（`InstalledAppRegistryScanner` / `WhitelistEngine`）**：\n  * 完整适配真机 `installation_proxy` 返回未公开内部 Apple `TeamIdentifie",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.5/WQGuard_v1.3.5.ipa",
+          "size": 2773064
+        },
+        {
+          "version": "1.3.4",
+          "date": "2026-11-19T05:42:51Z",
+          "localizedDescription": "## WQGuard v1.3.4 (Build 25)\n\n全面消除 iOS 26 / iOS 27 真机预装系统应用、团队自域钥匙串通配符、TestFlight 测试版应用及 `/private/var` 临时路径解包误报，打通企业签 / 侧载重签后的 `WQGuard` 宿主自白名单闭环，并保留全套密码学签名链验真、Mach-O / ZIP64 全链路防绕过解析、2026 最新漏洞特征库、ARM64 `svc #0x80` 直接系统调用扫描与 13 项固件 CVE 暴露雷达。\n\n---\n\n### 中文更新说明\n\n- **iOS 26 / 27 官方预装与第一方应用零误报加固（`InstalledAppRegistryScanner`）**：\n  - 完整覆盖驻留于 `/private/var/containers/Bundle/Application/<UUID>/` 且在 CoreTrust 静态缓存中省略 `SignerIdentity` 的 120+ 款 Apple 原厂预装可卸载应用与系统 UI 服务（如设置、Siri、信息、健康、App Store、快捷指令、文件、时钟、日历、备忘录、提醒事项、翻译、遥控器、聚焦、库乐队、Swift Playgrounds 等）及官方非 `com.apple.*` 应用（如 App Store 签名的 `Shazam`）。\n  - 完善 Apple 官方内部共享容器命名空间识别（如 `group.tvappservices.*`、`group.is.workflow.*`、`<TeamID>.groups.com.apple.*` 等）与原厂系统级 `no-sandbox` 预装应用边界校验；同时保持对 TrollStore 伪装系统注册、`/var/jb/` 无根越狱路径、`Ad Hoc` / 第三方 `Team ID` / 第三方 `App Group` 伪造包的 100% 高危检出。\n- **团队自域钥匙串通配符精准区分（`ExpandedThreatCatalog` / `IPAPackageScanner`）**：\n  - 将合法的开发者自身团队前缀钥匙串通配符（`<OwnTeamID>.*` 与历史迁移 `<LegacyAppIDPrefix>.*`）与高危全局通配符 `\"*\"`、`\"com.apple.*",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.4/WQGuard_v1.3.4.ipa",
+          "size": 2376779
+        }
+      ]
+    },
+    {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.github.kolbicz.cyanide",
+      "developerName": "kolbicz",
+      "subtitle": "iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on th",
+      "localizedDescription": "iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkSword kernel primitive.",
+      "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
+      "tintColor": "#007AFF",
+      "version": "1.41.0",
+      "versionDate": "2026-12-07T20:15:36Z",
+      "versionDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.41.0\n\nAuto-Close Switcher Cards, CarPlay without Siri as a one-tap tool, and fixes for SnowBoard Lite and M-series iPads.\n\n## New\n\n- **Auto-Close Switcher Cards (SpringBoard):** when one of the apps you choose quits, its App Switcher card is removed as if you had swiped it away. Works for any app whose process ends — it quits on its own, crashes or is closed by iOS — including apps that open another app and quit, which otherwise leave an empty card every time. Apps that are only in the background keep their card. Pick the apps from a searchable list with icons; a run sets it up, and it lasts until the next respring.\n- **SBCustomizer – choose the Dock app from a list:** pick the app for Auto-add to ",
+      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.41.0/Cyanide-1.41.0.ipa",
+      "size": 7383713,
+      "versions": [
+        {
+          "version": "1.41.0",
+          "date": "2026-12-07T20:15:36Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.41.0\n\nAuto-Close Switcher Cards, CarPlay without Siri as a one-tap tool, and fixes for SnowBoard Lite and M-series iPads.\n\n## New\n\n- **Auto-Close Switcher Cards (SpringBoard):** when one of the apps you choose quits, its App Switcher card is removed as if you had swiped it away. Works for any app whose process ends — it quits on its own, crashes or is closed by iOS — including apps that open another app and quit, which otherwise leave an empty card every time. Apps that are only in the background keep their card. Pick the apps from a searchable list with icons; a run sets it up, and it lasts until the next respring.\n- **SBCustomizer – choose the Dock app from a list:** pick the app for Auto-add to ",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.41.0/Cyanide-1.41.0.ipa",
+          "size": 7383713
+        },
+        {
+          "version": "1.40.0-test3",
+          "date": "2026-12-01T13:50:44Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.40.0 test 3 (build 1040003)\n\n**Test build for [#25](https://github.com/kolbicz/Cyanide/issues/25), not an update.** The update check and AltStore keep offering 1.40.0. Only install it if you were asked to.\n\nSame as [test 2](https://github.com/kolbicz/Cyanide/releases/tag/v1.40.0-test2), plus:\n\n- **M-series iPads (iPad Pro M4): kernel access was rejected before the write.** The exploit's PCB linkage check, the `ksafe` kernel_map snapshot and the thread-recount calibration all accepted only the A-series kernel heap band (`0xffffffc0…`). M-series zone maps slide per boot and live in `0xfffffe…`, so a genuine inpcb was treated as a miss. All three now share one candidate filter that accepts both ranges",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test3/Cyanide-1.40.0.ipa",
+          "size": 7369434
+        },
+        {
+          "version": "1.40.0-test2",
+          "date": "2026-11-30T22:48:15Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.40.0 test 2 (build 1040002)\n\n**Test build for [#27](https://github.com/kolbicz/Cyanide/issues/27) and [#22](https://github.com/kolbicz/Cyanide/issues/22), not an update.** The update check and AltStore keep offering 1.40.0. Only install it if you were asked to.\n\nSame as [1.40.0](https://github.com/kolbicz/Cyanide/releases/tag/v1.40.0), plus:\n\n- **SnowBoard Lite / icon themes after locking the screen:** after the screen was locked and woken again, themed icons were no longer repaired until Cyanide was opened, so they could fall back to the stock icons. Icon repair now resumes as soon as the screen wakes (from [test 1](https://github.com/kolbicz/Cyanide/releases/tag/v1.40.0-test1)).\n- **New in test 2",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test2/Cyanide-1.40.0.ipa",
+          "size": 7369459
+        },
+        {
+          "version": "1.40.0-test1",
+          "date": "2026-11-30T12:51:17Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.40.0 test 1 (build 1040001)\n\n**Test build for [#27](https://github.com/kolbicz/Cyanide/issues/27) and [#22](https://github.com/kolbicz/Cyanide/issues/22), not an update.** The update check and AltStore keep offering 1.40.0. Only install it if you were asked to.\n\nSame as [1.40.0](https://github.com/kolbicz/Cyanide/releases/tag/v1.40.0), plus:\n\n- **SnowBoard Lite / icon themes after locking the screen:** after the screen was locked and woken again, themed icons were no longer repaired until Cyanide was opened, so they could fall back to the stock icons. Icon repair now resumes as soon as the screen wakes.\n\nSHA-256 of Cyanide-1.40.0.ipa: `0a67cad8089275697274e3feec523d95e002a78ac7146ba9ed0ec1e781fa573",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test1/Cyanide-1.40.0.ipa",
+          "size": 7369321
+        },
+        {
+          "version": "1.40.0",
+          "date": "2026-11-25T20:23:42Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.40.0\n\nCyanide in 15 languages, and decrypted IPAs with their own bundle ID.\n\n## New\n\n- **Languages (Settings → About → Language, #24):** Cyanide is now available in Simplified Chinese, German, French, Spanish, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Thai, Turkish, Vietnamese and Arabic. By default it follows the system language; restart Cyanide after changing it.\n- **Control Center and Shortcuts in your language:** the Location Services, Respring, Reboot and CarPlay without Siri controls and actions, including their error messages, follow the system language.\n- **App Decrypt with a custom bundle ID (#16):** when decrypting, you can enter a new bundle ID (e.g. `com.example.a",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0/Cyanide-1.40.0.ipa",
+          "size": 7370046
+        },
+        {
+          "version": "1.31.0-test1",
+          "date": "2026-11-25T15:47:16Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.31.0 test 1 (build 1031001)\n\n**Test build for [#26](https://github.com/kolbicz/Cyanide/issues/26), not an update.** The update check and AltStore keep offering 1.31.0. Only install it if you were asked to.\n\nSame as [1.31.0](https://github.com/kolbicz/Cyanide/releases/tag/v1.31.0), plus:\n\n- **Cache Cleaner on iOS 26:** the Clean button at the bottom was hidden behind the floating tab bar. The tab bar now hides while Cache Cleaner is open.\n\nSHA-256 of Cyanide-1.31.0.ipa: `8f5cd3249aa166c7604bf9d09ba10da44a641d7a80cee123d5cc39ac47119578`",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.31.0-test1/Cyanide-1.31.0.ipa",
+          "size": 7084967
+        },
+        {
+          "version": "1.31.0",
+          "date": "2026-11-22T16:55:47Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.31.0\n\nFixes for the install queue, CarPlay without Siri and Arrange Pages.\n\n## Fixed\n\n- **Re-apply button (↻ in Packages):** it now also appears after reopening Cyanide, and puts every applied tweak back in the queue, including the ones still active from an earlier session. Before, those could only be applied again after a respring.\n- **CarPlay without Siri in the queue:** it no longer stays pending forever. Before, the queue never emptied, applying it did nothing, and removing the package made the whole queue (with its Already Active list) disappear. Adding the package now goes through the queue once like any other: with a car connected it also lifts the Siri lock-out, otherwise it is simply turne",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.31.0/Cyanide-1.31.0.ipa",
+          "size": 7081563
+        },
+        {
+          "version": "1.30.0",
+          "date": "2026-11-21T21:37:01Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.30.0\n\nCarPlay without Siri, and the results of a full review of the app: safer writes, fewer crashes, and a lot of small things that now do what they say.\n\n## New\n\n- **CarPlay without Siri** (package, off until you turn it on): since iOS 18, CarPlay shows \"CarPlay Not Available — To use CarPlay, enable Siri\" while Siri is off. This lifts that screen, and Siri stays off. It is applied per connection: with the **CarPlay** Control Center button (iOS 18), the **CarPlay without Siri** Shortcuts action, a `cyanide://carplay` link, or Run while the car is connected. For hands-free use, create a Shortcuts automation **CarPlay → Connects → Run Immediately** with that action. It needs kernel access from an e",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.30.0/Cyanide-1.30.0.ipa",
+          "size": 7080735
+        },
+        {
+          "version": "1.21.0-test1",
+          "date": "2026-11-21T19:18:10Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.21.0 test 1 (build 1021004)\n\n**Test build for [#22](https://github.com/kolbicz/Cyanide/issues/22), not an update.** The update check and AltStore keep offering 1.21.0. Only install it if you were asked to.\n\nSame as [1.21.0](https://github.com/kolbicz/Cyanide/releases/tag/v1.21.0), plus:\n\n- **SnowBoard Lite on iOS 26:** icons shown in the App Library (Suggestions, Recent) came back unthemed after swiping back to the Home Screen and stayed that way for up to 30 seconds. SnowBoard Lite now re-themes the page as soon as it changes, as it already did on iOS 18.\n- Also included: the upcoming **CarPlay without Siri** package (off unless you turn it on).\n\nSHA-256 of Cyanide-1.21.0.ipa: `33078c85409bce878f2",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.21.0-test1/Cyanide-1.21.0.ipa",
+          "size": 7227593
+        },
+        {
+          "version": "1.21.0",
+          "date": "2026-11-17T14:40:50Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.21.0\n\nClean what an app leaves behind, and get back to your folders faster.\n\n## New\n\n- **Your own folders and files in the Cache Cleaner** ([#18](https://github.com/kolbicz/Cyanide/issues/18)): in the File Browser, long-press a folder or file inside an app's data and choose **Add to Cache Cleaner**. Instagram, for example, keeps uploaded videos in `Library/Application Support/Instagram/VideoUpload` long after they're posted.\n  - When adding one, choose **Always Select** (selected after every scan and by Select All, like caches) or **Select by Hand** (you pick it each time). Long-press it in the Cache Cleaner under **Added by You** to switch **Select Automatically** later.\n  - A folder is emptied (t",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.21.0/Cyanide-1.21.0.ipa",
+          "size": 7219218
+        }
+      ]
+    },
+    {
+      "name": "WQFiles",
+      "bundleIdentifier": "com.github.kolbicz.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g ",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
+      "iconURL": "https://avatars.githubusercontent.com/u/34033735?v=4",
+      "tintColor": "#007AFF",
+      "version": "0.9.71",
+      "versionDate": "2026-12-13T16:35:50Z",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+      "size": 3893984,
+      "versions": [
+        {
+          "version": "0.9.71",
+          "date": "2026-12-13T16:35:50Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+          "size": 3893984
+        },
+        {
+          "version": "0.9.70",
+          "date": "2026-12-13T15:33:27Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\nhotd0g no longer wears out the Siri Shortcuts service, a build for TrollStore and TrollStore Lite, app names on more iOS versions, a new theme and Home layouts, and hints that name the real cause when the service cuts WQ Files off.\n\n> **Coming from 0.9.63 or older on iOS 15 to 18:** if folders stopped opening after a while (the startup check said the Siri Shortcuts service isn't answering), restart the device on",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
+          "size": 3890990
+        },
+        {
+          "version": "0.9.63",
+          "date": "2026-12-12T20:11:37Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, and a long list of fixes from a code review: restores, moves, cache cleaning, the editors and Wi-Fi Sharing.\n\n## New\n\n- **Favorites at the top:** in the new design, the Favorites heading has a menu with **Show at the Top**, which moves Favorites above Containers.\n- **Wi-Fi Sharing lockout:** wrong passwords in a row lock the browser out for longer each time, and each address can hold at most 8 conn",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+          "size": 3775340
+        },
+        {
+          "version": "0.9.62",
+          "date": "2026-12-12T16:02:27Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.62\n\nWQ Files now runs on iOS 15. The Cache Cleaner deletes crash logs from both folders iOS keeps them in, and lists and scans no longer sit on an empty or full bar while they wait.\n\n## New\n\n- **iOS 15 support:** tested on an iPad (iPad5,3) with iOS 15.8.8 through hotd0g, signed with a free certificate. Apps, App Data, App Groups, Extension Data and the Cache Cleaner work as on iOS 16. App names come from LaunchServices itself, because the app database is out of hot",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
+          "size": 3755035
+        },
+        {
+          "version": "0.9.61",
+          "date": "2026-12-12T14:41:36Z",
+          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested on iPadOS 27.0.1 with free, development and Ad Hoc distribution signatures). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.61\n\nhotd0g needs less than 0.9.60 said: no Siri entitlement, and a signature without an App Group now falls back to hotd0g instead of failing the startup check. Choose Icon also takes your own images.\n\n## New\n\n- **Choose Icon from Photos or Files:** touch and hold an app → **Choose Icon…** now also offers **From Photos** and **From Files**, for apps the App Store doesn't have (sideloaded, removed, extensions). The image is cropped to its centered square and kept on the d",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
+          "size": 3725934
+        },
+        {
+          "version": "0.9.60",
+          "date": "2026-12-12T13:55:46Z",
+          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query (or hotd0g with **Prefer hotd0g**); iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g. Tested through hotd0g on iOS 16 and 18.5.\n> **hotd0g needs:** a signature and provisioning profile with `com.apple.developer.siri`. On iOS 18 and iOS 27 it also needs a FileProvider carrier bookmark; iOS 16/17 reach the folders without one. Where worse_query works (iOS 26/27), the carrier is optional and only speeds up listing. Without Siri the app still opens its own folders and says why other apps' data stays closed; see [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.60\n\nWQ Files now runs on iOS 16, 17 and 18, and keeps working on iOS 27.3 beta 2 and later, through a second sandbox escape: hotd0g. It lists app folders directly, so the hours-long \"Scan all files?\" pass isn't needed where it works. This release also adds a Shortcuts action to clear every app's c",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.60/WQFiles.ipa",
+          "size": 3719354
+        },
+        {
+          "version": "0.9.51",
+          "date": "2026-12-10T17:56:22Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\n## New\n\n- **Choose Icon:** long-press an app in **Apps** → **Choose Icon…**, search the App Store and pick the app whose icon it should show. Made for sideloaded apps re-signed under another bundle ID. **Reset Icon** goes back. Works with **App Store Icons** off too; nothing is sent until you tap **Search**, and then only ",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+          "size": 3678660
+        },
+        {
+          "version": "0.9.50",
+          "date": "2026-12-07T19:05:23Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or re",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "size": 3618141
+        },
+        {
+          "version": "0.9.40",
+          "date": "2026-12-04T19:39:34Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button, **Compare with Current Data…**. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n  - No",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+          "size": 2411848
+        },
+        {
+          "version": "0.9.32",
+          "date": "2026-11-30T11:23:15Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.com/kolbicz/WQFiles/issues/78)). In **Apps**, tap an app → **App Groups… (n)** to see the groups it probably uses, with their sizes.\n  - Each group has **Back Up Data**, **Restore Backup**, **Share Lat",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "size": 2368670
+        }
+      ]
+    },
+    {
+      "name": "dopamine",
+      "bundleIdentifier": "com.github.opa334.dopamine",
+      "developerName": "opa334",
+      "subtitle": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
+      "localizedDescription": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
+      "iconURL": "https://avatars.githubusercontent.com/u/18235760?v=4",
+      "tintColor": "#007AFF",
+      "version": "3.0.13",
+      "versionDate": "2026-11-03T16:28:05Z",
+      "versionDescription": "- FIx a bug in `posix_spawn` hook where changes to the passed attribute structure would persist after the function returned, causing unwanted behavior to happen when the caller reuses the same attribute structure for another call (In practice this fixes Zebra not working properly on iOS 17.6+)\r\n- Improve logic that redirects SpringBoard snapshots in rootlesshook (Contributed by @verygenericname)",
+      "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.ipa",
+      "size": 55422988,
+      "versions": [
+        {
+          "version": "3.0.13",
+          "date": "2026-11-03T16:28:05Z",
+          "localizedDescription": "- FIx a bug in `posix_spawn` hook where changes to the passed attribute structure would persist after the function returned, causing unwanted behavior to happen when the caller reuses the same attribute structure for another call (In practice this fixes Zebra not working properly on iOS 17.6+)\r\n- Improve logic that redirects SpringBoard snapshots in rootlesshook (Contributed by @verygenericname)",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.13/Dopamine.ipa",
+          "size": 55422988
+        },
+        {
+          "version": "3.0.12",
+          "date": "2026-10-20T05:34:02Z",
+          "localizedDescription": "- Add workaround for stock issue that causes touch not to work on certain A10/A11 aftermarket screens after a userspace reboot (Contributed by @moezemara)\r\n- Fix some system preference plists being redirected to /var/jb in rootlesshook (Contributed by @verygenericname)",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.12/Dopamine.ipa",
+          "size": 55420784
+        },
+        {
+          "version": "3.0.11",
+          "date": "2026-10-12T22:56:06Z",
+          "localizedDescription": "- Fix support for iOS 26.0 beta 1 [3.0.1 regression]\r\n- Fix boot logo not being cleaned up correctly before backboardd starts, fixes framebuffer getting stuck with it's last content during sbreload when a boot logo is used (now the screen will correctly fade to a black screen like when no boot logo is used)\r\n- Update opainject and litehook",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.11/Dopamine.ipa",
+          "size": 55420987
+        },
+        {
+          "version": "3.0.10",
+          "date": "2026-09-23T21:44:32Z",
+          "localizedDescription": "- Expose an API to frida that allows it to hook memory over hookd, fixes panics when using frida on iOS 26+ (Requires frida >=17.19.0) (contributed by @devnoname120)\r\n- Fix Xcode debugging being broken on iOS 17+ after a userspace reboot if a developer disk image was already mounted before the userspace reboot",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.10/Dopamine.ipa",
+          "size": 55415420
+        },
+        {
+          "version": "3.0.9",
+          "date": "2026-08-22T21:25:32Z",
+          "localizedDescription": "- Fix jailbreak apps not being removed from home screen when removing the jailbreak on iOS 18.0 - 18.3.1 too",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.9/Dopamine.ipa",
+          "size": 55409206
+        },
+        {
+          "version": "3.0.8",
+          "date": "2026-08-22T16:27:26Z",
+          "localizedDescription": "- Fix jailbreak apps not being removed from home screen when removing the jailbreak on iOS 18.4+\r\n- Remove \"Remove Jailbreak\" button from settings when the device is jailbroken since it was too unstable, it will now only show up when not jailbroken on TrollStore installations, the only supported uninstallation flow on non TrollStore installations is now to reboot and rejailbreak with the \"Remove Jailbreak\" toggle enabled\r\n- Fix \"Hide Jailbreak\" explanation not showing up in app settings [2.5 beta regression]\r\n- Improve \"Hide Jailbreak\" explanation in app settings to cause less confusion about what it does and emphasize the fact the user should only use it on their own risk",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.8/Dopamine.ipa",
+          "size": 55409203
+        },
+        {
+          "version": "3.0.7",
+          "date": "2026-08-15T03:38:22Z",
+          "localizedDescription": "- Fix an OOB kernel write during the jbupdate process that could cause a panic and in some cases leave the file `/var/jb/basebin/gen/dyld.old` in a corrupted state where it cannot be deleted anymore (Technically not a 3.0 regression, just 3.0 made the allocation smaller which is why the issue is only noticeable since 3.0)\r\n- During rejailbreak, `/var/jb/basebin/gen/dyld.old` corruption is now automatically detected and if found, the issue is automatically solved by moving the corrupted file to `/private/preboot/<UUID>/orphaned-<UUID>`, which will allow rejailbreaking to work again",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.7/Dopamine.ipa",
+          "size": 55409953
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-08-14T17:57:43Z",
+          "localizedDescription": "- Fix \"Finalizing Bootstrap\" sometimes failing with \"code signature invalid\" error when jailbreaking a device for the first time [3.0.5 regression]\r\n\r\nDISCLAIMER: Dopamine 3.0 - 3.0.6 have had a bug where during jailbreak environment updates, a kernel panic could occur that could leave `/var/jb/basebin/gen/dyld.old` in a corrupted state where it could not be deleted anymore, as a result of this, I do not recommend using this version span and rather recommend using 3.0.7 or higher instead. If you are affected by this issue, jailbreaking with 3.0.7 will automatically resolve this issue.",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.6/Dopamine.ipa",
+          "size": 55407373
+        },
+        {
+          "version": "3.0.5",
+          "date": "2026-08-13T01:12:57Z",
+          "localizedDescription": "- **Actually** fix random panics on TXM devices when something tries to load a dynamic trustcache (#893)\r\n- **Actually** enable support for iOS 26.1 beta 1 - 3 (A12/A13)\r\n- Fix possible panics after using the the \"Respring\" and \"Reboot Userspace\" buttons in the Dopamine app on iOS >=17\r\n- Properly disable jailbreak button when the device is jailbroken with Dopamine <=2.x or when it was jailbroken with a Dopamine app that had a different app id then the one currently running\r\n\r\nEDIT: This build was reuploaded at 11:09 UTC (August 13) to change the bundle identifier back from \"com.opa334.FuckYou\" to \"com.opa334.Dopamine\". In case you are curious why this happened: Apple is bullying me by quietly revoking my dev certificate every time I sideload something with \"com.opa334.Dopamine\". So every time I test Dopamine now, I have to change it to something else, that something else being \"com.opa334.FuckYou\", unfortunately this time I forgot changing it back before pushing the build and going to",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.5/Dopamine.ipa",
+          "size": 55407413
+        },
+        {
+          "version": "3.0.4",
+          "date": "2026-08-09T13:08:08Z",
+          "localizedDescription": "- Fix missing post exploitation clean up if the jailbreak failed or is being removed\r\n\r\nDISCLAIMER: Dopamine 3.0 - 3.0.6 have had a bug where during jailbreak environment updates, a kernel panic could occur that could leave `/var/jb/basebin/gen/dyld.old` in a corrupted state where it could not be deleted anymore, as a result of this, I do not recommend using this version span and rather recommend using 3.0.7 or higher instead. If you are affected by this issue, jailbreaking with 3.0.7 will automatically resolve this issue.",
+          "downloadURL": "https://github.com/opa334/Dopamine/releases/download/3.0.4/Dopamine.ipa",
+          "size": 55400119
+        }
+      ]
+    },
+    {
+      "name": "Dopamine-roothide",
+      "bundleIdentifier": "com.github.roothide.dopamineroothide",
+      "developerName": "roothide",
+      "subtitle": "Open-source integration of roothide and Dopamine 3.x",
+      "localizedDescription": "Open-source integration of roothide and Dopamine 3.x",
+      "iconURL": "https://avatars.githubusercontent.com/u/134120506?v=4",
+      "tintColor": "#007AFF",
+      "version": "30",
+      "versionDate": "2026-11-06T02:18:04Z",
+      "versionDescription": "bug fixes and stability enhancements",
+      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
+      "size": 55348740,
+      "versions": [
+        {
+          "version": "30",
+          "date": "2026-11-06T02:18:04Z",
+          "localizedDescription": "bug fixes and stability enhancements",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
+          "size": 55348740
+        },
+        {
+          "version": "29",
+          "date": "2026-10-29T14:31:49Z",
+          "localizedDescription": "1: fixed an issue where the messages app would lag\r\n\r\n2: update built-in sileo package",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/29/Dopamine.ipa",
+          "size": 55345060
+        },
+        {
+          "version": "28",
+          "date": "2026-10-24T20:45:36Z",
+          "localizedDescription": "roothide Dopamine 3 is now released and open source on github for everyone:\r\n\r\nhttps://x.com/roothideDev/status/2114091036318564808",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/28/Dopamine-2026-10-25_20-23-30.ipa",
+          "size": 55497406
+        },
+        {
+          "version": "27",
+          "date": "2026-09-12T11:13:19Z",
+          "localizedDescription": "1: some improvements and fixes\r\n\r\n2: hide more jailbreak traces",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/27/Dopamine.ipa",
+          "size": 54863273
+        },
+        {
+          "version": "26",
+          "date": "2026-09-07T08:45:39Z",
+          "localizedDescription": "1: fix state consistency issues\r\n\r\n2: fix library trusting issues (eg: UTM)\r\n\r\n3: hide more jailbreak traces",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/26/Dopamine.ipa",
+          "size": 54859511
+        },
+        {
+          "version": "25",
+          "date": "2026-06-12T09:35:45Z",
+          "localizedDescription": "1: add ios16.7.16 support\r\n\r\n2: add procursus(alt) repo by default\r\n\r\n3: hide more jailbreak traces",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/25/Dopamine.ipa",
+          "size": 54808488
+        },
+        {
+          "version": "24",
+          "date": "2026-04-23T03:00:30Z",
+          "localizedDescription": "1: fix jailbreaking/rebooting user space issues for ios15 arm64e devices.\r\n\r\n2: hide more jailbreak traces.",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/24/Dopamine.ipa",
+          "size": 54816344
+        },
+        {
+          "version": "23",
+          "date": "2026-04-19T16:59:42Z",
+          "localizedDescription": "1: fixed the issue where jailbreak status was not recognized after jailbreaking with an IPA signed by SideStore etc.\r\n\r\n2: hide more jailbreak traces\r\n\r\n***there is a bug in this version: kernel panic when rebooting userspace on ios15 arm64e devices***",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/23/Dopamine.ipa",
+          "size": 54815789
+        },
+        {
+          "version": "22",
+          "date": "2026-04-01T09:26:28Z",
+          "localizedDescription": "1: fixed an issue where web pages might fail to load in Lockdown Mode\r\n\r\n2: add DarkSword kernel exploit to support for iOS 15.8.7 (A9-A10) and iOS 16.7 - 16.7.15 (arm64)\r\n\r\n3: Installation via non-TrollStore methods (signed IPA file) is now supported\r\n\r\n4: fix an issue where `frida -f` might not work correctly on iOS 15.\r\n\r\n5: update built-in sileo and roothide manager packages\r\n\r\n6: other optimizations and improvements\r\n\r\n7: hide more jailbreak traces",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/22/Dopamine.ipa",
+          "size": 54798530
+        },
+        {
+          "version": "21",
+          "date": "2026-02-03T10:43:01Z",
+          "localizedDescription": "fix bugs and hide more jailbreak traces",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/21/Dopamine.tipa",
+          "size": 54409665
+        }
+      ]
+    },
+    {
+      "name": "Cheapamine",
+      "bundleIdentifier": "com.github.wumbomumbo.cheapamine",
+      "developerName": "wumbomumbo",
+      "subtitle": "Cheapamine is a semi-untethered jailbreak for iOS 15 and 16 and iPhone's with cheap screen",
+      "localizedDescription": "Cheapamine is a semi-untethered jailbreak for iOS 15 and 16 and iPhone's with cheap screens.",
+      "iconURL": "https://avatars.githubusercontent.com/u/75391793?v=4",
+      "tintColor": "#007AFF",
+      "version": "2.4.1",
+      "versionDate": "2025-03-05T22:33:12Z",
+      "versionDescription": "Merged some commits from Dopamine, should work fine.",
+      "downloadURL": "https://github.com/wumbomumbo/Cheapamine/releases/download/2.4.1/Dopamine.ipa",
+      "size": 53617300,
+      "versions": [
+        {
+          "version": "2.4.1",
+          "date": "2025-03-05T22:33:12Z",
+          "localizedDescription": "Merged some commits from Dopamine, should work fine.",
+          "downloadURL": "https://github.com/wumbomumbo/Cheapamine/releases/download/2.4.1/Dopamine.ipa",
+          "size": 53617300
+        },
+        {
+          "version": "1.1.0",
+          "date": "2024-09-27T19:46:45Z",
+          "localizedDescription": "Just some bug fixes.",
+          "downloadURL": "https://github.com/wumbomumbo/Cheapamine/releases/download/1.1.0/Dopamine.ipa",
+          "size": 53277390
+        },
+        {
+          "version": "1.0.0",
+          "date": "2024-08-17T15:26:21Z",
+          "localizedDescription": "Not fully done yet, it does successfully jailbreak, some branding is a bit off but I'm working on it.\r\nSometimes Sileo and other jailbroken apps don't appear, but to fix that, look at [README](https://github.com/saulcheeseman/Cheapamine/blob/2.x/README.md).",
+          "downloadURL": "https://github.com/wumbomumbo/Cheapamine/releases/download/1.0.0/Dopamine.ipa",
+          "size": 53276929
+        }
+      ]
+    },
+    {
+      "name": "3105",
+      "bundleIdentifier": "com.github.yangjiiii.3105",
+      "developerName": "YangJiiii",
+      "subtitle": "Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wall",
+      "localizedDescription": "Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.",
+      "iconURL": "https://avatars.githubusercontent.com/u/66435047?v=4",
+      "tintColor": "#007AFF",
+      "version": "2.0",
+      "versionDate": "2026-09-14T06:18:20Z",
+      "versionDescription": "# 3105 2.0\n\nBản 2.0 chuyển 3105 thành một nơi thống nhất để tìm, cài đặt và quản lý Patch, hình nền, Dialer và các tính năng dành cho thiết bị.\n\n## Điểm mới\n\n- Kho nội dung mới với Dành cho bạn, Mới cập nhật và nhiều nguồn.\n- Mục Đã cài quản lý mọi loại nội dung, có biểu tượng, phân loại và thông báo cập nhật.\n- Patch hỗ trợ nhiều ứng dụng và App Group trong cùng một gói, tùy chỉnh trước khi áp dụng và mật khẩu tùy chọn.\n- Cải thiện sao lưu, đặt lại, khôi phục và xóa Patch đang hoạt động.\n- Hỗ trợ giao diện Dialer dạng .3105pass và hình nền .tendies từ kho.\n- Trình quản lý Tệp mới có Workspace, Application, App Group, tệp ẩn, thẻ, yêu thích và trình sửa plist.\n- Dọn dẹp trở thành tính năng có thể cài hoặc gỡ; các bản iOS 27 được hỗ trợ có thêm Footnote và Supervised.\n- Thiết kế lại trang chủ, nguồn, chi tiết gói và mục Đã cài; tiến trình tải và kết quả thao tác rõ ràng hơn.\n\n## Cài đặt\n\n- Asset đính kèm là IPA unsigned dành cho việc ký lại bằng chứng chỉ doanh nghiệp.\n- Bundle đích: co",
+      "downloadURL": "https://github.com/YangJiiii/3105/releases/download/v2.0/3105-2.0-build8-20260914-125906-unsigned.ipa",
+      "size": 4604223,
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-09-14T06:18:20Z",
+          "localizedDescription": "# 3105 2.0\n\nBản 2.0 chuyển 3105 thành một nơi thống nhất để tìm, cài đặt và quản lý Patch, hình nền, Dialer và các tính năng dành cho thiết bị.\n\n## Điểm mới\n\n- Kho nội dung mới với Dành cho bạn, Mới cập nhật và nhiều nguồn.\n- Mục Đã cài quản lý mọi loại nội dung, có biểu tượng, phân loại và thông báo cập nhật.\n- Patch hỗ trợ nhiều ứng dụng và App Group trong cùng một gói, tùy chỉnh trước khi áp dụng và mật khẩu tùy chọn.\n- Cải thiện sao lưu, đặt lại, khôi phục và xóa Patch đang hoạt động.\n- Hỗ trợ giao diện Dialer dạng .3105pass và hình nền .tendies từ kho.\n- Trình quản lý Tệp mới có Workspace, Application, App Group, tệp ẩn, thẻ, yêu thích và trình sửa plist.\n- Dọn dẹp trở thành tính năng có thể cài hoặc gỡ; các bản iOS 27 được hỗ trợ có thêm Footnote và Supervised.\n- Thiết kế lại trang chủ, nguồn, chi tiết gói và mục Đã cài; tiến trình tải và kết quả thao tác rõ ràng hơn.\n\n## Cài đặt\n\n- Asset đính kèm là IPA unsigned dành cho việc ký lại bằng chứng chỉ doanh nghiệp.\n- Bundle đích: co",
+          "downloadURL": "https://github.com/YangJiiii/3105/releases/download/v2.0/3105-2.0-build8-20260914-125906-unsigned.ipa",
+          "size": 4604223
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-08-19T17:23:28Z",
+          "localizedDescription": "# 3105 1.1.1\n\nHotfix sửa lỗi chạm — Files/Patch có thể tap lại bình thường.\n\n## Cài đặt\n\n- Asset đính kèm là IPA **unsigned** (`Payload/3105.app`) để ký lại bằng ESign với chứng chỉ doanh nghiệp.\n- Bundle đích: `com.apple.mobile.MobileHouseArrest`.\n- Không hỗ trợ SideStore, AltStore, 3uTools hoặc LiveContainer.\n\n---\n\n## English summary\n\n3105 1.1.1 is a quick hotfix for tap blocking in Files/Patch.\n\nThe attached IPA is unsigned (`Payload/3105.app`) for enterprise-certificate/ESign signing. Bundle `com.apple.mobile.MobileHouseArrest`.",
+          "downloadURL": "https://github.com/YangJiiii/3105/releases/download/v1.1.1/3105-unsigned.ipa",
+          "size": 3281026
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-08-19T16:23:34Z",
+          "localizedDescription": "# 3105 1.1.0\n\nBản cập nhật tập trung vào mở rộng hỗ trợ iOS, onboarding khi cài đè và thông báo mật khẩu patch.\n\n## Tính năng mới\n\n- Mở rộng iOS được xác minh: **iOS 17.0–17.7.x** và **iOS 18.0–18.7.1** (kexploit kernel), cùng với **iOS 26.0–26.6.1** và **iOS 27.0 Developer Beta 1–4 / Public Beta 1–2**.\n- Khi nhập patch `.3105` mà nhập sai mật khẩu sẽ hiển thị **\"Sai mật khẩu\"** rõ ràng thay vì lỗi chung.\n- **Onboarding hiển thị lại khi cài đè** — cài đè app cùng phiên bản (ví dụ cài lại 1.1.0 đè lên 1.1.0) sẽ hiện lại màn hình hướng dẫn, đảm bảo người dùng mới và người cập nhật đều thấy đầy đủ các bước.\n- Biểu tượng ứng dụng được làm mới.\n\n## Cài đặt\n\n- Asset đính kèm là IPA **unsigned**, dành để ký lại bằng ESign với chứng chỉ doanh nghiệp.\n- Bundle đích: `com.apple.mobile.MobileHouseArrest`.\n- Không hỗ trợ SideStore, AltStore, 3uTools hoặc LiveContainer.\n- Chỉ dùng trên thiết bị và dữ liệu thuộc sở hữu của bạn; hãy sao lưu trước khi thay đổi app data.\n\nCảm ơn [`0xjohnny`](https://x.",
+          "downloadURL": "https://github.com/YangJiiii/3105/releases/download/v1.1.0/3105-unsigned.ipa",
+          "size": 3271690
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-08-15T08:37:54Z",
+          "localizedDescription": "# 3105 1.0.1\n\nBản cập nhật chính thức tập trung vào Patch workspace v2, trình quản lý Tệp và độ hoàn thiện UI/UX.\n\n## Tính năng mới\n\n- Tạo patch bằng cây thư mục theo bundle trong `Trên iPhone của tôi/3105/Patches`; không lưu UUID container.\n- Tự đồng bộ workspace khi Áp dụng hoặc Xuất, đồng thời tiếp tục hỗ trợ patch v1.\n- Tự sao lưu file gốc; Khôi phục trả lại file cũ, xóa file patch đã thêm và dọn folder mới sau khi rỗng.\n- Nhiều tab Tệp độc lập, giữ nguyên vị trí từng tab, chọn nhiều mục, nén ZIP và giải nén ZIP an toàn.\n- Giao diện iPad split view/landscape, tùy chọn ẩn Dọn dẹp/Hình nền và giao diện nhóm cân đối hơn.\n- Sửa ô tìm kiếm bị nhấp nháy, tỷ lệ icon/hàng file, CTA trống của Patch và hướng dẫn PosterBoard trên iOS 27.\n- Bỏ giới hạn cố định cũ về tổng dung lượng payload và số file patch; giới hạn thực tế của thiết bị vẫn áp dụng.\n\n## Hướng dẫn Patch nhanh\n\n1. Vào **Patch → + → Tạo patch**, nhập tên và bundle ID.\n2. Mở **Tệp → Workspace 3105 → Patches → tên patch → bundle ID",
+          "downloadURL": "https://github.com/YangJiiii/3105/releases/download/v1.0.1/3105-v1.0.1-build5-MobileHouseArrest-unsigned.ipa",
+          "size": 4228516
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-08-14T16:56:21Z",
+          "localizedDescription": "## 3105 1.0 — Bản phát hành chính thức\n\nĐây là bản stable đầu tiên của 3105, nâng cấp trực tiếp từ `1.0 beta 3`.\n\n### Có gì mới\n\n- **Trình quản lý tệp đầy đủ hơn:** chọn nhiều mục, sao chép, di chuyển, dán, đổi tên, xóa, tạo tệp/thư mục, xem trước, chia sẻ và nén nhiều tệp/thư mục thành ZIP.\n- **Nhập tệp linh hoạt:** nhập nhiều tệp cùng lúc; khi trùng tên có thể thay thế, giữ cả hai, thay thế tất cả hoặc giữ cả hai cho toàn bộ phiên nhập.\n- **Patch `.3105`:** bỏ giới hạn nhân tạo về số quy tắc và dung lượng gói/thay thế; đường dẫn vẫn được lưu theo **bundle identifier**, không lưu UUID container của từng máy.\n- **Mở patch trực tiếp:** hỗ trợ mở tệp `.3105` từ Files và nhập từ website qua liên kết HTTPS `threeoneosfive://import?url=...`.\n- **Cleaner:** sắp xếp dung lượng từ cao xuống thấp hoặc thấp lên cao; chọn/bỏ chọn tất cả và chọn toàn bộ kết quả đang tìm kiếm.\n- **Wallpaper Lab:** căn giữa lại nút Áp dụng và giữ giao diện gọn hơn.\n- **Ngôn ngữ:** các nội dung mới đã được bổ sung ch",
+          "downloadURL": "https://github.com/YangJiiii/3105/releases/download/v1.0.0/3105-1.0-unsigned.ipa",
+          "size": 2601562
+        },
+        {
+          "version": "1.0.0-beta.3",
+          "date": "2026-08-14T03:25:59Z",
+          "localizedDescription": "## 3105 1.0 beta 3\n\nBản beta 3 tập trung vào trình duyệt dữ liệu ứng dụng theo bundle, quản lý tệp, dự án patch `.3105`, dọn dẹp giới hạn và Wallpaper Lab.\n\n### Tính năng nổi bật\n\n- Duyệt App Data bằng bundle identifier thay vì UUID container thay đổi theo từng máy.\n- Quản lý tệp: tìm kiếm, nhập nhiều tệp, đổi tên, xóa và tạo tệp/thư mục.\n- Tạo, nhập và áp dụng patch `.3105` với nhiều quy tắc và mật khẩu tùy chọn.\n- Dọn dẹp an toàn, giới hạn trong `Library/Caches` và `tmp` của từng ứng dụng.\n- Nhập gói hình nền `.tendies` và reset nội dung do 3105 cài đặt.\n- Hỗ trợ tiếng Anh, tiếng Việt và tiếng Trung giản thể.\n\n### Trạng thái jailbreak\n\n3105 không cài jailbreak, bootstrap hay daemon thường trú và không inject mã vào ứng dụng bên thứ ba. Tuy nhiên, ứng dụng vẫn dùng khai thác thiết bị và có thể sửa dữ liệu app, nên không thể cam kết vượt qua mọi cơ chế kiểm tra tính toàn vẹn hoặc phát hiện jailbreak của ứng dụng bên thứ ba.\n\n### Phiên bản đã xác minh\n\n- iOS 26.0–26.6.1\n- iOS 27 beta 1 ",
+          "downloadURL": "https://github.com/YangJiiii/3105/releases/download/v1.0.0-beta.3/3105-v1.0-beta3-unsigned.ipa",
+          "size": 2459427
+        }
+      ]
+    },
+    {
+      "name": "EnsWilde",
+      "bundleIdentifier": "com.github.yangjiiii.enswilde",
+      "developerName": "YangJiiii",
+      "subtitle": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and i",
+      "localizedDescription": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.",
+      "iconURL": "https://avatars.githubusercontent.com/u/66435047?v=4",
+      "tintColor": "#007AFF",
+      "version": "EnsWilde3.1.3",
+      "versionDate": "2026-02-25T15:28:02Z",
+      "versionDescription": "# EnsWilde v3.1.3\r\n\r\n## Updates\r\n- You can now download DDI, fully resolving all DDI-related issues (updated via Settings)\r\n\r\n## Features\r\n- Added an option to hide the Dynamic Island in Theme UI  \r\n  *(A device restart is required for this feature to take effect)*\r\n- Added Feature Flags for in-app functionalities  \r\n  *(A device restart is required for this feature to take effect)*\r\n- zpatch Custom no longer requires a password\r\n\r\n## Guides\r\n- Updated the guide for obtaining default passcode files and Apple Wallet files  \r\n  *(You will need a Mac or a device that can receive AirDrop)*  \r\n  *(The guide is available in Settings)*",
+      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+      "size": 13591314,
+      "versions": [
+        {
+          "version": "EnsWilde3.1.3",
+          "date": "2026-02-25T15:28:02Z",
+          "localizedDescription": "# EnsWilde v3.1.3\r\n\r\n## Updates\r\n- You can now download DDI, fully resolving all DDI-related issues (updated via Settings)\r\n\r\n## Features\r\n- Added an option to hide the Dynamic Island in Theme UI  \r\n  *(A device restart is required for this feature to take effect)*\r\n- Added Feature Flags for in-app functionalities  \r\n  *(A device restart is required for this feature to take effect)*\r\n- zpatch Custom no longer requires a password\r\n\r\n## Guides\r\n- Updated the guide for obtaining default passcode files and Apple Wallet files  \r\n  *(You will need a Mac or a device that can receive AirDrop)*  \r\n  *(The guide is available in Settings)*",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        },
+        {
+          "version": "EnsWilde3.1.2",
+          "date": "2026-02-01T14:58:19Z",
+          "localizedDescription": "# Fixes & Improvements\r\n\r\n## Bug Fixes\r\n- Fixed **StkJIT Code = -1** and **StkJIT Code = -60**\r\n- Fixed application **crash caused by outdated or invalid pairing files**\r\n  - A warning message is now shown instead of crashing when an old pairing file is detected\r\n\r\n## Testing & Verification\r\n- Tested and confirmed working on **LiveContainer**\r\n- Signed using a **personal certificate**\r\n\r\n---\r\nThank you for using and supporting the project.",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.2/EnsWilde.ipa",
+          "size": 13615407
+        },
+        {
+          "version": "EnsWilde3.1.1",
+          "date": "2026-01-22T11:37:58Z",
+          "localizedDescription": "# Changelog\r\n\r\n## Bug Fixes\r\n- Fixed an issue where **rdar** was not working in **Mobile Gestalt**\r\n\r\n## New Features\r\n- Added a **Themes Store** to download passcode themes  \r\n  - You can also create your own custom theme  \r\n  - Contact me if you want your theme to be added\r\n\r\n## Language Support\r\n- Added **multi-language support**  \r\n  - If you want to contribute a new language, please contact me",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.1/EnsWilde.ipa",
+          "size": 13564791
+        },
+        {
+          "version": "EnsWilde3.1",
+          "date": "2026-01-19T15:53:10Z",
+          "localizedDescription": "## ✅ Update Notes\r\n\r\n### Fixed\r\n- DDI issue has been resolved\r\n\r\n### Improvements\r\n- Added multi-language support\r\n\r\n### New Features\r\n- UI Theme option added  \r\n  - Allows disabling the Liquid Glass effect for a cleaner and smoother interface",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1/EnsWilde.ipa",
+          "size": 13311776
+        },
+        {
+          "version": "EnsWilde3.0",
+          "date": "2026-01-18T07:14:23Z",
+          "localizedDescription": "- **No longer requires StikDebug:** You only need to enable LocalDevVPN for it to work.\r\n- **App improvements:** Enhanced application performance and stability.",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.0/EnsWilde.ipa",
+          "size": 12773718
+        }
+      ]
+    }
+  ]
+}
