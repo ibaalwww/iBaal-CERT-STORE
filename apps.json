@@ -2495,43 +2495,6 @@
       ]
     },
     {
-      "name": "Cheapamine",
-      "bundleIdentifier": "com.opa334.Dopamine",
-      "developerName": "wumbomumbo",
-      "subtitle": "Cheapamine is a semi-untethered jailbreak for iOS 15 and 16 and iPhone's with cheap screen",
-      "localizedDescription": "Cheapamine is a semi-untethered jailbreak for iOS 15 and 16 and iPhone's with cheap screens.",
-      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/wumbomumbo-cheapamine.png",
-      "tintColor": "#007AFF",
-      "version": "2.4.1",
-      "versionDate": "2025-03-05T22:33:12Z",
-      "versionDescription": "Merged some commits from Dopamine, should work fine.",
-      "downloadURL": "https://github.com/wumbomumbo/Cheapamine/releases/download/2.4.1/Dopamine.ipa",
-      "size": 53617300,
-      "versions": [
-        {
-          "version": "2.4.1",
-          "date": "2025-03-05T22:33:12Z",
-          "localizedDescription": "Merged some commits from Dopamine, should work fine.",
-          "downloadURL": "https://github.com/wumbomumbo/Cheapamine/releases/download/2.4.1/Dopamine.ipa",
-          "size": 53617300
-        },
-        {
-          "version": "1.1.0",
-          "date": "2024-09-27T19:46:45Z",
-          "localizedDescription": "Just some bug fixes.",
-          "downloadURL": "https://github.com/wumbomumbo/Cheapamine/releases/download/1.1.0/Dopamine.ipa",
-          "size": 53277390
-        },
-        {
-          "version": "1.0.0",
-          "date": "2024-08-17T15:26:21Z",
-          "localizedDescription": "Not fully done yet, it does successfully jailbreak, some branding is a bit off but I'm working on it.\r\nSometimes Sileo and other jailbroken apps don't appear, but to fix that, look at [README](https://github.com/saulcheeseman/Cheapamine/blob/2.x/README.md).",
-          "downloadURL": "https://github.com/wumbomumbo/Cheapamine/releases/download/1.0.0/Dopamine.ipa",
-          "size": 53276929
-        }
-      ]
-    },
-    {
       "name": "3105",
       "bundleIdentifier": "com.apple.mobile.MobileHouseArrest",
       "developerName": "YangJiiii",
