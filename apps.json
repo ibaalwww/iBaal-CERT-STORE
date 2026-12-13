@@ -31,6 +31,57 @@
   ],
   "apps": [
     {
+      "name": "ForceDuoApp",
+      "bundleIdentifier": "com.34306.forceDuo",
+      "developerName": "34306",
+      "subtitle": "Force iPhone Duo's application use latest SDK to adaptive and supports iPhone Duo, normall",
+      "localizedDescription": "Force iPhone Duo's application use latest SDK to adaptive and supports iPhone Duo, normally it just fall back to iPad UI",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-forceduoapp.png",
+      "tintColor": "#007AFF",
+      "version": "2.1",
+      "versionDate": "2026-12-13T17:56:08Z",
+      "versionDescription": "fix when icloud drive is not exist -> fall back user's on iPhone storage",
+      "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+      "size": 534724,
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "localizedDescription": "fix when icloud drive is not exist -> fall back user's on iPhone storage",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+          "size": 534724
+        },
+        {
+          "version": "2.0",
+          "date": "2026-12-13T16:29:23Z",
+          "localizedDescription": "haizz, one more of my bug get burned.\r\n\r\nadded resspring method to run without needed a reboot. much easier",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.0/ForceDuo-2.0-unsigned.ipa",
+          "size": 532400
+        },
+        {
+          "version": "1.2",
+          "date": "2026-11-16T04:17:35Z",
+          "localizedDescription": "fix for file scan error",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/1.2/ForceDuo-unsigned.ipa",
+          "size": 448051
+        },
+        {
+          "version": "1.1",
+          "date": "2026-11-16T01:25:10Z",
+          "localizedDescription": "fix appgroup for sideloadly/altstore",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/1.1/ForceDuo-unsigned.ipa",
+          "size": 446252
+        },
+        {
+          "version": "1.0",
+          "date": "2026-11-15T17:19:44Z",
+          "localizedDescription": "initial release\r\nplease signed it with same group id otherwise the worse_query never work",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/1.0/ForceDuo-unsigned.ipa",
+          "size": 439619
+        }
+      ]
+    },
+    {
       "name": "SysMetricMeasurement",
       "bundleIdentifier": "com.research.metricmeasurement-poc",
       "developerName": "abooodix0",
@@ -50,6 +101,178 @@
           "localizedDescription": "## Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
           "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
           "size": 1333733
+        }
+      ]
+    },
+    {
+      "name": "Swift-c001apk",
+      "bundleIdentifier": "app.asxw.s001.ios",
+      "developerName": "AsrielXuwu",
+      "subtitle": "原生SwiftUI iOS端最好的酷安第三方客户端没有之一",
+      "localizedDescription": "原生SwiftUI iOS端最好的酷安第三方客户端没有之一",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/asrielxuwu-swift-c001apk.png",
+      "tintColor": "#007AFF",
+      "version": "2.5.2",
+      "versionDate": "2026-12-12T09:51:33Z",
+      "versionDescription": "## Swift C001APK（S001）v2.5.2\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.5.2`\n- **Commit**：`2b3dc9a` — 问题修复/UI调整 - 顶栏横向滚动列表加入长按展开菜单 - 个人主页/话题/数码设备等详情页顶栏下方的分类栏改为竖向滚轮样式，并放入右下角，可左滑/右滑/长按/上下滑动（收起后的提示条也有相同的手势） - 用户空间长按签名可拷贝内容 - 可删除自己发布的评论/动态（长按/右上角菜单中） - 评论区/楼中楼的可跳转内容现在也可使用长按菜单，可双击复制文本 - 修复：拥有HDR的Live图，保存后丢失HDR - 修复：Live图播放的时候缩放异常 - 修复：全屏查看Gif无法单击隐藏菜单 - 修复：被删除/不存在的帖子跳转/链接复制异常 - 修复：动态详情页的堆叠图片被意外展开 - 修复：数码设备详情页切换分类后退出再进入无限加载 - 修复：部分元素间距过大 - 修复：发图片/表情异常、表情显示异常、表情分类错误，删除多余已失效表情 - 修复：评论置顶/删除评论/删除动态等功能 - 修复：评论置顶/取消置顶反复重排序/状态更新不及时 - 其他bug修复 - 更多无缝动画\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.5.2-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-v2.5.2-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/s",
+      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
+      "size": 10450528,
+      "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-12T09:51:33Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.5.2\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.5.2`\n- **Commit**：`2b3dc9a` — 问题修复/UI调整 - 顶栏横向滚动列表加入长按展开菜单 - 个人主页/话题/数码设备等详情页顶栏下方的分类栏改为竖向滚轮样式，并放入右下角，可左滑/右滑/长按/上下滑动（收起后的提示条也有相同的手势） - 用户空间长按签名可拷贝内容 - 可删除自己发布的评论/动态（长按/右上角菜单中） - 评论区/楼中楼的可跳转内容现在也可使用长按菜单，可双击复制文本 - 修复：拥有HDR的Live图，保存后丢失HDR - 修复：Live图播放的时候缩放异常 - 修复：全屏查看Gif无法单击隐藏菜单 - 修复：被删除/不存在的帖子跳转/链接复制异常 - 修复：动态详情页的堆叠图片被意外展开 - 修复：数码设备详情页切换分类后退出再进入无限加载 - 修复：部分元素间距过大 - 修复：发图片/表情异常、表情显示异常、表情分类错误，删除多余已失效表情 - 修复：评论置顶/删除评论/删除动态等功能 - 修复：评论置顶/取消置顶反复重排序/状态更新不及时 - 其他bug修复 - 更多无缝动画\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.5.2-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-v2.5.2-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/s",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa",
+          "size": 10450528
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-12-06T16:37:59Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.3.1\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.3.1`\n- **Commit**：`4e27285` — 问题修复 - 修复：顶栏宽度异常 - 加入取色器，可自定义主题色 - 加入是否自动收起底栏开关 - 修复：进入内置浏览器返回后底栏消失 - 顶栏分类按钮尺寸优化\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.3.1-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-v2.3.1-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.3.0..",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.1/Swift-C001APK-unsigned.ipa",
+          "size": 10563607
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-06T10:07:45Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.3.0\r\n\r\n> **iOS 端最好的酷安第三方客户端，没有之一**\r\n\r\n### 🏷️ 版本与提交信息\r\n- **Tag 版本**：`v2.3.0`\r\n- **Commit**：`fe08e04` — 重大更新\r\n- 1. 加入首页头像长按菜单，精简顶栏UI\r\n- 2. 刷动态页面全新翻页动画，提升流畅度\r\n- 3. 全新顶部分类栏\r\n- 4. 分区页面重写，可自定义不同尺寸小组件，自由组合所有入口\r\n- 5. 修复数码设备同名话题无限加载讨论分类的问题\r\n- 6. 内置浏览器隐藏底栏并加入右上角菜单/前进后退按钮，加入自动取色\r\n- 7. 修复其他页面底栏无法自动收起\r\n- 8. 其他bug修复和更多无缝动画\r\n\r\n\r\n### 📦 安装包下载与加速镜像\r\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.3.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-v2.3.0-unsigned.ipa)\r\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\r\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\r\n\r\n### 🔧 安装方式\r\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\r\n- **导入[自定义源](https://gh-proxy.org/https://raw.git",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa",
+          "size": 10513051
+        },
+        {
+          "version": "2.2.7",
+          "date": "2026-12-03T14:22:42Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.7\r\n\r\n> **iOS 端最好的酷安第三方客户端，没有之一**\r\n\r\n### 🏷️ 版本与提交信息\r\n- **Tag 版本**：`v2.2.7`\r\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\r\n\r\n\r\n### 📦 安装包下载与加速镜像\r\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\r\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\r\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\r\n\r\n### 🔧 安装方式\r\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\r\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\r\n\r\n\r\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.5...v2.2.7",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa",
+          "size": 10354082
+        },
+        {
+          "version": "2.2.5",
+          "date": "2026-12-02T20:54:48Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.5-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.3...v2.2.5",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa",
+          "size": 14720338
+        },
+        {
+          "version": "2.2.3",
+          "date": "2026-12-02T17:46:49Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.3\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.3`\n- **Commit**：`9782bdc` — 修改提及用户/插入话题面板UI，修复私信图片无法加载原图\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.3-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-v2.2.3-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.2...v2.2.3",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa",
+          "size": 14661060
+        },
+        {
+          "version": "2.2.2",
+          "date": "2026-12-02T17:15:53Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.2\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.2`\n- **Commit**：`02e7213` — 修复私信图片显示，修改表情面板UI\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.2-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-v2.2.2-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.0...v2.2.2",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa",
+          "size": 14645013
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-02T13:55:28Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.0`\n- **Commit**：`ac9cc10` — fix188\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.0/Swift-C001APK-v2.2.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.1.10...v2.2.0",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.0/Swift-C001APK-unsigned.ipa",
+          "size": 14629763
+        },
+        {
+          "version": "2.1.10",
+          "date": "2026-11-30T02:43:17Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.1.10\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.1.10`\n- **Commit**：`bf14579` — 重构App\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.1.10-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-v2.1.10-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.0.0...v2.1.10",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.1.10/Swift-C001APK-unsigned.ipa",
+          "size": 9475246
+        },
+        {
+          "version": "1.2.19",
+          "date": "2026-11-29T18:07:00Z",
+          "localizedDescription": "## Swift C001APK（S001）v1.2.19\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v1.2.19`\n- **Commit**：`1ec55c6` — 修复若干bug\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v1.2.19-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.19/Swift-C001APK-v1.2.19-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.19/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.19/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v1.2.15...v1.2.19",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v1.2.19/Swift-C001APK-unsigned.ipa",
+          "size": 9210043
+        }
+      ]
+    },
+    {
+      "name": "Astral",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "astral-app",
+      "subtitle": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
+      "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
+      "tintColor": "#007AFF",
+      "version": "0.15.1",
+      "versionDate": "2026-12-13T18:13:20Z",
+      "versionDescription": "astral 0.15.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- service: keep the Sponsor role for people who sponsored before (#1175)\n\n1 internal change (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA (112 MB) or the -slim IPA (84 MB), which leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account. Or add the source https://astral.llc/app-repo.json to Feather, SideStore or AltStore, or add the APT repo https://astral.llc/repo/ to Sileo or Zebra on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks (160 MB) or astral-slim.apks (139 MB), which leaves out React Native's bundle, with SAI or another split installer, or the module APK with Vector (recommended) or another Xposed framework. Obtainium can track either one from this repository's releases for updates.",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.15.1/astral-0.15.1-slim.ipa",
+      "size": 83793775,
+      "versions": [
+        {
+          "version": "0.15.1",
+          "date": "2026-12-13T18:13:20Z",
+          "localizedDescription": "astral 0.15.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- service: keep the Sponsor role for people who sponsored before (#1175)\n\n1 internal change (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA (112 MB) or the -slim IPA (84 MB), which leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account. Or add the source https://astral.llc/app-repo.json to Feather, SideStore or AltStore, or add the APT repo https://astral.llc/repo/ to Sileo or Zebra on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks (160 MB) or astral-slim.apks (139 MB), which leaves out React Native's bundle, with SAI or another split installer, or the module APK with Vector (recommended) or another Xposed framework. Obtainium can track either one from this repository's releases for updates.",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.15.1/astral-0.15.1-slim.ipa",
+          "size": 83793775
+        },
+        {
+          "version": "0.15.0",
+          "date": "2026-12-13T14:58:24Z",
+          "localizedDescription": "astral 0.15.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: flag plugin code that newer astral APIs replace (#1170)\n- core: add astral.text.split for inline syntax in message text (#1168)\n- studio: record phone taps and generate a Lua replay skeleton (#1164)\n- core: keep addon files in a content-addressed store with version manifests (#1162)\n- core: add astral.worker.run for pure functions off the plugin lock (#1161)\n- tools: snapshot plugin sheets and toasts through core's Phoenix tree (#1160)\n- studio: ship Discord's Lottie animations as dotLottie archives (#1159)\n- studio: flag unlabelled press targets and low-contrast custom colours in plugin UI (#1158)\n- core: detect plugins that fight over messages and gateway frames (#1157)\n- core: add astral.haptics.pattern with Core Haptics and vibration waveforms (#1156)\n- settings: show choice settings as Discord's segmented control (#1155)\n- lsp: navigation, rename, inlay hints and outline for Pluto plugins (#11",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.15.0/astral-0.15.0-slim.ipa",
+          "size": 83794984
+        },
+        {
+          "version": "0.14.0",
+          "date": "2026-12-13T02:08:16Z",
+          "localizedDescription": "astral 0.14.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: long_action on inserted nodes answers a long press (#1125)\n- lua: animate inserted nodes' opacity, position and scale with an ease or a spring (#1119)\n\n### Fixed\n\n- tools: keep Debug formatting in release builds so HTTP requests carry their version (#1128)\n\n6 internal changes (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA (114 MB) or the -slim IPA (86 MB), which leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account. Or add the source https://astral.llc/app-repo.json to Feather, SideStore or AltStore, or add the APT repo https://astral.llc/repo/ to Sileo or Zebra on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks (160 MB) or astral-slim.apks (139 MB), which leaves out React Native's bundle, with SAI or another split installer, or the module APK with Vector (",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.14.0/astral-0.14.0-slim.ipa",
+          "size": 86057875
+        },
+        {
+          "version": "0.13.0",
+          "date": "2026-12-12T23:26:02Z",
+          "localizedDescription": "astral 0.13.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- compat: find Phoenix's gateway reducer table on iOS and report it per build (#1116)\n- compat: diff Phoenix struct layouts per build and rewrite signature reviews (#1113)\n- compat: name the locator that found each seam and flag fallbacks (#1107)\n- lsp: check astral call arguments and nested returns against the annotations (#1104)\n- lua: type-check unsigned plugins' astral calls against the SDK annotations (#1103)\n- lua: add astral.files.info (#1102)\n- studio: step back through storage and the running event in the debugger (#1099)\n- studio: show each handler's time and Lua instructions in the sim timeline (#1098)\n- studio: read the editor's API entries from the language server (#1095)\n- tools: diff Phoenix's exported symbols in the iOS compat scan (#1089)\n- lint: suggest <const> for literal locals that are never reassigned (#1083)\n- web: vim keys in the studio editor (#1078)\n- android: hook ART methods in ",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.13.0/astral-0.13.0-slim.ipa",
+          "size": 85950072
+        },
+        {
+          "version": "0.12.0",
+          "date": "2026-12-09T05:32:31Z",
+          "localizedDescription": "astral 0.12.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- docs: add the astral website under apps/web (#928)\n- tools: property-based plugin tests (#924)\n- tools: check --fix codemods and plugin API floors (#923)\n- core: library addons and depends (#922)\n- core: compile-time platform constants (#921)\n- core: astral.bus and astral.task.group (#920)\n- core: toast and sheet options (#918)\n- core: host events and astral.device.silent_mode (#917)\n- plugins: port Call Join Confirmation and Privacy Screen (#916)\n\n### Fixed\n\n- tools: android compat scan for the leyline GuestHost (#925)\n- android: run plugin web scripts in every frame (#915)\n- send-timestamps: match Unbound's styles sheet with a subtitle and round copy buttons (#914)\n- expression-tools: name the clone before uploading and use Unbound's labels (#913)\n- custom-commands: keep command media in plugin files instead of a 360 KB storage budget (#912)\n- pronoundb: call the text style After the time, as Unbound d",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.12.0/astral-0.12.0.ipa",
+          "size": 111784344
+        },
+        {
+          "version": "0.11.0",
+          "date": "2026-12-08T22:44:46Z",
+          "localizedDescription": "astral 0.11.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- Discord accounts, cloud sync and online playground workspaces (#907)\n- site: Svelte playground with blueprints and collections (#906)\n- lint: convert between Lua and blueprints in Rust (#905)\n- lint: parse and print Pluto losslessly (#904)\n- playground: resizable panes, a bottom panel and an examples menu (#903)\n- site: use the astral star as the favicon on every astral page (#899)\n- tools: astral watch pushes edited plugins and redeploys native edits (#897)\n- tools: render specs and fixtures in TOML, identity store as TOML (#892)\n- tools: web page and depictions for the APT repository (#891)\n- tools: astral lsp replaces LuaLS, pluto.lua and the SDK config (#890)\n- playground: lint, format and TOML from shared Rust code in the WASM engine (#888)\n- playground: build Pluto with cargo and wasi-sdk instead of Emscripten (#887)\n- tools: sign iOS binaries ad hoc in Rust instead of ldid (#886)\n- tools: deploy t",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.11.0/astral-0.11.0.ipa",
+          "size": 111732935
+        },
+        {
+          "version": "0.10.0",
+          "date": "2026-12-07T21:46:45Z",
+          "localizedDescription": "astral 0.10.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- playground: run plugins in the browser (#849)\n- tools: debug plugins on the device from VS Code (#848)\n- tools: add astral dev tui (#847)\n- tools: render inserts and decorations, with golden PNGs (#846)\n- tools: patch Discord APKs in Rust instead of running LSPatch (#844)\n\n### Fixed\n\n- release: link the playground and SDK reference from the site (#851)\n- playground: draw sheets and toasts, run every plugin (#850)\n\n3 internal changes (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA, add the AltStore source https://astral.llc/app-repo.json, or add the APT repo https://astral.llc/repo/ on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks with SAI or another split installer, or the module APK with LSPosed.",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.10.0/astral-0.10.0.ipa",
+          "size": 112615334
+        },
+        {
+          "version": "0.9.0",
+          "date": "2026-12-07T13:00:49Z",
+          "localizedDescription": "astral 0.9.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- service: dispatch the beta workflow at the top of every hour (#843)\n- tools: build the sideload IPA without cyan (#841)\n- tools: drive adb through adb_client (#840)\n- tools: astral dev trace startup (#838)\n- core: rebuild the Design page as addon cards (#825)\n- settings-theme: theme core sheets (#821)\n- core: let plugins style core sheets (#820)\n- core: search, sort and filter addon lists (#819)\n- service: count addon installs (#815)\n\n### Fixed\n\n- core: release message text nodes when Phoenix reuses them (#839)\n- ios: archive Pluto bitcode without a symbol index (#837)\n- core: toggle settings switches from row taps (#826)\n- android: hook drawable loads before handing out icon ids (#824)\n- release: stamp AltStore versions with the full time (#823)\n- ios: open astral pages on the first tap (#822)\n- message-logger: coalesce redraw timers during edit bursts (#814)\n- core: find Phoenix's host seams on Discord ",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.9.0/astral-0.9.0.ipa",
+          "size": 116202226
+        },
+        {
+          "version": "0.8.0",
+          "date": "2026-12-07T01:30:31Z",
+          "localizedDescription": "astral 0.8.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: manage packs from the internal Design plugin (#807)\n\n### Fixed\n\n- core: order the Design page by pack kind and drop the duplicate rows (#808)\n\n1 internal change (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA, add the AltStore source https://astral.llc/app-repo.json, or add the APT repo https://astral.llc/repo/ on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks with SAI or another split installer, or the module APK with LSPosed.",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.8.0/astral-0.8.0.ipa",
+          "size": 111764732
+        },
+        {
+          "version": "0.7.2",
+          "date": "2026-12-06T22:18:08Z",
+          "localizedDescription": "astral 0.7.2 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: pause cache writes and warn when storage is nearly full (#803)\n- core: show astral sponsor and contributor badges on profiles (#802)\n- core: read image pixels with astral.image.pixels (#794)\n- core: copy images to the clipboard with astral.ui.copy_image (#793)\n\n### Fixed\n\n- ios: build the tweak for iOS 16 again (#805)\n- ci: fetch full history so release builds list their changes (#804)\n- android: avoid SIGBUS from sparse and shared mapped files (#790)\n\n8 internal changes (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA, add the AltStore source https://astral.llc/app-repo.json, or add the APT repo https://astral.llc/repo/ on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks with SAI or another split installer, or the module APK with LSPosed.",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.7.2/astral-0.7.2.ipa",
+          "size": 111761566
         }
       ]
     },
@@ -136,6 +359,92 @@
           "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n- Fixed issue regarding a persistent invalid watchOS app, by just deleting it entirely.\r\n\r\n**Full Changelog**: https://github.com/khcrysalis/Feather/compare/v2.2.1...v2.2.2",
           "downloadURL": "https://github.com/claration/feather/releases/download/v2.2.2/Feather.ipa",
           "size": 12474512
+        }
+      ]
+    },
+    {
+      "name": "LilaShift-3.0",
+      "bundleIdentifier": "com.fafa.lilashift.aurora",
+      "developerName": "fafa888uk",
+      "subtitle": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network an",
+      "localizedDescription": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network analysis, IPA auditing and developer utilities.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
+      "tintColor": "#007AFF",
+      "version": "5.6.0",
+      "versionDate": "2026-12-13T10:44:16Z",
+      "versionDescription": "Build 56000001 · 正式版\n\n# 紫序 LilaShift 5.6.0（Build 56000001）正式版\n\n紫序 LilaShift 5.6.0 Aurora 正式版，构建号 56000001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。已通过真机验收。\n\n## 本版更新\n\n- **全新浅紫界面**：固定浅紫 #F7F5FF，卡片、字体、图标与间距统一，不跟随系统深浅色。\n- **五入口重构**：首页 / 工具 / 网络 / 创作 / 我的。\n- **网络更稳**：切页与后台恢复不再跳首页，子页保留；订阅失败可重试。\n- **备份增强**：偏好备份、恢复预览、完整性检查与冲突保护。\n- **设备信息**：型号、硬件标识与 CPU 架构分开显示。\n- **创作升级**：图片导入、素材管理、搜索、裁剪副本与原图保护。\n- **本地化补齐**：8 语言文案完善。\n\n## CI 验证结论\n\nGitHub Actions run 49084477955（提交 1249d89）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.6.0_56000001_unsigned.ipa`\n- 大小：23,567,691 字节\n- SHA-256：`20164a1fba9a65f04a67f9f386b23708f3b09e10af2e160166c8cbd7b27d0386`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.6.0/LilaShift_Aurora_5.6.0_56000001_unsigned.ipa",
+      "size": 23567691,
+      "versions": [
+        {
+          "version": "5.6.0",
+          "date": "2026-12-13T10:44:16Z",
+          "localizedDescription": "Build 56000001 · 正式版\n\n# 紫序 LilaShift 5.6.0（Build 56000001）正式版\n\n紫序 LilaShift 5.6.0 Aurora 正式版，构建号 56000001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。已通过真机验收。\n\n## 本版更新\n\n- **全新浅紫界面**：固定浅紫 #F7F5FF，卡片、字体、图标与间距统一，不跟随系统深浅色。\n- **五入口重构**：首页 / 工具 / 网络 / 创作 / 我的。\n- **网络更稳**：切页与后台恢复不再跳首页，子页保留；订阅失败可重试。\n- **备份增强**：偏好备份、恢复预览、完整性检查与冲突保护。\n- **设备信息**：型号、硬件标识与 CPU 架构分开显示。\n- **创作升级**：图片导入、素材管理、搜索、裁剪副本与原图保护。\n- **本地化补齐**：8 语言文案完善。\n\n## CI 验证结论\n\nGitHub Actions run 49084477955（提交 1249d89）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.6.0_56000001_unsigned.ipa`\n- 大小：23,567,691 字节\n- SHA-256：`20164a1fba9a65f04a67f9f386b23708f3b09e10af2e160166c8cbd7b27d0386`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.6.0/LilaShift_Aurora_5.6.0_56000001_unsigned.ipa",
+          "size": 23567691
+        },
+        {
+          "version": "5.5.2",
+          "date": "2026-12-12T11:48:55Z",
+          "localizedDescription": "Build 55020001 · 正式版\n\n# 紫序 LilaShift 5.5.2（Build 55020001）正式版\n\n紫序 LilaShift 5.5.2 Aurora 正式版，构建号 55020001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版更新\n\n- **备份增强**：恢复前预览改动并再次校验文件；显示备份来源与完整性；可加备注、收藏，多个备份打包 ZIP 导出。\n- **更新更听话**：尊重关闭自动检查/下载，忽略版本按通道分开，已验证下载与安装状态分开。\n- **首页四宫格**：可自定义排序、隐藏、重置，最近使用更准。\n- **虚拟定位**：切回前台重新确认位置，拒绝旧数据。\n- **订阅刷新**：等刷新真正完成再结束下拉刷新。\n- **其他**：新手引导可中断续看；设备页数据更准并可跳实时诊断；节点列表大数量流畅；繁体中文补齐；安装教程链接修复。\n\n## CI 验证结论\n\nGitHub Actions run 48958048836（提交 07af0c9）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.5.2_55020001_unsigned.ipa`\n- 大小：23,059,385 字节\n- SHA-256：`12775fecfa7446ace63b2f34d88b402d862d8360dccd995a5eebd976952de085`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.2/LilaShift_Aurora_5.5.2_55020001_unsigned.ipa",
+          "size": 23059385
+        },
+        {
+          "version": "5.5.1",
+          "date": "2026-12-12T06:20:56Z",
+          "localizedDescription": "Build 55010001 · 正式版\n\n# 紫序 LilaShift 5.5.1（Build 55010001）正式版\n\n紫序 LilaShift 5.5.1 Aurora 正式版，构建号 55010001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版修复与变化\n\n- **虚拟定位端口发现修复**：修复 DVT 虚拟定位端口发现问题，重新检查更容易连上。\n- **装包管线改进**：装包流程与 FFI 管线更新。\n- **OTA 续传校验**：resumeData 校验加强，避免坏包续传。\n- **诊断日志脱敏**：诊断纪律与日志白名单脱敏，敏感信息不乱记。\n- **本地化补齐**：本地化治理与缺失词条补齐，少出现英文残留。\n\n## CI 验证结论\n\nGitHub Actions run 48904139503（提交 df81af5）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.5.1_55010001_unsigned.ipa`\n- 大小：22,891,703 字节\n- SHA-256：`dc62d903f441f506d7dc949130f4c9354e142d07b5dbdcff5a5ff81ab5e191ac`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.1/LilaShift_Aurora_5.5.1_55010001_unsigned.ipa",
+          "size": 22891703
+        },
+        {
+          "version": "5.5.0",
+          "date": "2026-12-08T07:43:45Z",
+          "localizedDescription": "Build 55000020 · 正式版\n\n# 紫序 LilaShift 5.5.0（Build 55000020）正式版\n\n紫序 LilaShift 5.5.0 Aurora 正式版，构建号 55000020，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版修复与变化\n\n- **修复真机写入被拒（EPERM）**：修复 55000019 真机验收暴露的启动画面失败——store 在取得设备访问租约之前就打开目标 App 数据容器构造目录句柄，沙盒以 EPERM（「未经允许的作业」）拒绝全部操作。现目录构造移入租约闭包内；通知音 store 存在完全相同的顺序错误，同批修复。两个 store 均新增「调用顺序」源码回归钉。\n- **租约内文件操作**：跨应用文件浏览器（W6）的目录枚举与度量改走持租约入口，残余词法门全部删除；启动广告路径检查与跨应用缓存统计在容器不可直读时改在租约内扫描；租约候选组保留签名原序；语音备忘录导出改在租约内拷贝；模型缓存探针改为报告真实拒绝原因。\n- **通知音采集紫序化**：采集页复用应用自身的 DVT 配对记录，依次检查 LocalDevVPN 回环隧道与设备日志服务，并接入应用音频库。本构建的设备库尚不能打开日志流本体，采集页会跑完全部检查后明示该原因并停止，绝不假装已采集到声音。W12 指南整段改写为紫序自有配对与采集流程。\n- **本地化修复（D-33 / D-34）**：补齐 8 个语言文件（es/fa/ja/ko/ru/vi/zh-Hant-HK/zh-Hant-TW）缺失的 W12 指南字符串，并清理生成脚本主表与各语言文件中 16 条旧版措辞键，使本地化目录一致性校验通过。\n- **快照测试定案（D-32）**：首页无障碍快照单项失败经三轮重跑定案为亚像素快照抖动，非代码回归，未改测试代码、未放宽阈值。\n- **品牌与设计全量落地**：原 logo 透明版成为应用图标、应用内标志与关于页品牌图；状态色与品牌色改 trait 适配（浅色、深色、增加对比度三态均有实算对比度）；内容卡改不透明表面，Liquid Glass 只保留在功能层；首页重排为设备概览、重点功能、最近修改、全部分类四段；新增首启品牌页与三页介绍，安全须知增加「先随便看看」只读出口；关",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.0/LilaShift_Aurora_5.5.0_55000020_resign.ipa",
+          "size": 23208173
+        },
+        {
+          "version": "5.5.0-aurora-rc.6",
+          "date": "2026-12-06T10:32:12Z",
+          "localizedDescription": "Build 55000016：恢复 55000012 路线的上游实时租约设备访问（拆除 edfc3da 回退的产品隔离排除集与 GXRestrictedAccess 占位桩，引擎重新链接进主程序，修复提交 7a408e9）；同时包含启动画面与 Aurora 个性化图案更新。构建 run 47634437978 全绿。此为预发布测试包，未过真机验收前不转正式版。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-aurora-rc.6/LilaShift_Aurora_5.5.0_55000016_resign.ipa",
+          "size": 28554521
+        },
+        {
+          "version": "5.5.0-aurora-rc.5",
+          "date": "2026-12-06T08:01:54Z",
+          "localizedDescription": "Build 55000015：按 55000012 已真机验通的路线修复新版线读不到设备的问题——拆除产品隔离排除集、删除 GXRestrictedAccess 桩、GestaltManager 改走上游实时租约（worse_query）获取路径。全量 XCTest 1313 项通过。此为预发布测试包，未过真机验收前不转正式版。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-aurora-rc.5/LilaShift_Aurora_5.5.0_55000015_resign.ipa",
+          "size": 23942154
+        },
+        {
+          "version": "5.5.0-aurora-rc.4",
+          "date": "2026-12-05T12:51:32Z",
+          "localizedDescription": "## 本版要点\n\n- 恢复上游 MobileGestalt 实时访问引擎：读取、写入、还原重新可用。根因是 Aurora 产品线的「产品隔离」把引擎排除在正式包外（见仓库 DEFECTS D-27/D-29），本版已拆除隔离、删除占位桩、设备访问改走上游原版获取路径。\n- 真机状态：读取已由用户在 iPhone Air / iOS 27.0.1 实测通过（2026-12-05）；写入、备份、恢复待同轮补验，通过前不转正式版。\n- 本包即 OTA beta 通道推送的同一文件（SHA-256 132ebb3b8de8874c4e76aa0615a9fff96f6bc55cf6df1a7508fe52e45df45dd6）。\n\n## 安装\n\nad-hoc 签名，用你惯用的方式重签后安装。Bundle ID：com.fafa.lilashift.aurora；含分享扩展，不含 Packet Tunnel。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-aurora-rc.4/LilaShift_Aurora_5.5.0_55000012_resign.ipa",
+          "size": 14753871
+        },
+        {
+          "version": "5.5.0-aurora-rc.3",
+          "date": "2026-12-04T07:30:18Z",
+          "localizedDescription": "## 紫序 Aurora 5.5.0 · 55000004\n\n待重签测试候选。升级对象为 5.4「紫序 Aurora」独立版。主应用为 `com.fafa.lilashift.aurora`，桌面及应用内默认显示「紫序 Aurora」。保留 Aurora 五页界面。\n\n- 唯一 IPA 为 `LilaShift_Aurora_5.5.0_55000004_resign.ipa`，13,993,321 字节，SHA-256 为 `e1effea2ee840b3d2cb75c7cc708c0a57a012d68f35035c2f4e2c5e675fb0360`。\n- 源码为 `8d9a583a0eea72134e9bb9a3c06a37eb94184353`。Xcode 26.6 构建，并从 Actions 和 Release 附件重新下载核对散列、版本和实际包身份。[构建](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47283973358) · [附件回传](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47284962069)\n- ad-hoc 签名包含 Aurora 分享扩展及 `group.com.fafa.lilashift.aurora` 声明。此包没有 Packet Tunnel，系统级代理不可用。\n- 同一源码的 ARM iOS 26.5 模拟器通过 79 项 XCTest 及 4 项 UI 测试，包括五 Tab 50 轮和探针中切页返回。仓库 61 项检查和独立网络核心 56 项测试通过。[iOS 26 兼容日志](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47284270251/job/144877066641)\n- Xcode 27.2 的 1,301 项 XCTest、五 Tab 50 轮点击、前后台恢复和探针中切页返回均通过。已核对从模拟器导出的五页浅色与深色截图。模拟器目标含隧道扩展，交付的待重签 IPA 仅包含分享扩展。Intel 首轮模拟器通过 79 项 XCTest；三项 UI 用例因可访问性查询或终止进程超时失败。以全新 Intel",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-aurora-rc.3/LilaShift_Aurora_5.5.0_55000004_resign.ipa",
+          "size": 13993321
+        },
+        {
+          "version": "5.5.0-rc.1",
+          "date": "2026-12-03T15:59:10Z",
+          "localizedDescription": "> **测试候选版，不是正式稳定版。** 5.5.0（Build 55000001），保留原应用标识 com.huami.gestultx，只提供一个 LilaShift_5.5.0.ipa。请在安装前核对 SHA256SUMS，并测试在授权签名环境下的安装与升级。\n\n### 简体中文更新说明\n\n- Aurora Pro 成为唯一启动界面。移除经典根界面和模式切换，不再发行独立 Aurora IPA。保留 62 个历史入口、58 个规范目的地及 4 个兼容别名。\n- 保留 DVT、设备诊断、网络中心、图库、备份恢复、MG 控制、收藏、最近使用、搜索及 OTA 更新中心。统一共享会话和诊断状态，不迁移独立版应用的私有数据。\n- 功能目录仅显示一套搜索筛选；单独入口保留预设兼容性筛选、收藏和自定义组合。修正已退役的“经典界面”说明。\n- 保留原生 SwiftUI / Liquid Glass 和轻量效果。图库按需补齐缩略图，保留原图预览和导出；大规模节点使用后台查询。尚未完成真机性能对照，不承诺帧率或速度增幅。\n- 设备构建不再编译模拟器专属的文档预览入口。备份、OTA 校验和网络代码共用一种 SHA-256 实现，签名和认证规则不变。\n\n### 已验证\n\n- 源码：52ac523b852d85a860aca80a67e5d234c423ba53。\n- [免费 GitHub Actions 门禁](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47132007270)：iOS arm64 Release 和 Xcode 27.2 模拟器 Debug 编译通过；全量 XCTest 1,285 通过，0 失败，0 跳过。iOS 26.5 Network Hub 专项 5/5；SwiftPM NetworkHubCore 56 通过；Go -race 验证通过（缓存命中）；Python 59、Node 19、版本与许可证校验通过。\n- [同一源码的打包记录](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47141945292)。安装包 SHA-256 见 SHA256SUMS。模拟器报告还记录了 ItemProviderLoadTests 的线",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-rc.1/LilaShift_5.5.0.ipa",
+          "size": 13864784
+        },
+        {
+          "version": "5.4.0",
+          "date": "2026-12-03T02:57:34Z",
+          "localizedDescription": "# 紫序 LilaShift 5.4.0 Aurora — Release Candidate（预发布）\n\nAurora 全新界面正式候选版：五大导航（首页、工具、网络、个性、我的）、Liquid Glass 玻璃质感、七种主题、功能直达与全局搜索；经典界面可随时切换回来。本版先行以 RC 预发布形式提供，真机验收完成前不转为正式版（Latest），v5.3.0 正式版不受影响。\n\n## 验收证据\n\n- Codemagic 全量构建三轮（基线、RC、独立版）均为：Executed 1248 tests，1248 通过，0 失败。\n- RC 构建 #12（提交 b349743）：IPA 13,570,019 字节，SHA256 ecee00d2b231c975c1adbc6ee45c57261526d96383ee31f27fdb50d4f39940be，与包内校验文件及 build-manifest 三方一致；新应用图标（浅色水晶版）已经像素级核验在包内生效。\n- 独立版构建 #13（提交 cf4a929b）：IPA 13,570,938 字节，SHA256 802ace37333d94273c45cc7a488a7d1f2c91f36bb56e031ea8ea6787fff2060c；真机双装共存已验证（与原版同时存在、分别打开）。\n\n## 安装包\n\n- LilaShift_5.4.0.ipa：原版 RC，Bundle ID com.huami.gestultx，覆盖升级现有安装、保留数据。\n- LilaShift_5.4.0_Aurora_独立版.ipa：独立版「紫序 Aurora」，Bundle ID com.fafa.lilashift.aurora，可与原版并存；数据独立，首次使用需重新配对；其 OTA 专属通道清单尚未发布，检查更新显示暂无更新属正常。\n- 两包均为 ad-hoc 自签，请使用自有签名工具签名安装。\n\n## 已知限制\n\n- 本批自签包不包含 Packet Tunnel 扩展：网络中心的系统级隧道功能不可用（完整网络版需要合法 Network Extension 签名条件）；应用内不得将该状态显示为已连接。\n- 台前调度（Stage Manager）在部分不受支持的 iPad 上，单键标记不足以启用（上游机制限制）。\n- DVT 定位在切后",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.4.0/LilaShift_5.4.0.ipa",
+          "size": 13570019
         }
       ]
     },
@@ -721,6 +1030,180 @@
       ]
     },
     {
+      "name": "Kernarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "subtitle": "Run Android with real Linux kernel natively on iOS.",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/imxieyi-kernarium.png",
+      "tintColor": "#007AFF",
+      "version": "andarium-1.2",
+      "versionDate": "2026-12-01T15:01:20Z",
+      "versionDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\r\n- **Keep media playing**: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and in the Dynamic Island. It is the default choice under Background on Home. Other apps and games still pause.\r\n- **Picture in Picture**: on iPhone and iPad, Android can now keep running in a small window while you use other apps. Choose Picture in Picture under Background on Home.\r\n- **Send feedback**: email the developer from the Info menu on Home, or from Settings while the virtual machine runs, ",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+      "size": 1269242800,
+      "versions": [
+        {
+          "version": "andarium-1.2",
+          "date": "2026-12-01T15:01:20Z",
+          "localizedDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\r\n- **Keep media playing**: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and in the Dynamic Island. It is the default choice under Background on Home. Other apps and games still pause.\r\n- **Picture in Picture**: on iPhone and iPad, Android can now keep running in a small window while you use other apps. Choose Picture in Picture under Background on Home.\r\n- **Send feedback**: email the developer from the Info menu on Home, or from Settings while the virtual machine runs, ",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800
+        },
+        {
+          "version": "andarium-1.1",
+          "date": "2026-11-22T18:45:39Z",
+          "localizedDescription": "### What's new\r\n- **Root access**: apps you allow in Magisk can now run as root. Turn on Root access on Home, and the next start installs the official Magisk app.\r\n- **AOT**: Android's system libraries now run from code translated ahead of time, so Android runs faster. It is on by default, in Performance on Home.\r\n- **120 Hz**: on a ProMotion iPhone or iPad, Android can now run at 120 Hz for smoother motion, using more battery. It is off until you turn it on in Performance on Home.\r\n- **Add to Home Screen**: on iPhone and iPad with iOS 27, put an Android app's icon on the Home Screen, and open the app from there, from Shortcuts or with Siri.\r\n- **VoiceOver and TalkBack**: Andarium now works with VoiceOver. To hear Android's screen, turn on TalkBack under Accessibility.\r\n- **Frame rate when hot**: Android now lowers the frame rate only when the device is very hot. To keep it even then, set When hot to Full frame rate under Performance.\r\n- **Text messages**: Android can now receive a tex",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
+          "size": 1248669708
+        },
+        {
+          "version": "1.0b15-release",
+          "date": "2026-11-18T19:26:48Z",
+          "localizedDescription": "### Release IPA\r\nThe IPA must be sideloaded with [Increased Memory Limit](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.increased-memory-limit) and [Extended Virtual Addressing](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.extended-virtual-addressing) entitlements. It also supports experimental JIT via [StikDebug](https://github.com/StikDebug/StikDebug).\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-…-vd2.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-…-r28.tar.gz**: the accepted Android system release. Extract it anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261115-los24-r28`.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/1.0b15-release/Andarium-1.0-15.ipa",
+          "size": 1061900449
+        },
+        {
+          "version": "1.0b9-beta",
+          "date": "2026-11-11T05:25:28Z",
+          "localizedDescription": "### Release IPA\r\nThe IPA must be sideloaded with [Increased Memory Limit](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.increased-memory-limit) and [Extended Virtual Addressing](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.kernel.extended-virtual-addressing) entitlements. It also supports experimental JIT via [StikDebug](https://github.com/StikDebug/StikDebug).\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-…-mc2.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-…-r22.tar.gz**: the accepted Android system release. Extract it anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261110-los24-r22`.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/1.0b9-beta/Andarium-1.0-9.ipa",
+          "size": 1052550921
+        }
+      ]
+    },
+    {
+      "name": "Ytmace",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "itzzace",
+      "subtitle": "YTMACE is a free, open-source YouTube Music enhancer and downloader for iOS with backgroun",
+      "localizedDescription": "YTMACE is a free, open-source YouTube Music enhancer and downloader for iOS with background playback, no ads, SponsorBlock, Return YouTube Dislike, and Liquid Glass.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/itzzace-ytmace.png",
+      "tintColor": "#007AFF",
+      "version": "0.1.3",
+      "versionDate": "2026-12-12T04:24:30Z",
+      "versionDescription": "⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Light theme: choose Dark, Light or Follow System in Appearance\n• Picture in Picture for videos (Player › Playback)\n• Volume Boost: go past 100% with the volume bar or a side swipe\n• Swipe on the artwork to change volume or brightness\n• Settings are split into Playback & Ads, Player, Downloads and Appearance\n\nFixed:\n• Downloads work again on accounts with a Premium trial\n• The \"ad-free music\" banner on Home is hidden with Block Premium Prompts\n\nThe IPA is built on YouTube Music 9.49 and needs iOS 17 or newer.",
+      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.1.3/YTMACE_0.1.3_YouTubeMusic_9.49.2.ipa",
+      "size": 104810444,
+      "versions": [
+        {
+          "version": "0.1.3",
+          "date": "2026-12-12T04:24:30Z",
+          "localizedDescription": "⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Light theme: choose Dark, Light or Follow System in Appearance\n• Picture in Picture for videos (Player › Playback)\n• Volume Boost: go past 100% with the volume bar or a side swipe\n• Swipe on the artwork to change volume or brightness\n• Settings are split into Playback & Ads, Player, Downloads and Appearance\n\nFixed:\n• Downloads work again on accounts with a Premium trial\n• The \"ad-free music\" banner on Home is hidden with Block Premium Prompts\n\nThe IPA is built on YouTube Music 9.49 and needs iOS 17 or newer.",
+          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.1.3/YTMACE_0.1.3_YouTubeMusic_9.49.2.ipa",
+          "size": 104810444
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-12-11T19:50:33Z",
+          "localizedDescription": "⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nFixed:\n• Download button at the top of your own playlists now downloads that playlist instead of another one\n• Liked Music can be downloaded, from the Library or its page, instead of starting Music's Premium download\n• Songs no longer save as \"YouTube Video\" when their title couldn't be loaded\n• \"1 song\" instead of \"1 songs\"\n\nThe IPA is built on YouTube Music 9.49 and needs iOS 17 or newer.",
+          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.1.2/YTMACE_0.1.2_YouTubeMusic_9.49.2.ipa",
+          "size": 104759782
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-11T18:11:16Z",
+          "localizedDescription": "⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nFixed:\n• Download button at the top of album and playlist pages now downloads the whole album instead of one song\n• Volume bar no longer shows over the lyrics and Up next panels\n• Album downloads say songs instead of videos, and saved albums no longer start with \"Album -\"\n• Removed leftover YouTube options from the Tabs settings\n\nThe IPA is built on YouTube Music 9.49 and needs iOS 17 or newer.",
+          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.1.1/YTMACE_0.1.1_YouTubeMusic_9.49.2.ipa",
+          "size": 104757127
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-11T17:30:12Z",
+          "localizedDescription": "First release of YTMACE, a YouTube Music tweak from the maker of YTKACE.\n\n⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's in it:\n• Download songs, albums and playlists without Premium, from Music's own Download buttons\n• Downloads show up under the Downloads chip in your Library, with Video, Audio and Playlists tabs\n• Background play and no ads, including Premium prompts\n• Fix for songs that won't play, with TV stream recovery\n• SponsorBlock to skip the non-music parts of music videos\n• Return YouTube Dislike\n• Seek buttons, hold to seek, playback speed and sleep timer\n• Volume bar, selectable lyrics and skip content warnings\n• OLED, Liquid Glass, tab editing and ⋯ menu cleanup\n• Backup and restore settings and downloads\n• Quick Setup on first launch\n• Settings in your account menu, in 17 languages\n\nThe IPA is built on YouTube Music 9.49 and needs iOS 17 or newer.",
+          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.1.0/YTMACE_0.1.0_YouTubeMusic_9.49.2.ipa",
+          "size": 104753042
+        }
+      ]
+    },
+    {
+      "name": "BitChord",
+      "bundleIdentifier": "com.music.bitchord",
+      "developerName": "K007-K",
+      "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music.",
+      "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/k007-k-bitchord.png",
+      "tintColor": "#007AFF",
+      "version": "1.3.5",
+      "versionDate": "2026-12-12T19:07:49Z",
+      "versionDescription": "## Changes in v1.3.5 (Build 18)\n\n- **Third-Party Signer Widget Fix (`496cbac`):**\n  - Switched Home Screen and Lock Screen widgets from `AppIntentConfiguration` to `StaticConfiguration` so widgets render and load reliably across third-party signers (FlareStore, Feather, ESign, etc.), reading style settings automatically from **Settings → Widgets**.\n- **Explicit `[E]` Badge & Live Activity (`4d89308`):**\n  - Fixed Now Playing `[E]` placement so the badge sits cleanly beside short track titles instead of colliding with the Heart button.\n  - Added the `E` badge to Expanded Dynamic Island and Lock Screen Live Activity views, and populated `MPMediaItemPropertyIsExplicit` for system Now Playing surfaces.\n- **Lyrics Upgrades (`d94c1f5`, `22f64a7`):**\n  - Added **lrc.red** (`LrcRedProvider`) for direct syllable/word-synced Apple Music TTML lookups with shared per-lookup document fetching across `lrc.red` and `BiniLyrics`.\n  - Added **YouTube Music timed lyrics** (`ANDROID_MUSIC` `timedLyricsDa",
+      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.5/BitChord-v1.3.5.ipa",
+      "size": 51276578,
+      "versions": [
+        {
+          "version": "1.3.5",
+          "date": "2026-12-12T19:07:49Z",
+          "localizedDescription": "## Changes in v1.3.5 (Build 18)\n\n- **Third-Party Signer Widget Fix (`496cbac`):**\n  - Switched Home Screen and Lock Screen widgets from `AppIntentConfiguration` to `StaticConfiguration` so widgets render and load reliably across third-party signers (FlareStore, Feather, ESign, etc.), reading style settings automatically from **Settings → Widgets**.\n- **Explicit `[E]` Badge & Live Activity (`4d89308`):**\n  - Fixed Now Playing `[E]` placement so the badge sits cleanly beside short track titles instead of colliding with the Heart button.\n  - Added the `E` badge to Expanded Dynamic Island and Lock Screen Live Activity views, and populated `MPMediaItemPropertyIsExplicit` for system Now Playing surfaces.\n- **Lyrics Upgrades (`d94c1f5`, `22f64a7`):**\n  - Added **lrc.red** (`LrcRedProvider`) for direct syllable/word-synced Apple Music TTML lookups with shared per-lookup document fetching across `lrc.red` and `BiniLyrics`.\n  - Added **YouTube Music timed lyrics** (`ANDROID_MUSIC` `timedLyricsDa",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.5/BitChord-v1.3.5.ipa",
+          "size": 51276578
+        },
+        {
+          "version": "1.3.4",
+          "date": "2026-12-12T07:45:43Z",
+          "localizedDescription": "## Changes in v1.3.4 (Build 17)\n\n- **Local Music Auto-Sync & Apple Music Library (`abf7287`):**\n  - Added persistent Files folder linking (`Link folder`, `Rescan folder`, `Change folder`, `Unlink folder`) with incremental size/modification caching so newly added audio tracks import automatically.\n  - Added optional **Apple Music library** (`MPMediaLibrary`) sync in **Local Music** and **Settings → Storage**, wiring `ipod-library://` playback, quality inspection, Library Search, and CarPlay listing.\n- **Sideloader App Group Widget Resolution (`2385825`):**\n  - Updated `SharedConstants` to dynamically resolve shared App Group IDs across `ALTAppGroups`, `embedded.mobileprovision` entitlements, `group.<bundleID>`, and team-ID suffixes for broader sideloader/signer compatibility.\n- **Playback, Widgets & Sources Polish (`d36eab8`, `d94993f`, `0e19f1d`):**\n  - Skipped quality upgrade probes/UI and source read-ahead when all ranked sources are disabled for faster YouTube playback start.\n  - Re",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.4/BitChord-v1.3.4.ipa",
+          "size": 51233832
+        },
+        {
+          "version": "1.3.3",
+          "date": "2026-12-10T19:55:00Z",
+          "localizedDescription": "## Changes in v1.3.3 (Build 16)\n\n- **Widget Rendering, Previews & Extension Memory Fix (`1fcfe94`):**\n  - Fixed Light Mode `Glass` widget whiteout so the frosted smoked-obsidian container remains crisp across both Light and Dark Mode Home Screens.\n  - Unified **Settings → Widgets** previews with the live WidgetKit layouts, cleaned up studio sample artwork, and fixed `4×4` play button contrast.\n  - Reduced WidgetKit extension memory footprint to prevent widgets getting stuck on grey redacted placeholders (Issue #1): downsampled artwork via `ImageIO` (`540px` max / `144px` blur canvas), shared `NSCache`, zero-I/O `placeholder(in:)`, compact `12`-entry timelines, and replaced `ProgressView(timerInterval:)` with `WidgetProgressBar` inside `LockProgressTrack`.\n- **Launch Update Toast Notification (`71cb8a2`):**\n  - Extracted shared `AppUpdateService` and added a floating Liquid Glass update pill toast above the MiniPlayer (`New update vX.Y.Z · Update`) on launch when a newer GitHub release ",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.3/BitChord-v1.3.3.ipa",
+          "size": 51096838
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-10T18:36:05Z",
+          "localizedDescription": "## Changes in v1.3.2 (Build 15)\n\n- **Paused Switcher Removal & Idle Widget Gating (`00089a4`):**\n  - Fixed `application(_:didDiscardSceneSessions:)` so `handleWindowSceneRemoved` ignores discarded/disconnected scenes and tears down playback, `AVAudioSession`, `MPRemoteCommandCenter`, `MPNowPlayingInfoCenter`, widgets, and active Live Activities cleanly when BitChord is removed from the App Switcher while paused.\n  - Gated `WidgetSnapshotObserver` behind active playback (`shouldPublish`), cleared snapshots in `playbackDidStop()` and on cold launch, and restricted non-preview `BitChordWidgetBundle.snapshot(for:in:)` entries so Home and Lock Screen widgets stay on **Nothing played yet** until a song actually plays.\n- **Frosted Glass Widget Container (`d9d6749`):**\n  - Rendered the frosted `.ultraThinMaterial` glass container with subtle specular rim consistently across all widget sizes.",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.2/BitChord-v1.3.2.ipa",
+          "size": 51043258
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-12-10T17:38:58Z",
+          "localizedDescription": "## Changes in v1.3.1 (Build 14)\n\n### Widgets, Live Activity & Playback Lifecycle\n- **Stop Playback & Reset Widgets on App Removal / 15-Minute Pause (`0acf7ae`, `54ca020`):**\n  - **Scene Lifecycle & Termination:** Set `UIApplicationSupportsMultipleScenes` to `false` so swiping BitChord out of the App Switcher terminates the audio session/process cleanly (instead of leaving a windowless process running), and wired `didDiscardSceneSessions`, `applicationWillTerminate`, and `UIScene.didDisconnectNotification` to stop playback immediately on window discard (unless CarPlay is active).\n  - **Clean Engine & Audio Session Stop:** Added `AudioSessionController.deactivate()`, wired it into `AudioPlayerEngine.stop()`, and added `PlayerController.stopPlaybackForIdle()`.\n  - **Widget & Live Activity Idle Reset:** Added `WidgetSnapshotObserver.clearSnapshot()`, stopped pushing dormant restored queues to widgets on cold launch, and added a 15-minute paused idle timeout (`NowPlayingSnapshot.pausedIdleT",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.1/BitChord-v1.3.1.ipa",
+          "size": 50962521
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-09T18:10:57Z",
+          "localizedDescription": "## Changes in v1.3.0 (Build 13)\n\n### Highlights & New Features\n- **Monochrome Theme & iOS 26 Liquid Glass Shell:** Adopted the dark monochrome theme palette alongside the floating iOS 26 Liquid Glass dock across iPhone and iPad.\n- **Radio Tab & MixesScreen:** Added the dedicated Radio tab and `MixesScreen` for iOS and iPad.\n- **Replay '26 Stories:** Added Replay '26 animated year stories with the Best-Part soundtrack and updated the Home header `REPLAY'26` pill.\n- **Search Switcher & Addons Search:** Added the YouTube / Library / Addons segmented switcher (`PillSegmentedControl`) and integrated addons search support.\n- **Modular Settings Hub & Account Switcher:** Converted Settings into a modular category hub with monochrome Theme pills, locked dark glass defaults (removing the glass transparency slider), removed upstream credits and onboarding replay from About, and redesigned the frosted Switch account overlay.\n\n### UI Overhaul (iOS & iPad)\n- **Home & Explore:** Updated Home with the",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.0/BitChord-v1.3.0.ipa",
+          "size": 50611258
+        },
+        {
+          "version": "1.2.1",
+          "date": "2026-12-07T14:45:07Z",
+          "localizedDescription": "## Changes in v1.2.1 (Build 12)\n\n### Bug Fixes\n- **Playback Queue Advance Fix:** Fixed an issue where finished tracks (especially downloaded tracks, tracks with Skip Silence outro trimming, or tracks sought near the end) could misread the upcoming item's `0.0s` clock or a stale periodic position tick and restart from `0:00` instead of advancing cleanly to the next song.\n- **Last.fm Sign-In, Credentials & Browser OAuth:** Fixed Last.fm connection failures by allowing per-account API Key, Shared Secret, and optional custom endpoints (e.g. Libre.fm) directly in the Last.fm sign-in prompt when build keys aren't bundled, resolving credentials dynamically on submit, adding Safari browser OAuth (`Sign in in Browser`), auto-enabling track scrobbling and Now Playing on sign-in, and wiring user-configured API keys into Replay artist genre tags.\n\n### Checksums & Install Notes\n- `BitChord-v1.2.1.ipa` (49,156,972 bytes)\n- SHA-256: `b166f6bccc250bb2614c7a6175fdbe50cec871545963f8c4bdf65fe066c9a348`\n-",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.2.1/BitChord-v1.2.1.ipa",
+          "size": 49156972
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-06T19:09:53Z",
+          "localizedDescription": "## Changes in v1.2.0 (Build 11)\n\n### Queue & Playlist Management\n- **Queue Swipe-to-Remove, Multi-Select & Undo:** Swipe left on queue rows to remove them, tap **Select** in the Queue header to batch-remove or add multiple queued songs to a playlist, and tap **Undo** in the inline bottom bar to restore removed tracks or a cleared user queue in one tap.\n- **Manual Playlist Song Reordering:** Drag and drop tracks into any custom order on your owned playlists or downloaded offline playlists via **Custom order (Reorder)** in the Sort menu or **Reorder songs** in the playlist `⋯` menu, synced live with YouTube Music (`ACTION_MOVE_VIDEO_BEFORE`).\n- **Playlist Picker Search & Album/Playlist Actions:** Filter playlists while adding tracks, and add whole albums or playlists to another playlist directly from `BrowseActionsSheet`.\n\n### Offline Sync & Library\n- **Keep Liked Songs Downloaded & Auto-Sync Playlists:** Automatically download newly liked tracks and keep selected playlists synced offlin",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.2.0/BitChord-v1.2.0.ipa",
+          "size": 49133196
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05T17:58:51Z",
+          "localizedDescription": "## Changes in v1.1.0\n\n### Now Playing\n- **Best Part Jump Button:** Automatically detects the most-replayed segment from YouTube Music heatmaps with local caching (`best_parts.json`), surfaces a smoked iOS 26 Liquid Glass `♪ Best Part · M:SS ›` pill on Portrait & Landscape Now Playing, jumps directly to the hook in one tap, auto-hides once reached, and can be toggled under **Settings → Advanced**.\n\n### Widgets Overhaul\n- **Redesigned Styles Across All Sizes:** Updated Artwork, Liquid Glass (unified typography & 4×2 layout), Vinyl turntable, Minimal, and Lock Screen widgets with live previews in Settings.\n- **Samsung One UI & Adaptive Mode:** Added One UI player style with split poster backdrop, dynamic wavy 4×1 scrubber, and Media output deep link.\n- **Transparent Idle Home Screen Mode & Poster Dissolve:** Added Home Screen wallpaper alignment for transparent idle widgets and Legacy Mesh Gradient OFF poster dissolve matching on 4×1 widgets.\n- **App Group Remapping Fix:** Added `ALTAppGr",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.1.0/BitChord-v1.1.0.ipa",
+          "size": 48215386
+        },
+        {
+          "version": "1.0.9",
+          "date": "2026-12-02T12:11:48Z",
+          "localizedDescription": "## Changes in v1.0.9\n\n### Updates & Sideloading\n- **Upgraded In-App Updater:** Throttled native downloads, live MB progress & Cancel support, byte-size + SHA-256 verification, Markdown release notes, and 1-tap handoff to **eSign / Files**, **TrollStore**, **AltStore**, or **SideStore**.\n- **Signed Entitlements IPA:** Main app, Widget extension, and Share extension now carry signed App Group entitlements so AltStore/SideStore can remap them properly.\n\n### Features & UI Fixes\n- **Google Drive Backup:** Sync and merge Replay stats across Android & iOS via **Settings -> Your data -> Google Drive Backup**.\n- **Search Keyboard Back Button:** Added top-left back button on Search while keyboard is active to dismiss it cleanly.\n- **Settings Bottom Clearance:** Settings footer links (**GitHub**, **Developer**, **Discord**, **Website**) now scroll completely clear above the MiniPlayer.\n- **Widgets Settings:** Added eSign App Group guidance.",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.0.9/BitChord-v1.0.9.ipa",
+          "size": 47204572
+        }
+      ]
+    },
+    {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
@@ -1016,6 +1499,303 @@
       ]
     },
     {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Leviidev",
+      "subtitle": "Run Android on iOS. Natively or Emulated.",
+      "localizedDescription": "Run Android on iOS. Natively or Emulated.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/leviidev-husk.png",
+      "tintColor": "#007AFF",
+      "version": "3.4",
+      "versionDate": "2026-11-05T03:33:53Z",
+      "versionDescription": "## What's new?\n\n3.4 is a compatibility release. About 97% of the 472 F-Droid apps we test now run, up from 85%. On the 169 Play Store apps we test, about 90% run, not counting apps with anti-tamper or fraud protection, which Husk doesn't try to bypass. All of these numbers are from testing on a Mac.\n\n### More Android apps\n- Microsoft Word opens (Excel and PowerPoint share its libraries)\n- Slack, Gmail, Teams, Deezer, Flipboard and Picsart get past the crashes that stopped them\n- More engines and frameworks start: React Native's new architecture, Qt 6 / QML, and apps using JavaScriptCore\n- libGDX and other OpenGL apps draw again (3.3 broke these)\n- Apps that keep secrets in Android's secure key store work better\n- Apps with big bundled databases open\n- UPnP and network discovery apps can start\n- Apps that declare their launch screen in a split APK can start\n\n### Looks better\n- Rounded buttons are proper pills instead of ellipses\n- Toolbars, window backgrounds and more color formats beha",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+      "size": 142303569,
+      "versions": [
+        {
+          "version": "3.4",
+          "date": "2026-11-05T03:33:53Z",
+          "localizedDescription": "## What's new?\n\n3.4 is a compatibility release. About 97% of the 472 F-Droid apps we test now run, up from 85%. On the 169 Play Store apps we test, about 90% run, not counting apps with anti-tamper or fraud protection, which Husk doesn't try to bypass. All of these numbers are from testing on a Mac.\n\n### More Android apps\n- Microsoft Word opens (Excel and PowerPoint share its libraries)\n- Slack, Gmail, Teams, Deezer, Flipboard and Picsart get past the crashes that stopped them\n- More engines and frameworks start: React Native's new architecture, Qt 6 / QML, and apps using JavaScriptCore\n- libGDX and other OpenGL apps draw again (3.3 broke these)\n- Apps that keep secrets in Android's secure key store work better\n- Apps with big bundled databases open\n- UPnP and network discovery apps can start\n- Apps that declare their launch screen in a split APK can start\n\n### Looks better\n- Rounded buttons are proper pills instead of ellipses\n- Toolbars, window backgrounds and more color formats beha",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+          "size": 142303569
+        },
+        {
+          "version": "3.3",
+          "date": "2026-11-01T01:43:51Z",
+          "localizedDescription": "## Play without JIT\nMore games convert and sign their libraries on the device. One library that cannot convert no longer stops the rest. Certificates from SideStore, AltStore, or a `.p12` import more reliably, and converted libraries are signed again after this update.\n\n## More Android apps\nJava apps pick up missing platform classes from AOSP when `framework.jar` is bundled. Jobs and boot receivers actually start, and Wi-Fi, location, and settings answer as a running phone would.\n\n## Importing files\nThe in-app file picker for Android apps can be used more than once in a session.\n\n## 32-bit ARM apps\nAPKs that only ship `armeabi-v7a` libraries are translated to arm64. This path is still incomplete (Minecraft PE is the current test case).\n\n## Fixes\nCertificate import, leftover store passwords on a `.p12`, the file picker after the first pick, game pages on iOS 15, and StikDebug when Husk is inside a container app.",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.3/Husk.ipa",
+          "size": 142239082
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-10-31T02:58:46Z",
+          "localizedDescription": "Fixed certificate importing bug for 3.2 JIT-less",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.2.1/Husk.ipa",
+          "size": 140697147
+        },
+        {
+          "version": "3.2",
+          "date": "2026-10-31T01:00:44Z",
+          "localizedDescription": "## What's new?\r\n\r\nPlay without JIT: Most translation-layer games run with no debugger and no StikJIT. Turn it on in Settings -> Play without JIT.\r\n\r\n- Import the certificate SideStore or AltStore installed Husk with, or a `.p12`\r\n- The first time you open a game, Husk converts its libraries. After that it starts like normal\r\n- StikJIT is still there if you want it\r\n\r\n### Games\r\n\r\n- Unity 6 games get further (Flying Gorilla, Deep Rock Galactic Survivor, and others)\r\n- Games that ask for OpenGL ES 3.1 don't fall over on launch\r\n- Unity games that load Firebase / extra plugins through `UnityPlayer.loadLibrary` start\r\n- Minecraft's huge libraries load\r\n- Python-for-Android games convert their bundled libraries too\r\n- Games that try to JIT their own code (LuaJIT, PCRE2) fall back the way they do on a phone, instead of needing Husk's JIT\r\n\r\n### Also\r\n\r\n- Starting full Android makes you wait five seconds on the warning. It's still the emulator. Don't use it for games\r\n- Compatibility reports ",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.2/Husk.ipa",
+          "size": 140692009
+        },
+        {
+          "version": "3.1",
+          "date": "2026-10-27T21:36:06Z",
+          "localizedDescription": "## What's new?\r\n- New UI, all over\r\n    - New Home, Library, Store and game pages\r\n    - Every screen, Settings included, uses the same navy look\r\n- Husk accounts\r\n    - Sign in from the top of Settings\r\n    - Your profile, playtime and library sync with itslevii.dev\r\n- New Import screen: APK, split APKs (.xapk, .apkm, .apks), OBBs and PS4 game folders. On iPad you can drag files onto it.\r\n- Small icon size for the library\r\n- Chinese (Simplified) for all of Husk. The language you pick in setup is used by Husk and your apps.\r\n### Store\r\n- New app page\r\n    - Proper descriptions (bold, lists, links)\r\n    - Short counts, like 1B+ downloads and 37M reviews\r\n    - Tap screenshots to view them full screen, with zoom\r\n    - Trailers, What's New, Highlights, tags and developer links\r\n- Store downloads can be stopped, and show in Downloads\r\n### Android\r\n- Keyboard button for apps and games. Typing works even when there's no text box.\r\n- In-app file picker: when an app asks for a file, the iOS f",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.1/Husk.ipa",
+          "size": 140540013
+        },
+        {
+          "version": "3.0",
+          "date": "2026-10-17T21:34:58Z",
+          "localizedDescription": "## Husk 3.0\r\nThe coolest and biggest Husk release yet. Hundreds of new Android games, PS4 support, and more.\r\n\r\n## What's new?\r\n- Console-style home screen\r\n- New library UI\r\n- Proper first run\r\n    - Contains full setup guide + optional walkthrough\r\n### PS4 Games\r\n- Add a game with the + button. Either a PKG, a folder of PKG's, or an extracted game folder. Updates install with their game.\r\n- Tested: Bloodborne, Minecraft: PlayStation 4 Edition, Sonic Mania\r\n- Shaders are kept inbetween launches with Shader Cache\r\n- If a game requires keyboard input, it'll open the iOS keyboard\r\n### Android\r\n- 366 newly working games - view in compatibility list\r\n- Unofficial ports: Sonic Robo Blast 2, Nethack, PokeWilds and more\r\n- GoDot 4\r\n- Store downloads include OBB files\r\n- Typing works in all games\r\n- Optional language fonts (chinese, japanese, etc)\r\n### Also\r\n- Lots of fixes\r\n- TrollStore JIT fully complete\r\n- iOS 15.5 support\r\n## Known Issues\r\n- Bloodborne runs, but very poorly.\r\n- Some Unity ",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.0/Husk.ipa",
+          "size": 140126095
+        },
+        {
+          "version": "2.0",
+          "date": "2026-10-11T22:41:49Z",
+          "localizedDescription": "## Welcome to Husk 2.0.\r\nI’ve been working hard over the past few days, and I’m glad to say, Husk 2.0 is out! You’ll enjoy it, a lot.\r\n## What’s new?\r\n- Christmas Decoration\r\n- In-app help feature\r\n- Window manager\r\n- New UI\r\n- Removed downloads tab\r\n## New App Support\r\n- Over 150+ games and apps, now running on Husk.\r\n## Notes:\r\nThank you all for the continuous support, It’s been a good few months, and I’m just amazed at how big Husk got. Thank you so much, and enjoy Husk 2.0. There is more to come.\r\n## Links:\r\n- Discord: https://discord.gg/xApMHWAzkh\r\n- X Profile: https://x.com/leviidev01\r\n- Discord User: @leviidev\r\n\r\n**Full Changelog**: https://github.com/Leviidev/Husk/compare/1.1.0...2.0",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/2.0/Husk.ipa",
+          "size": 110921859
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-10-09T09:47:21Z",
+          "localizedDescription": "## Game Support\r\n- Grand Theft Auto 5 (unofficial)\r\n\r\n## What's Changed\r\n* fix: support TrollStore by @azyarashi in https://github.com/Leviidev/Husk/pull/68\r\n* feat: downloading tab, direct http or local ip by @Leviidev \r\n\r\n## New Contributors\r\n* @azyarashi made their first contribution in https://github.com/Leviidev/Husk/pull/68\r\n\r\n**Full Changelog**: https://github.com/Leviidev/Husk/compare/1.0.1...1.1.0\r\n\r\n## Links:\r\nDiscord Server: https://discord.gg/xApMHWAzkh\r\nX: https://x.com/leviidev01\r\nDiscord: @leviidev",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/1.1.0/Husk.ipa",
+          "size": 54385494
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-10-09T01:17:20Z",
+          "localizedDescription": "## What's new?\r\n- Fixes a failure on logging into Google Accounts, (MissingDroidGuard)\r\n\r\n## Notes:\r\nCheck out Husk 1.0.0 release notes for all new features.\r\n\r\n## Links:\r\nDiscord Server: https://discord.gg/xApMHWAzkh\r\nX: https://x.com/leviidev01\r\nDiscord: @leviidev",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/1.0.1/Husk.ipa",
+          "size": 55925239
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-10-08T22:48:20Z",
+          "localizedDescription": "## What's new?\r\n- GoDot Engine\r\n- Google Play Store\r\n- Google Play Services\r\n- Fix File Picker (certificate sideloaded)\r\n- Customize Virtual Pad\r\n- Geode Mod Support (Geometry Dash)\r\n- Save Backup / Restore\r\n- Crash Screen (report issues easily)\r\n- Issue Template for GitHub\r\n- Switching Games w/o restart with Translation Layer\r\n- What's new UI on first startup\r\n- Typing in Minecraft\r\n- Compatibility Labels for games\r\n- JIT on startup (toggle)\r\n- TrollStore/Dopamine JIT support\r\n- Stop asking for android image, (toggle)\r\n- Having dev logs open then closing it has the screen perm locked to that bad position until restart\r\n- iOS 16+ support (used to be like 17.4+ or sum idk)\r\n- Other stuff I forgot\r\n\r\n## Notes:\r\nThis is Husk's first, actual stable release. This is the best release so far, and you will most definitely enjoy it.\r\nI really wanted to delay the release, because I had something big coming with it, but I just didn't want to. Husk 1.0 is the first stable release, and thats the sp",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/1.0.0/Husk.ipa",
+          "size": 47559993
+        }
+      ]
+    },
+    {
+      "name": "CarCanvas",
+      "bundleIdentifier": "com.carcanvas.wq",
+      "developerName": "LinkPass888",
+      "subtitle": "Overwrite CarPlay wallpaper caches with your own images.",
+      "localizedDescription": "Overwrite CarPlay wallpaper caches with your own images.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/linkpass888-carcanvas.png",
+      "tintColor": "#007AFF",
+      "version": "3.0.1",
+      "versionDate": "2026-12-13T06:42:26Z",
+      "versionDescription": "### 简体中文\n\n#### 新增\n- **锁定壁纸缓存。** 每张壁纸可单独锁定防系统清除，锁定按钮红色、锁定图带红色小锁角标；不锁定只能缓存 6 个，每锁定一个多存一个，最多 12 个全部存入；最多只能解锁 6 个，多了会被系统清除。顶部显示壁纸总数和已锁定／未锁定计数（未锁定达 6 个变红提醒），支持全部锁定／全部解锁。\n- **备份页。** 备份另起底部 tab（壁纸／备份／设置），显示备份总数，支持恢复全部；长按单个备份弹出预览图和恢复按钮，可单独恢复。备份只在第一次读到时保存、之后不再覆盖，壁纸被删备份也保留。\n- **清除后注销提示。** 清除 CarPlay 壁纸缓存完成后，可选择立即注销重载或稍后。\n\n#### 变更\n- **壁纸排版。** 改两列网格，按文件名排序（同名前缀挨着、Light 在 Dark 前），文件名尾部省略；取消点图片替换，改锁定／替换两按钮等宽、正常触发范围、纯文字；清空改为图片左下角 X，仅已替换时显示；「替换已应用」角标不再常驻；文件名下只留尺寸，不再显示缓存文件大小。\n- **备份排序。** 备份同样按文件名排序，Light 在 Dark 前。\n- **提示与指南。** 壁纸页和指南补上下载缓存与锁定规则：看不到壁纸先在 CarPlay 上切换壁纸下载缓存；满 12 个提示自动收起。清除缓存确认弹窗改从清除按钮处弹出。\n- **去掉车辆识别。** 缓存不分车辆，全部一起显示，不再读取配对记录。\n- **文件访问改走 hotd0g。** 全部文件读写统一走 hotd0g，连接改为直接重试各组合、不再先探测。\n- **README 清理。** 删掉旧漏洞相关说明（App Group 签名要求、worse_query 致谢、按车机区分说明）。\n\n### English\n\n#### Added\n- **Lock wallpaper caches.** Each wallpaper can be locked against system cleanup, with a red lock button and a red lock badge on locked previews. Without locking, only 6 wallpaper files are cached; each locked file lets y",
+      "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.1/CarCanvas-v3.0.1-unsigned.ipa",
+      "size": 853132,
+      "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-13T06:42:26Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **锁定壁纸缓存。** 每张壁纸可单独锁定防系统清除，锁定按钮红色、锁定图带红色小锁角标；不锁定只能缓存 6 个，每锁定一个多存一个，最多 12 个全部存入；最多只能解锁 6 个，多了会被系统清除。顶部显示壁纸总数和已锁定／未锁定计数（未锁定达 6 个变红提醒），支持全部锁定／全部解锁。\n- **备份页。** 备份另起底部 tab（壁纸／备份／设置），显示备份总数，支持恢复全部；长按单个备份弹出预览图和恢复按钮，可单独恢复。备份只在第一次读到时保存、之后不再覆盖，壁纸被删备份也保留。\n- **清除后注销提示。** 清除 CarPlay 壁纸缓存完成后，可选择立即注销重载或稍后。\n\n#### 变更\n- **壁纸排版。** 改两列网格，按文件名排序（同名前缀挨着、Light 在 Dark 前），文件名尾部省略；取消点图片替换，改锁定／替换两按钮等宽、正常触发范围、纯文字；清空改为图片左下角 X，仅已替换时显示；「替换已应用」角标不再常驻；文件名下只留尺寸，不再显示缓存文件大小。\n- **备份排序。** 备份同样按文件名排序，Light 在 Dark 前。\n- **提示与指南。** 壁纸页和指南补上下载缓存与锁定规则：看不到壁纸先在 CarPlay 上切换壁纸下载缓存；满 12 个提示自动收起。清除缓存确认弹窗改从清除按钮处弹出。\n- **去掉车辆识别。** 缓存不分车辆，全部一起显示，不再读取配对记录。\n- **文件访问改走 hotd0g。** 全部文件读写统一走 hotd0g，连接改为直接重试各组合、不再先探测。\n- **README 清理。** 删掉旧漏洞相关说明（App Group 签名要求、worse_query 致谢、按车机区分说明）。\n\n### English\n\n#### Added\n- **Lock wallpaper caches.** Each wallpaper can be locked against system cleanup, with a red lock button and a red lock badge on locked previews. Without locking, only 6 wallpaper files are cached; each locked file lets y",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.1/CarCanvas-v3.0.1-unsigned.ipa",
+          "size": 853132
+        },
+        {
+          "version": "3.0.0",
+          "date": "2026-12-12T14:59:17Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **裁剪双指缩放。** 裁剪页可双指捏合缩放照片（1–5 倍），双击复位；拖动跟手，下滑不再带出弹窗，裁剪页改为全屏打开。\n\n#### 变更\n- **更换漏洞利用。** 改用 hotd0g，系统版本要求变更为 iOS 16.0–27.3 RC，之后的版本不拦截。\n- **界面改版。** 壁纸改为整行大图预览卡片，带待应用／已应用状态角标，点图即可替换；恢复、清空按钮等宽并排。设置页每行带图标，指南页改为五张等宽步骤卡片，主题色统一为蓝色。\n- **图标重绘。** 保留原背景，车前脸图案重画，浅色／深色两版。\n- **裁剪页排版。** 顶部收紧把空间还给裁剪区，8 个比例选项两行排满、不用横滑。\n\n感谢 hotd0g。\n\n### English\n\n#### Added\n- **Pinch to zoom in crop.** Pinch to zoom the photo (1–5×), double-tap to reset; dragging tracks your finger, panning down no longer pulls the sheet, and the crop page now opens full-screen.\n\n#### Changed\n- **New exploit.** Switched to hotd0g; the system requirement is now iOS 16.0–27.3 RC; later versions are not blocked.\n- **Interface redesign.** Wallpapers are full-width preview cards with pending/applied badges; tap a preview to replace it. Restore and Clear sit side by side at equal width. Settings rows gained icons, the guide is five equal-width step cards, and the accent color is unified blue.\n- **Redrawn icon.** Same backgroun",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.0/CarCanvas-v3.0.0-unsigned.ipa",
+          "size": 824336
+        },
+        {
+          "version": "2.1.2",
+          "date": "2026-11-18T07:06:55Z",
+          "localizedDescription": "### 简体中文\n\n#### 变更\n- **高对比自适应裁切框。** 重新设计裁切框，加入双色高对比边框、四角加粗角标与三分法九宫格参考线，画布底台与框外 50% 半透明遮罩跟随系统浅色／深色模式自适应，在纯白、纯黑及复杂图案壁纸上均清晰可见，同时高亮当前匹配的尺寸／比例按钮。\n- **优化裁切拖动跟手度。** 裁切蒙版静态缓存免重绘，并将拖动手势起始阈值降至 1pt，消除起手顿挫感。\n- **发版安装包附带版本号。** 构建并发布的未签名安装包文件名改为 `CarCanvas-v<版本号>-unsigned.ipa`（如 `CarCanvas-v2.1.2-unsigned.ipa`）。\n\n### English\n\n#### Changed\n- **High-contrast adaptive crop frame.** Redesigned the crop overlay with dual-contrast borders, bold corner brackets and rule-of-thirds guides over an adaptive light/dark stage and 50% outer scrim, staying legible across pure white, pure black and busy wallpapers while highlighting the active size or ratio preset.\n- **Smoother crop dragging.** Cached the static crop overlay during gestures and lowered the drag activation threshold to 1pt to eliminate initial stutter.\n- **Versioned release IPA filename.** Packaged unsigned IPA artifacts now include the version string (`CarCanvas-v<version>-unsigned.ipa`, e.g. `CarCanvas-v2.1.2-unsigned.ipa`).\n\n### 日本語\n\n#### 変更\n- **高",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.1.2/CarCanvas-v2.1.2-unsigned.ipa",
+          "size": 1036546
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-11-18T06:09:17Z",
+          "localizedDescription": "### 简体中文\n\n- **裁切分辨率记忆**：确认自定义像素尺寸或比例预设后会记住该分辨率，下次打开及重启应用后自动恢复；选择 **系统尺寸** 并确认可清除记忆，恢复跟随各文件的系统分辨率。\n- **裁切框、比例预设与输入兼容**：修复极窄竖屏比例下预览框溢出的问题，避免反复切换比例预设导致分辨率逐次缩水，并兼容粘贴空白字符与全角数字输入。\n- **超宽全景图支持**：单边超过 16384 像素的原图会自动安全降采样，不再于预览成功后确认失败。\n- **重载遮罩防卡死**：应用退至后台时自动关闭重载遮罩，避免锁屏返回后重复触发注销；若 5 秒内未触发界面重载，右上角提供 **关闭** 按钮。\n- **暂存文件大小与版本号显示**：待应用修改同步显示暂存后的真实文件大小，选图准备阶段显示加载提示，设置页改为动态读取当前版本号。\n\n### English\n\n- **Remembered crop resolution:** Confirming a custom pixel size or aspect-ratio preset saves that resolution for subsequent crops across launches. Confirming **System size** clears the saved resolution and restores per-file defaults.\n- **Crop frame, presets and CJK input:** Narrow portrait ratios no longer overflow the preview area, switching between aspect-ratio presets no longer shrinks the resolution, and full-width digits or pasted spaces are accepted.\n- **Panoramic photo support:** Source images wider or taller than 16,384 pixels are downsampled cleanly instead of failing on confirmation.\n- **Reload ove",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.1.1/CarCanvas-unsigned.ipa",
+          "size": 1029772
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-11-16T14:32:28Z",
+          "localizedDescription": "### 简体中文\n\n- **自定义裁切尺寸**：裁切框上方新增两个像素输入框，默认填入系统壁纸分辨率，可改为车辆 CarPlay 窗口尺寸；尺寸无效时无法确认。\n- **常见比例预设**：裁切框下方提供 16:9、9:16、4:3、3:4、1:1、21:9、8:3 等比例。\n- **显示实际分辨率**：每个壁纸的元数据行依次显示文件大小、壁纸实际分辨率和待应用状态。\n- **日志保留更久**：切换到后台不再清除内存日志，仅在应用退出时清除，便于复制排查。\n- **兼容性说明**：CarPlay 最多只缓存 6 个壁纸；受当前沙箱能力限制，无法读取 CarPlay 的配对记录，因此不再按车机区分缓存，所有缓存统一列出。\n\n### English\n\n- **Custom crop size:** Two pixel inputs above the crop frame, prefilled with the system wallpaper resolution and editable to the vehicle's CarPlay window size. An invalid size disables confirmation.\n- **Common ratio presets:** 16:9, 9:16, 4:3, 3:4, 1:1, 21:9 and 8:3 are offered below the frame.\n- **Actual resolution shown:** Each wallpaper's metadata row lists the file size, its true resolution and the pending status in that order.\n- **Logs survive backgrounding:** The in-memory log is no longer cleared when the app goes to the background, only when it terminates, so it can still be copied out for troubleshooting.\n- **Compatibility notes:** CarPlay caches at most ",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.1.0/CarCanvas-unsigned.ipa",
+          "size": 1010511
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-11-15T16:15:24Z",
+          "localizedDescription": "## 中文\n\n- 新增壁纸裁剪：选图后可拖动照片选择保留区域，确认后仅暂存，仍由“应用”统一写入。\n- 裁剪按原壁纸的像素宽高输出，统一等比填满处理，避免拉伸变形；暂存预览与裁剪结果一致。\n\n## English\n\n- Added wallpaper cropping after photo selection. Drag the photo to choose which area to keep; confirmation stages the crop, while Apply writes the pending changes.\n- Cropped wallpapers preserve the original wallpaper's pixel dimensions. Consistent aspect-fill rendering avoids distortion, and staged previews reflect the crop.\n\n## 日本語\n\n- 写真選択後の壁紙トリミングに対応。写真をドラッグして残す範囲を選び、確定すると変更を一時保存します。「適用」でまとめて書き込みます。\n- 元の壁紙と同じピクセル寸法で出力し、縦横比を維持して領域を埋めるため、引き伸ばしによる歪みを防ぎます。一時保存のプレビューもトリミング結果と一致します。",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.0.2/CarCanvas-unsigned.ipa",
+          "size": 1014486
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-11-15T07:22:52Z",
+          "localizedDescription": "### 简体中文\n**本次为非必要更新，可按需升级。**\n\n- **兼容性调整**：支持提示更新至 iOS 27.2.1；放行 27.3（含 Beta 1）的壁纸操作，同时保留原有不支持提示。\n- **完善首次启动引导**：应用内教程与 README 统一为五步简版，首次安装后打开自动展示。\n\n### English\n**This is an optional update. Upgrade as needed.**\n\n- **Compatibility update:** The supported-version label is updated to iOS 27.2.1. Wallpaper operations are allowed on iOS 27.3, including Beta 1, while the existing unsupported-version warning remains.\n- **Improved first-launch guide:** The in-app tutorial now matches the simplified five-step README guide and appears automatically on the first launch after installation.\n\n### 日本語\n**任意のアップデートです。必要に応じて更新してください。**\n\n- **互換性の調整**：対応範囲の表示を iOS 27.2.1 まで更新。iOS 27.3（Beta 1 を含む）での壁紙操作を許可し、従来の非対応表示は維持します。\n- **初回起動ガイドの改善**：アプリ内の手順を README と同じ簡潔な5ステップに統一し、インストール後の初回起動時に自動表示します。",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.0.1/CarCanvas-unsigned.ipa",
+          "size": 976269
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-14T17:39:21Z",
+          "localizedDescription": "### 简体中文\n\n- **完整开源重写**：提供 Swift、SwiftUI 与 Objective-C 源码工程，替代仅分发预编译 IPA 的旧版，并接入 GitHub Actions 自动构建。\n- **更换底层后端**：使用 worse_query 替代 MobileHouseArrest / FilzaSlop，重写 CarPlay 容器定位、授权与缓存访问逻辑；旧版 iOS 不再支持。\n- **重构壁纸写入链路**：按目标文件生成 CPBitmap，支持修改暂存与统一应用、写后校验、失败文件回滚及重试，保留已成功写入的修改。\n- **新增原始缓存备份与恢复**：自动增量备份新发现的缓存，支持单文件及统一恢复；清除缓存时同步清除备份和修改状态。\n\n### English\n\n- **Full open-source rewrite:** A complete Swift, SwiftUI and Objective-C project replaces the previous prebuilt-IPA-only distribution, with automated GitHub Actions builds.\n- **New backend:** worse_query replaces MobileHouseArrest / FilzaSlop, with rewritten CarPlay container discovery, authorization and cache access. Older iOS versions are no longer supported.\n- **Reworked wallpaper write pipeline:** Generates CPBitmap data for each target file, stages changes for unified application, verifies writes and supports rollback and retry of failed files without undoing successful changes.\n- **Original-cache backup and restore:** Automatically backs u",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.0.0/CarCanvas-unsigned.ipa",
+          "size": 973481
+        }
+      ]
+    },
+    {
+      "name": "Version-safe-erase",
+      "bundleIdentifier": "com.local.nearbyerase",
+      "developerName": "MchinaMd57764",
+      "subtitle": "Erase an iPhone/iPad in place over Apple's private SetupKit (EACS) without upgrading iOS —",
+      "localizedDescription": "Erase an iPhone/iPad in place over Apple's private SetupKit (EACS) without upgrading iOS — iOS + macOS clients",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mchinamd57764-version-safe-erase.png",
+      "tintColor": "#007AFF",
+      "version": "1.0",
+      "versionDate": "2026-12-04T09:37:16Z",
+      "versionDescription": "First public build.\n\n**What it does:** sends a single EACS (Erase All Content and Settings) command over Apple's private SetupKit to a device sitting in Nearby Recovery, erasing it in place without upgrading iOS.\n\n**Included**\n- `ios/` — iOS 16+ client that drives `SetupKit.framework` inside the iPhone's own process. Auto Find identifies the target by GATT `180A` (`2A29` = Apple Inc., `2A24` = model) instead of the nearby-pairing advertisement, which iOS hides from third-party apps.\n- `macos/` — SwiftUI shell that runs `nearby-recovery-eacs` under a PTY.\n- `VersionSafeErase-unsigned.ipa` — unsigned build; sign it with your own certificate and matching bundle id.\n\n**Verified on:** iPhone 16 Pro Max / iOS 27.2.1 (iOS client), iPad mini A17 Pro / iPadOS 18.6.2 (upstream macOS client).\n\n**WARNING — this erases everything.** Unofficial and unproven. No guarantee on other devices, on keeping the OS version, or on the device staying bootable. Does not bypass Activation Lock. Use on your own d",
+      "downloadURL": "https://github.com/MchinaMd57764/version-safe-erase/releases/download/v1.0/VersionSafeErase-unsigned.ipa",
+      "size": 1438778,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-04T09:37:16Z",
+          "localizedDescription": "First public build.\n\n**What it does:** sends a single EACS (Erase All Content and Settings) command over Apple's private SetupKit to a device sitting in Nearby Recovery, erasing it in place without upgrading iOS.\n\n**Included**\n- `ios/` — iOS 16+ client that drives `SetupKit.framework` inside the iPhone's own process. Auto Find identifies the target by GATT `180A` (`2A29` = Apple Inc., `2A24` = model) instead of the nearby-pairing advertisement, which iOS hides from third-party apps.\n- `macos/` — SwiftUI shell that runs `nearby-recovery-eacs` under a PTY.\n- `VersionSafeErase-unsigned.ipa` — unsigned build; sign it with your own certificate and matching bundle id.\n\n**Verified on:** iPhone 16 Pro Max / iOS 27.2.1 (iOS client), iPad mini A17 Pro / iPadOS 18.6.2 (upstream macOS client).\n\n**WARNING — this erases everything.** Unofficial and unproven. No guarantee on other devices, on keeping the OS version, or on the device staying bootable. Does not bypass Activation Lock. Use on your own d",
+          "downloadURL": "https://github.com/MchinaMd57764/version-safe-erase/releases/download/v1.0/VersionSafeErase-unsigned.ipa",
+          "size": 1438778
+        }
+      ]
+    },
+    {
+      "name": "Ipadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mengangs-ipadn.png",
+      "tintColor": "#007AFF",
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "versionDescription": "## iPadn 2.3.5\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\r\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\r\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\r\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\r\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\r\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+      "size": 49971723,
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "localizedDescription": "## iPadn 2.3.5\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\r\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\r\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\r\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\r\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\r\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+          "size": 49971723
+        },
+        {
+          "version": "2.3.4",
+          "date": "2026-11-22T05:56:54Z",
+          "localizedDescription": "## iPadn 2.3.4\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.4** 体验与稳定性全面升级版：全面打通 **TestFlight 实时同步下载、后台断点续传、统一自动安装与灵动岛进度同步**；取消下载页与「应用包」冗余分组并在全应用（含「已解密」「Wi‑Fi 传输」「存储空间」）统一极简单色 TestFlight 图标；重构下载与 TestFlight 暂停/继续及全状态切换弹性形变动效；根治多账号切换反复触发验证码、多手机号 2FA 与 0 应用账号卡顿；统一「应用包」5 秒侧滑撤销与全应用原生居中弹窗、优化本机配对引导，并补齐 App Store 账单/条款报错引导及原生安装 iOS 17.4+ 与局域网防护。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **TestFlight 同步下载、后台续传、自动安装与灵动岛同步**\r\n  - TestFlight 任务在元数据就绪并实际开始下载后，实时同步显示在「下载」页顶部（准备阶段不提前占位）并联动底部「下载」标签角标，下载过程进度环与常规 App Store 下载体验保持一致。\r\n  - 接入后台传输与前台回退保活，支持真暂停/断点续传（`resumeData` 保存、续传不消耗重试次数、CDN 签名过期自动刷新链接）、实时网速/ETA 估算，并联动「全部暂停 / 全部继续」。\r\n  - TestFlight 同步接入「下载完成后自动安装」与统一安装弹窗，移除会话级「已安装」标签与按钮变色残留，安装行为与常规 IPA 完全一致。\r\n  - TestFlight 与普通下载统一接入**灵动岛与锁屏实时活动**，启用高频实时活动更新与后台保活同步，彻底修复退回后台后灵动岛百分比停滞不同步的问题（完成或暂停自动收起）。\r\n- **全应用统一列表/单色 TestFlight 图标与状态切换动效**\r\n  - 「下载」页与「应用包 › 原始",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-lite-unsigned.ipa",
+          "size": 49848919
+        },
+        {
+          "version": "2.3.3",
+          "date": "2026-11-21T14:14:24Z",
+          "localizedDescription": "## iPadn 2.3.3\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.3** 全面加固与体验升级版：重点修复下载/领许可时偶发「Apple 暂时无法完成该操作」的协议盲区（补齐 `1008` 会话过期刷新、`-128` 地区自动纠偏、新版条款提示与 HTTP 200 诊断日志）；升级「下载」页多选与统一撤销删除，新增安装包构建 SDK / Xcode 版本速查，修复「应用包」左滑变灰遮罩，并完成一轮覆盖安全脱敏、滚动性能、深浅色对比度与 11 语言本地化的全面审计优化。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 Apple 下载/获取报错「暂时无法完成该操作」与诊断盲区**\r\n  - 补齐 `1008`（设备验证/会话过期）在下载、历史版本票据、领免费许可及 Mac 包路径中的自动刷新与重新登录处理；补充密码已更改（`Your password has changed.`）与账号停用（`Your account is disabled.`）的明确引导。\r\n  - 新增 `-128`（`MZCommerce.CountryMismatch`）自动纠偏：安全校验 Apple 返回的 `resetAndRedirect?dsf=` 商店代码，自动更新账号真实地区并重试，避免 `+86` 手机号或转区账号卡在地区错配。\r\n  - 新增 `buyProductFailure` 新版 App Store 条款（`termsPage`）检测与严格 `purchaseSuccess` 判定，并补全 `buyProduct` 请求参数与 `pod` 路由。\r\n  - 消除诊断盲区：Apple HTTP 200 plist 业务失败现自动写入严格脱敏的 `RequestFailureLog`（仅记录错误码、文档与弹窗标识，零隐私泄露），未知数字错误码亦会附带在提示末尾便于一眼定位。\r\n- **「下载",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-lite-unsigned.ipa",
+          "size": 49730145
+        },
+        {
+          "version": "2.3.2",
+          "date": "2026-11-21T07:16:08Z",
+          "localizedDescription": "## iPadn 2.3.2\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.2** 修复与体验优化版：全面补全**「已购项目」历史与已下架应用**并大幅提升同步速度，解决切换账号后已购应用图标卡在灰色占位的问题，修复 **TestFlight** 登录误报「暂不支持多个受信任号码」与设备身份缓存失效，并修正深色模式下设置页「可更新」标签看不清的对比度问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **完整同步「已购项目」历史记录与已下架应用**\r\n  - 在原有 DMAP 活跃目录同步的基础上，接入 Apple 完整购买历史接口（`/commerce/account/purchases`，自动处理 pod/cookie 握手、401/403 会话静默刷新与多语言购买日期解析），并与 DMAP 结果智能合并，找回大量历史与已下架应用（含俄区等地区已下架应用）。\r\n  - 首次全量历史同步改用 **6 路并发** 拉取（并在列表顶部实时显示 `已完成/总年份` 进度），大幅缩短多年账号等待时间；同步完成后自动记录进度，日常刷新仅增量扫描当年记录，几秒即可完成；右上角菜单亦支持随时手动触发「同步完整购买历史」。\r\n- **修复切换账号后已购列表图标一直加载不出来**\r\n  - 修复切换 Apple 账号后，后台防抖更新商店地区时误中止 `loadOwnedArtwork()` 拉取任务的竞态问题；改为按账号自身地区与 `地区|AppID` 维度去重、单批拉取量由 20 提升至 50，切号进入「已购」页可稳定补齐全部上架应用图标，并保留已有缓存不闪烁。\r\n- **修复 TestFlight 登录误报「暂时无法完成验证」与设备槽失效**\r\n  - 修复过期本地 `iphone` 设备槽缓存触发 `rinfo=67437824` 导致 `no usable iphone identity` 无法继续验证的",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.2/iPadn-2.3.2-lite-unsigned.ipa",
+          "size": 46527099
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-11-21T05:47:39Z",
+          "localizedDescription": "## iPadn 2.3.1\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.0** 的首个快速修复与性能优化版：全面恢复 **iOS / iPadOS 16** 兼容运行，彻底解决快速滑动已缓存及未缓存「历史版本」长列表时的掉帧卡顿，新增跨区下载失败（`2059` / `1010`）后的智能原因提示与一键切换账号重试，并补齐 Xcode / TestFlight CI 编译与初始化稳定性。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **恢复 iOS / iPadOS 16 完整兼容（感谢 [@tageniu](https://github.com/tageniu) 在 PR #108 的贡献）**\r\n  - 修复 `v2.3.0` 构建时将部署目标升至 iOS 17 导致 iOS 16 设备冷启动即因 `dyld` 缺失 `Symbols.framework` 闪退的问题：统一把 SwiftPM、`xtool` 与 Xcode 的最低部署目标恢复为 **iOS 16.0**，并对 `Symbols`、`Translation`、`ActivityKit` 保持弱链接（`LC_LOAD_WEAK_DYLIB`）与完整运行时可用性防护。\r\n  - 修复 iOS 16 设备本地生成安装 PKCS#12 证书时 `SecItemImport` 因默认 AES 算法不兼容导致的失败：iOS 16 上自动回退为兼容的 HMAC-SHA1 PKCS#12 MAC。\r\n  - 补齐 Xcode 工程文件缺失的 `SigningCapability.swift` 引用，并修复 `iPadnLiveActivity` 扩展在 iOS 16 与双构建链（Xcode / `xtool`）下的可用性标注与编译通过。\r\n- **显著优化「历史版本」快速滚动流畅度（已缓存与未缓存长列表均实测通过）**\r\n  - 引入独立无锁",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.1/iPadn-2.3.1-lite-unsigned.ipa",
+          "size": 46481444
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-11-20T12:50:39Z",
+          "localizedDescription": "## iPadn 2.3.0\r\n\r\n**目录 / Contents**：[简体中文](#-官方频道与反馈迁移公告) · [TestFlight 安全与免责](#-testflight-实验性说明安全提示与免责声明) · [English](#english) · [TestFlight Disclaimer](#testflight-experimental-notice-security--disclaimer)\r\n\r\n> **版本跨度说明**：自上一版 GitHub Release（**v2.2.1**）以来，项目在本地完成了 **20+ 次连续功能与稳定性迭代**，现统一合并发布为 **v2.3.0**。本次最大的变化是从零构建并集成了全新的 **TestFlight 模块（实验性）**，同时完善了应用内更新版本选择、本地化名称显示与官方 Telegram 社区体系。\r\n\r\n安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 📢 官方频道与反馈迁移公告\r\n\r\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（点击加入获取首发布与讨论）\r\n- **发布节奏说明**：iPadn 继续保持**免费开源**，GitHub 仍会同步更新与发布源码；自 **v2.3.0** 起，新版本安装包与源码归档会**优先在官方 Telegram 频道发布**（GitHub 发布略慢一步）。\r\n- **GitHub Issues 停止受理（历史 Issues 保留只读归档）**：由于个人维护精力有限，为提升排查与沟通效率，**GitHub Issues 已停止接受新反馈，原有历史 Issues 仅作只读归档保留**。所有新版本使用交流、TestFlight 问题排查与 BUG 反馈，请统一前往官方 Telegram 频道**对应版本贴文评论区**提交。\r\n\r\n---\r\n\r\n### 🆚 相比 v2.2.1 的核心新增与累积改进\r\n\r\n#### 1. 全新 TestFlight 商店与安装体系（实验性新功能）\r\n- **独立 TestFlight 主页（「账号 › TestFlight」）**：采用原生 Store 风格与动态环境背景，按「测试中 / 平台不",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.0/iPadn-2.3.0-lite-unsigned.ipa",
+          "size": 46354796
+        },
+        {
+          "version": "2.2.1",
+          "date": "2026-11-18T10:04:29Z",
+          "localizedDescription": "## iPadn 2.2.1\n\n本次版本重点修复开启「专业模式」时白屏与无法重进设置页、搜索结果偶现重复条目、「Wi‑Fi 传输」大包 30 秒断流等体验问题，并同步完成全仓导航栈、外部链接确认、磁盘空间清理与 `FairPlayCore` 流式解密边界安全加固。安装包未签名，请用自己的工具签名后安装。\n\n### 修复与稳定性提升\n\n- **修复专业模式白屏与子页面导航**：将底部标签切换统一绑定到语义化 `TabID`，修复开启或关闭「专业模式」时标签数组变化引发的白屏、设置页失联及退出专业模式时的导航监听循环；将「账号」与「应用包」导航栈升级为异构 `NavigationPath`，确保「本机应用 › 应用详情」、「历史版本来源」编辑页、「安装包信息」与「浏览安装包内容」深层进退稳定可靠。\n- **修复搜索偶现重复应用与下架状态串染**：对单区/多区商店搜索、本地索引与「更多结果」执行 `trackId` 及 `bundleID` 双重保序去重，合并最完整图标与体积元数据；防止本地旧缓存的已下架标记覆盖实时重新上架结果，并兼容 Apple Arcade 与 tvOS 实体核验。\n- **修复「Wi‑Fi 传输」满 30 秒断连**：将 30 秒连接超时严格限制在 HTTP 请求头读取阶段，进入安装包流式传输后立即解除计时，避免大体积 IPA 局域网下载中途断流。\n- **修复弹窗吞没、空间残留与边界崩溃**：修复「下载 › + › 通过链接下载」及备份/证书选择器收起动画期间吞没后续弹窗的问题；删除下载任务与启动时自动清理 `tmp/Share` 硬链接及残留临时导出文件，释放磁盘空间；修复灵动岛倒计时跨零崩溃、「应用包」页文件变动强制解包、备份导入覆盖商店地区竞态、无锁屏密码设备导入备份锁死、冷启动误触发自动解密、Mac `.pkg` 过期签名链接重试及根页面顶栏标题过渡。\n\n### 安全与本机解密加固\n\n- **`FairPlayCore` 流式解密与 64 位边界校验**：将加密段解密升级为 4 MB 页对齐流式窗口，超大二进制解密堆内存峰值降至固定 8 MB；补齐 Mach-O 加载命令 64 位无溢出边界、4 字节对齐、`O_NOFOLLOW`、`FAT_64`/`ZIP64` 偏移及截断压缩流防护，并将文件日志写入改为可捕获 Swift `FileH",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.2.1/iPadn-2.2.1-lite-unsigned.ipa",
+          "size": 50602330
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-11-18T02:18:30Z",
+          "localizedDescription": "## iPadn 2.2.0\n\n本次版本引入本机 FairPlay IPA 解密工作流、基于 AES-256-GCM 的完整账号与配置加密备份恢复，以及详情页预览/评论按需开关，同时强化 C 解密核心与加密内存安全。安装包未签名，请用自己的工具签名后安装。\n\n### 新增功能\n\n- **本机 FairPlay IPA 解密（`FairPlayCore`）**：将零外部依赖纯 C `FairPlayCore` 模块完整集成至工程与专业模式「应用包」页，支持对已合法获取安装包的加密 Mach-O（含嵌套 `PlugIns/*.appex` 与 `Frameworks/` 以及 64 位 Universal/FAT 二进制）执行 SINF 解密、封装与逐架构解密校验，并提供严格脱敏的可导出解密日志。\n- **完整加密备份与恢复（AES-256-GCM + PBKDF2-HMAC-SHA256）**：「账号 › 设置 › 备份与维护」支持明文或设置密码加密导出，涵盖设置、版本来源、关注列表、最近搜索，以及 Apple 账号会话 Cookie、令牌与设备/StoreProof 凭据。导入前先本地验证解密并展示可勾选恢复预览，错误密码给出明确提示而不影响现有数据。\n- **详情页内容按需开关**：「账号 › 设置 › 外观与图标」支持独立开关「显示应用预览图」与「显示应用评论」，关闭后详情页隐藏对应板块并停止请求额外媒体和评论资源（与「发现」及「显示历史版本图标」开关协同）。\n\n### 修复与安全加固\n\n- **修复嵌套应用扩展 FairPlay 扫描与统计**：改为相对路径递归枚举包内文件，确保扩展与内置框架的 `.sinf` 安放路径与校验计数准确无误。\n- **加强加密、C 边界与并发安全**：完善 `FairPlayCore` Mach-O/LC 边界与整型溢出校验及失败临时文件清理；使用独立上下文传递日志回调与活跃任务互斥锁；备份解密/加密派生密钥使用后立即清零，`StoreProof` 恢复时严格过滤不安全文件名；修复导入导出弹窗关闭后的临时文件释放与密码输入框焦点被系统自动填充打断的问题。\n- **日志与诊断脱敏及 11 语言同步**：避免短敏感标记误替换正常版本号或文件名同时守住 `sinf`/Cookie/令牌脱敏边界；同步更新全部 11 种界面语言文本、IP",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.2.0/iPadn-2.2.0-lite-unsigned.ipa",
+          "size": 50502422
+        },
+        {
+          "version": "2.1.3",
+          "date": "2026-11-15T14:54:47Z",
+          "localizedDescription": "## iPadn 2.1.3\n\n本次为修复与体验优化更新，解决关键词搜索时的并发闪退问题，隔离顶部提示动画重绘，并改进 iOS 27 本机配对引导与灵动岛交接体验。安装包未签名，请用自己的工具签名后安装。\n\n### 修复与优化\n\n- **修复关键词搜索闪退与并发竞争**：移除搜索前并发嵌套任务组与超时竞争探测，改为在搜索结果返回后按商店地区顺序核验候选已下架应用（最多 15 项），并在新搜索、取消搜索或关闭开关时显式取消旧核验任务。\n- **隔离全局提示动画并优化切换账号响应**：将顶部提示与撤销横幅拆分为独立视图，避免横幅弹簧动画触发整个标签页层级重绘；切换账号时先让提示横幅开始渲染，再触发地区同步、重新搜索与已购刷新。\n- **优化 iOS 27 本机配对引导与灵动岛提醒**：点按「打开设置」跳转到系统设置时主动释放后台音频并推送第 1 步灵动岛横幅指引，补充锁屏密码验证提示与 11 种语言文案，后台等待状态更新支持按代数及时取消，避免旧状态阻塞新提醒。\n- 继续支持 iOS / iPadOS 16 及更新版本，各功能保留各自系统版本要求。\n\n### 两个安装包\n\n- `iPadn-2.1.3-unsigned.ipa`：标准版，含实时活动和小组件，签名需要 2 个 App ID。\n- `iPadn-2.1.3-lite-unsigned.ipa`：精简版，不含扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能相同。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n### English\n\nThis maintenance release fixes a concurrency crash during keyword search, isolates top notice banner animations, and polishes iOS 27 on-device pairing guidance and Live Activity handoff.\n\n- **Fix keyword-search crash & concurrency race**: R",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.1.3/iPadn-2.1.3-lite-unsigned.ipa",
+          "size": 49310532
+        },
+        {
+          "version": "2.1.2",
+          "date": "2026-11-15T12:17:53Z",
+          "localizedDescription": "## iPadn 2.1.2\n\n本次更新优化了下载与按钮交互动画、侧滑反馈、历史版本校准及原生配对灵动岛提醒，新增直接替换翻译与已下架应用关键词优先搜索，并提升原生安装稳定性。安装包未签名，请用自己的工具签名后安装。\n\n### 新增与优化\n\n- **搜索优先显示已下架应用**：关键词搜索结合内置应用别名目录及本机已购、收藏、下载记录做相关度分级匹配，并核验候选应用的下架状态，将已确认下架且匹配关键词的应用优先排在结果前排；可在「账号 › 设置 › 下载 › 搜索时优先显示已下架应用」随时关闭恢复原排序（默认开启）。\n- **下载操作与按钮形变动效**：下载、已购、搜索与详情页的操作按钮、云朵按钮与黑白进度环统一居中对齐，点按后以按钮中心平滑形变为加载/下载环；进度环底轨与前景进度弧统一为相同线宽，状态过渡更连贯。\n- **侧滑动画与 5 秒撤销**：下载卡片侧滑垃圾桶与分享图标显露后由原生 Core Animation 播放完整动画（开启「减少动态效果」时显示静态完整图标）；下载卡片侧滑删除不再弹确认窗，改为 5 秒倒计时与撤销（连续删除可合并撤销），长按「删除任务及文件」与批量删除仍保留确认，搜索记录删除不再显示倒计时或撤销。\n- **底部标签栏与同步骨架屏微光**：底部标签栏改为自适应动态矢量图标并统一描边粗细，优化搜索图标视觉重量与账号页切换动画；加载骨架屏改为全屏同相位的单色扫光（shimmer），并统一列表轻按触感与轻量化确认弹窗。\n- **直接替换翻译（iOS 18+）**：简介和更新说明默认保留系统翻译面板；iOS 18 及以上可在「账号 › 设置 › 外观与图标 › 翻译」开启「直接替换翻译」，选择原文语言并准备语言包后直接替换为界面语言译文，支持「显示原文」。\n- **下载列表、内联更新说明与图标开关**：精简下载任务展示与状态文案，任务信息区分商店版本、包内版本、构建号与商店版本 ID，支持在应用详情内联展开更新说明；可在「设置 › 下载 › 显示历史版本图标」按需关闭历史图标读取以节省流量和加载时间（已缓存图标仍保留）。\n\n### 修复与稳定性\n\n- **修复本机配对灵动岛提醒**：本机配对期间按序更新灵动岛状态，后台优先通过灵动岛实时展示配对进度与验证码，仅在灵动岛未激活时回退系统通知，并优化深色模式下配对步骤徽章对比度。\n- **历史版本校",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.1.2/iPadn-2.1.2-lite-unsigned.ipa",
+          "size": 49328014
+        }
+      ]
+    },
+    {
+      "name": "FlowDownload-Releases",
+      "bundleIdentifier": "com.example.FlowDownload",
+      "developerName": "Muhammad-Favel",
+      "subtitle": "Bond Wi-Fi and Cellular into one download stream on iOS & Android — native libtorrent, USB",
+      "localizedDescription": "Bond Wi-Fi and Cellular into one download stream on iOS & Android — native libtorrent, USB-C export, and SHA-256 verification.",
+      "iconURL": "https://avatars.githubusercontent.com/u/60593463?v=4",
+      "tintColor": "#007AFF",
+      "version": "2.0.0",
+      "versionDate": "2026-12-01T12:10:47Z",
+      "versionDescription": "FlowDownload v2.0.0 for iOS 17.0+ (SDK 27.1 / full-screen iPhone Duo):\n\n- Hybrid Boost transport: URLSession (HTTP/2+3) on Wi-Fi + NWConnection on Cellular with live chunk grid UI\n- Dual speed readout in MB/s and Mbps\n- 1 to 5 simultaneous normal downloads setting\n- Non-IPv4 / IPv6-only cellular Boost support\n- Queue new magnet links and torrents without pausing active transfers\n- Fast-resume boundary spot-check on cleanly paused Boost checkpoints (skips full multi-GB re-hash)\n- Update Expired Link action on paused/failed downloads while preserving saved progress\n- Background-capable torrent runtime via BGContinuedProcessingTask on iOS 27+ (foreground-only with checkpoint save on iOS 17-26)\n- Backward-compatible DownloadRecord legacy JSON decoding",
+      "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa",
+      "size": 13268626,
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-01T12:10:47Z",
+          "localizedDescription": "FlowDownload v2.0.0 for iOS 17.0+ (SDK 27.1 / full-screen iPhone Duo):\n\n- Hybrid Boost transport: URLSession (HTTP/2+3) on Wi-Fi + NWConnection on Cellular with live chunk grid UI\n- Dual speed readout in MB/s and Mbps\n- 1 to 5 simultaneous normal downloads setting\n- Non-IPv4 / IPv6-only cellular Boost support\n- Queue new magnet links and torrents without pausing active transfers\n- Fast-resume boundary spot-check on cleanly paused Boost checkpoints (skips full multi-GB re-hash)\n- Update Expired Link action on paused/failed downloads while preserving saved progress\n- Background-capable torrent runtime via BGContinuedProcessingTask on iOS 27+ (foreground-only with checkpoint save on iOS 17-26)\n- Backward-compatible DownloadRecord legacy JSON decoding",
+          "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa",
+          "size": 13268626
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-20T12:22:40Z",
+          "localizedDescription": "Initial Release build of FlowDownload for iOS 16+ (Wi-Fi + Cellular Boost, LibtorrentNative C++ engine, APFS-staged external USB export, Safari & Share extensions, SHA-256 verification).",
+          "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v1.0.0/FlowDownload-v1.0.0.ipa",
+          "size": 12626612
+        }
+      ]
+    },
+    {
       "name": "Dopamine",
       "bundleIdentifier": "com.opa334.Dopamine",
       "developerName": "opa334",
@@ -1102,6 +1882,301 @@
       ]
     },
     {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
+      "tintColor": "#007AFF",
+      "version": "3.1.5",
+      "versionDate": "2026-12-13T16:32:23Z",
+      "versionDescription": "```js\r\n\r\n1.改进：下载页-下载任务卡片-关于脱壳内容\r\n2.修复：改动一点代码，解决一下修改导致的bug\r\n\r\n```",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
+      "size": 74804412,
+      "versions": [
+        {
+          "version": "3.1.5",
+          "date": "2026-12-13T16:32:23Z",
+          "localizedDescription": "```js\r\n\r\n1.改进：下载页-下载任务卡片-关于脱壳内容\r\n2.修复：改动一点代码，解决一下修改导致的bug\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
+          "size": 74804412
+        },
+        {
+          "version": "3.1.4",
+          "date": "2026-12-13T00:17:10Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.新增：下载页-下载任务-脱壳- iOS26特征包（比如：Google APP）\r\n2.改进：UI背景、渲染、合成，导致的掉帧和卡顿\r\n3.下载：继续完善 多线程 下载\r\n\r\n```\r\n<img width=\"1320\" height=\"717\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a9c35776-3c9e-44ec-969d-914b4983aab8\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/572dbd5e-8aed-48e2-9611-4ddece554556\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ca118e8-3b21-473f-b897-1401b89753ab\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9c6ffc0b-fb34-45ff-a24a-61c82b8120ad\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
+          "size": 74743214
+        },
+        {
+          "version": "3.1.3",
+          "date": "2026-12-11T09:14:34Z",
+          "localizedDescription": "```js\r\n\r\n1.改进：UI\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e415ea4b-8f0f-4e02-b4d0-a5fdd1cad5e7\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ab162329-63ff-4de4-8f5e-7ed04118848d\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/596bab32-60b1-467a-9da2-1731bcf00ee9\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23fe980d-bfd0-41fd-85a5-91d85a10e5bb\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
+          "size": 68742842
+        },
+        {
+          "version": "3.1.2",
+          "date": "2026-12-11T04:35:49Z",
+          "localizedDescription": "```js\r\n\r\n1.整体：改进底层设计，参考TG iOS源代码\r\n\r\n2.下载页：改进UI\r\n\r\n3.签名页：改进UI\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ddadba7f-8ad1-4802-a183-20004ca80ef8\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7d42dd29-9332-44c9-97e8-21deafc59af9\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
+          "size": 68500358
+        },
+        {
+          "version": "3.1.1",
+          "date": "2026-12-09T19:58:44Z",
+          "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n```js\r\n\r\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\r\n\r\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\r\n\r\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2726\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0b0aa5bd-7ed9-4b76-bdd6-f226086b2f3b\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
+          "size": 68125948
+        },
+        {
+          "version": "3.1.0",
+          "date": "2026-12-08T18:20:22Z",
+          "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
+          "size": 68041200
+        },
+        {
+          "version": "3.0.9",
+          "date": "2026-12-06T21:53:18Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：下载页-下载任务-下载曲线UI\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"1241\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0157f5c9-a778-4122-84e4-03bae52b0d72\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+          "size": 67997673
+        },
+        {
+          "version": "3.0.8",
+          "date": "2026-12-06T10:06:00Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：ADIKit 工具链\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.8/APP_3.0.8.ipa",
+          "size": 67946056
+        },
+        {
+          "version": "3.0.7",
+          "date": "2026-12-04T17:19:11Z",
+          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.新增：完善多国语言字符串\r\n2.改进：修改一些已知错误\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
+          "size": 73472086
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-12-02T12:15:50Z",
+          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.修改：TF 页面，登录A账号，下拉刷新的时候，出现商店页面 B 账号的Apple 6 位数弹窗\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.6/APP_3.0.6.ipa",
+          "size": 73341804
+        }
+      ]
+    },
+    {
+      "name": "Regram-ios",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "RegramDev",
+      "subtitle": "Telegram-iOS",
+      "localizedDescription": "Telegram-iOS",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/regramdev-regram-ios.png",
+      "tintColor": "#007AFF",
+      "version": "13.5-b34671",
+      "versionDate": "2026-12-10T16:56:41Z",
+      "versionDescription": "## 更新内容\n\n### 问题修复\n- **拷贝图片与媒体保存**：\n  - 修复聊天长按菜单、相册单图、阅后即焚替代菜单、快捷回复与大图预览页拷贝图片失效的问题，优先取已缓存的最高分辨率规格（高清 `w` / 展示 `y`）并支持未压缩图片文件。\n  - 修复大图预览中同消息元数据刷新打断拷贝、后台写剪贴板线程异常及强制 JPEG UTI 导致失败的问题。\n  - 修复 iOS PhotoKit 拒绝保存原始 WebP 的问题（保存前自动转码为 PNG）；保存或权限失败时正确提示失败，不再误报「已保存」；补齐受保护私聊消息的处理逻辑。\n- **聊天文件夹同步（#46）**：\n  - 修复与官方客户端同账号登录时聊天文件夹缺少会话的问题：三路合并与实时推送比较时忽略本地文件夹标签颜色叠加，非真 Premium 账号上传时自动剥离 `color` 并跳过无效的标签开关请求。\n  - 新增持久化迁移版本，从 `b34667–b34670` 升级后首次拉取将安全自愈恢复服务端完整的文件夹会话（不覆盖服务端数据）；同时将缺失会话补拉扩展到 `includePeers` 并对齐 Saved Messages 归类。\n- **并发与健壮性修复**：修复 `AppDelegate` 和媒体转换清理中的并发竞态、加固 `RGUpdateSigner` 解压路径遍历检查，并修复本地礼物外观解码、加群文件夹选择器、设置/过滤规则备份导入、书签滑动删除及多语言缺失键。\n\n### 120Hz ProMotion 与流畅度优化\n- 为 `CoreList` 交互拖动、弹簧与尺寸过渡、旧版 `ListView`、导航转场关键帧、Header 动画、`MediaGrid`、`SparseItemGrid`、`MessageWidget` 及多选拖拽自动滚动（含 `dt` 步长缩放）统一接入自适应 `80..maxFps` ProMotion 帧率范围；渲染服务端惯性飞行期间将主线程采样控制在 `30..60Hz`，避免主线程过载掉帧。\n- 消除聊天记录滚动时每帧的 `O(K^2)` 坐标查找，将 `CoreVirtualListView` 优化为 `O(1)` 窗口索引与 `O(N)` diff，扩大聊天预加载带，减少 `ChatListV2` 无关重绘与重复计算。\n\n### 13.5 新版界面",
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34671/Reza-13.5-b34671.ipa",
+      "size": 133464338,
+      "versions": [
+        {
+          "version": "13.5-b34671",
+          "date": "2026-12-10T16:56:41Z",
+          "localizedDescription": "## 更新内容\n\n### 问题修复\n- **拷贝图片与媒体保存**：\n  - 修复聊天长按菜单、相册单图、阅后即焚替代菜单、快捷回复与大图预览页拷贝图片失效的问题，优先取已缓存的最高分辨率规格（高清 `w` / 展示 `y`）并支持未压缩图片文件。\n  - 修复大图预览中同消息元数据刷新打断拷贝、后台写剪贴板线程异常及强制 JPEG UTI 导致失败的问题。\n  - 修复 iOS PhotoKit 拒绝保存原始 WebP 的问题（保存前自动转码为 PNG）；保存或权限失败时正确提示失败，不再误报「已保存」；补齐受保护私聊消息的处理逻辑。\n- **聊天文件夹同步（#46）**：\n  - 修复与官方客户端同账号登录时聊天文件夹缺少会话的问题：三路合并与实时推送比较时忽略本地文件夹标签颜色叠加，非真 Premium 账号上传时自动剥离 `color` 并跳过无效的标签开关请求。\n  - 新增持久化迁移版本，从 `b34667–b34670` 升级后首次拉取将安全自愈恢复服务端完整的文件夹会话（不覆盖服务端数据）；同时将缺失会话补拉扩展到 `includePeers` 并对齐 Saved Messages 归类。\n- **并发与健壮性修复**：修复 `AppDelegate` 和媒体转换清理中的并发竞态、加固 `RGUpdateSigner` 解压路径遍历检查，并修复本地礼物外观解码、加群文件夹选择器、设置/过滤规则备份导入、书签滑动删除及多语言缺失键。\n\n### 120Hz ProMotion 与流畅度优化\n- 为 `CoreList` 交互拖动、弹簧与尺寸过渡、旧版 `ListView`、导航转场关键帧、Header 动画、`MediaGrid`、`SparseItemGrid`、`MessageWidget` 及多选拖拽自动滚动（含 `dt` 步长缩放）统一接入自适应 `80..maxFps` ProMotion 帧率范围；渲染服务端惯性飞行期间将主线程采样控制在 `30..60Hz`，避免主线程过载掉帧。\n- 消除聊天记录滚动时每帧的 `O(K^2)` 坐标查找，将 `CoreVirtualListView` 优化为 `O(1)` 窗口索引与 `O(N)` diff，扩大聊天预加载带，减少 `ChatListV2` 无关重绘与重复计算。\n\n### 13.5 新版界面",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34671/Reza-13.5-b34671.ipa",
+          "size": 133464338
+        },
+        {
+          "version": "13.5-b34670",
+          "date": "2026-12-05T02:35:25Z",
+          "localizedDescription": "## 更新内容\n\n### ReSieve 1.5.0\n- **广告识别模型更新到 ReSieve 1.5.0**。升级后已缓存的判定会自动按新模型重新计算。\n- **ReSieve 记录可以删除**：可以逐条删除，也可以一次删除某个聊天的全部记录。\n\n### 问题修复\n- **刷新后保持最新消息**：停在最新消息时，断线重连或补齐历史后，列表会跟到最新消息，不再停在新进来的消息上方。如果刷新后的窗口没有到达最新消息，会自动加载到末尾。\n- **以下开关改了以后立即生效**，不用退出聊天重新进入；从备份恢复设置后也一样：\n  - 显示消息 ID、消息时间显示秒、隐藏回应、显示转发原始日期、频道宽消息\n  - 贴纸大小、贴纸时间戳、快捷翻译按钮\n- **「全部对话」标题长度**：修改后文件夹标签栏立即刷新。\n- **「转发到快拍」开关重新生效**：13.5 换了新的分享面板，这个开关在新面板里失效了，现在关掉后分享面板里不再显示快拍入口。\n\n## 从旧版升级\n\n- **b34669 / b34668 / b34667 / b34666** 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，也可下载下方 `Reza-13.5-b34670.ipa`，沿用原安装方式覆盖安装。\n- **b34665 及更早版本**请下载下方 `Reza-13.5-b34670.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.1 已完成 `//Telegram:Reza` 的 `arm64 Release` 构建；Reza 功能离线自检、设置运行时检查、retention / branding / story-flags 检查全部通过。本版**尚未做实机覆盖安装测试**。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID 和全部 entitlements 与 `b34669` 一致。\n- 源码提交：`bef464bdf2509dc40858b60a87f5a72bb273abe9`（PR #43）。\n\n| 文件 | 大小（字节） | SHA-256",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34670/Reza-13.5-b34670.ipa",
+          "size": 133424354
+        },
+        {
+          "version": "13.5-b34669",
+          "date": "2026-12-04T02:55:25Z",
+          "localizedDescription": "## 更新内容\n\n### 问题修复\n- **修复机器人指令过一段时间后点不了**：群里由文本发出的指令列表（如 `/ping`、`/help`），刚发出时能点，过一会儿就变成普通文字。原因是消息文本缓存没有记录聊天里有没有机器人，进聊天时这个信息还没加载好，命令就被永久去掉了。\n- **本地会员不再打开新闻页**：新闻页只对真实会员开放，之前开启本地会员会让「新闻」顶掉「联系人」标签页，但新闻内容永远加载不出来。现在只按真实会员状态判断，频道底栏的「加入新闻」和聊天标题上的新闻标记也一样。\n- **本地会员不再导致操作失败**：以下由服务端检查的功能改为按真实会员判断，不再出现界面放行、服务端拒绝的情况：\n  - 给「仅会员可私信」的用户发消息：正常显示「需要会员」提示，不再发出后被拒收。\n  - 上传超过免费上限的大文件（聊天附件、快拍回复）。\n  - 语音转文字：默认保持本机识别，不再切到需要真实会员的云端识别而转不出来。\n  - 一条消息加多个回应：不再先显示多个再被撤回。\n  - 收藏的 GIF、贴纸超过免费上限：不再本地显示已存、同步后丢失。\n\n### 新功能\n- **隐藏新闻页**：「底栏设置」中新增「隐藏新闻页」开关，打开后即使账号有新闻权限也不显示新闻页，底栏恢复「联系人」，切换立即生效。\n\n## 从旧版升级\n\n- **b34668 / b34667 / b34666** 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，也可下载下方 `Reza-13.5-b34669.ipa` 沿用原安装方式覆盖安装。\n- **b34665 及更早版本**请下载下方 `Reza-13.5-b34669.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.1 已完成 `//Telegram:Reza` 的 `arm64 Release` 构建（`-warnings-as-errors`），Reza 功能离线自检 86 项全部通过，并已覆盖安装 `b34668` 实机测试。\n- 主应用、6 个扩展已通过重新解包校验（`codesign --verify --deep --strict`，`Signature=adhoc`，0 个描述文件，Bundle ID 与全部",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34669/Reza-13.5-b34669.ipa",
+          "size": 133415885
+        },
+        {
+          "version": "13.5-b34668",
+          "date": "2026-12-02T11:56:04Z",
+          "localizedDescription": "## 更新内容\n\n### 过滤器闪烁彻底治理\n- **修复聊天页底部过滤循环闪烁**：在最新消息边缘保持 `.upperBound` 锚点并渐进扩大 `rgHistoryWindowBoost` 窗口，消除因部分消息被隐藏而反复来回重载 Postbox 的“乒乓跳闪”。\n- **按作用域隔离过滤通知与同步重绘**：拆分设置变更与按 `RGAdFilterSession.Scope` 隔离的广告推理通知；进入主线程前先在后台队列同步预热缓存；纯过滤刷新使用 `allUpdated: false`、禁用全屏弹簧重排与文字淡入，并在原地文本/作者/日期更新时同步绘制。\n- **修复对话列表浏览量刷新闪白与分页错位**：将广告缓存与预览失效判断从 `stableVersion` 改为内容签名，避免频道阅读数/表态变动清空预览或取消推理；新增 `lastVisibleMessages` 过渡缓存与有界 `clearedAlbums` 缓存；保留 `ChatListV2` 原始分页索引。\n\n### 重点问题修复\n- **大会员图标、本地伪装大会员与本地礼物**：\n  - 关闭会导致模板 Emoji 变为纯白方块的 `compressedEmojiCache`；修复清除或切换 Emoji 状态时旧图标残留闪现。\n  - 修复 `localPremium` 与本地礼物在 `ChatListV2`、资料页 v2 与设置页 v2 的同步及佩戴藏品状态点击打开异常。\n  - 开启本地礼物模式时彻底拦截真实 TON 钱包支付分支，杜绝误扣款。\n- **转发、无引用复读与系统分享**：\n  - 修复开启“隐藏全部对话”后转发不可用，以及 `PeerSelectionController` 索引为 `0` 时的数组越界崩溃。\n  - 修复云端图片无引用复读卡顿与失败，并支持受保护视频/语音/文件在无引用复读时直接重传；私聊同步接入防复制保护。\n  - 修复强制系统分享（`forceSystemSharing`）在取消或导出为空时引发的全屏触控死锁。\n- **防撤回与 13.5 LeanSyncCore 同步**：\n  - 修复防撤回与 Postbox 历史空洞补全死循环，不再将已保留的撤回消息反复加入重开空洞集合。\n  - 13.5 LeanSyncCore 频道校验接入防撤回保留与编辑历史合",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34668/Reza-13.5-b34668.ipa",
+          "size": 133413889
+        },
+        {
+          "version": "13.5-b34667",
+          "date": "2026-12-02T07:01:03Z",
+          "localizedDescription": "## 更新内容\n\n### 上游同步与新版体验\n- **同步上游 Telegram 13.5**：接入 13.5 上游功能、新组件与安全改进（含 `WidgetRuntimeFramework`、新版资料页、新版设置页与内置钱包等更新）。\n- **默认启用新版资料页与新版设置页**：全面适配新版个人／群组／频道资料页（Profile v2）与新版设置页（Settings v2），保留并整合 Reza 专属功能区、资料页控制项与快捷入口。\n- **默认开启多项 13.5 流畅体验**：默认启用发送消息弹性动画、系统麦克风模式适配与压缩 Emoji 缓存（仍可在调试设置中手动开关）。\n\n### ReSieve 1.4.0 与广告过滤\n- **ReSieve 升级至 1.4.0**：优化过滤并发、缓存管理与已读状态收尾，减少跨会话与相册场景的异常。\n- **扩展广告过滤覆盖面**：同步支持新版聊天列表（ChatList v2）、动态信息流（Feed）及 Bot 场景赞助广告过滤，保留 13.5 新增的 `isSpam` 会话标记。\n- **修复聊天列表部分过滤消息闪烁**：\n  - 快速规则与语义模型确认相同裁剪结果时（含多分组切换），复用原有 `stableVersion` 并不再触发多余全局刷新；\n  - 首帧渲染前增加纯内存缓存与快速规则预处理（4ms 上限、不阻塞主线程、不跑模型、不读盘，完整保留原有温控与低电量节流策略）；\n  - 统一接入加载态防空白与跨更新去重，并在已渲染行原地文本更新时同步绘制，消除拉伸或白闪。\n\n### 外观、底栏与钱包修复\n- **新增 13 套猫咪桌面图标**：全部提供明暗双版本（累计 28 套明暗应用图标），并修复图标选择器显示问题。\n- **简化底栏布局设置**：精简为「联系人／通话」标签隐藏开关，以及「自动宽度」和 50%–100% 手动宽度调节。\n- **统一顶栏视觉**：移除新版聊天列表右上角「新消息」按钮的蓝色实心底色，与其他毛玻璃胶囊按钮保持一致。\n- **修复「我的钱包」入口与按钮不可点**：修复新版设置页点击「我的钱包」无响应，以及重签／侧载环境下 Keychain 访问组受限导致钱包无法激活、「充值」「发送」按钮无法点击的问题。\n\n### 性能与全模块修复\n- **120Hz ProMotion 性能优化**：消除聊",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34667/Reza-13.5-b34667.ipa",
+          "size": 133355158
+        },
+        {
+          "version": "13.2-b34666",
+          "date": "2026-11-22T09:07:16Z",
+          "localizedDescription": "## 更新内容\n\n- Regram 更名为 Reza。已有设置、过滤规则和旧版设置链接可继续使用。\n- 橘猫成为默认图标。在「设置 → 外观」可以选择三花猫、暹罗猫、黑白猫，以及原有的 11 款图标。升级会沿用已选的备用图标。新的截图标记是一只从边缘探头的橘猫，适配浅色和深色主题。\n- 从频道或群聊资料页打开「ReSieve 过滤记录」，可以查看本账号在当前会话被过滤的原文、纠正误判或删除记录。暂停该会话的过滤后，仍可查看已有记录。\n\n## 从旧版升级\n\nb34665 及更早版本的更新器只识别旧包名。首次升级到 Reza，请下载下方的 `Reza-13.2-b34666.ipa`，沿用原安装方式覆盖安装。使用证书签名的用户请沿用原签名身份。\n\n## 构建与验证\n\n- Xcode 27.1 已完成 `//Telegram:Reza` 的 arm64 Release 构建。86 项项目回归检查和 82 项 ReSieve 单元测试通过。\n- iOS 模拟器通过了 13 项过滤记录界面检查和 34 项截图标记与图标预览检查。安装包内已核对 iPhone 和 iPad 的 15 款图标。\n- 主应用和 6 个扩展通过签名校验，12 份 dSYM 与对应二进制文件匹配。安装标识、钥匙串组及共享数据组与 b34665 一致。使用 b34665 写入的测试数据验证了旧图标选择和两个账号各自的会话记录。\n\nIPA 的构建源码为 `6600bde38aa62ad93e777c2f6a954ec21e9acc73`。发布标签在此提交上补充了版本说明及下载链接。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | ---: | --- |\n| `Reza-13.2-b34666.ipa` | 107007723 | `5f715dc18af67c2bf88da4917716459a87dc5072d9e2787544958009b94221c3` |",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34666/Reza-13.2-b34666.ipa",
+          "size": 107007723
+        },
+        {
+          "version": "13.2-b34665",
+          "date": "2026-11-19T14:39:35Z",
+          "localizedDescription": "## 更新内容\n\n- ReSieve 更新为 1.3.0 模型，判定阈值调整为 0.9835；构建与解码过滤输入时把消息实体范围对齐到字符边界。\n- 通知扩展每次推送重新读取设置：置顶、提及／回复通知策略和消息过滤在 App 内修改后立即生效。\n- 「忽略阅后即焚计时」同时保留普通聊天里的一次性／阅后即焚媒体；「截图时不通知对方」覆盖私聊一次性媒体的预览页。\n- 「允许保存受保护内容」覆盖私聊的「禁止分享」，聊天、相册、资料页和音乐播放器的保存与截图限制一致放开；服务端拒绝的转发仍保持限制。\n- 幽灵模式切换「不发送在线状态」后立即重新上报在线状态。\n- 移除已失效的 Google CN 与 Microsoft 翻译服务，原选择和旧备份自动迁移到 Google。\n- 链接预览修复的默认 Instagram 服务改为 instagramfix.com（原 ddinstagram.com 已停止服务），补充 www.tiktok.com 与 reddit.com，远程规则缺少的域名保留内置规则。\n\n## 构建与验证\n\n- Xcode 27.1 本地 arm64 Release 构建通过，目标为 `//Telegram:Regram`。86 项项目检查和 ReSieve 桥接、列表、延迟、重启检查通过。\n- 主应用和六个扩展通过严格 ad-hoc 签名与 12 份匹配 dSYM 校验。七个 Bundle 的安装身份与 entitlements 和 b34663 一致。\n- 本版未进行真机、真实账号或覆盖升级验证。\n\n应用构建提交为 `34161c93b134657ac943ad7fadfbe9ac6bb96c5e`。发布标签指向包含发布文档的提交，IPA 沿用已验证的构建产物。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | ---: | --- |\n| `Regram-13.2-b34665.ipa` | 103777910 | `ddaf003758cc4220a8482154ee1d6df91298198ad3e0ed543ecf9c9c0d0107e2` |",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34665/Regram-13.2-b34665.ipa",
+          "size": 103777910
+        },
+        {
+          "version": "13.2-b34663",
+          "date": "2026-11-17T01:07:19Z",
+          "localizedDescription": "## 更新内容\n\n- 支持的 iPhone 上，ReSieve 使用 Neural Engine 快速识别明确正常的文本，广告候选继续由 CPU 复核。\n- 减少长消息的重复分词和窗口计算，进入聊天或查看置顶时优先处理当前内容。低电量或严重发热时沿用节流策略。\n\n## 构建与验证\n\n- iPhone 16 Pro 的独立诊断应用对照了同一批 939 条样本。919 条触发模型的消息，单条处理耗时中位数从 59.10 ms 降至 9.98 ms，过滤结果一致。\n- Xcode 27.1 本地 arm64 Release 构建通过，目标为 `//Telegram:Regram`。80 项过滤模块测试和 86 项项目检查通过。\n- 主应用和六个扩展通过严格 ad-hoc 签名、三语与模型资源、12 份匹配 dSYM 校验。七个 Bundle 的安装身份、entitlements 与 URL schemes 和 b34662 一致。\n\n应用构建提交为 `2a1be5a8b1b3d97f23d851ceaf28fcf253f69ff5`。发布标签指向包含发布文档的提交，IPA 沿用已验证的构建产物。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | ---: | --- |\n| `Regram-13.2-b34663.ipa` | 103770565 | `cbe79789a1176eccf539e93edd3298df1ec400b6566265fa24afc9ae19da62e8` |",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34663/Regram-13.2-b34663.ipa",
+          "size": 103770565
+        },
+        {
+          "version": "13.2-b34662",
+          "date": "2026-11-16T15:10:19Z",
+          "localizedDescription": "## 更新内容\n\n- 加快 ReSieve 在主页、置顶和聊天内容中的过滤反馈：模型推理与刷新分开，明确规则和已有结果先处理，减少排队等待。\n- 已完成的模型判断可以跨重启复用，消息变化或缓存失效后重新识别；人工纠正仍优先，缓存文件不保存消息正文。\n- 已确认样本增加索引，减少启动时对待确认记录的读取，保留原有记录、纠错和导出格式。\n- 复用相同模型窗口，控制缓存占用，减少重复计算，保留低电量与热状态调度。\n- 修正样本页连续刷新时，旧的异步结果覆盖新记录的问题。\n\n## 构建与验证\n\n- Xcode 27.1，完整 `//Telegram:Regram` arm64 Release 本地构建通过。\n- 78 项过滤模块测试、86 项项目检查，以及过滤桥接、主页预览、排队和重启专项回归通过。\n- 主应用、六个扩展、严格 ad-hoc 签名、三语与模型资源、12 份匹配 dSYM 校验通过。\n- 七个 Bundle 的安装身份、完整 entitlements 和 URL schemes 与 b34661 一致。\n\n应用构建源码：`479c438d7ffabaafdc4877aa5cfc35b41cdd3523`。Release 所在提交仅追加验证与发布文档，安装包沿用该构建产物。\n\n文件：`Regram-13.2-b34662.ipa`  \n大小：`103770926` 字节  \nSHA-256：`2c8d723dda129a33a07bf8838ffb965abb189a14a33760eb0fda23a6ffdc9f03`",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34662/Regram-13.2-b34662.ipa",
+          "size": 103770926
+        },
+        {
+          "version": "13.2-b34661",
+          "date": "2026-11-16T11:25:59Z",
+          "localizedDescription": "## 更新内容\n\n- 新增 ReSieve 本机广告识别，覆盖频道、群聊、置顶消息和主页摘要。消息在本机处理。\n- 混合消息保留正常正文，清理确认的推广片段及对应链接、按钮；整条广告连同附带媒体隐藏，不显示“已过滤广告”提示。\n- 设置增加「过滤记录与纠错」，可查看自动记录、纠正误判，也可从消息长按菜单手动加入漏判样本。入口统一使用 ReSieve 名称。\n- 改善主页过滤后的摘要等待：正常消息确认后逐条更新，取消过期任务，修正加载时的短暂空白与过滤后的未读收尾。\n- 回复预览同步清理已过滤内容；自动显示剧透扩展到回复／引用预览及相关缩略图。\n- 复用跨页面识别结果，限制缓存和后台工作，按低电量与热状态调整处理节奏。\n\nReSieve 1.1.0 模型、推理说明和来源署名已放在 [ReSieve 仓库](https://github.com/RegramDev/ReSieve)。\n\n## 构建与验证\n\n- Xcode 27.1，完整 `//Telegram:Regram` arm64 Release 本地构建通过。\n- 86 项项目检查、过滤桥接及主页预览专项回归通过。\n- 主应用、六个扩展、严格 ad-hoc 签名、三语与模型资源、12 份匹配 dSYM 校验通过。\n- 七个 Bundle 的安装身份、完整 entitlements 和 URL schemes 与 b34652 一致。\n\n应用构建源码：`0d4d12fbce1cd3c63abaef904fdc22b01875eff2`。Release 所在提交仅追加 README 和更新记录，安装包沿用该构建产物。\n\n文件：`Regram-13.2-b34661.ipa`  \n大小：`103739533` 字节  \nSHA-256：`6899009117582100a01b07d3a40e67d9e37af3e8376087433051a123e2ef5efa`",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34661/Regram-13.2-b34661.ipa",
+          "size": 103739533
+        }
+      ]
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "subtitle": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charge",
+      "localizedDescription": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/resistanceto-miniwatts.png",
+      "tintColor": "#007AFF",
+      "version": "1.7.1",
+      "versionDate": "2026-12-06T05:02:49Z",
+      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **电池能量可以直接输入。** 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\n---\n\n## Fixes\n\n- **The battery energy can be typed.** Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It used to move 0.1 Wh a tap — 216 taps from 15 Wh to 36.6 Wh. (#34)\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.7.0...v1.7.1",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+      "size": 3381818,
+      "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-06T05:02:49Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **电池能量可以直接输入。** 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\n---\n\n## Fixes\n\n- **The battery energy can be typed.** Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It used to move 0.1 Wh a tap — 216 taps from 15 Wh to 36.6 Wh. (#34)\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.7.0...v1.7.1",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-07T08:08:32Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **温度可以显示为华氏度。** 设置 → 单位 里可选\"自动 / °C / °F\"。\"自动\"跟随系统地区，以及\"设置 › 通用 › 语言与地区\"里的\"温度\"选项，所以地区使用华氏度的用户升级后会直接看到 °F。App 各页、图表、热力图、悬浮读数、实时活动和小组件都按所选单位显示；原始数据仍显示传感器给出的 °C。(#25)\n- **充电预估。** 充电时，功率页会显示充到 80% 和充到 100% 还要多久，以及大约几点。时间根据电量实际上升的速度推算，不依赖电池能量设置；要等电量变化两次才会出现，通常需要几分钟。80% 以后按典型充电曲线估算，只是近似值。(#27)\n- **显示版本号。** 设置 → 关于 里显示当前版本，原始数据导出的第一行也带上了版本号。(#27)\n- **iPad 布局。** iPad 横屏和 13 英寸竖屏时，各页分成两栏；窄屏时仍是一栏。历史记录里单次充电的详情页在 iPad 上不再横向铺满。(#22)\n- **iPad 热力图。** 在 iPad 上，发热页画的是 iPad 的轮廓，各区域按 iPad Pro 11 英寸的内部布局放置：主板在中间，两侧是电芯，充电芯片在 USB-C 接口旁。设备页和设置里的图标也换成了 iPad。(#13, #22)\n\n## 修复\n\n- 发热：CPU 簇（`pACC`、`eACC`）和图像处理器（`ISP`）等传感器以前被归入\"其他传感器\"，现在算作 SoC，SoC 区域的温度也会把它们算进去。iPhone 11 上 `FrontCameraDie`、`BCMLBSkin` 这类名字连写的传感器以前会被分错区（比如前摄像头被当成机身），现在会先拆词再归类。(#13, #14)\n- 适配器页里\"单次采样\"那段说明以前在中文界面下一直显示英文，现在已有中文。\n\n## 注意\n\n- iPad 相关的改动只在模拟器里验证过，我手上没有 iPad。如果在 iPad 上看到问题，请从 设置 → 原始数据 复制导出并反馈。\n- iPad 上\"来自充电器\"的功率偏低（",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
+          "size": 3374224
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-10-27T03:11:13Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **iPhone 18 Pro 高功率充电时会提示读数可能只有一半。** 在 iPhone 18 Pro 系列上用有线充电、协商功率超过 30 W 时，表盘旁会显示\"可能只读到一半\"，功率页和适配器页也会说明原因：这种情况下输入和电芯两侧的传感器都可能只测到一半功率。数值本身不做修正。\n- **新增\"电量核对\"。** 充电时，App 会把电量上升的速度换算成功率，和电芯传感器在同一段时间里测到的功率对比。如果电量涨得明显比传感器测到的快（1.6 倍以上），表盘旁会显示\"读数偏低\"，并给出两边的数值；如果两边一致，会显示核对通过，上面那条\"可能只读到一半\"的提示也会隐藏。电量要上涨至少 3% 才能给出结果，通常需要几分钟。\n- **传感器按 SMC key 识别，重复的读数会合并。** iOS 27 上每个传感器都会出现两份，以前只取第一份，现在取两份的平均值；发热页的列表里每个传感器也只出现一次。发热页和原始数据会在传感器名旁边标出 key（比如电池温度偏高的那个是 `TG0B`）。\n- **电池能量按机型给默认值。** iPhone 18 Pro Max 为 21.75 Wh，iPhone 17 Pro Max 为 19.7 Wh，其他机型仍是 15 Wh。设置 → 电池能量 里会显示本机型的额定值，点\"使用\"即可填入。已经手动设置过的值保持不变。\n- **原始数据新增\"Derived power checks\"一节。** 这一节记录半功率提示是否生效，以及电量核对的结果。\n\n## 修复\n\n- 适配器：iPhone 18 Pro 高功率充电时，读数偏低不再被误判成线材或接口的问题；在无法确认读数完整时，不计算线路电阻和电流利用率。\n\n## 注意\n\n- iPhone 18 Pro 高功率充电时，完整的输入功率仍然读不到：另一路充电电流没有可读的传感器。这个版本只能提示和核对，不能补上缺失的功率；这段时间的充电记录里的能量统计也仍然偏低。\n- \"电量核对\"还没有在 iPhone 18 Pro 上验证过。如果你有这台手机",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.6.0/MiniWatts-unsigned.ipa",
+          "size": 3332420
+        },
+        {
+          "version": "1.5.1",
+          "date": "2026-10-13T02:45:39Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **输入读数不完整时，不再当作输入功率显示。** 在 iPad Pro 和 iPhone 18 Pro Max 上，输入传感器只测到了一部分功率（比如实际 43.5 W 只显示 21.8 W）。现在当进入电芯的功率比输入读数还大时，表盘改为显示\"进入电池\"的功率，不再计算效率和适配器利用率，并在功率页和适配器页说明原因。\n- **电池温度改用中位数。** 部分机型有四个同名的电池温度传感器，其中一个明显偏高。\"电池\"读数、热力图上的电池标记和分区标题现在都用中位数，四个读数仍然逐个列出。\n- **异常温度不再参与计算。** 以下读数不再计入热力图和最高温度，但仍保留在\"原始数据\"里，并注明原因：低于 −10 °C 的 PMU 传感器、高于 85 °C 而结温对不上的充电芯片温度、恰好为 0.0 °C 的传感器。\n- **支持 iPad。** 支持横竖屏，内容不再横向拉满。iPad 的传感器对应关系还没有验证，数据仅供参考。\n- **文案更准确。** \"来自充电器\"改为\"手机接口处 / 充电线圈处\"；适配器页注明额定功率是协商出的上限，不是功率计读数。\n- **原始数据更便于反馈。** 每个传感器带上服务编号，并列出被排除的读数。\n\n## 修复\n\n- 适配器：供电规格列表里不再出现\"65.5 V × 65.53 A\"这样的无效档位。\n- 实时活动：App 在前台时，读数变化 0.05 就会更新，不再等到变化 0.2 W 或 0.5 °C。\n\n## 注意\n\n- 这些修复是根据用户反馈的数据做的，没有在对应机型的真机上验证过。如果你的机型上读数仍然不对，请在 设置 → 原始数据 里复制导出并反馈。\n- iPhone 18 Pro Max 高功率充电时的完整输入功率仍然读不到，需要该机型在 45 W 状态下的原始数据导出。\n- App 退到后台后，灵动岛上的读数会停住，这是系统限制；想持续看实时读数请使用悬浮表。\n\n---\n\n## Improvements\n\n- **An incomplete input reading i",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.5.1/MiniWatts-unsigned.ipa",
+          "size": 3305290
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-10-10T07:18:40Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **缺失的读数不再显示成 0。** 某一侧没有读数时（例如无线充电没有输入电流），图表在那一段断开，不再掉到 0；能量统计也只累计真正测到的时间段。\n- **充电效率更准。** \"电芯占比\"和\"负载与损耗\"只按输入侧、电池侧同时有读数的时间段计算，某一侧中途缺失不会再把结果带偏。\n- **两个标签改名。** \"以热量损失\"改为\"负载与损耗\"：这部分是手机自身耗电加上转换损耗，并不全是发热。\"效率 / 往返效率\"改为\"电芯占比\"。\n- **\"暂停充电\"的判断更稳。** 状态切换要持续 30 秒才生效，不再来回跳；没有电池电流读数时显示\"保持状态未知\"，不再直接当成暂停充电。\n- **耗电估算不再因为切到后台而清空。** 短暂离开 App 再回来，估算值还在。\n- **历史文件损坏时不再被直接覆盖。** 读不出来的历史文件会改名保留，并在\"原始数据\"页给出提示。\n- **发热相关的说明更准确。** 系统热状态只说明\"可能\"在限制充电电流，不再说成确定的原因。\n\n## 修复\n\n- 历史记录：没有测到输入侧的记录，\"输入\"和\"充电器峰值\"显示为\"—\"，不再显示 0；列表里的迷你曲线改画电池侧功率，不再空白。\n- 实时活动：灵动岛展开后，右上角的状态文字和\"结束\"按钮不再被圆角裁掉；暂停提示能完整显示。\n- 原始数据：重名的 HID 服务各占一行，不再被合并。\n\n## 注意\n\n- 升级后历史记录的格式有变化，旧版本读不了新格式。**如果从 1.5.0 降级回旧版本，历史记录会丢失。**\n\n---\n\n## Improvements\n\n- **A missing reading is no longer shown as 0.** When a rail has no reading (wireless charging has no input current, for one), the charts break there instead of dropping to zero, and energy is only cou",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.5.0/MiniWatts-unsigned.ipa",
+          "size": 3284306
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-09-25T12:31:59Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **滑动时每秒卡一下**：在 iPhone 15 Pro 等机型上，任何页面匀速滑动时大约每秒会顿一下，插不插充电器都会出现，现已修复。原因有几处叠加：\n  - 表盘中间的数字滚动效果和弧线动画会被放到 CPU 上绘制，页面滚动时每一帧都要重画一次，占用了大量主线程时间。\n  - 悬浮读数（画中画）即使没有打开，也每秒在后台画一帧画面。\n  - 打开过的每个标签页即使不在前台，也会每秒跟着刷新；当前页面的导航栏和工具栏也每秒重建一次。\n  - 读取传感器改到后台线程进行，不再占用界面线程。\n\n## 变化\n\n- 表盘上的功率数字不再有滚动动画，弧线也不再有过渡动画，都和其他读数一样直接更新。\n- 切换到别的标签页再切回来时，页面会回到顶部。\n\n感谢反馈这个问题的用户。\n\n---\n\n## Fixes\n\n- **Scrolling hitched about once a second** on every screen, charging or not (reported on an iPhone 15 Pro). Several causes added up:\n  - The dial's rolling number and arc animations were drawn on the CPU and redrawn on every scroll frame.\n  - The floating meter (Picture in Picture) rendered a frame every second even when it was not open.\n  - Every tab you had visited kept refreshing in the background once a second, and the visible page rebuilt its navigation bar and toolbar on every refresh.\n  - Sensor reads now ",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.4.1/MiniWatts-unsigned.ipa",
+          "size": 3270441
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-09-23T02:58:32Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.3.0...v1.4.0",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.4.0/MiniWatts-unsigned.ipa",
+          "size": 3264456
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-09-17T12:39:09Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.2.0...v1.3.0",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.3.0/MiniWatts-unsigned.ipa",
+          "size": 3253927
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-09-15T15:16:32Z",
+          "localizedDescription": "## 新功能\r\n\r\n- **悬浮读数可以自定义内容**：可以只显示充电功率、只显示部件温度，或两者都显示；温度可以四项一起显示（SoC、电池、充电器、最高温度），也可以只显示其中一项。两者都显示时，可以同屏排列，或每 4 秒轮流切换。画面底部会显示 iOS 系统发热状态。设置页里有实时预览。感谢 @EASU555（#5）。\r\n- **实时活动可以选择主读数**：灵动岛紧凑状态可以显示充电功率、SoC 温度、电池温度或最高部件温度，在设置里选择。锁屏和展开的灵动岛会同时显示这四项读数。感谢 @EASU555（#6）。\r\n- **实时活动加入\"结束\"按钮**：锁屏和展开的灵动岛上都有。MiniWatts 被挂起或被划掉时，也能直接把实时活动关掉。\r\n\r\n## 修复\r\n\r\n- 锁屏上的实时活动重新排版，不再因为内容过高被系统裁掉上下边距。\r\n- 悬浮读数在没有充电时，不再把放电功率标成\"充电功率\"。\r\n- 更正设置页的说明：只有在 MiniWatts 运行时拔下充电器，实时活动才会在两分钟后自动结束。\r\n\r\n## 说明\r\n\r\n- 实时活动只能由运行中的 MiniWatts 更新和结束。App 被挂起时拔下充电器，灵动岛会变灰、锁屏显示\"已暂停\"，直到下次打开 MiniWatts，或者点实时活动上的\"结束\"。\r\n- 这个版本在 iPhone Air 上开发和验证。传感器的名称和换算因机型而异，其他机型可能有读数不准，欢迎带上机型标识反馈。\r\n\r\n---\r\n\r\n## New\r\n\r\n- **Configurable floating meter**: show charging power, component temperatures, or both. Temperatures can be all four at once (SoC, battery, charger, hottest) or a single one. With both selected, lay them out side by side or alternate every four seconds. The bottom of the window shows iOS's system thermal state, and Settings has a live preview. Thanks ",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.2.0/MiniWatts-unsigned.ipa",
+          "size": 3168189
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-09-14T08:16:25Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **主屏幕与锁屏小组件**：显示充电功率和电量。刷新时间由 iOS 决定，通常 15–60 分钟一次，每个小组件都会标明数据的读取时间。\n- **充电实时活动**：在锁屏和灵动岛显示充电功率。只在 MiniWatts 运行时更新，App 被挂起后会显示为已暂停。可以在设置里关闭。\n- **悬浮读数**：在设置里手动打开的画中画小窗，浮在其他 App 上方，每秒更新一次；开着的时候锁屏也能继续记录充电。会更耗电，用完请关掉。不会播放任何声音。\n\n## 修复\n\n- 部分机型温度读数离谱（比如充电芯片 −9199.4 °C）：物理上不可能的温度现在会被隐藏，不再显示。\n\n## 说明\n\n- 关于页加入了开源说明和 GitHub 地址。\n- 这个版本在 iPhone Air 上开发和验证。传感器的名称和换算因机型而异，其他机型可能有读数不准，欢迎带上机型标识反馈。\n- 小组件会多占用一个 App ID（免费 Apple ID 每周 10 个）。签名工具如果提示移除扩展，移除后就没有小组件了。\n\n---\n\n## New\n\n- **Home Screen and Lock Screen widget** showing charge power and level. iOS decides when it refreshes — usually every 15 to 60 minutes — and each widget shows when its numbers were taken.\n- **Charging Live Activity** on the Lock Screen and in the Dynamic Island. It updates only while MiniWatts is running and shows as paused once the app is suspended. Can be turned off in Settings.\n- **Floating meter**: a P",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.1.0/MiniWatts-unsigned.ipa",
+          "size": 3093949
+        }
+      ]
+    },
+    {
+      "name": "Lara",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "rooootdev",
+      "subtitle": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5",
+      "localizedDescription": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/rooootdev-lara.png",
+      "tintColor": "#007AFF",
+      "version": "0.2",
+      "versionDate": "2026-05-22T19:53:53Z",
+      "versionDescription": "## UX Changes\r\n- Moved tweaks into its own accessible section, and put Tools there at the bottom.\r\n- Moved logs out of the tab bar and into a toolbar item at the top of the primary views (you can change this back in settings).\r\n- Settings has been completed reorganized, with some new customization toggles for the app itself.\r\n\r\n## Applying/Handling\r\n- Fixed kernelcache weirdness (kernelcache is now fetched locally)\r\n- Hybrid will now be used by default.\r\n\r\n## Tweaks\r\n- Rewrote MobileGestalt View + Added a ton of tweaks! (thanks @jurre111)\r\n- Rewrote Liquid Glass View with nice previewer.\r\n- Fixed Passcode + Add repo viewer (thanks @neonmodder123)\r\n- Add SpringBoard Customizer (thanks @leminlimez and Cowabunga, as well as @jurre111 for fixing the view)\r\n- Add SystemColor patcher.",
+      "downloadURL": "https://github.com/rooootdev/lara/releases/download/0.2/lara_v0.2.ipa",
+      "size": 5474210,
+      "versions": [
+        {
+          "version": "0.2",
+          "date": "2026-05-22T19:53:53Z",
+          "localizedDescription": "## UX Changes\r\n- Moved tweaks into its own accessible section, and put Tools there at the bottom.\r\n- Moved logs out of the tab bar and into a toolbar item at the top of the primary views (you can change this back in settings).\r\n- Settings has been completed reorganized, with some new customization toggles for the app itself.\r\n\r\n## Applying/Handling\r\n- Fixed kernelcache weirdness (kernelcache is now fetched locally)\r\n- Hybrid will now be used by default.\r\n\r\n## Tweaks\r\n- Rewrote MobileGestalt View + Added a ton of tweaks! (thanks @jurre111)\r\n- Rewrote Liquid Glass View with nice previewer.\r\n- Fixed Passcode + Add repo viewer (thanks @neonmodder123)\r\n- Add SpringBoard Customizer (thanks @leminlimez and Cowabunga, as well as @jurre111 for fixing the view)\r\n- Add SystemColor patcher.",
+          "downloadURL": "https://github.com/rooootdev/lara/releases/download/0.2/lara_v0.2.ipa",
+          "size": 5474210
+        },
+        {
+          "version": "nightly",
+          "date": "2026-05-05T22:03:54Z",
+          "localizedDescription": "lara nightly build\n\nLast 12 hours commits:\n\n- 879e3fa Update README.md (roooot)",
+          "downloadURL": "https://github.com/rooootdev/lara/releases/download/nightly/lara.ipa",
+          "size": 6928809
+        },
+        {
+          "version": "0.1",
+          "date": "2026-05-01T18:30:04Z",
+          "localizedDescription": "this is the first proper release of lara. lara will be undergoing some major frontend and backend changes in the coming days and weeks, so expect things to move around, change, and function better. this build has a lot of issues currently, such as remotecall being super broken. if you are experiencing issues, it's recommended to wait rather than to open an issue or ask for support. if you are a contributor, it is highly recommended to not contribute anything until the rewrite is complete.",
+          "downloadURL": "https://github.com/rooootdev/lara/releases/download/0.1/lara_v0.1.ipa",
+          "size": 5972209
+        }
+      ]
+    },
+    {
       "name": "Dopamine-roothide",
       "bundleIdentifier": "com.opa334.Dopamine-roothide",
       "developerName": "roothide",
@@ -1184,6 +2259,238 @@
           "localizedDescription": "fix bugs and hide more jailbreak traces",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/21/Dopamine.tipa",
           "size": 54409665
+        }
+      ]
+    },
+    {
+      "name": "WrapPin",
+      "bundleIdentifier": "com.suversal.wrappin",
+      "developerName": "suversal",
+      "subtitle": "iOS 27+ 本机虚拟定位与步行路线测试工具",
+      "localizedDescription": "iOS 27+ 本机虚拟定位与步行路线测试工具",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/suversal-wrappin.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.29",
+      "versionDate": "2026-11-30T13:16:28Z",
+      "versionDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`Wr",
+      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
+      "size": 7310602,
+      "versions": [
+        {
+          "version": "1.0.29",
+          "date": "2026-11-30T13:16:28Z",
+          "localizedDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`Wr",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
+          "size": 7310602
+        },
+        {
+          "version": "1.0.28",
+          "date": "2026-11-29T14:42:45Z",
+          "localizedDescription": "## WrapPin 1.0.28（Build 107）\n\n### 更新内容\n\n- 修复 iOS 26+ 返回与关闭按钮失效（#70）：修复自定义线路编辑器返回按钮、选点卡片及线路预览关闭按钮在 Liquid Glass 交互下无法触发的问题，并补齐图标按钮 44×44 点击热区。\n- 适配 iPhone Duo 与横屏双栏（#71）：支持 iPhone Duo 外屏、展开内屏及书本/桌面折痕避让，同时开放 iPhone 横屏双栏侧边栏与自定义线路宽屏分栏编辑。\n- 界面与安全区优化：修复精准选点控件贴入非对称安全区、较矮窗口弹窗截断及短屏底部面板碰撞问题。\n\n### What's New\n\n- Liquid Glass Back & Close Button Fixes (#70): Fixed back and close buttons failing to trigger in the custom route editor, location selection card, and route preview card on iOS 26+, and restored full 44×44 tap targets on icon buttons.\n- iPhone Duo & Landscape Split-Sidebar Adaptation (#71): Adapted layouts and orientations for iPhone Duo (outer display, unfolded inner display, and book/tabletop hinge postures) and enabled landscape sidebar layouts on iPhone, iPad, and custom route editing.\n- Safe-Area & Compact Viewport Polish: Kept precision selection controls clear of asymmetric safe areas, prevented modal card clipping on shorter screens, and avoided bottom-dock collisions on compact vi",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
+          "size": 7290189
+        },
+        {
+          "version": "1.0.27",
+          "date": "2026-11-26T14:45:47Z",
+          "localizedDescription": "## WrapPin 1.0.27（Build 106）\n\n### 更新内容\n- **支持保存自定义路线**：可在“收藏与历史”中管理、重命名或删除已保存的自定义路线，一键载入路线途经点、坐标模式与速度。\n- **地图最近搜索记录**：在搜索框下方展示近期搜过的地点，点击即可快速复用。\n- **iOS 26+ Liquid Glass 与交互打磨**：适配 Liquid Glass 视觉风格，优化底部面板拖拽物理手感，以及首页地图、路线编辑和精确选点的浮层细节。\n\n### What's New\n- **Saved Custom Routes**: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n- **Recent Map Searches**: Show recent searches below the map search bar for quick reuse without retyping.\n- **iOS 26+ Liquid Glass & Interaction Polish**: Refined Liquid Glass styling, smoother bottom-dock drag physics, and cleaner map overlays across the home map, route editors and precision picker.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n- **Standard（SideStore 推荐）**：`WrapPin-Standard-1.0.27-build106-unsigned.ipa`\n  - SHA-256: `e4391ec3f1c0bdc04d90551363fd85212e593cb74a0a40a1b4fec27611ecac1a`\n- **Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）**：`WrapPin-Tunnel-1.0.27-build106-unsigned.ipa`\n  - SH",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
+          "size": 7254821
+        },
+        {
+          "version": "1.0.26",
+          "date": "2026-11-24T07:09:57Z",
+          "localizedDescription": "## WrapPin 1.0.26（Build 96）\n\n- **当前模拟目标** · 固定模拟时，地图单独标出当前目标。选中其他地点后，点「查看模拟位置」可以回到当前目标。#57\n- **精确选点** · 打开地图上的准星按钮，拖动地图或用摇杆微调。点「确认选点」后，再点「开始模拟定位」或「更换模拟位置」应用坐标。#58 #59\n- **选点面板** · 地点标题、收藏和清除按钮固定在面板上方。空间不足时可以滚动下方选项。\n- **收藏重命名** · 在「收藏与历史」里点收藏旁的铅笔，改名后保留原坐标和地址。#61\n\n### 安装\n\n- **Standard** · 使用 SideStore 等工具签装，运行时使用兼容的外部设备隧道。\n- **Tunnel** · 主 App 和内置扩展都需要支持 Packet Tunnel 的签名配置。\n\n两版均为未签名 IPA，支持 iOS/iPadOS 18.0 及以上。覆盖升级时使用原版本类型和签名身份。[安装说明](https://github.com/suversal/WrapPin/blob/v1.0.26/Documentation/Installation.zh-CN.md)\n\n[简体中文更新说明](https://github.com/suversal/WrapPin/blob/v1.0.26/Documentation/Release-1.0.26.zh-CN.md) · [English release notes](https://github.com/suversal/WrapPin/blob/v1.0.26/Documentation/Release-1.0.26.md)",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.26/WrapPin-Standard-1.0.26-build96-unsigned.ipa",
+          "size": 7161177
+        },
+        {
+          "version": "1.0.25",
+          "date": "2026-11-18T17:29:45Z",
+          "localizedDescription": "优化自定义路线的地点搜索：\n\n- 国内输入和点击“搜索”统一使用联想候选；点击“搜索”收起键盘，保留原来的候选列表，不再换成另一批结果。\n- 点击具体地点直接加入路线并返回，无需再次选择。\n- 联想结果统一显示添加图标，防止重复点击添加。\n\n候选数量由地图服务决定，最多显示六条。坐标输入、海外搜索和首页搜索保留原有方式。\n\n**安装**\n\nStandard 标准版适合 SideStore 与外部设备隧道；Tunnel 隧道版需要匹配的 Packet Tunnel 签名权限。两版均为 iOS/iPadOS 18.0+ 未签名 IPA，沿用原签名身份覆盖安装同一版本类型即可。\n\n路线搜索、候选保留、取消、恢复与定位连续性回归及双版 Release 包体校验通过；真实地图服务返回结果和签名安装仍需手机验收。\n\n[详细说明](https://github.com/suversal/WrapPin/blob/v1.0.25/Documentation/Release-1.0.25.zh-CN.md) · [English](https://github.com/suversal/WrapPin/blob/v1.0.25/Documentation/Release-1.0.25.md)\n\nSHA-256：\n\n- Standard：`b86567e92cad582a4cfca54e3d90079dbefcdb1dbab587c4b5d917f2b86526d5`\n- Tunnel：`ee2e38a66dfdbd6c225035aa1c0c9c848c6d59ce58c566374f6f80e66e76e2ad`",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.25/WrapPin-Standard-1.0.25-build93-unsigned.ipa",
+          "size": 7117623
+        },
+        {
+          "version": "1.0.24",
+          "date": "2026-11-18T06:20:00Z",
+          "localizedDescription": "新增自定义路线，在 Apple 地图不提供步行规划的地区也能模拟移动。\n\n- 搜索地点、输入坐标或地图点选起终点与途经点，支持长按排序、逐点删除和撤销。\n- 支持 GPX 导入及轨迹段选择。\n- 统一速度滑块：0.1–240 公里/小时，步长 0.1；支持暂停、继续、返程和停止恢复真实位置。\n- 优化首页与路线浮框的三档拖动、背景可读性、按钮边界和收起摘要；移除弹簧吸附，增加路线页当前位置按钮。\n\n自定义地点按顺序直线连接，不自动贴合道路。路线计算和 GPX 解析在本机完成，无需 Apple 步行规划；地图显示和地点搜索仍可能需要网络。\n\n**安装包选择**\n\n- **Standard 标准版**：适合 SideStore 等自签，配合外部设备隧道；免费账号请选择标准版。\n- **Tunnel 隧道版**：内置设备隧道，需要匹配的 Packet Tunnel 签名权限。\n\n两版均为 iOS/iPadOS 18.0+ 未签名 IPA。使用原签名身份覆盖升级同一版本类型，正常配对无需移除。\n\n**验证范围**\n\n路线、GPX、速度、选点搜索、恢复记录、定位连续性及双版 Release 归档和包体校验通过。此前测试包已通过 iOS 26 模拟器交互及双版 Debug 编译；本次正式包签名安装、iOS 18 交互和长时间后台运行仍待真机验收。\n\n[详细说明](https://github.com/suversal/WrapPin/blob/v1.0.24/Documentation/Release-1.0.24.zh-CN.md) · [English](https://github.com/suversal/WrapPin/blob/v1.0.24/Documentation/Release-1.0.24.md) · [构建记录](https://github.com/suversal/WrapPin/blob/v1.0.24/Releases/CustomRoutes-build88/receipt.json)\n\nSHA-256：\n\n- Standard：`82f5c48cac14769ebf92ebd0faff120ae2796e933a93e681a239ca1f1fdcf62a`\n- Tunnel：`651251b173569f199e7f141d58f6c2f4",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.24/WrapPin-Standard-1.0.24-build88-unsigned.ipa",
+          "size": 7114190
+        },
+        {
+          "version": "1.0.23",
+          "date": "2026-11-16T12:30:54Z",
+          "localizedDescription": "优化本机配对和重新配对：\n\n- 新配对使用随机主机身份，与新密钥保持一致；已有正常配对在普通启动和定位重连时保持不变。\n- 配对端口同时支持 IPv4 和 IPv6。\n- 重置等待旧配对、记录保存/导入和定位停止完成，再删除并核验本地记录，防止旧任务恢复已配对状态。\n- 修复迟到的广播回调可能隐藏配对码、启动前取消请求丢失的问题，增加配对超时和阶段诊断。\n- 在系统设置发起配对后，请返回 WrapPin 查看配对码，再回设置输入。\n\n**安装包选择**\n\n- **Standard 标准版**：适合 SideStore 等自签，配合 LocalDevVPN 等外部设备隧道；免费账号请选择标准版。\n- **Tunnel 隧道版**：内置设备隧道，主 App 和扩展均需匹配的 Packet Tunnel 签名权限。\n\n两版均为 iOS/iPadOS 18.0+ 未签名 IPA。沿用原签名身份覆盖升级同一版本类型即可，正常配对无需移除。iOS 18–26 继续导入电脑生成的 RPPairing，本机配对码流程需要 iOS 27。\n\n**验证范围**\n\n15 组离线检查、15 项 Rust 测试、双版 Debug 真机/模拟器目标与 Release 归档及安装包校验通过。当前环境尚未复现反馈用户手机上的不出码问题，真实 beta 系统配对、签名后安装及长时间后台效果仍待真机回测。本版处理已确认的实现缺口，不代表已证明该故障的唯一原因。\n\n[详细说明](https://github.com/suversal/WrapPin/blob/v1.0.23/Documentation/Release-1.0.23.zh-CN.md) · [构建记录](https://github.com/suversal/WrapPin/blob/v1.0.23/Releases/PairingReset-build75/receipt.json)\n\nSHA-256：\n\n- Standard：`2101fc1168c538562af9f0147c66073c2715b32d57fd182951b01764784d1e5a`\n- Tunnel：`6bd85c31daa5fba44c4b697915960f593bd08fcc56d650c29eb56c75d24ac9d5`",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.23/WrapPin-Standard-1.0.23-build75-unsigned.ipa",
+          "size": 6936160
+        },
+        {
+          "version": "1.0.22",
+          "date": "2026-11-12T15:30:27Z",
+          "localizedDescription": "优化定位维持和断线后的恢复：\n\n- 前台开始定位时提前启动后台保活，回到前台后检查长时间未收到回调的请求。\n- 运行中的定位遇到可重试连接错误时，以 1、2、4 秒间隔最多连续重连三次，沿用最新坐标。\n- 重连期间冻结路线进度，恢复后保留原有暂停状态。\n- 主动停止、重置和恢复真实位置会取消重连；认证错误及上次启动留下的未确认会话仍需手动处理。\n\n**安装包选择**\n\n- **Standard 标准版**：SideStore 等自签安装，配合 LocalDevVPN 等外部设备隧道。\n- **Tunnel 隧道版**：内置设备隧道，需匹配主 App 和扩展的 Packet Tunnel 签名权限；免费账号请选择标准版。\n\n支持 iOS/iPadOS 18.0+。均为未签名 IPA，沿用原签名身份升级同一版本通常无需重新配对。\n\n两版 Debug/Release 编译、13 项离线检查和包校验通过。**Build 74 真机安装及长时间锁屏/后台效果仍待回测**，尚不能保证所有定位失效问题均已解决。\n\nSHA-256：\n\n- Standard：`868eead7328847473c7e2b7ff3f11c9bdeb84132ebef0e417c83db5c6c35e735`\n- Tunnel：`e2c47e3886dd197c9b91eb32924081844f61d4a6d042226ec5d3a34ef00c8551`",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.22/WrapPin-Standard-1.0.22-build74-unsigned.ipa",
+          "size": 6923608
+        },
+        {
+          "version": "1.0.21",
+          "date": "2026-11-07T08:52:15Z",
+          "localizedDescription": "## 主要变化\n\n本版增加 iOS 18–26 的电脑配对流程和 iPad 支持，并优化地图面板，让横竖屏都能留出更多地图空间。\n\n- **iOS 18 起的兼容适配**：最低系统调整为 iOS/iPadOS 18.0，兼容旧系统的地图、地址解析和快捷指令接口。标准版与隧道版各一个包，无需按系统版本另选安装包。\n- **电脑配对导入**：iOS 18–26 先在电脑 idevice_pair 中生成 Remote pairing 文件，再导入 WrapPin；也支持粘贴配对 XML。导入会检查记录类型、设备身份与密钥，导入失败会保留原有有效记录。iOS 27 继续使用开发者设置中的六位码本机配对。\n- **iPad 横屏**：支持双向横屏。宽窗口使用左侧操作区与右侧地图；点击操作区顶部的按钮或向左滑动标题区可隐藏侧栏，左上角“显示控制面板”可恢复。\n- **竖屏与窄窗口**：操作卡片贴在底部安全区上方，内容宽度限制为 420 pt。iPad 默认紧凑显示，展开内容较多或字号较大时可在卡片内滚动。\n- **面板交互**：固定定位与路线共用展开／收起状态；收起后保留主要操作，定位中可停止并恢复，路线中可暂停／继续及停止。拖动手势仅在卡片顶部生效，避免干扰滚动、坐标切换和速度滑块。\n- **地图提示**：提示条按当前卡片高度和侧栏位置避让，减少遮挡。\n\n## 配对与安装\n\n- 标准版：`WrapPin-Standard-1.0.21-build71-unsigned.ipa`，供 SideStore 等自签方式使用，需要 LocalDevVPN 等外部设备隧道。\n- 隧道版：`WrapPin-Tunnel-1.0.21-build71-unsigned.ipa`，内置设备隧道；签名需同时覆盖主 App 和 Packet Tunnel 扩展，并具备对应权限。免费 Apple 账号和 SideStore 请使用标准版。\n- 两个包均为未签名 IPA。沿用当前签名身份覆盖安装对应版本，通常无需重置配对；两个版本分别保存配对记录。\n- iOS 18–26：在 idevice_pair 选择 **Remote pairing → Create**，成功后点 **Validate**，显示 **Works** 后保存同一份文件并导入。不要选 Lockdown 文件。详细步骤见[电脑配",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.21/WrapPin-Standard-1.0.21-build71-unsigned.ipa",
+          "size": 6914083
+        },
+        {
+          "version": "1.0.20",
+          "date": "2026-10-28T15:34:05Z",
+          "localizedDescription": "## 主要变化\n\n本版新增海外地点搜索，支持更多坐标粘贴格式，并在定位会话失败时记录更具体的原因。\n\n- **海外搜索**：国内 iPhone 上的 Apple 地图数据缺少海外地点，搜“东京塔”“埃菲尔铁塔”会找到国内的同名地点。轻点搜索框末尾的“国内”切换为“海外”，即可通过 Geoapify（OpenStreetMap 数据）搜索。结果最多显示 5 个候选，每个都标注精度，橙色标签表示只找到大致位置。查询以中文国名开头（如“法国巴黎”）时只在该国家内查找；带门牌号的查询，只有落在门牌上的结果才显示为精确。\n- **粘贴坐标**：除了 `35.6586, 139.7454`，搜索框还能识别中文逗号、空格、带 N/S/E/W 的度数、“北纬/东经”和度分秒格式，国内和海外模式都可用。搜不到地点时会提示可以直接粘贴坐标。\n- **地图提示**：地图上的错误提示几秒后自动消失，也可轻点关闭，出现和消失都有动画，不再一直停留在界面上。\n- **诊断信息**：定位会话失败时，“复制诊断信息”会包含底层错误类型和错误码（不含设备文字或位置），便于排查配对校验失败等问题。连接检测不再声称配对记录“有效”，配对会在开始定位时由 iPhone 校验。\n\n## 海外搜索的限制\n\n- 在中国大陆不开代理可能无法连接 Geoapify，连接失败时会提示开启代理或粘贴坐标。\n- 结果来自 OpenStreetMap。地标通常能找到，很多门牌地址查不到，日本尤其明显。橙色结果请核对后再模拟，或直接粘贴坐标。\n- 只有轻点“搜索”时才会请求。每台 iPhone 每天可进行 50 次海外搜索，7 天内重复搜索直接使用保存在本机的结果。所有安装共享同一份 Geoapify 免费额度；若额度被暂停，海外搜索会提示暂时不可用，粘贴坐标仍然可用。\n- 只有在海外模式下，搜索内容才会发送给 Geoapify。详见 [隐私说明](Privacy.zh-CN.md)。\n\n## 下载与安装\n\n- 标准版：`WrapPin-Standard-1.0.20-build66-unsigned.ipa`，供 SideStore 或其他自签方式使用。\n- 隧道版：`WrapPin-Tunnel-1.0.20-build66-unsigned.ipa`，需要带 Packet Tunnel 权限的签名证书及描述文件。\n- ",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.20/WrapPin-Standard-1.0.20-build66-unsigned.ipa",
+          "size": 4964556
+        }
+      ]
+    },
+    {
+      "name": "Swipterm",
+      "bundleIdentifier": "io.nekohasekai.swipterm",
+      "developerName": "swipt-automation",
+      "subtitle": "A Linux environment and Ghostty-based terminal for iOS.",
+      "localizedDescription": "A Linux environment and Ghostty-based terminal for iOS.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
+      "tintColor": "#007AFF",
+      "version": "nightly",
+      "versionDate": "2026-12-08T13:17:00Z",
+      "versionDescription": "* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional sudo installation in container setup\n* Expand swipterm CLI with file, system, and terminal commands\n* Add host directory mounts\n* Fix repeated port forwarding badge notifications across launches\n* Support unsandboxed memory, background, and network privileges\n* Enable multicast networking entitlement and Bonjour service discovery",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
+      "size": 27901369,
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-08T13:17:00Z",
+          "localizedDescription": "* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional sudo installation in container setup\n* Expand swipterm CLI with file, system, and terminal commands\n* Add host directory mounts\n* Fix repeated port forwarding badge notifications across launches\n* Support unsandboxed memory, background, and network privileges\n* Enable multicast networking entitlement and Bonjour service discovery",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
+          "size": 27901369
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-04T06:38:56Z",
+          "localizedDescription": "* Add native kernel support\n* Add container port forwarding panel\n* Restyle sidebar and toolbar to match terminal theme\n* Show color swatches in theme picker\n* Fixes and improvements",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/Swipterm.ipa",
+          "size": 27280850
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-11-30T10:53:54Z",
+          "localizedDescription": "Changes since the initial public release:\r\n\r\n- Minimum version requirement lowered from iOS 17 to iOS 15, so Swipterm can now be installed on older iPhones.\r\n- Added a TrollApps source and an APT repository for rootless and roothide jailbreaks.\r\n- You can now create and switch between multiple containers, import and export containers, and manage, mount, or chroot into other containers from the active container via the `swipterm` command. That means you can now let agents manage containers.\r\n- Improved interpreter and JIT performance.\r\n- Added power usage stats, so you can now see which programs are draining battery.\r\n- Docker can be installed and configured during setup.\r\n- Tab UI on iPad and iPhone Duo.\r\n- Shortcuts: when creating a new tab, you can manage and open configured shortcut commands (SSH hosts and installed agents are automatically suggested).\r\n- When a kernel fails to boot, you can recover to another kernel or container instead of it dying.\r\n- Added support for 16K page-si",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.0/Swipterm.ipa",
+          "size": 17107398
+        }
+      ]
+    },
+    {
+      "name": "Opaline",
+      "bundleIdentifier": "com.verback.YTLite",
+      "developerName": "verback2308",
+      "subtitle": "A lightweight, privacy-focused YouTube client for iOS built entirely with UIKit. No ads, n",
+      "localizedDescription": "A lightweight, privacy-focused YouTube client for iOS built entirely with UIKit. No ads, no tracking, no dependencies.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/verback2308-opaline.png",
+      "tintColor": "#007AFF",
+      "version": "1.12.0",
+      "versionDate": "2026-09-10T02:02:27Z",
+      "versionDescription": "**New**\n\n- Hold anywhere on the video to seek ([#116](https://github.com/verback2308/Opaline/issues/116)). Press and hold on the picture, then drag sideways. The seek bar follows your finger and the video jumps where you let go, so you no longer have to hit the thin bar at the bottom. The taps you already know still work: the sides seek, the middle pauses.\n- Search inside a channel ([#117](https://github.com/verback2308/Opaline/issues/117)). Channel pages have a magnifier now, and whatever you type there searches that channel only. YouTube serves no filters for this kind of search, so there are none in the app either.\n- Get a downloaded video out of the app ([#115](https://github.com/verback2308/Opaline/issues/115)). The menu on a downloaded video has a new \"Save to Files\" row that hands the file to the usual iOS share sheet, so it can go to Files, Photos, AirDrop or another app. It is named after the video, and only the video leaves: subtitles, comments and the saved page stay where t",
+      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+      "size": 6685919,
+      "versions": [
+        {
+          "version": "1.12.0",
+          "date": "2026-09-10T02:02:27Z",
+          "localizedDescription": "**New**\n\n- Hold anywhere on the video to seek ([#116](https://github.com/verback2308/Opaline/issues/116)). Press and hold on the picture, then drag sideways. The seek bar follows your finger and the video jumps where you let go, so you no longer have to hit the thin bar at the bottom. The taps you already know still work: the sides seek, the middle pauses.\n- Search inside a channel ([#117](https://github.com/verback2308/Opaline/issues/117)). Channel pages have a magnifier now, and whatever you type there searches that channel only. YouTube serves no filters for this kind of search, so there are none in the app either.\n- Get a downloaded video out of the app ([#115](https://github.com/verback2308/Opaline/issues/115)). The menu on a downloaded video has a new \"Save to Files\" row that hands the file to the usual iOS share sheet, so it can go to Files, Photos, AirDrop or another app. It is named after the video, and only the video leaves: subtitles, comments and the saved page stay where t",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+          "size": 6685919
+        },
+        {
+          "version": "1.11.0",
+          "date": "2026-08-26T14:49:46Z",
+          "localizedDescription": "**New**\n\n- Double tap to pause ([#107](https://github.com/verback2308/Opaline/issues/107)). The player is split into three zones: a quarter on each side seeks, and the half between them pauses. Nothing appears over the video when you use them.\n- Separate default quality for Wi-Fi and mobile data ([#108](https://github.com/verback2308/Opaline/issues/108)). Two rows in Settings; the quality you already picked stays as your Wi-Fi setting.\n- Remove a video from watch history ([#105](https://github.com/verback2308/Opaline/issues/105)) and tell the feed it missed ([#106](https://github.com/verback2308/Opaline/issues/106)). The video menu now shows what YouTube offers for that video — \"Not interested\", \"Don't recommend channel\", \"Hide\", \"Remove from watch history\" — and the video leaves the list.\n\n**Fixes**\n\n- Playback stays paused when headphones come out ([#104](https://github.com/verback2308/Opaline/issues/104)). The pause button on headphones, Control Center, the lock screen and CarPlay a",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.11.0/Opaline_1.11.0.ipa",
+          "size": 6666724
+        },
+        {
+          "version": "1.10.0",
+          "date": "2026-08-20T13:01:23Z",
+          "localizedDescription": "The big one in this version is downloads. A video can be saved to the device and watched with no network at all. You can download subtitles, dubbed audio, comments as well. The other half of the release is playlists/mixes/jams, which now open a proper queue that does not stop after the first 20 videos.\r\n\r\n**New**\r\n\r\n- Downloads ([#54](https://github.com/verback2308/Opaline/issues/54)). Save a video to the device and watch it offline. A new Downloads screen in the Library shows what you have, and the download state appears wherever a video appears. You choose what a download brings with it, so the video page and its comments can be kept next to the file and read without a network.\r\n- Queue for playlists ([#73](https://github.com/verback2308/Opaline/issues/73)). Playing a playlist opens a queue panel with everything in it, and the queue continues past the first 20 videos. A strip above the comments shows what plays next.\r\n\r\n**Fixes**\r\n\r\n- Kids livestreams play again ([#83](https://github",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.10.0/Opaline_1.10.0.ipa",
+          "size": 6650280
+        },
+        {
+          "version": "1.9.2",
+          "date": "2026-08-18T19:33:51Z",
+          "localizedDescription": "As you know, on 14 August Google closed off the fast sources that served content anonymously. Most third-party clients stopped playing that day, not only this one. A patch that got through the throttling shipped here the same day. A few days later 1.9.0 came out with a new TV source and a new delivery protocol, and Google rotated that one just as quickly. What was left of it only worked while signed in, and it needed key computation that iOS 12 cannot do. So this version adds two new fast sources, both with dub support.\r\n\r\nKids content is available only through TV (up to 1080p, signed in, slow to start because of the key computation) and through Android (progressive, 360p, starts instantly). To make watching comfortable, sources can now be reordered as you like, for example moving TV down or turning it off.\r\n\r\nThese were hard days, and I would like a few days away from development now. Thank you for your attention. If you run into any bugs, do not hesitate to open a new issue.\r\n\r\n**New",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.9.2/Opaline_1.9.2.ipa",
+          "size": 6459117
+        },
+        {
+          "version": "1.9.1",
+          "date": "2026-08-18T10:22:31Z",
+          "localizedDescription": "On 17 August YouTube rotated its player and video stopped loading for everyone on 1.9.0. This release fixes that, and it also fixes rewinding, which never worked properly in 1.9.0.\n\nFixes\n\n- Video plays again after the 17 August player rotation. The app was telling YouTube one player was in use while answering the challenge with another, and every segment came back refused. Both now come from the same file, so they cannot drift apart when YouTube rotates again.\n- Rewinding works. Jumping back in a video, or dragging the scrubber backwards, used to stall until the video was reopened.\n- Starting a video no longer waits for the playback service to warm up. It is now warmed in the background once the home feed has loaded.\n- Resuming a video from history lands in one step instead of loading the beginning first.\n- Long videos use less battery. A two-hour video was reporting your position to YouTube 488 times, and it now reports once a minute.",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.9.1/Opaline_1.9.1.ipa",
+          "size": 6439948
+        },
+        {
+          "version": "1.9.0",
+          "date": "2026-08-17T16:24:04Z",
+          "localizedDescription": "1.8.3 stopped the one-minute cutoff, but it did it by retrying until YouTube handed out a session that was not being throttled — a workaround with a shelf life. This release changes how the app gets video instead. Opaline now asks for it the way a smart TV does, and when you are signed in it plays as your account rather than anonymously. Everything that was still broken since 14 August works again.\r\n\r\nFixes\r\n\r\n- Dubbed audio works again, and a video that has a dub in your language now starts in it instead of playing the original for a few seconds and switching over.\r\n- Videos made for kids play again.\r\n- Watch history and Continue watching update again. What you watch is now recorded by the session that actually plays it, which is what YouTube expects.\r\n- Playback no longer depends on drawing a healthy anonymous session, so the one-minute cutoff cannot come back this way.\r\n- Seeking far into a long video no longer breaks playback. Resuming a long video from history lands where you left",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.9.0/Opaline_1.9.0.ipa",
+          "size": 6425116
+        },
+        {
+          "version": "1.8.3",
+          "date": "2026-08-14T12:18:14Z",
+          "localizedDescription": "This update is required. On 14 August YouTube started cutting playback off after about a minute — the video stops, the player gives up, and reopening it only buys another minute. Every earlier version is affected and there is no way around it from your side. Install this build to keep watching.\r\n\r\nFixes\r\n\r\n- Playback no longer dies after a minute. YouTube now throttles per anonymous session, and a session that draws the wrong bucket is cut off after roughly 65 seconds of video on every source. Opaline now checks the session before playback starts and quietly draws a new one until it gets a healthy one.\r\n- Search works again on devices set to the China region — it returned an empty list on every query.\r\n\r\nNew\r\n\r\n- Vietnamese interface.",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.8.3/Opaline_1.8.3.ipa",
+          "size": 6185741
+        },
+        {
+          "version": "1.8.2",
+          "date": "2026-08-13T23:03:34Z",
+          "localizedDescription": "## Improvements\r\n\r\n- **Audio-only playback.** A button in the player, or \"Audio only\" in the quality menu. No video segment is fetched, so it saves data; the choice is remembered for the session (#41)\r\n- **High-resolution thumbnails.** The default is picked from your device's memory to keep scrolling smooth, and you can override it in Settings → Appearance → Thumbnail Quality, up to YouTube's full 1280×720 file (#37, thanks @PoomSmart)\r\n- **Device Info.** About now shows your iOS version and device model, and every field there copies on tap (#43)\r\n\r\n## Fixes\r\n\r\n- **Fullscreen on iPhone.** Fixed how the app handles a device that is already held sideways when a video opens (#39)",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.8.2/Opaline_1.8.2.ipa",
+          "size": 6168698
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-08-12T00:34:48Z",
+          "localizedDescription": "## Improvements\r\n\r\n- **Shorts in Subscriptions got their own shelf**, with an \"All\" button that pulls every short your channels have posted, straight from the channel feeds. Two new switches in Settings → Shorts: which player they open in, and whether they group into the shelf or stay inline as ordinary videos (#34)\r\n- **Channel filter in Subscriptions now includes that channel's Shorts**, not just its long-form videos (#34)\r\n- **The sign-in screen has a \"Copy code\" button.** The code was already hitting your clipboard when you tapped \"Open google.com/device\", but nothing told you that, and it was useless if you were typing the code on a laptop (#35)\r\n- **The sign-in screen is translated** — it had been hardcoded English since the first version. It also passes your language to the Google page it opens, which otherwise picks one by IP (#35)\r\n\r\n## Fixes\r\n\r\n- **Sign-in survives an expired code.** Codes time out while you're typing them, and the screen would sit there with an untranslated ",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.8.1/Opaline_1.8.1.ipa",
+          "size": 6129571
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-08-08T09:17:36Z",
+          "localizedDescription": "## New Features\r\n\r\n- **Shorts** have their own tab and their own player now, instead of opening as regular videos. Swipe up and down, like, read the comments, share. The next one is loaded before you get to it, so it starts on video and not on a still frame. Tap a short in subscriptions, on a channel or in search and you swipe through that list first, then the app keeps going with recommendations. Don't want it? Settings → Shorts, turn it off and the tab is gone without a restart (#34)\r\n- **Pick the screen the app opens on.** Settings → Appearance → Default Screen\r\n- **Settings are grouped into sections** instead of one long scroll\r\n- **Four app icons** — Light, Dark, Clear Light and Clear Dark — or leave it on Auto to follow the system theme (#31). Settings → Appearance\r\n- **When a video ends** you get replay, previous and next. Cancel the autoplay countdown and you get replay too, instead of a dead screen (#26)\r\n- **A support link** in Settings, for anyone who wants to chip in\r\n\r\n## ",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.8.0/Opaline_1.8.0.ipa",
+          "size": 6092212
+        }
+      ]
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/wow-caicai-coda.png",
+      "tintColor": "#007AFF",
+      "version": "0.1.6",
+      "versionDate": "2026-12-12T19:46:02Z",
+      "versionDescription": "### 新增\n\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在更多菜单中清除。\n- 新增 AMLL TTML 歌词源：优先使用人工校对的逐字歌词，和声以较小、较暗的字显示在主歌词下方；也可在歌词来源中手动选择。\n- 评论支持切换，查看同一首歌在不同平台的评论。\n- 「收藏」取代原来的红心与「添加到歌单」：一个面板列出所有「我喜欢」与歌单，自动匹配同一首歌后收藏或移除，也可在指定新建歌单并直接收藏。\n- 音乐库合并展示所有歌单，可选「合并显示」或「按平台分组」；支持长按播放、打开、重命名、删除或取消收藏，在指定平台新建歌单，以及拖动调整顺序。\n- 新增「运行日志」（设置 ›「诊断」）：记录启动、账号、播放与音源、下载、同步等操作以及发热、耗电与卡顿线索，可筛选、复制或导出后随问题反馈提交；不记录 Cookie、登录令牌或搜索词。\n- iOS 下载的歌曲改为保存在「文件」App 的「我的 iPhone › Coda › 下载」中，以「歌手 - 歌名」命名",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+      "size": 11041413,
+      "versions": [
+        {
+          "version": "0.1.6",
+          "date": "2026-12-12T19:46:02Z",
+          "localizedDescription": "### 新增\n\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在更多菜单中清除。\n- 新增 AMLL TTML 歌词源：优先使用人工校对的逐字歌词，和声以较小、较暗的字显示在主歌词下方；也可在歌词来源中手动选择。\n- 评论支持切换，查看同一首歌在不同平台的评论。\n- 「收藏」取代原来的红心与「添加到歌单」：一个面板列出所有「我喜欢」与歌单，自动匹配同一首歌后收藏或移除，也可在指定新建歌单并直接收藏。\n- 音乐库合并展示所有歌单，可选「合并显示」或「按平台分组」；支持长按播放、打开、重命名、删除或取消收藏，在指定平台新建歌单，以及拖动调整顺序。\n- 新增「运行日志」（设置 ›「诊断」）：记录启动、账号、播放与音源、下载、同步等操作以及发热、耗电与卡顿线索，可筛选、复制或导出后随问题反馈提交；不记录 Cookie、登录令牌或搜索词。\n- iOS 下载的歌曲改为保存在「文件」App 的「我的 iPhone › Coda › 下载」中，以「歌手 - 歌名」命名",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+          "size": 11041413
         }
       ]
     },
@@ -1330,6 +2637,29 @@
           "localizedDescription": "- **No longer requires StikDebug:** You only need to enable LocalDevVPN for it to work.\r\n- **App improvements:** Enhanced application performance and stability.",
           "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.0/EnsWilde.ipa",
           "size": 12773718
+        }
+      ]
+    },
+    {
+      "name": "Gitvault",
+      "bundleIdentifier": "com.yfgqh.gitvault",
+      "developerName": "yfgqh",
+      "subtitle": "GitVault - GitHub curated for Chinese developers (SwiftUI + SwiftData)",
+      "localizedDescription": "GitVault - GitHub curated for Chinese developers (SwiftUI + SwiftData)",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/yfgqh-gitvault.png",
+      "tintColor": "#007AFF",
+      "version": "3.7.1",
+      "versionDate": "2026-11-28T13:50:56Z",
+      "versionDescription": "## GitVault 3.7.1\n\n### 移除\n- 删除「收藏库体检」功能：工具区入口与整个页面一并移除\n\n### 当前「我的 → 工具」保留四项\n- Star 同步\n- 成就徽章\n- 离线搜索\n- 分享收藏夹\n\n### 说明\n- 最低支持 iOS 16.0\n- 收藏数据不受影响：文件夹、笔记、四态标记都还在",
+      "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
+      "size": 2677959,
+      "versions": [
+        {
+          "version": "3.7.1",
+          "date": "2026-11-28T13:50:56Z",
+          "localizedDescription": "## GitVault 3.7.1\n\n### 移除\n- 删除「收藏库体检」功能：工具区入口与整个页面一并移除\n\n### 当前「我的 → 工具」保留四项\n- Star 同步\n- 成就徽章\n- 离线搜索\n- 分享收藏夹\n\n### 说明\n- 最低支持 iOS 16.0\n- 收藏数据不受影响：文件夹、笔记、四态标记都还在",
+          "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
+          "size": 2677959
         }
       ]
     }
