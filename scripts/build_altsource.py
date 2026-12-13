@@ -199,7 +199,6 @@ def extract_from_ipa(download_url: str) -> tuple[bytes | None, str | None]:
 
         with zipfile.ZipFile(tmp_path, "r") as zf:
             names = zf.namelist()
-            # Cari Info.plist milik .app utama (bukan PlugIns/Watch)
             plist_path = None
             app_prefix = None
             for n in names:
@@ -236,7 +235,6 @@ def extract_from_ipa(download_url: str) -> tuple[bytes | None, str | None]:
             if not app_prefix:
                 return None, bundle_id
 
-            # Kumpulkan semua .png langsung di dalam .app/
             png_candidates = [
                 n
                 for n in names
@@ -268,7 +266,6 @@ def extract_from_ipa(download_url: str) -> tuple[bytes | None, str | None]:
                 w, h = get_png_size(raw_bytes)
                 if w < 40 or h < 40:
                     continue
-                # Ikon aplikasi bentuknya kotak
                 if abs(w - h) > max(w, h) * 0.15:
                     continue
 
@@ -426,7 +423,6 @@ def build_app_entry(
     bundle_id = None
     icon_url = None
 
-    # Kalau ikon lokal sudah ada & versi belum berubah, pakai cache biar cepat
     if (
         cached
         and cached.get("version") == latest["version"]
@@ -437,21 +433,18 @@ def build_app_entry(
         bundle_id = cached.get("bundleIdentifier")
         print(f"[CACHED] {source_repo} ({latest['version']}) -> ikon resmi sudah tersimpan")
     else:
-        # 1. Coba ekstrak ikon resmi & bundleID langsung dari .ipa terbaru
         ipa_icon, bundle_id = extract_from_ipa(latest["downloadURL"])
         if ipa_icon:
             icon_file.write_bytes(ipa_icon)
             icon_url = f"https://raw.githubusercontent.com/{own_repo}/main/icons/{slug}.png"
             print(f"[ICON-IPA] {source_repo} ({latest['version']}) -> ekstrak dari .ipa")
         else:
-            # 2. Fallback: cari AppIcon.appiconset di source repo GitHub
             repo_icon = extract_icon_from_repo(source_repo, default_branch, token)
             if repo_icon:
                 icon_file.write_bytes(repo_icon)
                 icon_url = f"https://raw.githubusercontent.com/{own_repo}/main/icons/{slug}.png"
                 print(f"[ICON-REPO] {source_repo} ({latest['version']}) -> ambil dari AppIcon repo")
             else:
-                # 3. Fallback terakhir: PP developer jika app benar-benar tidak punya file PNG ikon
                 icon_url = avatar_url
                 print(f"[ICON-FALLBACK] {source_repo} ({latest['version']}) -> fallback avatar dev")
 
@@ -502,13 +495,20 @@ def main():
         except Exception as e:
             print(f"[SKIP] {source_repo}: {e}")
 
-    # Ambil URL langsung PP iBaal (avatars.githubusercontent.com, bukan link redirect)
+    # Download PP iBaal langsung ke folder icons/ agar dibaca mulus di LCSign
     owner_name = own_repo.split("/")[0]
+    store_icon_url = f"https://github.com/{owner_name}.png"
     try:
         owner_info = gh_api(f"https://api.github.com/users/{owner_name}", token)
-        owner_avatar = owner_info.get("avatar_url") or f"https://github.com/{owner_name}.png"
-    except Exception:
-        owner_avatar = f"https://github.com/{owner_name}.png"
+        avatar_api_url = owner_info.get("avatar_url") or store_icon_url
+        avatar_bytes = download_bytes(avatar_api_url)
+        ext = "jpg" if avatar_bytes.startswith(b"\xff\xd8") else "png"
+        store_icon_file = ICONS_DIR / f"store-icon.{ext}"
+        store_icon_file.write_bytes(avatar_bytes)
+        store_icon_url = f"https://raw.githubusercontent.com/{own_repo}/main/icons/store-icon.{ext}"
+        print(f"[STORE-ICON] Disimpan ke {store_icon_file}")
+    except Exception as e:
+        print(f"[WARN] Gagal simpan PP store: {e}")
 
     altsource = {
         "name": "iBaal CERT Store",
@@ -520,7 +520,10 @@ def main():
             "feed stays fresh without manual source hunting. Need an Apple Developer "
             "Certificate? Visit ibaal.my.id"
         ),
-        "iconURL": owner_avatar,
+        "iconURL": store_icon_url,
+        "sourceImageURL": store_icon_url,
+        "imageURL": store_icon_url,
+        "icon": store_icon_url,
         "website": "https://ibaal.my.id",
         "tintColor": "#007AFF",
         "news": [
