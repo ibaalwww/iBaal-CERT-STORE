@@ -7,6 +7,15 @@
   "sourceImageURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
   "imageURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
   "icon": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
+  "iconUrl": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
+  "headerURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
+  "sourceIconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
+  "avatarURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
+  "logoURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg",
+  "META": {
+    "repoName": "iBaal CERT Store",
+    "repoIcon": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/store-icon.jpg"
+  },
   "website": "https://ibaal.my.id",
   "tintColor": "#007AFF",
   "news": [
