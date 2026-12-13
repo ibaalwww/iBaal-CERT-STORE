@@ -524,6 +524,15 @@ def main():
         "sourceImageURL": store_icon_url,
         "imageURL": store_icon_url,
         "icon": store_icon_url,
+        "iconUrl": store_icon_url,
+        "headerURL": store_icon_url,
+        "sourceIconURL": store_icon_url,
+        "avatarURL": store_icon_url,
+        "logoURL": store_icon_url,
+        "META": {
+            "repoName": "iBaal CERT Store",
+            "repoIcon": store_icon_url,
+        },
         "website": "https://ibaal.my.id",
         "tintColor": "#007AFF",
         "news": [
