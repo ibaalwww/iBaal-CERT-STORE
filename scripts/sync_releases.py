@@ -86,30 +86,33 @@ def main():
 
         raw_tag = release.get("tag_name") or "latest"
         repo_short = source_repo.split("/")[-1]
-        # 1 tag per aplikasi agar versi baru menumpuk sebagai aset di release aplikasi yang sama
         app_tag = sanitize_tag(f"{repo_short}-latest")
 
         existing_rel = get_release_by_tag(own_repo, app_tag, token)
-        existing_asset_names = set()
+        existing_map = {}
         if existing_rel:
-            existing_asset_names = {a.get("name", "") for a in existing_rel.get("assets", [])}
+            existing_map = {
+                a.get("name", ""): a.get("size", 0)
+                for a in existing_rel.get("assets", [])
+            }
 
         downloaded_paths = []
-        for asset in ipa_assets:
-            base_name = asset["name"]
-            stem, ext = os.path.splitext(base_name)
-            versioned_name = sanitize_tag(f"{stem}-{raw_tag}") + ext
+        has_change = False
 
-            if versioned_name in existing_asset_names or base_name in existing_asset_names:
+        for asset in ipa_assets:
+            clean_name = asset["name"]
+            size = asset.get("size", 0)
+            if existing_map.get(clean_name) == size and existing_rel:
                 continue
 
-            dest = DOWNLOAD_DIR / versioned_name
-            print(f"[DOWNLOAD] {source_repo} ({raw_tag}) -> {versioned_name}")
+            dest = DOWNLOAD_DIR / clean_name
+            print(f"[DOWNLOAD] {source_repo} ({raw_tag}) -> {clean_name}")
             download_file(asset["browser_download_url"], dest, token)
             downloaded_paths.append(str(dest))
+            has_change = True
 
-        if not downloaded_paths:
-            print(f"[UP-TO-DATE] {source_repo} ({raw_tag}) sudah tersimpan")
+        if not has_change:
+            print(f"[UP-TO-DATE] {source_repo} ({raw_tag}) sudah paling baru")
             continue
 
         title = f"{repo_short} ({raw_tag})"
