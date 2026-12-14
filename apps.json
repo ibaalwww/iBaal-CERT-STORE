@@ -800,12 +800,19 @@
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-facet.png",
       "tintColor": "#007AFF",
-      "version": "0.2.2",
-      "versionDate": "2026-12-14T10:12:54Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
-      "size": 1549340,
+      "version": "0.2.3",
+      "versionDate": "2026-12-14T12:46:40Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Disp",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+      "size": 1597951,
       "versions": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-14T12:46:40Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Disp",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+          "size": 1597951
+        },
         {
           "version": "0.2.2",
           "date": "2026-12-14T10:12:54Z",
@@ -868,13 +875,6 @@
           "localizedDescription": "- 紧急修复：状态栏隐藏图标（定位/专注模式/静音铃铛）使用系统精确子类编码，修复勾选后导致 SpringBoard 崩溃进恢复模式的问题\n- 备份与还原加固：还原前校验备份完整性、保留原始偏好值（#3）；关闭最后一个隐藏图标时自动恢复原归档（#4）",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.5/Facet_0.1.5.ipa",
           "size": 752203
-        },
-        {
-          "version": "0.1.3",
-          "date": "2026-12-12T12:37:44Z",
-          "localizedDescription": "- 修复：状态栏诊断支持解析二进制归档运营商名称，升级后可直接重新应用已保存配置（#2）\n- 修复：钱包卡面预览窗口缩放时保持裁剪中心点不偏移，优化进度浮层边距（#1）",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.3/Facet_0.1.3.ipa",
-          "size": 731738
         }
       ]
     },
@@ -1434,12 +1434,19 @@
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kolbicz-wqfiles.png",
       "tintColor": "#007AFF",
-      "version": "0.9.71",
-      "versionDate": "2026-12-13T16:35:50Z",
-      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-      "size": 3893984,
+      "version": "0.9.72",
+      "versionDate": "2026-12-14T12:59:46Z",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nThe Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths, Exclude takes effect on the first tap, and many dialogs that stayed in English are now translated. New installations start with Flow.\n\n## New\n\n- **Home on every folder:** the house button is on every folder screen and goes to the Home start screen in one tap, also from the Apps, Clean and Backups tabs",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+      "size": 3983302,
       "versions": [
+        {
+          "version": "0.9.72",
+          "date": "2026-12-14T12:59:46Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nThe Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths, Exclude takes effect on the first tap, and many dialogs that stayed in English are now translated. New installations start with Flow.\n\n## New\n\n- **Home on every folder:** the house button is on every folder screen and goes to the Home start screen in one tap, also from the Apps, Clean and Backups tabs",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "size": 3983302
+        },
         {
           "version": "0.9.71",
           "date": "2026-12-13T16:35:50Z",
@@ -1502,13 +1509,6 @@
           "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button, **Compare with Current Data…**. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n  - No",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
           "size": 2411848
-        },
-        {
-          "version": "0.9.32",
-          "date": "2026-11-30T11:23:15Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.com/kolbicz/WQFiles/issues/78)). In **Apps**, tap an app → **App Groups… (n)** to see the groups it probably uses, with their sizes.\n  - Each group has **Back Up Data**, **Restore Backup**, **Share Lat",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "size": 2368670
         }
       ]
     },
@@ -1996,12 +1996,19 @@
       "localizedDescription": "Telegram-iOS",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/regramdev-regram-ios.png",
       "tintColor": "#007AFF",
-      "version": "13.5-b34671",
-      "versionDate": "2026-12-10T16:56:41Z",
-      "versionDescription": "## 更新内容\n\n### 问题修复\n- **拷贝图片与媒体保存**：\n  - 修复聊天长按菜单、相册单图、阅后即焚替代菜单、快捷回复与大图预览页拷贝图片失效的问题，优先取已缓存的最高分辨率规格（高清 `w` / 展示 `y`）并支持未压缩图片文件。\n  - 修复大图预览中同消息元数据刷新打断拷贝、后台写剪贴板线程异常及强制 JPEG UTI 导致失败的问题。\n  - 修复 iOS PhotoKit 拒绝保存原始 WebP 的问题（保存前自动转码为 PNG）；保存或权限失败时正确提示失败，不再误报「已保存」；补齐受保护私聊消息的处理逻辑。\n- **聊天文件夹同步（#46）**：\n  - 修复与官方客户端同账号登录时聊天文件夹缺少会话的问题：三路合并与实时推送比较时忽略本地文件夹标签颜色叠加，非真 Premium 账号上传时自动剥离 `color` 并跳过无效的标签开关请求。\n  - 新增持久化迁移版本，从 `b34667–b34670` 升级后首次拉取将安全自愈恢复服务端完整的文件夹会话（不覆盖服务端数据）；同时将缺失会话补拉扩展到 `includePeers` 并对齐 Saved Messages 归类。\n- **并发与健壮性修复**：修复 `AppDelegate` 和媒体转换清理中的并发竞态、加固 `RGUpdateSigner` 解压路径遍历检查，并修复本地礼物外观解码、加群文件夹选择器、设置/过滤规则备份导入、书签滑动删除及多语言缺失键。\n\n### 120Hz ProMotion 与流畅度优化\n- 为 `CoreList` 交互拖动、弹簧与尺寸过渡、旧版 `ListView`、导航转场关键帧、Header 动画、`MediaGrid`、`SparseItemGrid`、`MessageWidget` 及多选拖拽自动滚动（含 `dt` 步长缩放）统一接入自适应 `80..maxFps` ProMotion 帧率范围；渲染服务端惯性飞行期间将主线程采样控制在 `30..60Hz`，避免主线程过载掉帧。\n- 消除聊天记录滚动时每帧的 `O(K^2)` 坐标查找，将 `CoreVirtualListView` 优化为 `O(1)` 窗口索引与 `O(N)` diff，扩大聊天预加载带，减少 `ChatListV2` 无关重绘与重复计算。\n\n### 13.5 新版界面",
-      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34671/Reza-13.5-b34671.ipa",
-      "size": 133464338,
+      "version": "13.5-b34672",
+      "versionDate": "2026-12-14T11:45:29Z",
+      "versionDescription": "## 更新内容\n\n### 问题修复\n- **重签 / 企业签包启动闪退**：\n  - 放宽 iOS 侧 `PasscodeEnvironment.configure` 对已授权 App Group 标识符的校验（允许不带 `\"group.\"` 前缀的非空已授权标识），并在 `RGAppGroupIdentifier` 中过滤空 Bundle ID 与空授权候选，修复重签/企业签包冷启动即触发 `invalidAppGroupIdentifier` 崩溃的问题。\n- **频道开启 ReSieve 向上翻页卡死（#48）**：\n  - 使用显式过滤刷新标记与 `beforeNext` 追踪的 overlay 版本替代竞态刷新 token，收紧纯过滤刷新的跳过条件（核对 `locationInput`、`isLoading`、`earlierId`、`laterId`、`holeEarlier`、`holeLater`、`anchorIndex` 及过滤统计），防止 `listView.opaqueTransactionState` 停滞。\n  - `.FillHole` 补洞期间不再挂载异步过滤刷新与 ReSieve 预处理，修复补洞 location ID 冲突并保留有界窗口扩张；限制双向导航窗口扩张上限并将 ReSieve `.historyView` 缓存容量提升至 `1024`。\n  - 修复高卡片同时触达上下边缘及 `laterId == nil` 时向上翻页被拉回最新端或死锁的问题，支持边缘再次拖动时重新触发分页。\n- **ReSieve 10,000 条上限死锁、去重与卡顿修复（#48、#49）**：\n  - 达到 10,000 条样本上限时（自动收集或手动纠错保存），自动按时间轮换清理最早的「待确认」记录，**绝不自动删除已确认纠错**；仅当全部 10,000 条均为已确认记录时才提示容量已满。\n  - 同一会话内重复命中的相同文本/按钮自动合并去重并递增命中次数（列表展示 `×N`），不再重复生成大量文件。\n  - 过滤记录页改为内存增量更新（保存、删除、左滑确认、批量确认及开关切换均不再全量重载磁盘 10,000 条文件），消除点击确认时的明显卡顿。\n\n### 功能改进\n- **ReSieve 批量管理、纠错范围与按会话记录控制（#48、#49）**",
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34672/Reza-13.5-b34672.ipa",
+      "size": 133504751,
       "versions": [
+        {
+          "version": "13.5-b34672",
+          "date": "2026-12-14T11:45:29Z",
+          "localizedDescription": "## 更新内容\n\n### 问题修复\n- **重签 / 企业签包启动闪退**：\n  - 放宽 iOS 侧 `PasscodeEnvironment.configure` 对已授权 App Group 标识符的校验（允许不带 `\"group.\"` 前缀的非空已授权标识），并在 `RGAppGroupIdentifier` 中过滤空 Bundle ID 与空授权候选，修复重签/企业签包冷启动即触发 `invalidAppGroupIdentifier` 崩溃的问题。\n- **频道开启 ReSieve 向上翻页卡死（#48）**：\n  - 使用显式过滤刷新标记与 `beforeNext` 追踪的 overlay 版本替代竞态刷新 token，收紧纯过滤刷新的跳过条件（核对 `locationInput`、`isLoading`、`earlierId`、`laterId`、`holeEarlier`、`holeLater`、`anchorIndex` 及过滤统计），防止 `listView.opaqueTransactionState` 停滞。\n  - `.FillHole` 补洞期间不再挂载异步过滤刷新与 ReSieve 预处理，修复补洞 location ID 冲突并保留有界窗口扩张；限制双向导航窗口扩张上限并将 ReSieve `.historyView` 缓存容量提升至 `1024`。\n  - 修复高卡片同时触达上下边缘及 `laterId == nil` 时向上翻页被拉回最新端或死锁的问题，支持边缘再次拖动时重新触发分页。\n- **ReSieve 10,000 条上限死锁、去重与卡顿修复（#48、#49）**：\n  - 达到 10,000 条样本上限时（自动收集或手动纠错保存），自动按时间轮换清理最早的「待确认」记录，**绝不自动删除已确认纠错**；仅当全部 10,000 条均为已确认记录时才提示容量已满。\n  - 同一会话内重复命中的相同文本/按钮自动合并去重并递增命中次数（列表展示 `×N`），不再重复生成大量文件。\n  - 过滤记录页改为内存增量更新（保存、删除、左滑确认、批量确认及开关切换均不再全量重载磁盘 10,000 条文件），消除点击确认时的明显卡顿。\n\n### 功能改进\n- **ReSieve 批量管理、纠错范围与按会话记录控制（#48、#49）**",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34672/Reza-13.5-b34672.ipa",
+          "size": 133504751
+        },
         {
           "version": "13.5-b34671",
           "date": "2026-12-10T16:56:41Z",
@@ -2064,13 +2071,6 @@
           "localizedDescription": "## 更新内容\n\n- 加快 ReSieve 在主页、置顶和聊天内容中的过滤反馈：模型推理与刷新分开，明确规则和已有结果先处理，减少排队等待。\n- 已完成的模型判断可以跨重启复用，消息变化或缓存失效后重新识别；人工纠正仍优先，缓存文件不保存消息正文。\n- 已确认样本增加索引，减少启动时对待确认记录的读取，保留原有记录、纠错和导出格式。\n- 复用相同模型窗口，控制缓存占用，减少重复计算，保留低电量与热状态调度。\n- 修正样本页连续刷新时，旧的异步结果覆盖新记录的问题。\n\n## 构建与验证\n\n- Xcode 27.1，完整 `//Telegram:Regram` arm64 Release 本地构建通过。\n- 78 项过滤模块测试、86 项项目检查，以及过滤桥接、主页预览、排队和重启专项回归通过。\n- 主应用、六个扩展、严格 ad-hoc 签名、三语与模型资源、12 份匹配 dSYM 校验通过。\n- 七个 Bundle 的安装身份、完整 entitlements 和 URL schemes 与 b34661 一致。\n\n应用构建源码：`479c438d7ffabaafdc4877aa5cfc35b41cdd3523`。Release 所在提交仅追加验证与发布文档，安装包沿用该构建产物。\n\n文件：`Regram-13.2-b34662.ipa`  \n大小：`103770926` 字节  \nSHA-256：`2c8d723dda129a33a07bf8838ffb965abb189a14a33760eb0fda23a6ffdc9f03`",
           "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34662/Regram-13.2-b34662.ipa",
           "size": 103770926
-        },
-        {
-          "version": "13.2-b34661",
-          "date": "2026-11-16T11:25:59Z",
-          "localizedDescription": "## 更新内容\n\n- 新增 ReSieve 本机广告识别，覆盖频道、群聊、置顶消息和主页摘要。消息在本机处理。\n- 混合消息保留正常正文，清理确认的推广片段及对应链接、按钮；整条广告连同附带媒体隐藏，不显示“已过滤广告”提示。\n- 设置增加「过滤记录与纠错」，可查看自动记录、纠正误判，也可从消息长按菜单手动加入漏判样本。入口统一使用 ReSieve 名称。\n- 改善主页过滤后的摘要等待：正常消息确认后逐条更新，取消过期任务，修正加载时的短暂空白与过滤后的未读收尾。\n- 回复预览同步清理已过滤内容；自动显示剧透扩展到回复／引用预览及相关缩略图。\n- 复用跨页面识别结果，限制缓存和后台工作，按低电量与热状态调整处理节奏。\n\nReSieve 1.1.0 模型、推理说明和来源署名已放在 [ReSieve 仓库](https://github.com/RegramDev/ReSieve)。\n\n## 构建与验证\n\n- Xcode 27.1，完整 `//Telegram:Regram` arm64 Release 本地构建通过。\n- 86 项项目检查、过滤桥接及主页预览专项回归通过。\n- 主应用、六个扩展、严格 ad-hoc 签名、三语与模型资源、12 份匹配 dSYM 校验通过。\n- 七个 Bundle 的安装身份、完整 entitlements 和 URL schemes 与 b34652 一致。\n\n应用构建源码：`0d4d12fbce1cd3c63abaef904fdc22b01875eff2`。Release 所在提交仅追加 README 和更新记录，安装包沿用该构建产物。\n\n文件：`Regram-13.2-b34661.ipa`  \n大小：`103739533` 字节  \nSHA-256：`6899009117582100a01b07d3a40e67d9e37af3e8376087433051a123e2ef5efa`",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34661/Regram-13.2-b34661.ipa",
-          "size": 103739533
         }
       ]
     },
