@@ -800,12 +800,33 @@
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-facet.png",
       "tintColor": "#007AFF",
-      "version": "0.1.10",
-      "versionDate": "2026-12-13T14:09:45Z",
-      "versionDescription": "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)（`hotd0g` 激活助手）导出的沙盒扩展 Token，单显式 App ID 证书下可任意修改 Bundle ID 与其他 `hotd0g` 工具共存。\n- 在「鸣谢与开源许可」及 README 中补充致谢 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)。",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
-      "size": 980404,
+      "version": "0.2.2",
+      "versionDate": "2026-12-14T10:12:54Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
+      "size": 1549340,
       "versions": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-14T10:12:54Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
+          "size": 1549340
+        },
+        {
+          "version": "0.2.1",
+          "date": "2026-12-14T05:15:38Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
+          "size": 1545858
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-14T05:00:22Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.0/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **AI Home Organizer**: reads and writes the Home Screen layout directly via `hotd0g` — no pairing, no computer, no VPN tunnel — and applies via a NeoSpring refresh.\n  - Conversational organizing over any OpenAI-compatible endpoint (SSE streaming; works with DeepSeek / OpenAI / OpenRouter / Gemini, etc.) with a customizable style prompt; live reasoning display with a \"Thinking Ns / Thought for Ns\" timer, collapsed by default and expandable to the full chain.\n  - Composer uses native iOS 26 Liquid Glass (interactive), expands to a large editor on focus, switches models from a picker, attaches reference images (vision models), and the send button becomes a stop button while generating.\n  - Preview before applying: the chat renders a miniature of the resulting layout plus each folder's contents; nothing is written until you confirm.\n  - When a request can't be met or has several approaches, th",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.0/Facet_0.2.0.ipa",
+          "size": 1544133
+        },
         {
           "version": "0.1.10",
           "date": "2026-12-13T14:09:45Z",
@@ -854,27 +875,6 @@
           "localizedDescription": "- 修复：状态栏诊断支持解析二进制归档运营商名称，升级后可直接重新应用已保存配置（#2）\n- 修复：钱包卡面预览窗口缩放时保持裁剪中心点不偏移，优化进度浮层边距（#1）",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.3/Facet_0.1.3.ipa",
           "size": 731738
-        },
-        {
-          "version": "0.1.2",
-          "date": "2026-12-12T12:30:43Z",
-          "localizedDescription": "- 修复：iOS 27 状态栏覆盖（运营商名、电量、Wi-Fi）归档编码类型错误导致不生效的问题",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.2/Facet_0.1.2.ipa",
-          "size": 728075
-        },
-        {
-          "version": "0.1.1",
-          "date": "2026-12-12T12:23:34Z",
-          "localizedDescription": "新增：修改桌面应用图标（支持选择桌面应用、正方形拖动缩放裁剪、自动隐藏原图标并原地替换，以及单条或一键还原原始布局）。",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.1/Facet_0.1.1.ipa",
-          "size": 728084
-        },
-        {
-          "version": "0.1.0",
-          "date": "2026-12-12T11:38:23Z",
-          "localizedDescription": "[English](https://github.com/huami1314/Facet/blob/v0.1.0/CHANGELOG.md) | 简体中文\n\n**Facet** 首个正式版本发布（支持 **iOS 16.0 – 27.3 RC**）。\n\n### 功能\n\n- **钱包卡面**：扫描 `.pkpass` 卡面，二级详情页支持一键还原原始卡面与历史备份；选图支持单指拖动、双指缩放裁剪（`1536×969`），写入前自动备份并失效钱包缓存\n- **状态栏覆盖**：支持主/副卡运营商名称、蜂窝信号格数、时钟文字、电量百分比、Wi-Fi 格数；iOS 27+ 走 `StatusBarOverrides.archive` 归档，还原时提示立刻重启避免回写\n- **系统偏好开关**：支持状态栏显示构建号、冻结时钟秒针、Metal 性能 HUD、配件开发者模式，应用/还原后通过 NeoSpring 刷新生效\n- **通话录音提示音**：一键静音通话录音开始/结束提示音，首次修改前自动备份、随时还原\n- **NeoSpring & 多语言**：内置 WebKit 刷新 SpringBoard、运行日志与英/简/繁三语\n\n### 安装说明\n\n- 无需 App Group 或配对文件。\n- 自签名时请确保 **Bundle ID 与描述文件的 App ID 一致**（或使用通配描述文件），也可以直接使用 **SideStore、AltStore 或 LiveContainer** 安装。",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.0/Facet_0.1.0.ipa",
-          "size": 605387
         }
       ]
     },
@@ -951,12 +951,19 @@
       "localizedDescription": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/ichitaso-regitela.png",
       "tintColor": "#007AFF",
-      "version": "1.0.9",
-      "versionDate": "2026-12-06T20:19:06Z",
-      "versionDescription": "## What's New\r\n\r\n- **Restore**: shows a warning when the backup has keychain data, which isn't restored. Some apps may ask you to log in again.\r\n- If an app doesn't look right after restoring over it, delete and reinstall the app, then restore again.\r\n\r\n## Installation\r\n\r\nInstall the IPA with [iLoader](https://github.com/nab138/iloader) or [AltStore Classic](https://altstore.io). Impactor is no longer developed. Sideloadly still doesn't work, because it removes the App Group.",
-      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
-      "size": 3863425,
+      "version": "1.1.0",
+      "versionDate": "2026-12-13T21:39:13Z",
+      "versionDescription": "## What's New in 1.1.0\r\n\r\n- **Call Recording Tone**: a new tweak that replaces the tones iOS plays when call recording starts and stops with silence of the same length. It works sideloaded on iOS 26 and 27 through the hotd0g sandbox escape, and on jailbroken devices (call recording itself needs iOS 18.1). iOS 27 sideloaded and jailbreak are tested; iOS 26 sideloaded is not tested yet. The silenced tones are locked so iOS can't rebuild them on a restart; the originals are backed up and can be restored. Some places require everyone on a call to be told it is recorded - use this only where that's allowed.\r\n- **Browse the mobile home**: sideloaded on iOS 26 and 27 you can open /var/mobile's Containers, Media and Library, reached read-write through the hotd0g sandbox escape, even when iCloud Drive is off. App containers are listed by name in the Containers section. iOS 27 is tested; iOS 26 sideloaded is not tested yet.\r\n- **File viewers**: files open in a viewer that fits them - text editor",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
+      "size": 4098466,
       "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-13T21:39:13Z",
+          "localizedDescription": "## What's New in 1.1.0\r\n\r\n- **Call Recording Tone**: a new tweak that replaces the tones iOS plays when call recording starts and stops with silence of the same length. It works sideloaded on iOS 26 and 27 through the hotd0g sandbox escape, and on jailbroken devices (call recording itself needs iOS 18.1). iOS 27 sideloaded and jailbreak are tested; iOS 26 sideloaded is not tested yet. The silenced tones are locked so iOS can't rebuild them on a restart; the originals are backed up and can be restored. Some places require everyone on a call to be told it is recorded - use this only where that's allowed.\r\n- **Browse the mobile home**: sideloaded on iOS 26 and 27 you can open /var/mobile's Containers, Media and Library, reached read-write through the hotd0g sandbox escape, even when iCloud Drive is off. App containers are listed by name in the Containers section. iOS 27 is tested; iOS 26 sideloaded is not tested yet.\r\n- **File viewers**: files open in a viewer that fits them - text editor",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
+          "size": 4098466
+        },
         {
           "version": "1.0.9",
           "date": "2026-12-06T20:19:06Z",
@@ -1019,13 +1026,6 @@
           "localizedDescription": "> [!IMPORTANT]\r\n> Install the IPA with [Impactor](https://github.com/claration/impactor/releases). Regitela does not work when installed with Sideloadly, because Sideloadly signs the app without its App Group.\r\n\r\n- **Region**: choose the target region from a list instead of US only: US, JP, CN, HK, TW, KR, GB, DE, FR, CA, AU, SG and IN (#2). As before, only the RegionInfo key the device already has is changed, and Restore Original returns to the values from before the first change.\r\n\r\nSupports iOS 26.0 - 26.7.2 and 27.0 - 27.2 (Supervised Mode, Region and Browse need iOS 27).\r\n\r\nBased on [worse_query](https://github.com/forcequitOS/worse_query) by forcequit. GPL-3.0.",
           "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.1/Regitela_1.0.1.ipa",
           "size": 3533022
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-11-10T21:02:46Z",
-          "localizedDescription": "Initial release.\r\n\r\n> [!IMPORTANT]\r\n> Install the IPA with [Impactor](https://github.com/claration/impactor/releases). Regitela does not work when installed with Sideloadly, because Sideloadly signs the app without its App Group.\r\n\r\n- **IPA**: iOS 26.0 - 26.7.2 and 27.0 - 27.2 (Supervised Mode, Region and Browse need iOS 27)\r\n- **.deb**: rootless jailbreak, iOS 17.0 and later\r\n\r\nFeatures: Supervised Mode, Region (US / LL), Browse, Containers and the original worse_query tools. Localized into 17 languages.\r\n\r\nBased on [worse_query](https://github.com/forcequitOS/worse_query) by forcequit. GPL-3.0.",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.0/Regitela_1.0.0.ipa",
-          "size": 3528667
         }
       ]
     },
@@ -1081,12 +1081,19 @@
       "localizedDescription": "YTMACE is a free, open-source YouTube Music enhancer and downloader for iOS with background playback, no ads, SponsorBlock, Return YouTube Dislike, and Liquid Glass.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/itzzace-ytmace.png",
       "tintColor": "#007AFF",
-      "version": "0.1.3",
-      "versionDate": "2026-12-12T04:24:30Z",
-      "versionDescription": "⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Light theme: choose Dark, Light or Follow System in Appearance\n• Picture in Picture for videos (Player › Playback)\n• Volume Boost: go past 100% with the volume bar or a side swipe\n• Swipe on the artwork to change volume or brightness\n• Settings are split into Playback & Ads, Player, Downloads and Appearance\n\nFixed:\n• Downloads work again on accounts with a Premium trial\n• The \"ad-free music\" banner on Home is hidden with Block Premium Prompts\n\nThe IPA is built on YouTube Music 9.49 and needs iOS 17 or newer.",
-      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.1.3/YTMACE_0.1.3_YouTubeMusic_9.49.2.ipa",
-      "size": 104810444,
+      "version": "0.1.4",
+      "versionDate": "2026-12-13T21:39:42Z",
+      "versionDescription": "⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Built on YouTube Music 9.50\n• Pause and resume downloads from the Downloads list\n• Start From Beginning: play downloads from the start (Downloads settings)\n• YTMACE Compact tab bar option (Liquid Glass › Tab Bar)\n• Explore can be added as a tab (Tabs)\n• Upgrade tab is hidden by default\n• Cast to TVs on sideloaded installs\n\nFixed:\n• Liked Music downloads only got about 20 songs\n• Tab bar is black with OLED on\n• Removed the YouTube tab bar option, which was broken\n\nThe IPA is built on YouTube Music 9.50 and needs iOS 17 or newer.",
+      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.1.4/YTMACE_0.1.4_YouTubeMusic_9.50.2.ipa",
+      "size": 105209684,
       "versions": [
+        {
+          "version": "0.1.4",
+          "date": "2026-12-13T21:39:42Z",
+          "localizedDescription": "⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Built on YouTube Music 9.50\n• Pause and resume downloads from the Downloads list\n• Start From Beginning: play downloads from the start (Downloads settings)\n• YTMACE Compact tab bar option (Liquid Glass › Tab Bar)\n• Explore can be added as a tab (Tabs)\n• Upgrade tab is hidden by default\n• Cast to TVs on sideloaded installs\n\nFixed:\n• Liked Music downloads only got about 20 songs\n• Tab bar is black with OLED on\n• Removed the YouTube tab bar option, which was broken\n\nThe IPA is built on YouTube Music 9.50 and needs iOS 17 or newer.",
+          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.1.4/YTMACE_0.1.4_YouTubeMusic_9.50.2.ipa",
+          "size": 105209684
+        },
         {
           "version": "0.1.3",
           "date": "2026-12-12T04:24:30Z",
@@ -1125,12 +1132,19 @@
       "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/k007-k-bitchord.png",
       "tintColor": "#007AFF",
-      "version": "1.3.5",
-      "versionDate": "2026-12-12T19:07:49Z",
-      "versionDescription": "## Changes in v1.3.5 (Build 18)\n\n- **Third-Party Signer Widget Fix (`496cbac`):**\n  - Switched Home Screen and Lock Screen widgets from `AppIntentConfiguration` to `StaticConfiguration` so widgets render and load reliably across third-party signers (FlareStore, Feather, ESign, etc.), reading style settings automatically from **Settings → Widgets**.\n- **Explicit `[E]` Badge & Live Activity (`4d89308`):**\n  - Fixed Now Playing `[E]` placement so the badge sits cleanly beside short track titles instead of colliding with the Heart button.\n  - Added the `E` badge to Expanded Dynamic Island and Lock Screen Live Activity views, and populated `MPMediaItemPropertyIsExplicit` for system Now Playing surfaces.\n- **Lyrics Upgrades (`d94c1f5`, `22f64a7`):**\n  - Added **lrc.red** (`LrcRedProvider`) for direct syllable/word-synced Apple Music TTML lookups with shared per-lookup document fetching across `lrc.red` and `BiniLyrics`.\n  - Added **YouTube Music timed lyrics** (`ANDROID_MUSIC` `timedLyricsDa",
-      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.5/BitChord-v1.3.5.ipa",
-      "size": 51276578,
+      "version": "1.3.6",
+      "versionDate": "2026-12-14T08:13:46Z",
+      "versionDescription": "## BitChord for iOS 1.3.6 (build 19)\n\n[Download BitChord-v1.3.6.ipa](https://github.com/K007-K/BitChord/releases/download/v1.3.6/BitChord-v1.3.6.ipa) for iPhone and iPad running iOS or iPadOS 17 or later. Sign the IPA with your sideloading tool, or add the [BitChord source](https://bitchord-ios.vercel.app/apps.json) to AltStore Classic, SideStore or FlareStore.\n\n### Audio and playback\n- Choose **Auto**, **Opus** or **AAC** under **Settings → Audio quality → YouTube audio format**. BitChord can play YouTube WebM Opus streams and cache them for playback.\n- Signed in with YouTube Premium? Enable **YouTube Premium audio** under **Account & integrations** to request higher-quality audio when available. The actual bitrate depends on the track and account. [#5](https://github.com/K007-K/BitChord/issues/5)\n- Adjust playback speed from 0.5× to 2×, set a custom sleep timer with an optional ten-second fade, and choose whether to bypass loudness normalization on the built-in speaker.\n- Show total ",
+      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.6/BitChord-v1.3.6.ipa",
+      "size": 52010589,
       "versions": [
+        {
+          "version": "1.3.6",
+          "date": "2026-12-14T08:13:46Z",
+          "localizedDescription": "## BitChord for iOS 1.3.6 (build 19)\n\n[Download BitChord-v1.3.6.ipa](https://github.com/K007-K/BitChord/releases/download/v1.3.6/BitChord-v1.3.6.ipa) for iPhone and iPad running iOS or iPadOS 17 or later. Sign the IPA with your sideloading tool, or add the [BitChord source](https://bitchord-ios.vercel.app/apps.json) to AltStore Classic, SideStore or FlareStore.\n\n### Audio and playback\n- Choose **Auto**, **Opus** or **AAC** under **Settings → Audio quality → YouTube audio format**. BitChord can play YouTube WebM Opus streams and cache them for playback.\n- Signed in with YouTube Premium? Enable **YouTube Premium audio** under **Account & integrations** to request higher-quality audio when available. The actual bitrate depends on the track and account. [#5](https://github.com/K007-K/BitChord/issues/5)\n- Adjust playback speed from 0.5× to 2×, set a custom sleep timer with an optional ten-second fade, and choose whether to bypass loudness normalization on the built-in speaker.\n- Show total ",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.6/BitChord-v1.3.6.ipa",
+          "size": 52010589
+        },
         {
           "version": "1.3.5",
           "date": "2026-12-12T19:07:49Z",
@@ -1193,13 +1207,6 @@
           "localizedDescription": "## Changes in v1.1.0\n\n### Now Playing\n- **Best Part Jump Button:** Automatically detects the most-replayed segment from YouTube Music heatmaps with local caching (`best_parts.json`), surfaces a smoked iOS 26 Liquid Glass `♪ Best Part · M:SS ›` pill on Portrait & Landscape Now Playing, jumps directly to the hook in one tap, auto-hides once reached, and can be toggled under **Settings → Advanced**.\n\n### Widgets Overhaul\n- **Redesigned Styles Across All Sizes:** Updated Artwork, Liquid Glass (unified typography & 4×2 layout), Vinyl turntable, Minimal, and Lock Screen widgets with live previews in Settings.\n- **Samsung One UI & Adaptive Mode:** Added One UI player style with split poster backdrop, dynamic wavy 4×1 scrubber, and Media output deep link.\n- **Transparent Idle Home Screen Mode & Poster Dissolve:** Added Home Screen wallpaper alignment for transparent idle widgets and Legacy Mesh Gradient OFF poster dissolve matching on 4×1 widgets.\n- **App Group Remapping Fix:** Added `ALTAppGr",
           "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.1.0/BitChord-v1.1.0.ipa",
           "size": 48215386
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-12-02T12:11:48Z",
-          "localizedDescription": "## Changes in v1.0.9\n\n### Updates & Sideloading\n- **Upgraded In-App Updater:** Throttled native downloads, live MB progress & Cancel support, byte-size + SHA-256 verification, Markdown release notes, and 1-tap handoff to **eSign / Files**, **TrollStore**, **AltStore**, or **SideStore**.\n- **Signed Entitlements IPA:** Main app, Widget extension, and Share extension now carry signed App Group entitlements so AltStore/SideStore can remap them properly.\n\n### Features & UI Fixes\n- **Google Drive Backup:** Sync and merge Replay stats across Android & iOS via **Settings -> Your data -> Google Drive Backup**.\n- **Search Keyboard Back Button:** Added top-left back button on Search while keyboard is active to dismiss it cleanly.\n- **Settings Bottom Clearance:** Settings footer links (**GitHub**, **Developer**, **Discord**, **Website**) now scroll completely clear above the MiniPlayer.\n- **Widgets Settings:** Added eSign App Group guidance.",
-          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.0.9/BitChord-v1.0.9.ipa",
-          "size": 47204572
         }
       ]
     },
@@ -1297,12 +1304,19 @@
       "localizedDescription": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具 | 100% Read-Only iOS Sandbox Escape Scanner, IPA Auditor & Firmware CVE Guard",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kianuni-wqguard.png",
       "tintColor": "#007AFF",
-      "version": "1.3.6",
-      "versionDate": "2026-11-20T07:45:40Z",
-      "versionDescription": "## WQGuard v1.3.6 (Build 27)\n\n### Highlights / 更新摘要\n\n#### 1. Engine 2 Real-World IPA ZIP Compatibility Fix (Issue #2)\nResolved two real-world IPA scanning failures reported in [Issue #2](https://github.com/Kianuni/WQGuard/issues/2) while keeping strict archive integrity and anti-tampering checks enforced:\n- **Streaming `GPFlag` bit-3 (`0x0008`) without trailing Data Descriptor**: App Store / IPA repackagers frequently keep bit 3 set in Local File Headers even after populating Central Directory sizes and CRCs without emitting a trailing Data Descriptor (`descLen == 0`). `NativeZIPArchiveReader` now supports `descLen == 0` alongside 12/16/20/24-byte descriptors while continuing to reject contradictory non-zero Local Header bit-3 fields (`corruptHeader`).\n- **Deflated empty directories & NUL alignment padding**: Added support for `method == 8` empty directory entries (`uncompSize == 0`, `compSize <= 16`) and up to 64 KB of `0x00` alignment padding between entries.\n- **Uncompacted `.appex`",
-      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
-      "size": 2788591,
+      "version": "1.3.7",
+      "versionDate": "2026-12-14T06:27:38Z",
+      "versionDescription": "## WQGuard v1.3.7 (Build 28)\n\n### Highlights / 更新摘要\n\n#### 1. Fix Preinstalled Official Apple `iTunes Store` & Stock App Registry False Positive (Issue #3)\nResolved a false positive reported in [Issue #3](https://github.com/Kianuni/WQGuard/issues/3) on unmodified HK iPhone 17 `pymobiledevice3 apps list` JSON exports where Apple's preinstalled removable **iTunes Store** (`com.apple.MobileStore`) was flagged as high risk, while further strengthening spoofing defenses against third-party `com.apple.*` impersonation:\n- **Canonical Removable Apple Stock Inventory Expansion**: Added `com.apple.MobileStore` (`\"iTunes Store\"`) and 14 additional official Apple iOS/iPadOS first-party apps from Apple's Deployment Guide (`com.apple.rsvp` + internal group prefix `group.rsvp.`, `com.apple.music.classical`, `com.apple.visionproapp`, `com.apple.musicapps.remote`, `com.apple.FinalCutApp`, `com.apple.FinalCutApp.companion`, `com.apple.mobilelogic`, `com.apple.AppStoreConnect`, `com.apple.Research`, `com.",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+      "size": 2790172,
       "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-14T06:27:38Z",
+          "localizedDescription": "## WQGuard v1.3.7 (Build 28)\n\n### Highlights / 更新摘要\n\n#### 1. Fix Preinstalled Official Apple `iTunes Store` & Stock App Registry False Positive (Issue #3)\nResolved a false positive reported in [Issue #3](https://github.com/Kianuni/WQGuard/issues/3) on unmodified HK iPhone 17 `pymobiledevice3 apps list` JSON exports where Apple's preinstalled removable **iTunes Store** (`com.apple.MobileStore`) was flagged as high risk, while further strengthening spoofing defenses against third-party `com.apple.*` impersonation:\n- **Canonical Removable Apple Stock Inventory Expansion**: Added `com.apple.MobileStore` (`\"iTunes Store\"`) and 14 additional official Apple iOS/iPadOS first-party apps from Apple's Deployment Guide (`com.apple.rsvp` + internal group prefix `group.rsvp.`, `com.apple.music.classical`, `com.apple.visionproapp`, `com.apple.musicapps.remote`, `com.apple.FinalCutApp`, `com.apple.FinalCutApp.companion`, `com.apple.mobilelogic`, `com.apple.AppStoreConnect`, `com.apple.Research`, `com.",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+          "size": 2790172
+        },
         {
           "version": "1.3.6",
           "date": "2026-11-20T07:45:40Z",
@@ -1334,12 +1348,19 @@
       "localizedDescription": "iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkSword kernel primitive.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kolbicz-cyanide.png",
       "tintColor": "#007AFF",
-      "version": "1.41.0",
-      "versionDate": "2026-12-07T20:15:36Z",
-      "versionDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.41.0\n\nAuto-Close Switcher Cards, CarPlay without Siri as a one-tap tool, and fixes for SnowBoard Lite and M-series iPads.\n\n## New\n\n- **Auto-Close Switcher Cards (SpringBoard):** when one of the apps you choose quits, its App Switcher card is removed as if you had swiped it away. Works for any app whose process ends — it quits on its own, crashes or is closed by iOS — including apps that open another app and quit, which otherwise leave an empty card every time. Apps that are only in the background keep their card. Pick the apps from a searchable list with icons; a run sets it up, and it lasts until the next respring.\n- **SBCustomizer – choose the Dock app from a list:** pick the app for Auto-add to ",
-      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.41.0/Cyanide-1.41.0.ipa",
-      "size": 7383713,
+      "version": "1.42.0",
+      "versionDate": "2026-12-14T00:17:10Z",
+      "versionDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.42.0\n\nHide the \"Running your automation\" banner, and share the live log in one tap.\n\n## New\n\n- **Automation Banners (System tool):** Bluetooth, Wi-Fi, Location, Email and Message automations always show a \"Running your automation\" banner, and iOS doesn't list Shortcuts in Settings › Notifications, so it can't be turned off there. Tap **Hide Automation Banners** to turn Shortcuts' notifications off, as that switch would; the automations still run. It's a one-time action like OTA Updates, with no Run or Apply step: iOS saves the setting, so it stays after a respring and a reboot. **Show Automation Banners** turns them back on, and **Read Current Status** tells you which is set. It also hides Shortcut",
+      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
+      "size": 7389946,
       "versions": [
+        {
+          "version": "1.42.0",
+          "date": "2026-12-14T00:17:10Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.42.0\n\nHide the \"Running your automation\" banner, and share the live log in one tap.\n\n## New\n\n- **Automation Banners (System tool):** Bluetooth, Wi-Fi, Location, Email and Message automations always show a \"Running your automation\" banner, and iOS doesn't list Shortcuts in Settings › Notifications, so it can't be turned off there. Tap **Hide Automation Banners** to turn Shortcuts' notifications off, as that switch would; the automations still run. It's a one-time action like OTA Updates, with no Run or Apply step: iOS saves the setting, so it stays after a respring and a reboot. **Show Automation Banners** turns them back on, and **Read Current Status** tells you which is set. It also hides Shortcut",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
+          "size": 7389946
+        },
         {
           "version": "1.41.0",
           "date": "2026-12-07T20:15:36Z",
@@ -1402,13 +1423,6 @@
           "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.21.0 test 1 (build 1021004)\n\n**Test build for [#22](https://github.com/kolbicz/Cyanide/issues/22), not an update.** The update check and AltStore keep offering 1.21.0. Only install it if you were asked to.\n\nSame as [1.21.0](https://github.com/kolbicz/Cyanide/releases/tag/v1.21.0), plus:\n\n- **SnowBoard Lite on iOS 26:** icons shown in the App Library (Suggestions, Recent) came back unthemed after swiping back to the Home Screen and stayed that way for up to 30 seconds. SnowBoard Lite now re-themes the page as soon as it changes, as it already did on iOS 18.\n- Also included: the upcoming **CarPlay without Siri** package (off unless you turn it on).\n\nSHA-256 of Cyanide-1.21.0.ipa: `33078c85409bce878f2",
           "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.21.0-test1/Cyanide-1.21.0.ipa",
           "size": 7227593
-        },
-        {
-          "version": "1.21.0",
-          "date": "2026-11-17T14:40:50Z",
-          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.21.0\n\nClean what an app leaves behind, and get back to your folders faster.\n\n## New\n\n- **Your own folders and files in the Cache Cleaner** ([#18](https://github.com/kolbicz/Cyanide/issues/18)): in the File Browser, long-press a folder or file inside an app's data and choose **Add to Cache Cleaner**. Instagram, for example, keeps uploaded videos in `Library/Application Support/Instagram/VideoUpload` long after they're posted.\n  - When adding one, choose **Always Select** (selected after every scan and by Select All, like caches) or **Select by Hand** (you pick it each time). Long-press it in the Cache Cleaner under **Added by You** to switch **Select Automatically** later.\n  - A folder is emptied (t",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.21.0/Cyanide-1.21.0.ipa",
-          "size": 7219218
         }
       ]
     },
@@ -1592,12 +1606,19 @@
       "localizedDescription": "Overwrite CarPlay wallpaper caches with your own images.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/linkpass888-carcanvas.png",
       "tintColor": "#007AFF",
-      "version": "3.0.1",
-      "versionDate": "2026-12-13T06:42:26Z",
-      "versionDescription": "### 简体中文\n\n#### 新增\n- **锁定壁纸缓存。** 每张壁纸可单独锁定防系统清除，锁定按钮红色、锁定图带红色小锁角标；不锁定只能缓存 6 个，每锁定一个多存一个，最多 12 个全部存入；最多只能解锁 6 个，多了会被系统清除。顶部显示壁纸总数和已锁定／未锁定计数（未锁定达 6 个变红提醒），支持全部锁定／全部解锁。\n- **备份页。** 备份另起底部 tab（壁纸／备份／设置），显示备份总数，支持恢复全部；长按单个备份弹出预览图和恢复按钮，可单独恢复。备份只在第一次读到时保存、之后不再覆盖，壁纸被删备份也保留。\n- **清除后注销提示。** 清除 CarPlay 壁纸缓存完成后，可选择立即注销重载或稍后。\n\n#### 变更\n- **壁纸排版。** 改两列网格，按文件名排序（同名前缀挨着、Light 在 Dark 前），文件名尾部省略；取消点图片替换，改锁定／替换两按钮等宽、正常触发范围、纯文字；清空改为图片左下角 X，仅已替换时显示；「替换已应用」角标不再常驻；文件名下只留尺寸，不再显示缓存文件大小。\n- **备份排序。** 备份同样按文件名排序，Light 在 Dark 前。\n- **提示与指南。** 壁纸页和指南补上下载缓存与锁定规则：看不到壁纸先在 CarPlay 上切换壁纸下载缓存；满 12 个提示自动收起。清除缓存确认弹窗改从清除按钮处弹出。\n- **去掉车辆识别。** 缓存不分车辆，全部一起显示，不再读取配对记录。\n- **文件访问改走 hotd0g。** 全部文件读写统一走 hotd0g，连接改为直接重试各组合、不再先探测。\n- **README 清理。** 删掉旧漏洞相关说明（App Group 签名要求、worse_query 致谢、按车机区分说明）。\n\n### English\n\n#### Added\n- **Lock wallpaper caches.** Each wallpaper can be locked against system cleanup, with a red lock button and a red lock badge on locked previews. Without locking, only 6 wallpaper files are cached; each locked file lets y",
-      "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.1/CarCanvas-v3.0.1-unsigned.ipa",
-      "size": 853132,
+      "version": "3.0.2",
+      "versionDate": "2026-12-14T02:27:01Z",
+      "versionDescription": "### 简体中文\n\n#### 新增\n- **沙盒 Token（blobswap）。** 设置里可从剪贴板粘贴并激活 YangJiiii/blobswap（hotd0g 激活助手）的沙盒 Token，激活一次后用任意 Bundle ID 都能运行，无需与签名证书绑定的精确 App ID；可查看当前生效的 Token 路径，也可清除已导入的 Token。入口在设置指南下方。\n\n#### 修复\n- **清除缓存回滚时恢复锁定标记。** 清除失败回滚后，壁纸的锁定状态不再丢失。\n\n#### 变更\n- **致谢增加 YangJiiii / blobswap。**\n\n### English\n\n#### Added\n- **Sandbox Token (blobswap).** Paste and activate a sandbox token from YangJiiii/blobswap (the hotd0g activation helper) in Settings. Activate once and CarCanvas runs with any Bundle ID, no longer tied to the exact App ID in your signing certificate. View the active token paths or clear imported tokens. The entry sits under the guide in Settings.\n\n#### Fixed\n- **Lock flags restored when a cache clear rolls back.** If clearing fails and rolls back, wallpapers no longer lose their locked state.\n\n#### Changed\n- **Credits now include YangJiiii / blobswap.**\n\n### 日本語\n\n#### 追加\n- **サンドボックス Token（blobswap）。** 設定で YangJiiii/blobswap（hotd0g 有効化ヘルパー）のサンドボックス Token をクリップボードから貼り付けて有効化できます。一度有効化すれば、",
+      "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.2/CarCanvas-v3.0.2-unsigned.ipa",
+      "size": 864792,
       "versions": [
+        {
+          "version": "3.0.2",
+          "date": "2026-12-14T02:27:01Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **沙盒 Token（blobswap）。** 设置里可从剪贴板粘贴并激活 YangJiiii/blobswap（hotd0g 激活助手）的沙盒 Token，激活一次后用任意 Bundle ID 都能运行，无需与签名证书绑定的精确 App ID；可查看当前生效的 Token 路径，也可清除已导入的 Token。入口在设置指南下方。\n\n#### 修复\n- **清除缓存回滚时恢复锁定标记。** 清除失败回滚后，壁纸的锁定状态不再丢失。\n\n#### 变更\n- **致谢增加 YangJiiii / blobswap。**\n\n### English\n\n#### Added\n- **Sandbox Token (blobswap).** Paste and activate a sandbox token from YangJiiii/blobswap (the hotd0g activation helper) in Settings. Activate once and CarCanvas runs with any Bundle ID, no longer tied to the exact App ID in your signing certificate. View the active token paths or clear imported tokens. The entry sits under the guide in Settings.\n\n#### Fixed\n- **Lock flags restored when a cache clear rolls back.** If clearing fails and rolls back, wallpapers no longer lose their locked state.\n\n#### Changed\n- **Credits now include YangJiiii / blobswap.**\n\n### 日本語\n\n#### 追加\n- **サンドボックス Token（blobswap）。** 設定で YangJiiii/blobswap（hotd0g 有効化ヘルパー）のサンドボックス Token をクリップボードから貼り付けて有効化できます。一度有効化すれば、",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.2/CarCanvas-v3.0.2-unsigned.ipa",
+          "size": 864792
+        },
         {
           "version": "3.0.1",
           "date": "2026-12-13T06:42:26Z",
@@ -1889,12 +1910,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.1.5",
-      "versionDate": "2026-12-13T16:32:23Z",
-      "versionDescription": "```js\r\n\r\n1.改进：下载页-下载任务卡片-关于脱壳内容\r\n2.修复：改动一点代码，解决一下修改导致的bug\r\n\r\n```",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
-      "size": 74804412,
+      "version": "3.1.6",
+      "versionDate": "2026-12-14T01:11:36Z",
+      "versionDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
+      "size": 74832004,
       "versions": [
+        {
+          "version": "3.1.6",
+          "date": "2026-12-14T01:11:36Z",
+          "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
+          "size": 74832004
+        },
         {
           "version": "3.1.5",
           "date": "2026-12-13T16:32:23Z",
@@ -1957,13 +1985,6 @@
           "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.新增：完善多国语言字符串\r\n2.改进：修改一些已知错误\r\n\r\n```",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
           "size": 73472086
-        },
-        {
-          "version": "3.0.6",
-          "date": "2026-12-02T12:15:50Z",
-          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.修改：TF 页面，登录A账号，下拉刷新的时候，出现商店页面 B 账号的Apple 6 位数弹窗\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.6/APP_3.0.6.ipa",
-          "size": 73341804
         }
       ]
     },
@@ -2479,16 +2500,23 @@
       "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/wow-caicai-coda.png",
       "tintColor": "#007AFF",
-      "version": "0.1.6",
-      "versionDate": "2026-12-12T19:46:02Z",
-      "versionDescription": "### 新增\n\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在更多菜单中清除。\n- 新增 AMLL TTML 歌词源：优先使用人工校对的逐字歌词，和声以较小、较暗的字显示在主歌词下方；也可在歌词来源中手动选择。\n- 评论支持切换，查看同一首歌在不同平台的评论。\n- 「收藏」取代原来的红心与「添加到歌单」：一个面板列出所有「我喜欢」与歌单，自动匹配同一首歌后收藏或移除，也可在指定新建歌单并直接收藏。\n- 音乐库合并展示所有歌单，可选「合并显示」或「按平台分组」；支持长按播放、打开、重命名、删除或取消收藏，在指定平台新建歌单，以及拖动调整顺序。\n- 新增「运行日志」（设置 ›「诊断」）：记录启动、账号、播放与音源、下载、同步等操作以及发热、耗电与卡顿线索，可筛选、复制或导出后随问题反馈提交；不记录 Cookie、登录令牌或搜索词。\n- iOS 下载的歌曲改为保存在「文件」App 的「我的 iPhone › Coda › 下载」中，以「歌手 - 歌名」命名",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
-      "size": 11041413,
+      "version": "0.1.7",
+      "versionDate": "2026-12-14T03:56:52Z",
+      "versionDescription": "### 新增\r\n\r\n- 登录窗口支持「短信验证码」与「网页登录」。\r\n- 新增实验性功能「动态封面」（仅 iPhone竖屏，默认关闭，在设置 ›「通用」中开启）：按歌名、歌手与专辑名在 Apple Music 网页匹配动态封面。\r\n\r\n### 改进\r\n\r\n- Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。\r\n- iOS 18 以上统一迷你播放栏与打开播放页的缩放转场。\r\n\r\n### 修复\r\n\r\n- 修复 Mac 切换输出设备问题。\r\n- 修复 iOS 18 上音乐库快捷入口反复重新布局，导致应用持续占满 CPU 的问题。\r\n- 修复 iOS 18 竖屏打开或收起播放页时，从屏幕中央而不是迷你播放栏缩放的问题。\r\n- 修复 iOS 26 横屏收起播放页时，迷你播放栏先闪现白色底的问题。\r\n- 修复 iPhone 横屏启动时底部标签栏可能没有隐藏的问题。\r\n- 修复歌手页、专辑页等横向货架中，标题为两行的卡片上下被裁切的问题。\r\n- 修复 Mac 上鼠标悬停首页卡片时，放大的封面上下边缘被切平的问题。",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+      "size": 11253583,
       "versions": [
+        {
+          "version": "0.1.7",
+          "date": "2026-12-14T03:56:52Z",
+          "localizedDescription": "### 新增\r\n\r\n- 登录窗口支持「短信验证码」与「网页登录」。\r\n- 新增实验性功能「动态封面」（仅 iPhone竖屏，默认关闭，在设置 ›「通用」中开启）：按歌名、歌手与专辑名在 Apple Music 网页匹配动态封面。\r\n\r\n### 改进\r\n\r\n- Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。\r\n- iOS 18 以上统一迷你播放栏与打开播放页的缩放转场。\r\n\r\n### 修复\r\n\r\n- 修复 Mac 切换输出设备问题。\r\n- 修复 iOS 18 上音乐库快捷入口反复重新布局，导致应用持续占满 CPU 的问题。\r\n- 修复 iOS 18 竖屏打开或收起播放页时，从屏幕中央而不是迷你播放栏缩放的问题。\r\n- 修复 iOS 26 横屏收起播放页时，迷你播放栏先闪现白色底的问题。\r\n- 修复 iPhone 横屏启动时底部标签栏可能没有隐藏的问题。\r\n- 修复歌手页、专辑页等横向货架中，标题为两行的卡片上下被裁切的问题。\r\n- 修复 Mac 上鼠标悬停首页卡片时，放大的封面上下边缘被切平的问题。",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583
+        },
         {
           "version": "0.1.6",
           "date": "2026-12-12T19:46:02Z",
-          "localizedDescription": "### 新增\n\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在更多菜单中清除。\n- 新增 AMLL TTML 歌词源：优先使用人工校对的逐字歌词，和声以较小、较暗的字显示在主歌词下方；也可在歌词来源中手动选择。\n- 评论支持切换，查看同一首歌在不同平台的评论。\n- 「收藏」取代原来的红心与「添加到歌单」：一个面板列出所有「我喜欢」与歌单，自动匹配同一首歌后收藏或移除，也可在指定新建歌单并直接收藏。\n- 音乐库合并展示所有歌单，可选「合并显示」或「按平台分组」；支持长按播放、打开、重命名、删除或取消收藏，在指定平台新建歌单，以及拖动调整顺序。\n- 新增「运行日志」（设置 ›「诊断」）：记录启动、账号、播放与音源、下载、同步等操作以及发热、耗电与卡顿线索，可筛选、复制或导出后随问题反馈提交；不记录 Cookie、登录令牌或搜索词。\n- iOS 下载的歌曲改为保存在「文件」App 的「我的 iPhone › Coda › 下载」中，以「歌手 - 歌名」命名",
+          "localizedDescription": "### 新增\r\n\r\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\r\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\r\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\r\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\r\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\r\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\r\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在更多菜单中清除。\r\n- 新增 AMLL TTML 歌词源：优先使用人工校对的逐字歌词，和声以较小、较暗的字显示在主歌词下方；也可在歌词来源中手动选择。\r\n- 评论支持切换，查看同一首歌在不同平台的评论。\r\n- 「收藏」取代原来的红心与「添加到歌单」：一个面板列出所有「我喜欢」与歌单，自动匹配同一首歌后收藏或移除，也可在指定新建歌单并直接收藏。\r\n- 音乐库合并展示所有歌单，可选「合并显示」或「按平台分组」；支持长按播放、打开、重命名、删除或取消收藏，在指定平台新建歌单，以及拖动调整顺序。\r\n- 新增「运行日志」（设置 ›「诊断」）：记录启动、账号、播放与音源、下载、同步等操作以及发热、耗电与卡顿线索，可筛选、复制或导出后随问题反馈提交；不记录 Cookie、登录令牌或搜索词。\r\n- iOS 下载的歌曲改为保存在「文件」App 的「我的 iPhone › Coda › 下载」",
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
           "size": 11041413
         }
@@ -2634,18 +2662,18 @@
       "localizedDescription": "Survive, tame dinosaurs, and build a home on islands thrown out of time. The full XD Lands game on iPhone: the same world and the same players as on Android and PC, voice chat included.\n\nOn the first start the game asks you to sign in with Discord: Safari opens, then come back to the game.\n\nWith a free Apple ID the app needs a refresh every 7 days. AltStore or SideStore does it for you, and your progress is always kept.\n\nHelp: https://xdlands.com/ios",
       "iconURL": "https://xdlands.com/ios/icon.png",
       "tintColor": "#f0913f",
-      "version": "5.2.97",
-      "versionDate": "2026-12-13",
-      "versionDescription": "Client Opsional Build 97 (5.2.97) — Pasangan Patch 10.21.7:\n• Fix pelana & penunggang Carnotaurus rata & simetris di seluruh sudut kamera (#2500/#2529).\n• Fix Teh Herbal / Teh Hijau (muncul info detail, tombol Ambil & Minum, #2489/#2502/#2516/#2528).\n• Fix perbandingan gear Temper 1H vs 2H & pakaian (#2511), bar ketahanan makanan/gear mode Selalu tampil (#2520), deskripsi layar Craft (#2521), tombol Suka Pulau bebas tabrakan Minimap + bisa dipindah di Atur HUD (#2522), roda interaksi heksagon (#2503), & timer buff HUD HP (#2488/#2498).\n• Info jumlah lantai pada rumah terbungkus & sinkron gerak Kawah Sabertooth (#2501).\n\nOptional Client Build 97 (5.2.97) — Paired with Patch 10.21.7:\n• Fixed Carnotaurus saddle & rider alignment across all 6 camera angles (#2500/#2529).\n• Fixed Herbal Tea / Green Tea detail cards and Take/Drink buttons (#2489/#2502/#2516/#2528).\n• Fixed Tempered 1H vs 2H gear comparisons (#2511), 'Always show' durability bars on food & gear (#2520), Craft description framing (#2521), Showcase Like button clear of Minimap + HUD customization (#2522), hexagon interaction wheel drift (#2503), mobile buff timers (#2488/#2498), packaged house floor count, & Sabertooth Crater movement sync (#2501).",
-      "downloadURL": "https://files.xdlands.com/public/ios/XDLands-97.ipa",
-      "size": 166012823,
+      "version": "5.2.98",
+      "versionDate": "2026-12-14",
+      "versionDescription": "Build 98 (5.2.98): Akurasi preview Tempa Gear (+3%/+2% stat dasar), mata menyala & jejak merah-kuning Rank S Carnotaurus/Therizinosaurus/Deinosuchus, perbaikan Chat Reply iOS/Android & PC, dan perbaikan titik merah NEW Emote/Action.",
+      "downloadURL": "https://files.xdlands.com/public/ios/XDLands-98.ipa",
+      "size": 166031418,
       "versions": [
         {
-          "version": "5.2.97",
-          "date": "2026-12-13",
-          "localizedDescription": "Client Opsional Build 97 (5.2.97) — Pasangan Patch 10.21.7:\n• Fix pelana & penunggang Carnotaurus rata & simetris di seluruh sudut kamera (#2500/#2529).\n• Fix Teh Herbal / Teh Hijau (muncul info detail, tombol Ambil & Minum, #2489/#2502/#2516/#2528).\n• Fix perbandingan gear Temper 1H vs 2H & pakaian (#2511), bar ketahanan makanan/gear mode Selalu tampil (#2520), deskripsi layar Craft (#2521), tombol Suka Pulau bebas tabrakan Minimap + bisa dipindah di Atur HUD (#2522), roda interaksi heksagon (#2503), & timer buff HUD HP (#2488/#2498).\n• Info jumlah lantai pada rumah terbungkus & sinkron gerak Kawah Sabertooth (#2501).\n\nOptional Client Build 97 (5.2.97) — Paired with Patch 10.21.7:\n• Fixed Carnotaurus saddle & rider alignment across all 6 camera angles (#2500/#2529).\n• Fixed Herbal Tea / Green Tea detail cards and Take/Drink buttons (#2489/#2502/#2516/#2528).\n• Fixed Tempered 1H vs 2H gear comparisons (#2511), 'Always show' durability bars on food & gear (#2520), Craft description framing (#2521), Showcase Like button clear of Minimap + HUD customization (#2522), hexagon interaction wheel drift (#2503), mobile buff timers (#2488/#2498), packaged house floor count, & Sabertooth Crater movement sync (#2501).",
-          "downloadURL": "https://files.xdlands.com/public/ios/XDLands-97.ipa",
-          "size": 166012823
+          "version": "5.2.98",
+          "date": "2026-12-14",
+          "localizedDescription": "Build 98 (5.2.98): Akurasi preview Tempa Gear (+3%/+2% stat dasar), mata menyala & jejak merah-kuning Rank S Carnotaurus/Therizinosaurus/Deinosuchus, perbaikan Chat Reply iOS/Android & PC, dan perbaikan titik merah NEW Emote/Action.",
+          "downloadURL": "https://files.xdlands.com/public/ios/XDLands-98.ipa",
+          "size": 166031418
         }
       ]
     },
