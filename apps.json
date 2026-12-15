@@ -1037,12 +1037,19 @@
       "localizedDescription": "Run Android with real Linux kernel natively on iOS.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/imxieyi-kernarium.png",
       "tintColor": "#007AFF",
-      "version": "andarium-1.2",
-      "versionDate": "2026-12-01T15:01:20Z",
-      "versionDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\r\n- **Keep media playing**: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and in the Dynamic Island. It is the default choice under Background on Home. Other apps and games still pause.\r\n- **Picture in Picture**: on iPhone and iPad, Android can now keep running in a small window while you use other apps. Choose Picture in Picture under Background on Home.\r\n- **Send feedback**: email the developer from the Info menu on Home, or from Settings while the virtual machine runs, ",
-      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
-      "size": 1269242800,
+      "version": "andarium-1.3",
+      "versionDate": "2026-12-15T00:13:32Z",
+      "versionDescription": "### What's new\r\n- **Profiles**: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\r\n- **Display**: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\r\n- **Performance**: apps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\r\n- **Security patch**: Android's security patch level is now November 1, 2026 (1.2: October 1, 2026).\r\n- **Clipboard**: send text you copy on this device to Android's clipboard with one tap.\r\n- **Port forwarding**: reach a server running in Android from this device, or from other devices if you allow it, under Settings >",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+      "size": 1274099672,
       "versions": [
+        {
+          "version": "andarium-1.3",
+          "date": "2026-12-15T00:13:32Z",
+          "localizedDescription": "### What's new\r\n- **Profiles**: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\r\n- **Display**: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\r\n- **Performance**: apps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\r\n- **Security patch**: Android's security patch level is now November 1, 2026 (1.2: October 1, 2026).\r\n- **Clipboard**: send text you copy on this device to Android's clipboard with one tap.\r\n- **Port forwarding**: reach a server running in Android from this device, or from other devices if you allow it, under Settings >",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+          "size": 1274099672
+        },
         {
           "version": "andarium-1.2",
           "date": "2026-12-01T15:01:20Z",
@@ -1910,12 +1917,26 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.1.6",
-      "versionDate": "2026-12-14T01:11:36Z",
-      "versionDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-      "size": 74832004,
+      "version": "3.1.8",
+      "versionDate": "2026-12-15T01:49:10Z",
+      "versionDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2727\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bdffcfd9-b432-4ae9-905a-68e3485ab10f\" />",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
+      "size": 74982730,
       "versions": [
+        {
+          "version": "3.1.8",
+          "date": "2026-12-15T01:49:10Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2727\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bdffcfd9-b432-4ae9-905a-68e3485ab10f\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
+          "size": 74982730
+        },
+        {
+          "version": "3.1.7",
+          "date": "2026-12-14T18:51:24Z",
+          "localizedDescription": "```js\r\n\r\n1.新增：1～2个功能\r\n\r\n```\r\n<img width=\"1320\" height=\"2682\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bb8155ee-7104-42f9-bba5-28772414326d\" />\r\n<img width=\"1320\" height=\"2118\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec1ebe3d-fbec-4c34-905c-6e5ffd8e28c5\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
+          "size": 74997979
+        },
         {
           "version": "3.1.6",
           "date": "2026-12-14T01:11:36Z",
@@ -1971,20 +1992,6 @@
           "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：下载页-下载任务-下载曲线UI\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"1241\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0157f5c9-a778-4122-84e4-03bae52b0d72\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
           "size": 67997673
-        },
-        {
-          "version": "3.0.8",
-          "date": "2026-12-06T10:06:00Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：ADIKit 工具链\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.8/APP_3.0.8.ipa",
-          "size": 67946056
-        },
-        {
-          "version": "3.0.7",
-          "date": "2026-12-04T17:19:11Z",
-          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.新增：完善多国语言字符串\r\n2.改进：修改一些已知错误\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
-          "size": 73472086
         }
       ]
     },
@@ -2651,6 +2658,29 @@
           "localizedDescription": "## GitVault 3.7.1\n\n### 移除\n- 删除「收藏库体检」功能：工具区入口与整个页面一并移除\n\n### 当前「我的 → 工具」保留四项\n- Star 同步\n- 成就徽章\n- 离线搜索\n- 分享收藏夹\n\n### 说明\n- 最低支持 iOS 16.0\n- 收藏数据不受影响：文件夹、笔记、四态标记都还在",
           "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
           "size": 2677959
+        }
+      ]
+    },
+    {
+      "name": "XD Lands",
+      "bundleIdentifier": "online.xdlands.game",
+      "developerName": "XD Lands",
+      "subtitle": "Survive, tame dinosaurs, build a home.",
+      "localizedDescription": "Survive, tame dinosaurs, and build a home on islands thrown out of time. The full XD Lands game on iPhone: the same world and the same players as on Android and PC, voice chat included.\n\nOn the first start the game asks you to sign in with Discord: Safari opens, then come back to the game.\n\nWith a free Apple ID the app needs a refresh every 7 days. AltStore or SideStore does it for you, and your progress is always kept.\n\nHelp: https://xdlands.com/ios",
+      "iconURL": "https://xdlands.com/ios/icon.png",
+      "tintColor": "#f0913f",
+      "version": "5.2.100",
+      "versionDate": "2026-12-15",
+      "versionDescription": "Hotfix 10.21.10 / Client 100 (Optional): Dynamic Sign editor now lets you delete individual animation frames or reset a multi-frame board back to 1 blank frame (via Clear button or tapping N / 16).",
+      "downloadURL": "https://files.xdlands.com/public/ios/XDLands-100.ipa",
+      "size": 166091135,
+      "versions": [
+        {
+          "version": "5.2.100",
+          "date": "2026-12-15",
+          "localizedDescription": "Hotfix 10.21.10 / Client 100 (Optional): Dynamic Sign editor now lets you delete individual animation frames or reset a multi-frame board back to 1 blank frame (via Clear button or tapping N / 16).",
+          "downloadURL": "https://files.xdlands.com/public/ios/XDLands-100.ipa",
+          "size": 166091135
         }
       ]
     },
