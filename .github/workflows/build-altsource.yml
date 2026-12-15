@@ -45,6 +45,6 @@ jobs:
             echo "Tidak ada perubahan pada apps.json maupun icons/."
           else
             git commit -m "chore: auto-sync apps.json & icons"
-            git pull --rebase origin main
+            git pull --no-rebase --no-edit -X ours origin main
             git push
           fi
