@@ -198,12 +198,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.17.0",
-      "versionDate": "2026-12-16T10:15:42Z",
-      "versionDescription": "astral 0.17.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: springs motion kind settles kind-1 spring records (#1263)\n- ios: transitions motion kind turns off Discord's native slides (#1262)\n- web: draw the studio phone with WebGPU by default (#1259)\n- web: play Lottie, Rive and video on the WebGPU phone (#1258)\n- web: scroll the WebGPU phone with the wheel or a drag (#1256)\n- web: WebGPU phone wraps styled text runs (#1255)\n- web: WebGPU phone draws pictures, gradients and scrolled, clipped lists (#1254)\n- web: draw the simulated phone with WebGPU from core's draw list (#1253)\n- core: springs motion kind settles Phoenix's viewMotion curves (#1251)\n- web: two-way GitHub sync for studio plugins (#1249)\n- tools: deploy astral.llc from main through a self-hosted runner (#1244)\n- tools: wire-words dumps Phoenix's viewMotion programs (#1246)\n- web: editable Phoenix props in the studio component gallery (#1243)\n- sdk: typed Phoenix kinds and props for native inse",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.17.0/astral-0.17.0-slim.ipa",
-      "size": 83811007,
+      "version": "0.18.0",
+      "versionDate": "2026-12-16T21:02:41Z",
+      "versionDescription": "astral 0.18.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: draw and navigate the phone like the real one (#1284)\n\n### Fixed\n\n- catalog: retire Unit Converter and SVG Embeds for what replaced them (#1283)\n- wire: read the child subset op Discord 360.0 sends (#1280)\n\n### Faster\n\n- studio: scroll the phone at 120 fps (#1282)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.18.0/astral-0.18.0-slim.ipa",
+      "size": 84035705,
       "versions": [
+        {
+          "version": "0.18.0",
+          "date": "2026-12-16T21:02:41Z",
+          "localizedDescription": "astral 0.18.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: draw and navigate the phone like the real one (#1284)\n\n### Fixed\n\n- catalog: retire Unit Converter and SVG Embeds for what replaced them (#1283)\n- wire: read the child subset op Discord 360.0 sends (#1280)\n\n### Faster\n\n- studio: scroll the phone at 120 fps (#1282)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.18.0/astral-0.18.0-slim.ipa",
+          "size": 84035705
+        },
         {
           "version": "0.17.0",
           "date": "2026-12-16T10:15:42Z",
@@ -266,13 +273,6 @@
           "localizedDescription": "astral 0.10.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- playground: run plugins in the browser (#849)\n- tools: debug plugins on the device from VS Code (#848)\n- tools: add astral dev tui (#847)\n- tools: render inserts and decorations, with golden PNGs (#846)\n- tools: patch Discord APKs in Rust instead of running LSPatch (#844)\n\n### Fixed\n\n- release: link the playground and SDK reference from the site (#851)\n- playground: draw sheets and toasts, run every plugin (#850)\n\n3 internal changes (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA, add the AltStore source https://astral.llc/app-repo.json, or add the APT repo https://astral.llc/repo/ on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks with SAI or another split installer, or the module APK with LSPosed.",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.10.0/astral-0.10.0.ipa",
           "size": 112615334
-        },
-        {
-          "version": "0.9.0",
-          "date": "2026-12-07T13:00:49Z",
-          "localizedDescription": "astral 0.9.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- service: dispatch the beta workflow at the top of every hour (#843)\n- tools: build the sideload IPA without cyan (#841)\n- tools: drive adb through adb_client (#840)\n- tools: astral dev trace startup (#838)\n- core: rebuild the Design page as addon cards (#825)\n- settings-theme: theme core sheets (#821)\n- core: let plugins style core sheets (#820)\n- core: search, sort and filter addon lists (#819)\n- service: count addon installs (#815)\n\n### Fixed\n\n- core: release message text nodes when Phoenix reuses them (#839)\n- ios: archive Pluto bitcode without a symbol index (#837)\n- core: toggle settings switches from row taps (#826)\n- android: hook drawable loads before handing out icon ids (#824)\n- release: stamp AltStore versions with the full time (#823)\n- ios: open astral pages on the first tap (#822)\n- message-logger: coalesce redraw timers during edit bursts (#814)\n- core: find Phoenix's host seams on Discord ",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.9.0/astral-0.9.0.ipa",
-          "size": 116202226
         }
       ]
     },
