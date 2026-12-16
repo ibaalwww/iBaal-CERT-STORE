@@ -370,12 +370,19 @@
       "localizedDescription": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network analysis, IPA auditing and developer utilities.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "5.7.0-beta.57000006",
-      "versionDate": "2026-12-16T10:58:45Z",
-      "versionDescription": "测试版，未真机验收通过。修复：语言跟随系统（重置旧自动繁体锁定，设置页有语言来源诊断）、Apple ID 登录错误分类（保留错误码与阶段）。本包无 VPN 隧道扩展，网络代理不可用；Facet 需通配描述文件重签，免费 Apple ID 不能用。SHA-256: 27bd0964e7d3a16351e1bd988fb42c38361ca589fd88f60d89a3424d84964d2d",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000006/LilaShift_Aurora_5.7.0_57000006_resign.ipa",
-      "size": 18599720,
+      "version": "5.7.0-beta.57000007",
+      "versionDate": "2026-12-16T19:20:53Z",
+      "versionDescription": "测试版，未真机验收通过。新增：Facet blobswap 沙盒令牌粘贴导入入口——无通配证书、用随机包名证书签名的用户，可装 blobswap 助手生成令牌后，在紫序 Facet 工具的不可用页粘贴导入，令牌保存在本机、重启自动生效。本包无 VPN 隧道扩展，网络代理不可用。SHA-256: 214f63087b94f51e8bb47bed641fa5924ca4c488054fe50d4703e145a0d9cece",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000007/LilaShift_Aurora_5.7.0_57000007_resign.ipa",
+      "size": 18624806,
       "versions": [
+        {
+          "version": "5.7.0-beta.57000007",
+          "date": "2026-12-16T19:20:53Z",
+          "localizedDescription": "测试版，未真机验收通过。新增：Facet blobswap 沙盒令牌粘贴导入入口——无通配证书、用随机包名证书签名的用户，可装 blobswap 助手生成令牌后，在紫序 Facet 工具的不可用页粘贴导入，令牌保存在本机、重启自动生效。本包无 VPN 隧道扩展，网络代理不可用。SHA-256: 214f63087b94f51e8bb47bed641fa5924ca4c488054fe50d4703e145a0d9cece",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000007/LilaShift_Aurora_5.7.0_57000007_resign.ipa",
+          "size": 18624806
+        },
         {
           "version": "5.7.0-beta.57000006",
           "date": "2026-12-16T10:58:45Z",
@@ -438,13 +445,6 @@
           "localizedDescription": "## 本版要点\n\n- 恢复上游 MobileGestalt 实时访问引擎：读取、写入、还原重新可用。根因是 Aurora 产品线的「产品隔离」把引擎排除在正式包外（见仓库 DEFECTS D-27/D-29），本版已拆除隔离、删除占位桩、设备访问改走上游原版获取路径。\n- 真机状态：读取已由用户在 iPhone Air / iOS 27.0.1 实测通过（2026-12-05）；写入、备份、恢复待同轮补验，通过前不转正式版。\n- 本包即 OTA beta 通道推送的同一文件（SHA-256 132ebb3b8de8874c4e76aa0615a9fff96f6bc55cf6df1a7508fe52e45df45dd6）。\n\n## 安装\n\nad-hoc 签名，用你惯用的方式重签后安装。Bundle ID：com.fafa.lilashift.aurora；含分享扩展，不含 Packet Tunnel。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-aurora-rc.4/LilaShift_Aurora_5.5.0_55000012_resign.ipa",
           "size": 14753871
-        },
-        {
-          "version": "5.5.0-aurora-rc.3",
-          "date": "2026-12-04T07:30:18Z",
-          "localizedDescription": "## 紫序 Aurora 5.5.0 · 55000004\n\n待重签测试候选。升级对象为 5.4「紫序 Aurora」独立版。主应用为 `com.fafa.lilashift.aurora`，桌面及应用内默认显示「紫序 Aurora」。保留 Aurora 五页界面。\n\n- 唯一 IPA 为 `LilaShift_Aurora_5.5.0_55000004_resign.ipa`，13,993,321 字节，SHA-256 为 `e1effea2ee840b3d2cb75c7cc708c0a57a012d68f35035c2f4e2c5e675fb0360`。\n- 源码为 `8d9a583a0eea72134e9bb9a3c06a37eb94184353`。Xcode 26.6 构建，并从 Actions 和 Release 附件重新下载核对散列、版本和实际包身份。[构建](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47283973358) · [附件回传](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47284962069)\n- ad-hoc 签名包含 Aurora 分享扩展及 `group.com.fafa.lilashift.aurora` 声明。此包没有 Packet Tunnel，系统级代理不可用。\n- 同一源码的 ARM iOS 26.5 模拟器通过 79 项 XCTest 及 4 项 UI 测试，包括五 Tab 50 轮和探针中切页返回。仓库 61 项检查和独立网络核心 56 项测试通过。[iOS 26 兼容日志](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47284270251/job/144877066641)\n- Xcode 27.2 的 1,301 项 XCTest、五 Tab 50 轮点击、前后台恢复和探针中切页返回均通过。已核对从模拟器导出的五页浅色与深色截图。模拟器目标含隧道扩展，交付的待重签 IPA 仅包含分享扩展。Intel 首轮模拟器通过 79 项 XCTest；三项 UI 用例因可访问性查询或终止进程超时失败。以全新 Intel",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-aurora-rc.3/LilaShift_Aurora_5.5.0_55000004_resign.ipa",
-          "size": 13993321
         }
       ]
     },
@@ -2007,12 +2007,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.1.9",
-      "versionDate": "2026-12-15T19:09:24Z",
-      "versionDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2408\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8447bc59-a1c1-4d3d-be11-05ecae2bdf76\" />",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
-      "size": 75021634,
+      "version": "3.2.0",
+      "versionDate": "2026-12-16T19:19:13Z",
+      "versionDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+      "size": 75200140,
       "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-16T19:19:13Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+          "size": 75200140
+        },
         {
           "version": "3.1.9",
           "date": "2026-12-15T19:09:24Z",
@@ -2075,13 +2082,6 @@
           "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n```js\r\n\r\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\r\n\r\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\r\n\r\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2726\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0b0aa5bd-7ed9-4b76-bdd6-f226086b2f3b\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
           "size": 68125948
-        },
-        {
-          "version": "3.1.0",
-          "date": "2026-12-08T18:20:22Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-          "size": 68041200
         }
       ]
     },
