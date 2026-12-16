@@ -370,12 +370,19 @@
       "localizedDescription": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network analysis, IPA auditing and developer utilities.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "5.7.0-beta.57000005",
-      "versionDate": "2026-12-16T08:01:29Z",
-      "versionDescription": "紫序 LilaShift 5.7.0 测试版（Build 57000005），未真机验收通过，可能有问题。正式版仍为 v5.6.0。\n\n重要：本包无 VPN 隧道扩展，网络代理功能不可用，其余功能可测。\n\n证书要求：Facet 功能（状态栏、图标、角标、钱包卡面）要求用通配描述文件重签：p12 与 mobileprovision 必须配对、未过期，描述文件的 application-identifier 必须是通配（TeamID.*）能覆盖 com.fafa.lilashift.aurora；或付费开发者账号为 com.fafa.lilashift.aurora 及扩展签发的显式描述文件。绑其他包名的证书不能用，签名标识不匹配时 Facet 辅助服务会拒绝。免费 Apple ID（Personal Team）签发的是显式 App ID 且无 packet-tunnel 权限，用它签 Facet 和 VPN 都用不了，只能签其他应用。企业通配证书可用 Facet，但通常不带应用组和隧道权限，VPN 仍不可用。完整功能（Facet、VPN 隧道、应用组）需要付费开发者团队显式描述文件，并开通 App Groups 与 Network Extensions（packet-tunnel-provider）权限。Ad Hoc 和开发描述文件还须包含本机 UDID，企业内部分发描述文件不查 UDID。\n\n已知问题：部分界面可能仍显示繁体；Apple ID 登录可能验证失败；证书 p12 导入仍在修复中。\n\nSHA-256：2074e1ad44841e1c89f9c79d0a99f334908b326d96a3a804aea66509b7e8fd04\n文件大小：18622537 字节",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000005/LilaShift_Aurora_5.7.0_57000005_resign.ipa",
-      "size": 18625656,
+      "version": "5.7.0-beta.57000006",
+      "versionDate": "2026-12-16T10:58:45Z",
+      "versionDescription": "测试版，未真机验收通过。修复：语言跟随系统（重置旧自动繁体锁定，设置页有语言来源诊断）、Apple ID 登录错误分类（保留错误码与阶段）。本包无 VPN 隧道扩展，网络代理不可用；Facet 需通配描述文件重签，免费 Apple ID 不能用。SHA-256: 27bd0964e7d3a16351e1bd988fb42c38361ca589fd88f60d89a3424d84964d2d",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000006/LilaShift_Aurora_5.7.0_57000006_resign.ipa",
+      "size": 18599720,
       "versions": [
+        {
+          "version": "5.7.0-beta.57000006",
+          "date": "2026-12-16T10:58:45Z",
+          "localizedDescription": "测试版，未真机验收通过。修复：语言跟随系统（重置旧自动繁体锁定，设置页有语言来源诊断）、Apple ID 登录错误分类（保留错误码与阶段）。本包无 VPN 隧道扩展，网络代理不可用；Facet 需通配描述文件重签，免费 Apple ID 不能用。SHA-256: 27bd0964e7d3a16351e1bd988fb42c38361ca589fd88f60d89a3424d84964d2d",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000006/LilaShift_Aurora_5.7.0_57000006_resign.ipa",
+          "size": 18599720
+        },
         {
           "version": "5.7.0-beta.57000005",
           "date": "2026-12-16T08:01:29Z",
@@ -438,13 +445,6 @@
           "localizedDescription": "## 紫序 Aurora 5.5.0 · 55000004\n\n待重签测试候选。升级对象为 5.4「紫序 Aurora」独立版。主应用为 `com.fafa.lilashift.aurora`，桌面及应用内默认显示「紫序 Aurora」。保留 Aurora 五页界面。\n\n- 唯一 IPA 为 `LilaShift_Aurora_5.5.0_55000004_resign.ipa`，13,993,321 字节，SHA-256 为 `e1effea2ee840b3d2cb75c7cc708c0a57a012d68f35035c2f4e2c5e675fb0360`。\n- 源码为 `8d9a583a0eea72134e9bb9a3c06a37eb94184353`。Xcode 26.6 构建，并从 Actions 和 Release 附件重新下载核对散列、版本和实际包身份。[构建](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47283973358) · [附件回传](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47284962069)\n- ad-hoc 签名包含 Aurora 分享扩展及 `group.com.fafa.lilashift.aurora` 声明。此包没有 Packet Tunnel，系统级代理不可用。\n- 同一源码的 ARM iOS 26.5 模拟器通过 79 项 XCTest 及 4 项 UI 测试，包括五 Tab 50 轮和探针中切页返回。仓库 61 项检查和独立网络核心 56 项测试通过。[iOS 26 兼容日志](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47284270251/job/144877066641)\n- Xcode 27.2 的 1,301 项 XCTest、五 Tab 50 轮点击、前后台恢复和探针中切页返回均通过。已核对从模拟器导出的五页浅色与深色截图。模拟器目标含隧道扩展，交付的待重签 IPA 仅包含分享扩展。Intel 首轮模拟器通过 79 项 XCTest；三项 UI 用例因可访问性查询或终止进程超时失败。以全新 Intel",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-aurora-rc.3/LilaShift_Aurora_5.5.0_55000004_resign.ipa",
           "size": 13993321
-        },
-        {
-          "version": "5.5.0-rc.1",
-          "date": "2026-12-03T15:59:10Z",
-          "localizedDescription": "> **测试候选版，不是正式稳定版。** 5.5.0（Build 55000001），保留原应用标识 com.huami.gestultx，只提供一个 LilaShift_5.5.0.ipa。请在安装前核对 SHA256SUMS，并测试在授权签名环境下的安装与升级。\n\n### 简体中文更新说明\n\n- Aurora Pro 成为唯一启动界面。移除经典根界面和模式切换，不再发行独立 Aurora IPA。保留 62 个历史入口、58 个规范目的地及 4 个兼容别名。\n- 保留 DVT、设备诊断、网络中心、图库、备份恢复、MG 控制、收藏、最近使用、搜索及 OTA 更新中心。统一共享会话和诊断状态，不迁移独立版应用的私有数据。\n- 功能目录仅显示一套搜索筛选；单独入口保留预设兼容性筛选、收藏和自定义组合。修正已退役的“经典界面”说明。\n- 保留原生 SwiftUI / Liquid Glass 和轻量效果。图库按需补齐缩略图，保留原图预览和导出；大规模节点使用后台查询。尚未完成真机性能对照，不承诺帧率或速度增幅。\n- 设备构建不再编译模拟器专属的文档预览入口。备份、OTA 校验和网络代码共用一种 SHA-256 实现，签名和认证规则不变。\n\n### 已验证\n\n- 源码：52ac523b852d85a860aca80a67e5d234c423ba53。\n- [免费 GitHub Actions 门禁](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47132007270)：iOS arm64 Release 和 Xcode 27.2 模拟器 Debug 编译通过；全量 XCTest 1,285 通过，0 失败，0 跳过。iOS 26.5 Network Hub 专项 5/5；SwiftPM NetworkHubCore 56 通过；Go -race 验证通过（缓存命中）；Python 59、Node 19、版本与许可证校验通过。\n- [同一源码的打包记录](https://github.com/fafa888uk/LilaShift-3.0/actions/runs/47141945292)。安装包 SHA-256 见 SHA256SUMS。模拟器报告还记录了 ItemProviderLoadTests 的线",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-rc.1/LilaShift_5.5.0.ipa",
-          "size": 13864784
         }
       ]
     },
