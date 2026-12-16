@@ -370,12 +370,19 @@
       "localizedDescription": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network analysis, IPA auditing and developer utilities.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "5.7.0-beta.57000007",
-      "versionDate": "2026-12-16T19:20:53Z",
-      "versionDescription": "测试版，未真机验收通过。新增：Facet blobswap 沙盒令牌粘贴导入入口——无通配证书、用随机包名证书签名的用户，可装 blobswap 助手生成令牌后，在紫序 Facet 工具的不可用页粘贴导入，令牌保存在本机、重启自动生效。本包无 VPN 隧道扩展，网络代理不可用。SHA-256: 214f63087b94f51e8bb47bed641fa5924ca4c488054fe50d4703e145a0d9cece",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000007/LilaShift_Aurora_5.7.0_57000007_resign.ipa",
-      "size": 18624806,
+      "version": "5.7.0-beta.57000008",
+      "versionDate": "2026-12-16T21:45:11Z",
+      "versionDescription": "iPhone Duo 内屏布局适配（regular 宽度内容拉宽、首页快捷网格增列、支持横屏）+ blobswap 令牌入口。无 VPN 隧道测试包，未标正式。注意：本包仍为 Xcode 26.6/iOS 26.5 SDK 构建，Duo 内屏黑边需 Xcode 27.2 SDK 包才能消除（待 workflow AURORA_BUILD 同步后出 unsigned 包）。SHA-256 aaab6596b067eed73865646a91864c03292d8f35a7ee0a76f6ee1fca14238adf",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000008/LilaShift_Aurora_5.7.0_57000008_resign.ipa",
+      "size": 18628859,
       "versions": [
+        {
+          "version": "5.7.0-beta.57000008",
+          "date": "2026-12-16T21:45:11Z",
+          "localizedDescription": "iPhone Duo 内屏布局适配（regular 宽度内容拉宽、首页快捷网格增列、支持横屏）+ blobswap 令牌入口。无 VPN 隧道测试包，未标正式。注意：本包仍为 Xcode 26.6/iOS 26.5 SDK 构建，Duo 内屏黑边需 Xcode 27.2 SDK 包才能消除（待 workflow AURORA_BUILD 同步后出 unsigned 包）。SHA-256 aaab6596b067eed73865646a91864c03292d8f35a7ee0a76f6ee1fca14238adf",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000008/LilaShift_Aurora_5.7.0_57000008_resign.ipa",
+          "size": 18628859
+        },
         {
           "version": "5.7.0-beta.57000007",
           "date": "2026-12-16T19:20:53Z",
@@ -438,13 +445,6 @@
           "localizedDescription": "Build 55000015：按 55000012 已真机验通的路线修复新版线读不到设备的问题——拆除产品隔离排除集、删除 GXRestrictedAccess 桩、GestaltManager 改走上游实时租约（worse_query）获取路径。全量 XCTest 1313 项通过。此为预发布测试包，未过真机验收前不转正式版。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-aurora-rc.5/LilaShift_Aurora_5.5.0_55000015_resign.ipa",
           "size": 23942154
-        },
-        {
-          "version": "5.5.0-aurora-rc.4",
-          "date": "2026-12-05T12:51:32Z",
-          "localizedDescription": "## 本版要点\n\n- 恢复上游 MobileGestalt 实时访问引擎：读取、写入、还原重新可用。根因是 Aurora 产品线的「产品隔离」把引擎排除在正式包外（见仓库 DEFECTS D-27/D-29），本版已拆除隔离、删除占位桩、设备访问改走上游原版获取路径。\n- 真机状态：读取已由用户在 iPhone Air / iOS 27.0.1 实测通过（2026-12-05）；写入、备份、恢复待同轮补验，通过前不转正式版。\n- 本包即 OTA beta 通道推送的同一文件（SHA-256 132ebb3b8de8874c4e76aa0615a9fff96f6bc55cf6df1a7508fe52e45df45dd6）。\n\n## 安装\n\nad-hoc 签名，用你惯用的方式重签后安装。Bundle ID：com.fafa.lilashift.aurora；含分享扩展，不含 Packet Tunnel。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/5.5.0-aurora-rc.4/LilaShift_Aurora_5.5.0_55000012_resign.ipa",
-          "size": 14753871
         }
       ]
     },
