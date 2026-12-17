@@ -342,12 +342,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.23.0",
-      "versionDate": "2026-12-17T12:14:12Z",
-      "versionDescription": "astral 0.23.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: tap links, mentions and spoilers, and score which controls answer (#1325)\n- studio: move pages, sheets, replies and lists the way the phone does (#1324)\n- studio: server settings, new groups, forum tags and a frame budget on the simulated phone (#1322)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.23.0/astral-0.23.0-slim.ipa",
-      "size": 84075644,
+      "version": "0.24.0",
+      "versionDate": "2026-12-17T15:41:22Z",
+      "versionDescription": "astral 0.24.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mark what the phone cannot simulate (#1337)\n- studio: say which addon changed what you click (#1336)\n- studio: switch what the simulated phone runs under (#1334)\n- studio: go back in time and save what happened as a scenario (#1332)\n- studio: report what each new Discord build changes (#1331)\n- studio: compare the simulated Android phone with a real one (#1330)\n- studio: simulate Android and all four app themes (#1328)\n\n### Fixed\n\n- core: recolour the messages already shown (#1338)\n- service: keep the Sponsor role when GitHub gives no answer (#1335)\n- android: follow another framework's hook instead of writing over it (#1327)\n\n5 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.24.0/astral-0.24.0-slim.ipa",
+      "size": 84078648,
       "versions": [
+        {
+          "version": "0.24.0",
+          "date": "2026-12-17T15:41:22Z",
+          "localizedDescription": "astral 0.24.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mark what the phone cannot simulate (#1337)\n- studio: say which addon changed what you click (#1336)\n- studio: switch what the simulated phone runs under (#1334)\n- studio: go back in time and save what happened as a scenario (#1332)\n- studio: report what each new Discord build changes (#1331)\n- studio: compare the simulated Android phone with a real one (#1330)\n- studio: simulate Android and all four app themes (#1328)\n\n### Fixed\n\n- core: recolour the messages already shown (#1338)\n- service: keep the Sponsor role when GitHub gives no answer (#1335)\n- android: follow another framework's hook instead of writing over it (#1327)\n\n5 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.24.0/astral-0.24.0-slim.ipa",
+          "size": 84078648
+        },
         {
           "version": "0.23.0",
           "date": "2026-12-17T12:14:12Z",
@@ -410,13 +417,6 @@
           "localizedDescription": "astral 0.15.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- service: keep the Sponsor role for people who sponsored before (#1175)\n\n1 internal change (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA (112 MB) or the -slim IPA (84 MB), which leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account. Or add the source https://astral.llc/app-repo.json to Feather, SideStore or AltStore, or add the APT repo https://astral.llc/repo/ to Sileo or Zebra on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks (160 MB) or astral-slim.apks (139 MB), which leaves out React Native's bundle, with SAI or another split installer, or the module APK with Vector (recommended) or another Xposed framework. Obtainium can track either one from this repository's releases for updates.",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.15.1/astral-0.15.1-slim.ipa",
           "size": 83793775
-        },
-        {
-          "version": "0.15.0",
-          "date": "2026-12-13T14:58:24Z",
-          "localizedDescription": "astral 0.15.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: flag plugin code that newer astral APIs replace (#1170)\n- core: add astral.text.split for inline syntax in message text (#1168)\n- studio: record phone taps and generate a Lua replay skeleton (#1164)\n- core: keep addon files in a content-addressed store with version manifests (#1162)\n- core: add astral.worker.run for pure functions off the plugin lock (#1161)\n- tools: snapshot plugin sheets and toasts through core's Phoenix tree (#1160)\n- studio: ship Discord's Lottie animations as dotLottie archives (#1159)\n- studio: flag unlabelled press targets and low-contrast custom colours in plugin UI (#1158)\n- core: detect plugins that fight over messages and gateway frames (#1157)\n- core: add astral.haptics.pattern with Core Haptics and vibration waveforms (#1156)\n- settings: show choice settings as Discord's segmented control (#1155)\n- lsp: navigation, rename, inlay hints and outline for Pluto plugins (#11",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.15.0/astral-0.15.0-slim.ipa",
-          "size": 83794984
         }
       ]
     },
@@ -2968,12 +2968,19 @@
       "localizedDescription": "A lightweight, privacy-focused YouTube client for iOS built entirely with UIKit. No ads, no tracking, no dependencies.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/verback2308-opaline.png",
       "tintColor": "#007AFF",
-      "version": "1.12.0",
-      "versionDate": "2026-09-10T02:02:27Z",
-      "versionDescription": "**New**\n\n- Hold anywhere on the video to seek ([#116](https://github.com/verback2308/Opaline/issues/116)). Press and hold on the picture, then drag sideways. The seek bar follows your finger and the video jumps where you let go, so you no longer have to hit the thin bar at the bottom. The taps you already know still work: the sides seek, the middle pauses.\n- Search inside a channel ([#117](https://github.com/verback2308/Opaline/issues/117)). Channel pages have a magnifier now, and whatever you type there searches that channel only. YouTube serves no filters for this kind of search, so there are none in the app either.\n- Get a downloaded video out of the app ([#115](https://github.com/verback2308/Opaline/issues/115)). The menu on a downloaded video has a new \"Save to Files\" row that hands the file to the usual iOS share sheet, so it can go to Files, Photos, AirDrop or another app. It is named after the video, and only the video leaves: subtitles, comments and the saved page stay where t",
-      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
-      "size": 6685919,
+      "version": "1.13.0",
+      "versionDate": "2026-12-17T15:44:58Z",
+      "versionDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home ([#122](https://github.com/verback2308/Opaline/issues/122)). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another ([#120](https://github.com/verback2308/Opaline/issues/120)). Ope",
+      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+      "size": 6760457,
       "versions": [
+        {
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "localizedDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home ([#122](https://github.com/verback2308/Opaline/issues/122)). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another ([#120](https://github.com/verback2308/Opaline/issues/120)). Ope",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457
+        },
         {
           "version": "1.12.0",
           "date": "2026-09-10T02:02:27Z",
@@ -3036,13 +3043,6 @@
           "localizedDescription": "## Improvements\r\n\r\n- **Shorts in Subscriptions got their own shelf**, with an \"All\" button that pulls every short your channels have posted, straight from the channel feeds. Two new switches in Settings → Shorts: which player they open in, and whether they group into the shelf or stay inline as ordinary videos (#34)\r\n- **Channel filter in Subscriptions now includes that channel's Shorts**, not just its long-form videos (#34)\r\n- **The sign-in screen has a \"Copy code\" button.** The code was already hitting your clipboard when you tapped \"Open google.com/device\", but nothing told you that, and it was useless if you were typing the code on a laptop (#35)\r\n- **The sign-in screen is translated** — it had been hardcoded English since the first version. It also passes your language to the Google page it opens, which otherwise picks one by IP (#35)\r\n\r\n## Fixes\r\n\r\n- **Sign-in survives an expired code.** Codes time out while you're typing them, and the screen would sit there with an untranslated ",
           "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.8.1/Opaline_1.8.1.ipa",
           "size": 6129571
-        },
-        {
-          "version": "1.8.0",
-          "date": "2026-08-08T09:17:36Z",
-          "localizedDescription": "## New Features\r\n\r\n- **Shorts** have their own tab and their own player now, instead of opening as regular videos. Swipe up and down, like, read the comments, share. The next one is loaded before you get to it, so it starts on video and not on a still frame. Tap a short in subscriptions, on a channel or in search and you swipe through that list first, then the app keeps going with recommendations. Don't want it? Settings → Shorts, turn it off and the tab is gone without a restart (#34)\r\n- **Pick the screen the app opens on.** Settings → Appearance → Default Screen\r\n- **Settings are grouped into sections** instead of one long scroll\r\n- **Four app icons** — Light, Dark, Clear Light and Clear Dark — or leave it on Auto to follow the system theme (#31). Settings → Appearance\r\n- **When a video ends** you get replay, previous and next. Cancel the autoplay countdown and you get replay too, instead of a dead screen (#26)\r\n- **A support link** in Settings, for anyone who wants to chip in\r\n\r\n## ",
-          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.8.0/Opaline_1.8.0.ipa",
-          "size": 6092212
         }
       ]
     },
