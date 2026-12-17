@@ -1482,12 +1482,19 @@
       "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/k007-k-bitchord.png",
       "tintColor": "#007AFF",
-      "version": "1.4.0",
-      "versionDate": "2026-12-16T07:31:15Z",
-      "versionDescription": "## What's new\n\n- See full-screen Lock Screen covers with soft lighting that follows the album colors.\n- Save multiple downloads to Files at once, or keep fully cached songs offline.\n- Organize local music by folder, create playlists and save favorites.\n- Use SpicyLyrics through BetterLyrics without an API key.\n\n## Playback and library\n\n- Full-screen lyrics have more room below the header and smoother line changes.\n- See the audio quality currently playing and tap an artist’s name to open their page.\n- Drag songs into a new playlist order and save your changes together.\n- Connect Spotify to browse your library and import playlists.\n\n## Settings\n\n- Choose Full-screen cover art under Appearance on supported iPhones. Reduce Animation keeps the lighting still.\n- To use SpicyLyrics, open Lyrics sources and choose Connect BetterLyrics.\n- Spotify sign-in requires your own Spotify Client ID.\n- App usage sharing is optional. You can change your choice in Settings.\n\n## Installation\n\nBitChord 1.4.",
-      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.4.0/BitChord-v1.4.0.ipa",
-      "size": 53206520,
+      "version": "1.5.0",
+      "versionDate": "2026-12-17T18:13:47Z",
+      "versionDescription": "## What's new\n\n- Reorder Home, hide sections and use Speed dial to revisit recent music.\n- Control Shuffle, Repeat, AutoPlay and AutoMix at the top of your queue.\n- Choose a new player theme and font in Appearance.\n- Save available Canvas animations with downloaded songs for offline playback.\n\n## Home and playback\n\n- Open Settings → Content Preferences → Customize Home to arrange your sections.\n- Filter Home by category and discover fresh Top Picks based on your listening history.\n- Turn on Bluetooth auto-play to resume when a device connects. A manual pause stays paused.\n- Keep the screen awake during playback, hide the player handle or turn off haptics and looping artist videos.\n\n## Fixes and improvements\n\n- Long lyric previews scroll with the music, and duet lines appear on opposite sides.\n- Full-screen Lock Screen covers load earlier on supported iPhones.\n- Spotify sign-in and playlist imports now handle failed loads and unconfirmed tracks more clearly.\n- Restricted YouTube tracks ",
+      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.5.0/BitChord-v1.5.0.ipa",
+      "size": 54079142,
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-17T18:13:47Z",
+          "localizedDescription": "## What's new\n\n- Reorder Home, hide sections and use Speed dial to revisit recent music.\n- Control Shuffle, Repeat, AutoPlay and AutoMix at the top of your queue.\n- Choose a new player theme and font in Appearance.\n- Save available Canvas animations with downloaded songs for offline playback.\n\n## Home and playback\n\n- Open Settings → Content Preferences → Customize Home to arrange your sections.\n- Filter Home by category and discover fresh Top Picks based on your listening history.\n- Turn on Bluetooth auto-play to resume when a device connects. A manual pause stays paused.\n- Keep the screen awake during playback, hide the player handle or turn off haptics and looping artist videos.\n\n## Fixes and improvements\n\n- Long lyric previews scroll with the music, and duet lines appear on opposite sides.\n- Full-screen Lock Screen covers load earlier on supported iPhones.\n- Spotify sign-in and playlist imports now handle failed loads and unconfirmed tracks more clearly.\n- Restricted YouTube tracks ",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.5.0/BitChord-v1.5.0.ipa",
+          "size": 54079142
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-16T07:31:15Z",
@@ -1550,13 +1557,6 @@
           "localizedDescription": "## Changes in v1.2.1 (Build 12)\n\n### Bug Fixes\n- **Playback Queue Advance Fix:** Fixed an issue where finished tracks (especially downloaded tracks, tracks with Skip Silence outro trimming, or tracks sought near the end) could misread the upcoming item's `0.0s` clock or a stale periodic position tick and restart from `0:00` instead of advancing cleanly to the next song.\n- **Last.fm Sign-In, Credentials & Browser OAuth:** Fixed Last.fm connection failures by allowing per-account API Key, Shared Secret, and optional custom endpoints (e.g. Libre.fm) directly in the Last.fm sign-in prompt when build keys aren't bundled, resolving credentials dynamically on submit, adding Safari browser OAuth (`Sign in in Browser`), auto-enabling track scrobbling and Now Playing on sign-in, and wiring user-configured API keys into Replay artist genre tags.\n\n### Checksums & Install Notes\n- `BitChord-v1.2.1.ipa` (49,156,972 bytes)\n- SHA-256: `b166f6bccc250bb2614c7a6175fdbe50cec871545963f8c4bdf65fe066c9a348`\n-",
           "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.2.1/BitChord-v1.2.1.ipa",
           "size": 49156972
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-06T19:09:53Z",
-          "localizedDescription": "## Changes in v1.2.0 (Build 11)\n\n### Queue & Playlist Management\n- **Queue Swipe-to-Remove, Multi-Select & Undo:** Swipe left on queue rows to remove them, tap **Select** in the Queue header to batch-remove or add multiple queued songs to a playlist, and tap **Undo** in the inline bottom bar to restore removed tracks or a cleared user queue in one tap.\n- **Manual Playlist Song Reordering:** Drag and drop tracks into any custom order on your owned playlists or downloaded offline playlists via **Custom order (Reorder)** in the Sort menu or **Reorder songs** in the playlist `⋯` menu, synced live with YouTube Music (`ACTION_MOVE_VIDEO_BEFORE`).\n- **Playlist Picker Search & Album/Playlist Actions:** Filter playlists while adding tracks, and add whole albums or playlists to another playlist directly from `BrowseActionsSheet`.\n\n### Offline Sync & Library\n- **Keep Liked Songs Downloaded & Auto-Sync Playlists:** Automatically download newly liked tracks and keep selected playlists synced offlin",
-          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.2.0/BitChord-v1.2.0.ipa",
-          "size": 49133196
         }
       ]
     },
