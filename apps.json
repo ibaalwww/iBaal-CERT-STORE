@@ -342,12 +342,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.22.0",
-      "versionDate": "2026-12-17T09:23:07Z",
-      "versionDescription": "astral 0.22.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: forums, direct messages, friends and notifications on the simulated phone (#1321)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.22.0/astral-0.22.0-slim.ipa",
-      "size": 84075637,
+      "version": "0.23.0",
+      "versionDate": "2026-12-17T12:14:12Z",
+      "versionDescription": "astral 0.23.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: tap links, mentions and spoilers, and score which controls answer (#1325)\n- studio: move pages, sheets, replies and lists the way the phone does (#1324)\n- studio: server settings, new groups, forum tags and a frame budget on the simulated phone (#1322)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.23.0/astral-0.23.0-slim.ipa",
+      "size": 84075644,
       "versions": [
+        {
+          "version": "0.23.0",
+          "date": "2026-12-17T12:14:12Z",
+          "localizedDescription": "astral 0.23.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: tap links, mentions and spoilers, and score which controls answer (#1325)\n- studio: move pages, sheets, replies and lists the way the phone does (#1324)\n- studio: server settings, new groups, forum tags and a frame budget on the simulated phone (#1322)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.23.0/astral-0.23.0-slim.ipa",
+          "size": 84075644
+        },
         {
           "version": "0.22.0",
           "date": "2026-12-17T09:23:07Z",
@@ -410,13 +417,6 @@
           "localizedDescription": "astral 0.15.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: flag plugin code that newer astral APIs replace (#1170)\n- core: add astral.text.split for inline syntax in message text (#1168)\n- studio: record phone taps and generate a Lua replay skeleton (#1164)\n- core: keep addon files in a content-addressed store with version manifests (#1162)\n- core: add astral.worker.run for pure functions off the plugin lock (#1161)\n- tools: snapshot plugin sheets and toasts through core's Phoenix tree (#1160)\n- studio: ship Discord's Lottie animations as dotLottie archives (#1159)\n- studio: flag unlabelled press targets and low-contrast custom colours in plugin UI (#1158)\n- core: detect plugins that fight over messages and gateway frames (#1157)\n- core: add astral.haptics.pattern with Core Haptics and vibration waveforms (#1156)\n- settings: show choice settings as Discord's segmented control (#1155)\n- lsp: navigation, rename, inlay hints and outline for Pluto plugins (#11",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.15.0/astral-0.15.0-slim.ipa",
           "size": 83794984
-        },
-        {
-          "version": "0.14.0",
-          "date": "2026-12-13T02:08:16Z",
-          "localizedDescription": "astral 0.14.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: long_action on inserted nodes answers a long press (#1125)\n- lua: animate inserted nodes' opacity, position and scale with an ease or a spring (#1119)\n\n### Fixed\n\n- tools: keep Debug formatting in release builds so HTTP requests carry their version (#1128)\n\n6 internal changes (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA (114 MB) or the -slim IPA (86 MB), which leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account. Or add the source https://astral.llc/app-repo.json to Feather, SideStore or AltStore, or add the APT repo https://astral.llc/repo/ to Sileo or Zebra on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks (160 MB) or astral-slim.apks (139 MB), which leaves out React Native's bundle, with SAI or another split installer, or the module APK with Vector (",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.14.0/astral-0.14.0-slim.ipa",
-          "size": 86057875
         }
       ]
     },
@@ -1784,12 +1784,19 @@
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kolbicz-wqfiles.png",
       "tintColor": "#007AFF",
-      "version": "0.9.73-preview-sdk27.1",
-      "versionDate": "2026-12-17T10:50:35Z",
-      "versionDescription": "> **Preview, not a release.** For testing [#111](https://github.com/kolbicz/WQFiles/pull/111) on the iPhone Duo. It is not offered as an update in WQ Files, AltStore or SideStore. Replaces the [SDK 27.0 preview](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.73-preview-sdk27).\n\nSame version number as 0.9.73 (139); the Log names the build as `8bd0aa3`.\n\n## What to test\n\n**iPhone Duo, open screen:** WQ Files should now run edge to edge, with the status bar drawn over the app and no black strip on the right. The binary is built with Xcode 26 (SDK 26.2) and stamped as SDK 27.1 after linking; the 27.0 stamp of the earlier preview still left the strip. The iOS 15.0 minimum is unchanged.\n\n## Also in this build (coming in the next release)\n\n- **Path suggestions in Go to Path** ([#108](https://github.com/kolbicz/WQFiles/issues/108)): matching folders and files while you type; tap a folder to continue into it.\n- **Sizes count space on disk** ([#110](https://github.com/kolbicz/WQFiles/issue",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27.1/WQFiles.ipa",
-      "size": 4020538,
+      "version": "0.9.74",
+      "versionDate": "2026-12-17T12:20:40Z",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.74\n\nSearch results now work like a folder, with details, sorting and the Icons view, and a folder's search field can search its subfolders. Go to Path suggests folders as you type. Several items can be copied at once, and sizes count the space a file really takes. On the iPhone Duo, WQ Files fills the whole open screen.\n\n## New\n\n- **Search subfolders from the search field (#112):** tap a ",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+      "size": 4032978,
       "versions": [
+        {
+          "version": "0.9.74",
+          "date": "2026-12-17T12:20:40Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.74\n\nSearch results now work like a folder, with details, sorting and the Icons view, and a folder's search field can search its subfolders. Go to Path suggests folders as you type. Several items can be copied at once, and sizes count the space a file really takes. On the iPhone Duo, WQ Files fills the whole open screen.\n\n## New\n\n- **Search subfolders from the search field (#112):** tap a ",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "size": 4032978
+        },
         {
           "version": "0.9.73-preview-sdk27.1",
           "date": "2026-12-17T10:50:35Z",
@@ -1852,13 +1859,6 @@
           "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested on iPadOS 27.0.1 with free, development and Ad Hoc distribution signatures). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.61\n\nhotd0g needs less than 0.9.60 said: no Siri entitlement, and a signature without an App Group now falls back to hotd0g instead of failing the startup check. Choose Icon also takes your own images.\n\n## New\n\n- **Choose Icon from Photos or Files:** touch and hold an app → **Choose Icon…** now also offers **From Photos** and **From Files**, for apps the App Store doesn't have (sideloaded, removed, extensions). The image is cropped to its centered square and kept on the d",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
           "size": 3725934
-        },
-        {
-          "version": "0.9.60",
-          "date": "2026-12-12T13:55:46Z",
-          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query (or hotd0g with **Prefer hotd0g**); iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g. Tested through hotd0g on iOS 16 and 18.5.\n> **hotd0g needs:** a signature and provisioning profile with `com.apple.developer.siri`. On iOS 18 and iOS 27 it also needs a FileProvider carrier bookmark; iOS 16/17 reach the folders without one. Where worse_query works (iOS 26/27), the carrier is optional and only speeds up listing. Without Siri the app still opens its own folders and says why other apps' data stays closed; see [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.60\n\nWQ Files now runs on iOS 16, 17 and 18, and keeps working on iOS 27.3 beta 2 and later, through a second sandbox escape: hotd0g. It lists app folders directly, so the hours-long \"Scan all files?\" pass isn't needed where it works. This release also adds a Shortcuts action to clear every app's c",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.60/WQFiles.ipa",
-          "size": 3719354
         }
       ]
     },
@@ -2147,8 +2147,8 @@
       "name": "Samae",
       "bundleIdentifier": "com.hitori.samae",
       "developerName": "Mikasa-san",
-      "subtitle": "An iOS customization utility for iOS 26-27.3",
-      "localizedDescription": "An iOS customization utility for iOS 26-27.3",
+      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpape",
+      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
       "version": "2.0",
