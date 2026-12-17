@@ -342,12 +342,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.26.0",
-      "versionDate": "2026-12-17T18:33:43Z",
-      "versionDescription": "astral 0.26.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: add server, profile, favorites and search filter pages (#1347)\n\n### Fixed\n\n- studio: drop a server name from the recorded favorites (#1348)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.26.0/astral-0.26.0-slim.ipa",
-      "size": 84077954,
+      "version": "0.27.0",
+      "versionDate": "2026-12-17T20:38:43Z",
+      "versionDescription": "astral 0.27.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: hold every kind of addon in projects (#1350)\n- studio: add option sheets and choosers to the phone (#1349)\n\n### Fixed\n\n- tools: format the pending parity list (#1351)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.27.0/astral-0.27.0-slim.ipa",
+      "size": 84077157,
       "versions": [
+        {
+          "version": "0.27.0",
+          "date": "2026-12-17T20:38:43Z",
+          "localizedDescription": "astral 0.27.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: hold every kind of addon in projects (#1350)\n- studio: add option sheets and choosers to the phone (#1349)\n\n### Fixed\n\n- tools: format the pending parity list (#1351)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.27.0/astral-0.27.0-slim.ipa",
+          "size": 84077157
+        },
         {
           "version": "0.26.0",
           "date": "2026-12-17T18:33:43Z",
@@ -410,13 +417,6 @@
           "localizedDescription": "astral 0.18.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: draw and navigate the phone like the real one (#1284)\n\n### Fixed\n\n- catalog: retire Unit Converter and SVG Embeds for what replaced them (#1283)\n- wire: read the child subset op Discord 360.0 sends (#1280)\n\n### Faster\n\n- studio: scroll the phone at 120 fps (#1282)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.18.0/astral-0.18.0-slim.ipa",
           "size": 84035705
-        },
-        {
-          "version": "0.17.0",
-          "date": "2026-12-16T10:15:42Z",
-          "localizedDescription": "astral 0.17.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: springs motion kind settles kind-1 spring records (#1263)\n- ios: transitions motion kind turns off Discord's native slides (#1262)\n- web: draw the studio phone with WebGPU by default (#1259)\n- web: play Lottie, Rive and video on the WebGPU phone (#1258)\n- web: scroll the WebGPU phone with the wheel or a drag (#1256)\n- web: WebGPU phone wraps styled text runs (#1255)\n- web: WebGPU phone draws pictures, gradients and scrolled, clipped lists (#1254)\n- web: draw the simulated phone with WebGPU from core's draw list (#1253)\n- core: springs motion kind settles Phoenix's viewMotion curves (#1251)\n- web: two-way GitHub sync for studio plugins (#1249)\n- tools: deploy astral.llc from main through a self-hosted runner (#1244)\n- tools: wire-words dumps Phoenix's viewMotion programs (#1246)\n- web: editable Phoenix props in the studio component gallery (#1243)\n- sdk: typed Phoenix kinds and props for native inse",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.17.0/astral-0.17.0-slim.ipa",
-          "size": 83811007
         }
       ]
     },
