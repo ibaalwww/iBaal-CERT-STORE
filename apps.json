@@ -198,12 +198,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.18.0",
-      "versionDate": "2026-12-16T21:02:41Z",
-      "versionDescription": "astral 0.18.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: draw and navigate the phone like the real one (#1284)\n\n### Fixed\n\n- catalog: retire Unit Converter and SVG Embeds for what replaced them (#1283)\n- wire: read the child subset op Discord 360.0 sends (#1280)\n\n### Faster\n\n- studio: scroll the phone at 120 fps (#1282)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.18.0/astral-0.18.0-slim.ipa",
-      "size": 84035705,
+      "version": "0.19.0",
+      "versionDate": "2026-12-17T01:35:57Z",
+      "versionDescription": "astral 0.19.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mirror the member sheet and draw iOS 27's status bar icons (#1287)\n- studio: mirror the astral server on the phone, with live swipes (#1285)\n\n### Fixed\n\n- discord: list servers in id order again (#1311)\n- studio: show the phone owner's name in notification mentions (#1310)\n- compat: match the host callbacks box and opsArrived on Discord 360 (#1308)\n- plugins: keep the Mark All As Read button out of DM rows and clear forum badges (#1260)\n- lua: stop freezes while plugins are switched or list servers (#1304)\n- studio: show stickers and play GIF attachments in Firefox (#1303)\n- settings: show the title on every settings page (#1302)\n- settings: list every addon in the marketplace (#1301)\n- studio: scroll and open sheets smoothly in Firefox and Zen (#1298)\n- android: load messages on Discord 358 and later (#1297)\n- studio: draw the phone in Firefox and Zen (#1296)\n- studio: match Discord's search fie",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.19.0/astral-0.19.0-slim.ipa",
+      "size": 84036188,
       "versions": [
+        {
+          "version": "0.19.0",
+          "date": "2026-12-17T01:35:57Z",
+          "localizedDescription": "astral 0.19.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mirror the member sheet and draw iOS 27's status bar icons (#1287)\n- studio: mirror the astral server on the phone, with live swipes (#1285)\n\n### Fixed\n\n- discord: list servers in id order again (#1311)\n- studio: show the phone owner's name in notification mentions (#1310)\n- compat: match the host callbacks box and opsArrived on Discord 360 (#1308)\n- plugins: keep the Mark All As Read button out of DM rows and clear forum badges (#1260)\n- lua: stop freezes while plugins are switched or list servers (#1304)\n- studio: show stickers and play GIF attachments in Firefox (#1303)\n- settings: show the title on every settings page (#1302)\n- settings: list every addon in the marketplace (#1301)\n- studio: scroll and open sheets smoothly in Firefox and Zen (#1298)\n- android: load messages on Discord 358 and later (#1297)\n- studio: draw the phone in Firefox and Zen (#1296)\n- studio: match Discord's search fie",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.19.0/astral-0.19.0-slim.ipa",
+          "size": 84036188
+        },
         {
           "version": "0.18.0",
           "date": "2026-12-16T21:02:41Z",
@@ -266,13 +273,6 @@
           "localizedDescription": "astral 0.11.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- Discord accounts, cloud sync and online playground workspaces (#907)\n- site: Svelte playground with blueprints and collections (#906)\n- lint: convert between Lua and blueprints in Rust (#905)\n- lint: parse and print Pluto losslessly (#904)\n- playground: resizable panes, a bottom panel and an examples menu (#903)\n- site: use the astral star as the favicon on every astral page (#899)\n- tools: astral watch pushes edited plugins and redeploys native edits (#897)\n- tools: render specs and fixtures in TOML, identity store as TOML (#892)\n- tools: web page and depictions for the APT repository (#891)\n- tools: astral lsp replaces LuaLS, pluto.lua and the SDK config (#890)\n- playground: lint, format and TOML from shared Rust code in the WASM engine (#888)\n- playground: build Pluto with cargo and wasi-sdk instead of Emscripten (#887)\n- tools: sign iOS binaries ad hoc in Rust instead of ldid (#886)\n- tools: deploy t",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.11.0/astral-0.11.0.ipa",
           "size": 111732935
-        },
-        {
-          "version": "0.10.0",
-          "date": "2026-12-07T21:46:45Z",
-          "localizedDescription": "astral 0.10.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- playground: run plugins in the browser (#849)\n- tools: debug plugins on the device from VS Code (#848)\n- tools: add astral dev tui (#847)\n- tools: render inserts and decorations, with golden PNGs (#846)\n- tools: patch Discord APKs in Rust instead of running LSPatch (#844)\n\n### Fixed\n\n- release: link the playground and SDK reference from the site (#851)\n- playground: draw sheets and toasts, run every plugin (#850)\n\n3 internal changes (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA, add the AltStore source https://astral.llc/app-repo.json, or add the APT repo https://astral.llc/repo/ on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks with SAI or another split installer, or the module APK with LSPosed.",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.10.0/astral-0.10.0.ipa",
-          "size": 112615334
         }
       ]
     },
