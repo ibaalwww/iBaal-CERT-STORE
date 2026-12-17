@@ -342,12 +342,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.27.1",
-      "versionDate": "2026-12-17T21:47:13Z",
-      "versionDescription": "astral 0.27.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: keep healthy gateway sessions after reopening Discord (#1354)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.27.1/astral-0.27.1-slim.ipa",
-      "size": 84077900,
+      "version": "0.28.0",
+      "versionDate": "2026-12-17T22:38:06Z",
+      "versionDescription": "astral 0.28.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: answer 19 more of Discord's controls (#1357)\n\n### Fixed\n\n- service: check that Discord keeps the linked roles (#1356)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.28.0/astral-0.28.0-slim.ipa",
+      "size": 84079001,
       "versions": [
+        {
+          "version": "0.28.0",
+          "date": "2026-12-17T22:38:06Z",
+          "localizedDescription": "astral 0.28.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: answer 19 more of Discord's controls (#1357)\n\n### Fixed\n\n- service: check that Discord keeps the linked roles (#1356)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.28.0/astral-0.28.0-slim.ipa",
+          "size": 84079001
+        },
         {
           "version": "0.27.1",
           "date": "2026-12-17T21:47:13Z",
@@ -410,13 +417,6 @@
           "localizedDescription": "astral 0.20.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: keep addon storage and relay blocked requests (#1316)\n- studio: run every studio tool on astral's real core (#1315)\n- studio: score the simulated phone against a real one (#1314)\n- studio: run the real core in the simulated phone (#1313)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.20.0/astral-0.20.0-slim.ipa",
           "size": 84075676
-        },
-        {
-          "version": "0.19.0",
-          "date": "2026-12-17T01:35:57Z",
-          "localizedDescription": "astral 0.19.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mirror the member sheet and draw iOS 27's status bar icons (#1287)\n- studio: mirror the astral server on the phone, with live swipes (#1285)\n\n### Fixed\n\n- discord: list servers in id order again (#1311)\n- studio: show the phone owner's name in notification mentions (#1310)\n- compat: match the host callbacks box and opsArrived on Discord 360 (#1308)\n- plugins: keep the Mark All As Read button out of DM rows and clear forum badges (#1260)\n- lua: stop freezes while plugins are switched or list servers (#1304)\n- studio: show stickers and play GIF attachments in Firefox (#1303)\n- settings: show the title on every settings page (#1302)\n- settings: list every addon in the marketplace (#1301)\n- studio: scroll and open sheets smoothly in Firefox and Zen (#1298)\n- android: load messages on Discord 358 and later (#1297)\n- studio: draw the phone in Firefox and Zen (#1296)\n- studio: match Discord's search fie",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.19.0/astral-0.19.0-slim.ipa",
-          "size": 84036188
         }
       ]
     },
