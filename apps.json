@@ -31,6 +31,71 @@
   ],
   "apps": [
     {
+      "name": "FilzaJailedDS",
+      "bundleIdentifier": "com.tigisoftware.Filza",
+      "developerName": "34306",
+      "subtitle": "Filza Jailed Darksword, support iOS 17.0-26.0.1. This repo open source the tweak inject in",
+      "localizedDescription": "Filza Jailed Darksword, support iOS 17.0-26.0.1. This repo open source the tweak inject into the Filza iPA (4.0.0 and back, 4.0.2 seems crash something)",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
+      "tintColor": "#007AFF",
+      "version": "2.2",
+      "versionDate": "2026-04-25T00:21:29Z",
+      "versionDescription": "Fixed for M1-M4 finally? (not tested, just a new version after the latest pull request from @Kinue72)",
+      "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/2.2/Filza.ipa",
+      "size": 14213420,
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-04-25T00:21:29Z",
+          "localizedDescription": "Fixed for M1-M4 finally? (not tested, just a new version after the latest pull request from @Kinue72)",
+          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/2.2/Filza.ipa",
+          "size": 14213420
+        },
+        {
+          "version": "2.1",
+          "date": "2026-04-18T09:55:42Z",
+          "localizedDescription": "- Fix for M series device (especially for M4 devices)\r\n- Bundle application owned by _installd now can be edited/replaced/modified (`/var/containers/Bundle/Application`)\r\nNote: Just don't touch any mach-o binary otherwise your app will crashed due to codesign\r\n\r\n\r\n_______\r\nMy initial plan was edit entire `/var/` to mobile owned but i got some issues on install overwrite application so set mobile to `/var/` is kinda risk, i think i only set it on `/Application` is fine, if you need any folder owned by higher mobile permission, please check source code to edit it, i assume a lot of people will want to edit to remove blacklist cert, please check the source code and DIY.",
+          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/2.1/FilzaJailed.ipa",
+          "size": 14070975
+        },
+        {
+          "version": "2.0",
+          "date": "2026-04-06T06:35:44Z",
+          "localizedDescription": "FIX:\r\n- A18 Pro (iPhone 16 Pro/Pro Max), M1-M4 device is now able to use (thanks to @rooootdev), you should wait at least 1 minutes on these device to make sure it's running, then pull down to refresh. It should work.\r\n- Apps Manager is now able to use.\r\nKnow issue:\r\n- Does not show app's size on disk in Apps Manager, still a WIP.",
+          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/2.0/FilzaJailed.ipa",
+          "size": 14203949
+        },
+        {
+          "version": "1.3",
+          "date": "2026-04-05T12:36:39Z",
+          "localizedDescription": "Fix: A18 device (iPhone 16/16 Plus/16e), it may take up to 1 minute to let the exploit works so please patient!\r\nKnow issue: A18 Pro device panic (iPhone 16 Pro/Pro Max)\r\nPlease do a PR if you have device and can fix the A18 Pro. I don't have any A18 Pro device so i can only fixed for A18.",
+          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/1.3/FilzaJailed.ipa",
+          "size": 14194730
+        },
+        {
+          "version": "1.2",
+          "date": "2026-04-05T02:55:46Z",
+          "localizedDescription": "Fix for A18 device lol (since `pe_v2()` was totally a place holder)",
+          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/1.2/FilzaJailed.ipa",
+          "size": 14050074
+        },
+        {
+          "version": "1.1",
+          "date": "2026-04-04T23:38:23Z",
+          "localizedDescription": "Fix the alert: main binary was modified",
+          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/1.1/FilzaJailed.ipa",
+          "size": 14050104
+        },
+        {
+          "version": "1.0",
+          "date": "2026-04-04T22:57:36Z",
+          "localizedDescription": "Support all iOS/iPadOS from iOS 17.0-18.7.1 and 26.0-26.0.1\r\n(Note that on iOS 26, iPhone 17 series has MTE restriction so it will panic your device instantly if you open this app)",
+          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/1.0/FilzaJailed.ipa",
+          "size": 14048067
+        }
+      ]
+    },
+    {
       "name": "ForceDuoApp",
       "bundleIdentifier": "com.34306.forceDuo",
       "developerName": "34306",
@@ -101,6 +166,85 @@
           "localizedDescription": "## Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
           "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
           "size": 1333733
+        }
+      ]
+    },
+    {
+      "name": "WorkTweaks",
+      "bundleIdentifier": "cc.forcequit.worse-query",
+      "developerName": "adnan120hz",
+      "subtitle": "MobileGestalt tweak app for iOS 26/27, built on the worse_query sandbox escape. Native Swi",
+      "localizedDescription": "MobileGestalt tweak app for iOS 26/27, built on the worse_query sandbox escape. Native SwiftUI, with per-key backup & restore.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/adnan120hz-worktweaks.png",
+      "tintColor": "#007AFF",
+      "version": "10.0",
+      "versionDate": "2026-12-15T12:28:49Z",
+      "versionDescription": "Introducing WorkTweaks v10.0\r\n\r\nNew:\r\n- Camera Features — 22 camera switches in its own menu, including the iOS 26 pill Camera layout. 17 are free, only 5 are Plus/Pro: Live histogram, Single shot on timer (no 10-burst), Dual front & rear video, Auto Smart Framing, and Personal Photographer mode. Telephoto zoom PIP and Preserve all Camera settings are free\r\n- Backup Thermal can now be shared as a file and imported back after a revoke/reinstall, so Enable Thermal can work again. The existing backup system is unchanged\r\n- Google login in the app — redeem your code on the website first, then Plus/Pro activates automatically in the app, including inside LiveContainer\r\n- Animation Speed — fully free\r\n- Disable OTA now uses a profile inside the app + guide, no Partial Restore, no HIGH RISK\r\n- Successful Apply now shows the emoji Success popup in Status Bar, SpringBoard Tweaks, SpringBoard Appearance, Animation Speed, Daemons, iOS 18 Icon Pack, Airlift, Passcode Theme, Apple Wallet Image, and",
+      "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.0/WorkTweaks-1d5c9e95.ipa",
+      "size": 35191242,
+      "versions": [
+        {
+          "version": "10.0",
+          "date": "2026-12-15T12:28:49Z",
+          "localizedDescription": "Introducing WorkTweaks v10.0\r\n\r\nNew:\r\n- Camera Features — 22 camera switches in its own menu, including the iOS 26 pill Camera layout. 17 are free, only 5 are Plus/Pro: Live histogram, Single shot on timer (no 10-burst), Dual front & rear video, Auto Smart Framing, and Personal Photographer mode. Telephoto zoom PIP and Preserve all Camera settings are free\r\n- Backup Thermal can now be shared as a file and imported back after a revoke/reinstall, so Enable Thermal can work again. The existing backup system is unchanged\r\n- Google login in the app — redeem your code on the website first, then Plus/Pro activates automatically in the app, including inside LiveContainer\r\n- Animation Speed — fully free\r\n- Disable OTA now uses a profile inside the app + guide, no Partial Restore, no HIGH RISK\r\n- Successful Apply now shows the emoji Success popup in Status Bar, SpringBoard Tweaks, SpringBoard Appearance, Animation Speed, Daemons, iOS 18 Icon Pack, Airlift, Passcode Theme, Apple Wallet Image, and",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.0/WorkTweaks-1d5c9e95.ipa",
+          "size": 35191242
+        },
+        {
+          "version": "9.0.1",
+          "date": "2026-12-14T03:02:39Z",
+          "localizedDescription": "Introducing WorkTweaks v9.0.1\r\n\r\nFixed:\r\n- iOS 18 Icon Pack webclip icons showing empty\r\n- VPN tunnel detection for WireGuard loopback\r\n- Plus features staying locked after subscribing\r\n- Restore Resolution and Restore Status Bar are now free\r\n- Restore Passcode Theme back to the default keypad\r\n- App Data / Deploy WorkFile scan stops as soon as your target app is found\r\n- Animation Speed\r\n\r\nOptimized:\r\n- Status Bar is now fully free for everyone\r\n- New limits: SpringBoard Tweaks, and SpringBoard Appearance — free 3x, Plus 6x, Pro unlimited\r\n\r\nNew:\r\n- Animation Speed — make app open/close animations 2x faster or almost instant, plus Reduce Motion toggle\r\n\r\nDownload:\r\n\r\nThank you for all the support 😆",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v9.0.1/WorkTweaks-1ff0c9d9.ipa",
+          "size": 35110481
+        },
+        {
+          "version": "9.0",
+          "date": "2026-12-13T12:29:35Z",
+          "localizedDescription": "# 🔥 WorkTweaks v9.0 🔥\r\n\r\n## What's new?\r\n\r\n- **Custom Screen Resolution** — change your iPhone's canvas width & height right from the app, with presets, custom values, and restore default anytime. **The first app that can custom resolution.** Free to try 1x, Plus +3, Pro unlimited.\r\n- **Status Bar** — custom carrier name, signal bars, network label, clock text/emoji, and hide VPN / Location / Alarm / Wi-Fi / cellular and more. iOS 17–27.3 RC, powered by hotd0g.\r\n- **SpringBoard Tweaks** — show build version in the status bar, freeze the Clock second hand, Metal HUD, and Accessory developer mode.\r\n- **Daemons / Battery Optimizer** — pick which background daemons to disable, no jailbreak.\r\n- **iOS 18 Icon Pack is now FREE** — no subscription needed.\r\n- **Community Marketplace** — browse and install deploy packages and PosterBoard .tindes made by the community, or publish your own repository.\r\n- **Deploy packages moved online** — the app is now much smaller (around 35 MB) and downloads on",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v9.0/WorkTweaks-89573e29.ipa",
+          "size": 34979359
+        },
+        {
+          "version": "8.0.1",
+          "date": "2026-12-11T22:51:20Z",
+          "localizedDescription": "WorkTweaks v8.0.1 🎉\r\n\r\nWhat's new in v8.0.1:\r\n🎥 VPN tutorial with video — new Guide D in Tutorials: setting up the WireGuard Loopback tunnel step by step, with the tutorial video built into the app so it plays offline.\r\n📶 The Loopback tunnel is what WorkTweaks uses for pairing, Airlift and partial restore — Vpn Use Wireguard & Local Dev Vpn applejr.net\r\n\r\nFixed in v8.0.1:\r\n🗂️ App Data on iOS 17.0 – iOS 27.3 beta 1 — the scan now shows real app bundle names instead of bare UUIDs, so Deploy finds its target container again. (On iOS 27.0.1 this already worked.)\r\n\r\niOS support: iOS 17.0 – iOS 27.3 beta 1 fully supported. iOS 27.3 beta 2/3/RC: partial restore only.\r\n\r\nUse at your own risk! ⚠️\r\nUSE LOCAL DEV VPN WAITING V9",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v8.0.1/WorkTweaks-unsigned.ipa",
+          "size": 139790566
+        },
+        {
+          "version": "8.0",
+          "date": "2026-12-11T13:25:23Z",
+          "localizedDescription": "WorkTweaks v8.0 🎉\r\n\r\nWhat's new in v8.0:\r\n\r\n⚙️ New partial restore engine\r\nDisable/Enable Thermal, Disable OTA, iOS 18 Icon, and Disable Dynamic Island now run on the new engine — tested directly on iPhone iOS 27.\r\n\r\n📦 3 repos inside the app\r\nRepository adnan.120hz stays free — 24 packages. Plus and Pro have their own repos in the Sandbox menu, locked to their tier.\r\n\r\n📲 Easier package install\r\nPick a package in Repository, tap Install, and you're taken straight to App Data to Apply.\r\n\r\n🌍 20 languages\r\nIndonesian, English, Chinese, Vietnamese, Russian, Arabic, Brazilian Portuguese, Spanish, French, European — plus Malaysia, Brunei, Singapore, Iran, Romania, Pakistan, Hong Kong, Papua New Guinea, Nigeria, and North Korea. system language (default)\r\n\r\n🎨 3 UI styles\r\nPick your style in Sandbox → Tweaks: New UI (v8.0), Aesthetic UI (v7.0), or Simple UI (v1.0) — with improved UI and smoother animations.\r\n\r\n🔊 New sound effects\r\n\r\n🖼️ Create with CA Playground\r\nDesign and preview your own wall",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v8.0/WorkTweaks-unsigned.ipa",
+          "size": 133967257
+        },
+        {
+          "version": "7.0",
+          "date": "2026-11-27T10:25:27Z",
+          "localizedDescription": "WorkTweaks v7.0 🤩\r\nWhat's new?\r\n- Redesigned 4-page first-install onboarding (intro, Terms & Conditions in English, features, license & credits) — with Tweaky, the WorkTweaks mascot, in the corners.\r\n- Siri AI manual path: MobileGestalt.plist viewer + text editor with Jump to Siri line — replace the whole line, no byte/base64 jargon.\r\n- Save Vault + largest-file scanner.\r\n- Battery & Thermal and Jetsam & Crash pages.\r\n- Wi-Fi File Sharing, Voice Memos & AI Cache, SQLite/plist editor, profile viewer.\r\n- Adnan.120hz Repository: 41 3105 packages as Deploy packages.\r\n- 9 UI languages (English US default, Indonesian, Vietnamese, Russian, Chinese, Arabic, Brazilian Portuguese, Spanish, French) with per-language themes + app icons; CacheExtra stays English.\r\n- Custom Region Model restored: type the sales-region suffix, e.g. PA/A — Model Number verified MPUA3LL/A → MPUA3PA/A on device.\r\n- iPadOS Mode via the file-based Nugget locator.\r\n- Large Text layout fix; onboarding page 2 now uses custom",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v7.0/WorkTweaks-unsigned.44.ipa",
+          "size": 85207333
+        },
+        {
+          "version": "6.1",
+          "date": "2026-11-22T15:46:34Z",
+          "localizedDescription": "WorkTweaks v6.1 — built on the restored v5.2.1 base.\r\n\r\nWhat's new\r\n- Custom Region Model is back (from v5.3): type the sales-region suffix, e.g. PA/A, under Custom Device Name — the Model Number changes on device.\r\n- Siri AI Cache Patch now finds its slot on all iOS versions: the pattern scan checks every byte offset.\r\n- Get Pairing File: pair on-device (iOS 27, Pair This iPhone with a 6-digit PIN) or import a pairing file manually ios 18/26/27 (.plist).\r\n- Airlift: flash Passcode Themes and Wallet Cards over the pairing + Local Dev VPN transport.\r\n- All data changed: a history of everything ever applied.\r\n- Subtype picker: iPhone X Gestures (no longer hidden on Face ID phones) and iPhone SE.\r\n- iOS support: iOS 18 and iOS 26 are partially supported (App Data + Airlift only); iOS 27 is fully supported. Full 47-build list in the README.\r\n- Install via LiveContainer is no longer supported — use iLoader, SideInstaller, Feather (no developer cert), or Signed Apps.\r\n\r\nInstall the unsigned ",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v6.1/WorkTweaks-unsigned.ipa",
+          "size": 13254004
+        },
+        {
+          "version": "4.2",
+          "date": "2026-11-12T22:28:30Z",
+          "localizedDescription": "WorkTweaks v4.2 — install without manual signing, PosterBoard wallpaper maker, and a Tweaks UI choice.\r\n\r\n**Install without manual signing — SideStore / AltStore + LiveContainer (new in v4.0)**\r\n- WorkTweaks now reads its App Group dynamically from the entitlements of the running process (via the csops syscall) and tries every App Group in the signature until one works (multi-group fallback) — so it no longer depends on a manually-signed provisioning profile with a registered App Group.\r\n- Install the unsigned IPA with SideStore, AltStore, or LiveContainer and the tweaks work. Device-verified in LiveContainer (v4.0.1): \"MobileGestalt loaded — Sandbox extension is ready (directory grant held)\", Dynamic Island and Always-On Display on.\r\n- Signing with iLoader or Signed Apps still works exactly as before.\r\n\r\n**PosterBoard wallpaper maker (new in v4.1)**\r\n- Sandbox → Utilities → PosterBoard → Create Wallpaper: build a PosterBoard wallpaper on-device from a photo (single still frame) or a v",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v4.2/WorkTweaks-unsigned.6.ipa",
+          "size": 9757333
+        },
+        {
+          "version": "3.13",
+          "date": "2026-11-11T15:05:47Z",
+          "localizedDescription": "## What's new in v3.13\r\n\r\n**Cache Data Cleaner** — a new utility in **Sandbox → Utilities**. Pick any app on your device and see how much cache it keeps in the two places cache actually lives inside its data container: `Library/Caches` and `tmp`. Clean one folder or both, always after a confirmation that shows the amount first.\r\n\r\n- Only the **contents** of `Library/Caches` and `tmp` are deleted — the folders themselves stay, and **Documents and the rest of Library are never touched**\r\n- The freed space is **measured** (sizes are read before and after the clean), never estimated\r\n- Files that cannot be removed (in use or protected) are counted and written to the Log — nothing is silently reported as cleaned when it wasn't\r\n- The app list comes from the same container scan as App Data, so no extra setup is needed\r\n\r\nCredit: the Cache Data Cleaner references **Xo File** (see the Reference section in License & Credits, next to 3105 by YangJiii).\r\n\r\n## Also in the 3.x series since v1.0\r\n\r\n",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v3.13/Signed_Apps_By_adnan.120hz.ipa",
+          "size": 615255
         }
       ]
     },
@@ -363,6 +507,36 @@
       ]
     },
     {
+      "name": "Veilpath",
+      "bundleIdentifier": "com.xnu.veilpath",
+      "developerName": "everettjf",
+      "subtitle": "A native container explorer and guarded file workspace for iPhone and iPad, powered by bad",
+      "localizedDescription": "A native container explorer and guarded file workspace for iPhone and iPad, powered by bad_query.",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/everettjf-veilpath.png",
+      "tintColor": "#007AFF",
+      "version": "1.2.0",
+      "versionDate": "2026-11-15T00:34:25Z",
+      "versionDescription": "Veilpath 1.2.0 (build 3) is an experimental app data workspace for iPhone and iPad, with English and Simplified Chinese interfaces.\n\n### What's changed\n\n- Three primary sections: **Applications, Backups, Settings**. One searchable app list combines app names and measured data/cache sizes; one detail route leads to files, backup, cache management, and optional technical information.\n- Ordinary file browsing is read-only. Other container categories, technical previews, guarded editing, and file writes live in **Settings → Advanced Tools**.\n- Backup archives are grouped by app with storage totals. Individual deletion requires confirmation and rejects active recovery journals, preserved staging, links, and unexpected contents. Interrupted removals preserve recoverable data.\n- **Undo This Cleanup** restores caches from app details, creating a new safety backup of the current caches first.\n- Startup performs access verification. Whole-library storage scans and the full diagnostics suite run ",
+      "downloadURL": "https://github.com/everettjf/veilpath/releases/download/v1.2.0/Veilpath-1.2.0-3-resign.ipa",
+      "size": 6948488,
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-11-15T00:34:25Z",
+          "localizedDescription": "Veilpath 1.2.0 (build 3) is an experimental app data workspace for iPhone and iPad, with English and Simplified Chinese interfaces.\n\n### What's changed\n\n- Three primary sections: **Applications, Backups, Settings**. One searchable app list combines app names and measured data/cache sizes; one detail route leads to files, backup, cache management, and optional technical information.\n- Ordinary file browsing is read-only. Other container categories, technical previews, guarded editing, and file writes live in **Settings → Advanced Tools**.\n- Backup archives are grouped by app with storage totals. Individual deletion requires confirmation and rejects active recovery journals, preserved staging, links, and unexpected contents. Interrupted removals preserve recoverable data.\n- **Undo This Cleanup** restores caches from app details, creating a new safety backup of the current caches first.\n- Startup performs access verification. Whole-library storage scans and the full diagnostics suite run ",
+          "downloadURL": "https://github.com/everettjf/veilpath/releases/download/v1.2.0/Veilpath-1.2.0-3-resign.ipa",
+          "size": 6948488
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-11-14T23:16:42Z",
+          "localizedDescription": "Veilpath 1.1.0 (build 2) is an experimental security-research preview for iPhone and iPad. It uses operation-scoped access with automatic selection between `worse_query` and `bad_query`.\n\n### Included features\n\n- Application-name recognition with verified container and bundle-identifier matching.\n- Read-only App Storage scanning, size breakdowns, sorting, and explicit partial-scan results.\n- Recoverable cache cleaning: verified compressed backups before changing Caches; temporary files are opt-in.\n- Backup Center for full App and cache recovery archives, validated import/export, and restore with a fresh safety backup.\n- Existing guarded editing, Version Vault, source-stability checks, and recovery protections.\n- Native adaptive iPhone/iPad UI with English and Simplified Chinese.\n\n### Download and installation\n\n`Veilpath-1.1.0-2-resign.ipa` is for re-signing with AltStore Classic, SideStore, or Sideloadly. It includes the requested App Group entitlement and no embedded developer provisi",
+          "downloadURL": "https://github.com/everettjf/veilpath/releases/download/v1.1.0/Veilpath-1.1.0-2-resign.ipa",
+          "size": 6970818
+        }
+      ]
+    },
+    {
       "name": "LilaShift-3.0",
       "bundleIdentifier": "com.fafa.lilashift.aurora",
       "developerName": "fafa888uk",
@@ -617,6 +791,92 @@
           "localizedDescription": "**Full Changelog**: https://github.com/frs0n/placard/compare/v1.6.4...v1.6.5",
           "downloadURL": "https://github.com/frs0n/placard/releases/download/v1.6.5/placard-v1.6.5-unsigned.ipa",
           "size": 4031986
+        }
+      ]
+    },
+    {
+      "name": "iDevice-Toolkit",
+      "bundleIdentifier": "com.idevicecentral.toolkit",
+      "developerName": "GeoSn0w",
+      "subtitle": "The official repo for iDevice Toolkit, my iOS tweaking / customization tool for iOS 16.0 -",
+      "localizedDescription": "The official repo for iDevice Toolkit, my iOS tweaking / customization tool for iOS 16.0 - 18.5 and iOS 26",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/geosn0w-idevice-toolkit.png",
+      "tintColor": "#007AFF",
+      "version": "2.0.1",
+      "versionDate": "2025-07-13T23:39:35Z",
+      "versionDescription": "This is a bug fixes update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2 for built-in tweaks using Ian Beer's exploit.\r\nWorks on iOS 16.0 - iOS 18.5 and iOS 26 Beta for File Manager and IPA Tweak Injection modules.\r\n📹 RELEASE VIDEO: https://www.youtube.com/watch?v=qywtN0tvkQU\r\n⬇️ RELEASE PAGE: https://idevicecentral.com/tweaks/idevice-toolkit-ipa-download/\r\n\r\nOFFICIAL iDevice ToolKit Page: https://idevicecentral.com/tweaks/idevice-toolkit-ipa-download/\r\n\r\nChangelog:\r\n- Added iOS App compatibility fixer. Attempts to fix the supported iOS version to let SOME apps run on older iOS versions like iOS 16, iOS 15, iOS 14, etc., without updating and losing your jailbreak.\r\n- Check the demo video here: https://youtu.be/uEPGuFzJ",
+      "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v2.0.1/iDeviceToolKit-v2.0.1-idevicecentral.ipa",
+      "size": 2031389,
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2025-07-13T23:39:35Z",
+          "localizedDescription": "This is a bug fixes update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2 for built-in tweaks using Ian Beer's exploit.\r\nWorks on iOS 16.0 - iOS 18.5 and iOS 26 Beta for File Manager and IPA Tweak Injection modules.\r\n📹 RELEASE VIDEO: https://www.youtube.com/watch?v=qywtN0tvkQU\r\n⬇️ RELEASE PAGE: https://idevicecentral.com/tweaks/idevice-toolkit-ipa-download/\r\n\r\nOFFICIAL iDevice ToolKit Page: https://idevicecentral.com/tweaks/idevice-toolkit-ipa-download/\r\n\r\nChangelog:\r\n- Added iOS App compatibility fixer. Attempts to fix the supported iOS version to let SOME apps run on older iOS versions like iOS 16, iOS 15, iOS 14, etc., without updating and losing your jailbreak.\r\n- Check the demo video here: https://youtu.be/uEPGuFzJ",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v2.0.1/iDeviceToolKit-v2.0.1-idevicecentral.ipa",
+          "size": 2031389
+        },
+        {
+          "version": "2.0.0",
+          "date": "2025-07-13T13:43:28Z",
+          "localizedDescription": "This is a bug fixes update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2 for built-in tweaks using Ian Beer's exploit.\r\nWorks on iOS 16.0 - iOS 18.5 and iOS 26 Beta for File Manager and IPA Tweak Injection modules.\r\n📹 RELEASE VIDEO: https://www.youtube.com/watch?v=qywtN0tvkQU\r\n⬇️ RELEASE PAGE: https://idevicecentral.com/tweaks/idevice-toolkit-ipa-download/\r\n\r\nChangelog:\r\nBug Fixes and extra sanity checks.",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v2.0.0/iDeviceToolKit-v2.0.0-idevicecentral.ipa",
+          "size": 1953696
+        },
+        {
+          "version": "1.9.0",
+          "date": "2025-06-17T22:19:54Z",
+          "localizedDescription": "This is an important update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2 for built-in tweaks using Ian Beer's exploit.\r\nWorks on iOS 16.0 - iOS 18.5 and iOS 26 Beta for File Manager and IPA Tweak Injection modules.\r\n📹 RELEASE VIDEO: https://www.youtube.com/watch?v=qywtN0tvkQU\r\n⬇️ RELEASE PAGE: https://idevicecentral.com/tweaks/idevice-toolkit-ipa-download/\r\n\r\nChangelog:\r\n* Preliminary iOS 26 Beta support!\r\n* Major changes to the UI, now features a welcome screen that lets you easily pick between Cosmetic tweaks, File Manager and IPA Tweaker!\r\n* Bug Fixes and extra sanity checks.",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v1.9.0/iDeviceToolKit-v1.9.0-idevicecentral.ipa",
+          "size": 1737000
+        },
+        {
+          "version": "1.8.0",
+          "date": "2025-06-05T01:45:08Z",
+          "localizedDescription": "This is an important update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2 for built-in tweaks using Ian Beer's exploit.\r\nWorks on iOS 16.0 - iOS 18.5 for File Manager and IPA Tweak Injection modules.\r\n📹 RELEASE VIDEO: https://www.youtube.com/watch?v=qywtN0tvkQU\r\n⬇️ RELEASE PAGE: https://idevicecentral.com/tweaks/idevice-toolkit-ipa-download/\r\n\r\nChangelog:\r\n* Added MANY new tweaks, including audio tweaks, aesthetic tweaks etc, thanks to **jailbreak.party**!\r\n* Fixed the \"Disable Call Recording Notification\" tweak thanks to mdc0 dev! WARNING! This tweak MAY NOT be legal in all countries. It's YOUR responsibility to check before using! Don't do shady things. Use responsibly and in accordance with the law!\r\n* Added backgro",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v1.8.0/iDeviceToolKit-v1.8.0-idevicecentral.ipa",
+          "size": 1606864
+        },
+        {
+          "version": "1.7.0",
+          "date": "2025-05-24T11:10:25Z",
+          "localizedDescription": "This is an important update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\n- Works on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2 for built-in tweaks using Ian Beer's exploit.\r\n- Works on iOS 16.0 - iOS 18.5 for File Manager and IPA Tweak Injection modules.\r\n\r\n\r\n📹 RELEASE VIDEO: https://www.youtube.com/watch?v=qywtN0tvkQU\r\n⬇️ RELEASE PAGE: https://idevicecentral.com/tweaks/idevice-toolkit-ipa-download/\r\n\r\nChangelog:\r\n- A bug was fixed that caused the IPA files to not be selectable in File Picker. This is because of ESIGN / Gbox and other such signers messing up the entitlements of iDevice ToolKit when signing. Proper signing tools like Sideloadly, AltStore, etc. worked fine. \r\n- The issue has been fixed through a workaround in iDevice ToolKit, so it should work now, but t",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v1.7.0/iDeviceToolKit-v1.7.0-idevicecentral.ipa",
+          "size": 1396874
+        },
+        {
+          "version": "1.6.0",
+          "date": "2025-05-22T21:05:59Z",
+          "localizedDescription": "This is an important update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2.\r\niOS 18.4+ is not supported.\r\n\r\nRELEASE VIDEO: https://www.youtube.com/watch?v=qywtN0tvkQU\r\nRELEASE PAGE: https://idevicecentral.com/tweaks/idevice-toolkit-ipa-download/\r\n\r\nChangelog:\r\n- You can now inject real iOS Jailbreak tweaks (DYLIB / Framework) into IPA applications. Just specify the IPA file and the tweak, and the tool will combine them and give you an IPA you can either sign with AltStore / Sideloadly / ESIGN, etc., or install via TrollStore (where available). This module works on iOS 16.0 - iOS 18.5 on all devices. Use responsibly. iDevice Central never has and never will condone piracy!\r\n- Fixed some UI bugs.",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v1.6.0/iDevice.Toolkit.v1.6.0-idevicecentral.ipa",
+          "size": 1387610
+        },
+        {
+          "version": "1.5.0",
+          "date": "2025-05-16T19:18:58Z",
+          "localizedDescription": "This is an important update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2.\r\niOS 18.4+ is not supported.\r\n\r\nChangelog:\r\n- There is now a File Manager in the app. You can access it via the folder icon in the top-right corner near the terminal. It can browse the paths available in jailed mode (/System, /Developer, etc.), it can play audio files (good for tweak development so you can disable sounds, etc.)\r\n- The Terminal now includes a Dismiss Terminal button at the bottom to close it more easily.\r\n- Fixed some extra bugs.",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v1.5.0/iDevice.Toolkit.v1.5.0-idevicecentral.ipa",
+          "size": 1198971
+        },
+        {
+          "version": "1.4.0",
+          "date": "2025-05-14T21:03:07Z",
+          "localizedDescription": "This is an important update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2.\r\niOS 18.4+ is not supported.\r\n\r\nChangelog:\r\n\r\n- You can now create your own custom tweaks and run them.\r\n- You can share the tweaks you make.\r\n- You can browse the file system using the built-in File Manager and select files to use in your own tweaks.\r\n- Cleaned up the UI a bit\r\n- Added some more tweaks",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v1.4.0/iDevice.Toolkit.v1.4.0-idevicecentral.ipa",
+          "size": 907562
+        },
+        {
+          "version": "1.2.0",
+          "date": "2025-05-13T20:49:20Z",
+          "localizedDescription": "This is an important update for iDevice Toolkit, an iOS tweaking / customization app based on the https://github.com/advisories/GHSA-378r-2hmj-3r7x exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2.\r\niOS 18.4+ is not supported.\r\n\r\nChangelog:\r\n - I added a terminal view (see icon at the top right corner) that keeps logs of what is going on so you can send me logs if something is not working.\r\n - Fixed several bugs.\r\n - Improved the exploit to no longer crash the app when a tweak fails.\r\n - Disabled the Call Recording tweak for now. It needs work.",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v1.2.0/iDevice.Toolkit.v1.2.0-idevicecentral.ipa",
+          "size": 613163
+        },
+        {
+          "version": "1.1",
+          "date": "2025-05-13T18:11:25Z",
+          "localizedDescription": "This is an important update for iDevice Toolkit, an iOS tweaking / customization app based on the CVE-2025-24203 exploit developed by Ian Beer of Google Project Zero (https://project-zero.issues.chromium.org/issues/391518636)\r\n\r\nWorks on iOS 16.0 - iOS 16.7.10, iOS 17.0 - iOS 17.7.5, and iOS 18.0 - iOS 18.3.2.\r\niOS 18.4+ is not supported.\r\n\r\nChangelog:\r\n\r\nSwitched back to the C version of the exploit, which is much more reliable. It should now work to apply tweaks with a greater success rate.\r\nAdded info about how to revert the tweaks.\r\nMinor bug fixes.",
+          "downloadURL": "https://github.com/GeoSn0w/iDevice-Toolkit/releases/download/v1.1/iDevice.Toolkit.v1.1-idevicecentral.ipa",
+          "size": 581125
         }
       ]
     },
@@ -1884,6 +2144,64 @@
       ]
     },
     {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "An iOS customization utility for iOS 26-27.3",
+      "localizedDescription": "An iOS customization utility for iOS 26-27.3",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
+      "tintColor": "#007AFF",
+      "version": "2.0",
+      "versionDate": "2026-12-16T18:27:19Z",
+      "versionDescription": "# Samae 2.0\r\n\r\n## ✨ New: Video wallpapers\r\n- Import a short video (up to 12s) and turn it into a PosterBoard wallpaper, with an optional back-and-forth loop. (Ported from Pocket Poster.)\r\n\r\n## 🖼️ PosterBoard wallpapers — fixes & management\r\n- **Fixed:** imported wallpapers silently not appearing — descriptor folders now use valid UUID names so PosterBoard registers them.\r\n- Applying the same pack two or three times **no longer creates duplicates** (descriptors keyed by content).\r\n- New **Installed wallpapers** list: swipe to delete a single wallpaper, or **Remove all** at once.\r\n- **Fixed:** \"Remove all\" previously didn't delete anything — removal now uses real file-system deletion.\r\n\r\n## 📶 Status bar\r\n- New **Reset status bar** — fully deletes the override file so iOS falls back to the real status bar.\r\n- New keys: **Show recording status bar override**, **Hide screen-sharing status bar override**, **Show build number**.\r\n\r\n## 📺 Change Resolution\r\n- New **Reset resolution** — deletes ",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.0/Samae-v2.0.1.ipa",
+      "size": 6736817,
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-16T18:27:19Z",
+          "localizedDescription": "# Samae 2.0\r\n\r\n## ✨ New: Video wallpapers\r\n- Import a short video (up to 12s) and turn it into a PosterBoard wallpaper, with an optional back-and-forth loop. (Ported from Pocket Poster.)\r\n\r\n## 🖼️ PosterBoard wallpapers — fixes & management\r\n- **Fixed:** imported wallpapers silently not appearing — descriptor folders now use valid UUID names so PosterBoard registers them.\r\n- Applying the same pack two or three times **no longer creates duplicates** (descriptors keyed by content).\r\n- New **Installed wallpapers** list: swipe to delete a single wallpaper, or **Remove all** at once.\r\n- **Fixed:** \"Remove all\" previously didn't delete anything — removal now uses real file-system deletion.\r\n\r\n## 📶 Status bar\r\n- New **Reset status bar** — fully deletes the override file so iOS falls back to the real status bar.\r\n- New keys: **Show recording status bar override**, **Hide screen-sharing status bar override**, **Show build number**.\r\n\r\n## 📺 Change Resolution\r\n- New **Reset resolution** — deletes ",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.0/Samae-v2.0.1.ipa",
+          "size": 6736817
+        },
+        {
+          "version": "1.8",
+          "date": "2026-12-16T03:49:17Z",
+          "localizedDescription": "# Samae 1.8\r\n\r\n## ✨ New: CarPlay Wallpaper\r\n- Replace your CarPlay wallpaper with your own images (Dark/Light slots), ported from CarCanvas.\r\n- Per-slot photo picker with Apply / Restore, a Quick Start guide, and a channel-order setting.\r\n\r\n## 🎨 Icon Theming\r\n- Themed apps now open **directly with no redirect** — fixes themed icons bouncing through a link/Safari (adopted CowabungaLite's URL-omission method).\r\n- New **Hide labels on themed apps** toggle to remove the name under themed icons.\r\n- App names now come from **LaunchServices**, so names are correct (e.g. iTunes Store, Contacts, Google Meet) instead of guessed from the bundle ID.\r\n- Stripped leftover non-English characters from built-in app names.\r\n- Fixed the **\"you don't have permission to remove webclip\"** error when restoring a theme.\r\n\r\n## 🧹 Cleaner\r\n- App Caches are now grouped into **App Data**, **App Groups**, and **Extensions**.\r\n- App names resolved via LaunchServices; fixed the scan hanging or showing nothing.\r\n\r\n## ",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.8/Samae-v1.8.ipa",
+          "size": 6414370
+        },
+        {
+          "version": "1.7",
+          "date": "2026-12-15T18:03:56Z",
+          "localizedDescription": "## Samae v1.7\r\n\r\n### ✨ New: Cleaner\r\nA new **Cleaner** section in Tools to free up space:\r\n- **App Caches** — scans every app's `Library/Caches` + `tmp`, lists each app with the exact space it will free (largest first), and cleans one app or all at once.\r\n- **Logs** — shows the size of `/var/mobile/Library/Logs` (crash, diagnostic and system logs) and clears it on demand.\r\n\r\nDeletion uses direct `unlink`/`rmdir` syscalls through the process-wide hotd0g sandbox extension, so it reliably removes files FileManager can't.\r\n\r\n### 🎨 Icon theming\r\n- **Real app names.** Themed icons now read each app's actual display name straight from its bundle `Info.plist` (`CFBundleDisplayName`/`CFBundleName`), instead of guessing from the bundle id's last component. Fixes wrong labels like *MobileAddressBook* (→ Contacts) and *Tachyon* (→ Google Meet).\r\n- Themed-app launch URL is now `https://samae.local` (Wallet kept empty), so themed icons stop opening stray links/actions.\r\n\r\n### 🧩 System Tweaks\r\n- **`S",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.7/Samae-v1.7.ipa",
+          "size": 6304190
+        },
+        {
+          "version": "1.6",
+          "date": "2026-12-15T15:56:53Z",
+          "localizedDescription": "## Samae v1.6\r\n\r\n### ✨ Highlights\r\n- **Sandbox Token compatibility (blobswap).** New **Sandbox Token** screen: paste a token copied from the blobswap hotd0g helper and run Samae under **any Bundle ID** — no need to match the profile's App ID. When a token covers a path, file access skips the XPC grant dance and uses a direct syscall, so it's faster. Saved tokens are consumed automatically on launch.\r\n- **System Actions (new screen).** One-tap **Neutralize Screen Time Agent** (replaces `ScreenTimeAgent.plist` with an empty file) and **Enable watchOS Compatibility** (writes the NanoRegistry pairing keys, creating the file if it's missing). Both back up the original and can be restored.\r\n- **Configuration Profiles → Lock Screen Footnote.** Type any text for the Lock Screen footnote (`LockScreenFootnote`).\r\n- **Rebranded bundle ID** from `com.huami.facet` to `com.hitori.samae`.\r\n\r\n### 🧩 New System Tweaks keys\r\n- **Dynamic Island:** `SBAlwaysRenderSystemApertureFillOnGPU`, `SBNeverRenderSys",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.6/Samae-v1.6.ipa",
+          "size": 6247063
+        },
+        {
+          "version": "1.5",
+          "date": "2026-12-15T03:28:26Z",
+          "localizedDescription": "## Samae 1.5\r\n\r\n### ✨ New\r\n- **Dialer Theme** — a new tool to replace the Phone dialpad key artwork (all 12 keys, light/dark/bold variants), with automatic backup and one-tap restore.\r\n- **Change Resolution** — set a custom render resolution with built-in device presets (searchable) or custom dimensions, backed up and restorable.\r\n- **Apply passcode themes to the dialer** — reuse any saved Passcode Theme's key images (0–9) on the dialpad in one tap.\r\n- **In-app update notifications** — Samae now checks GitHub Releases and shows a banner when a newer version is available, plus a manual “Check for updates” in Settings.\r\n\r\n### 🛠️ Fixes\r\n- **Set Up Access** now reliably accepts folders under *On My iPhone* — fixed the folder picker so it opens in place and keeps the FileProvider bookmark.\r\n- **Configuration Profiles** switch names now read correctly (e.g. *Allow iPhone*, *Wi-Fi*, *VPN*) instead of mangled labels like “Allowi Phone”.\r\n- Fixed build/compile issues from invalid characters in ",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.5/Samae-v1.5.ipa",
+          "size": 6168297
+        },
+        {
+          "version": "1.4",
+          "date": "2026-12-14T19:29:29Z",
+          "localizedDescription": "Initial Release",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.4/Samae.ipa",
+          "size": 5990466
+        }
+      ]
+    },
+    {
       "name": "FlowDownload-Releases",
       "bundleIdentifier": "com.example.FlowDownload",
       "developerName": "Muhammad-Favel",
@@ -2318,6 +2636,71 @@
       ]
     },
     {
+      "name": "Mond",
+      "bundleIdentifier": "com.roooot.mondapp",
+      "developerName": "rooootdev",
+      "subtitle": "Edit MobileGestalt on iOS 27.0 beta 1 - 4!",
+      "localizedDescription": "Edit MobileGestalt on iOS 27.0 beta 1 - 4!",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/rooootdev-mond.png",
+      "tintColor": "#007AFF",
+      "version": "3_1",
+      "versionDate": "2026-11-11T16:47:00Z",
+      "versionDescription": "fixed version of the mond 3 release\r\nthanks @skadz108",
+      "downloadURL": "https://github.com/rooootdev/mond/releases/download/3_1/mond.ipa",
+      "size": 3417624,
+      "versions": [
+        {
+          "version": "3_1",
+          "date": "2026-11-11T16:47:00Z",
+          "localizedDescription": "fixed version of the mond 3 release\r\nthanks @skadz108",
+          "downloadURL": "https://github.com/rooootdev/mond/releases/download/3_1/mond.ipa",
+          "size": 3417624
+        },
+        {
+          "version": "development",
+          "date": "2026-11-11T16:44:37Z",
+          "localizedDescription": "automated build from 5d80dd7aa53448ef622dad6c9b77212ed1f492f1\n\n- 5d80dd7 bump version",
+          "downloadURL": "https://github.com/rooootdev/mond/releases/download/development/mond.ipa",
+          "size": 3417624
+        },
+        {
+          "version": "3_fixed",
+          "date": "2026-11-09T17:27:38Z",
+          "localizedDescription": "temporary fix version",
+          "downloadURL": "https://github.com/rooootdev/mond/releases/download/3_fixed/mond_fixed.ipa",
+          "size": 2474681
+        },
+        {
+          "version": "3",
+          "date": "2026-11-08T20:20:49Z",
+          "localizedDescription": "added iOS 26.0 - 26.7.2 / 27.2 support; thanks @forcequit\r\nintroduced atomic write",
+          "downloadURL": "https://github.com/rooootdev/mond/releases/download/3/mond.ipa",
+          "size": 3416100
+        },
+        {
+          "version": "2.2",
+          "date": "2026-08-17T23:34:48Z",
+          "localizedDescription": "added persist after reboot\r\nadded cacheextra field editor\r\nbugfixes",
+          "downloadURL": "https://github.com/rooootdev/mond/releases/download/2.2/mond.ipa",
+          "size": 3385608
+        },
+        {
+          "version": "2.0",
+          "date": "2026-08-16T03:10:54Z",
+          "localizedDescription": "## mond 2.0\r\na LOT of bug fixes,\r\nnew features:\r\n- PosterBoard Tendies Browser\r\n- HouseArrest File Browser\r\n\r\ngeneral stability improvements.",
+          "downloadURL": "https://github.com/rooootdev/mond/releases/download/2.0/mond.ipa",
+          "size": 3332224
+        },
+        {
+          "version": "2.1",
+          "date": "2026-08-16T12:00:45Z",
+          "localizedDescription": "# mond 2.1\r\nfixed a critical bug where tweaks wouldn't apply. (#105)",
+          "downloadURL": "https://github.com/rooootdev/mond/releases/download/2.1/mond.ipa",
+          "size": 3333393
+        }
+      ]
+    },
+    {
       "name": "Dopamine-roothide",
       "bundleIdentifier": "com.opa334.Dopamine-roothide",
       "developerName": "roothide",
@@ -2400,6 +2783,50 @@
           "localizedDescription": "fix bugs and hide more jailbreak traces",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/21/Dopamine.tipa",
           "size": 54409665
+        }
+      ]
+    },
+    {
+      "name": "Blackbox",
+      "bundleIdentifier": "com.sociart.blackbox",
+      "developerName": "soci-art",
+      "subtitle": "iOS 分析日志体检：按 app 归类崩溃 / 内存不足 / 卡死，导入 sysdiagnose 读面板厂商、电芯序列号等硬件标识。纯只读，经 hotd0g 取权，无需越狱。",
+      "localizedDescription": "iOS 分析日志体检：按 app 归类崩溃 / 内存不足 / 卡死，导入 sysdiagnose 读面板厂商、电芯序列号等硬件标识。纯只读，经 hotd0g 取权，无需越狱。",
+      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/soci-art-blackbox.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.3",
+      "versionDate": "2026-12-14T09:16:24Z",
+      "versionDescription": "1.0.3\n\n## 这一版新增\n\n- **硬件页「核心配置」**：屏幕 / 电池 / 硬盘 / 内存 一屏看完\n  - 屏幕：`raw-panel-serial-number` 前缀 → 厂商（`G9N` → 三星显示），附面板序列号、盖板序列号\n  - 电池：`BatteryData.MfgData` 前缀 → 电芯厂（`GWL` → 惠州德赛），附电芯序列号与循环次数\n  - 硬盘：ioreg NAND 节点的 `vendor-name` / `chip-id`（本机 `Hynix` / `S5E` → 海力士 · S5E）\n  - 内存：`dram-vendor` + 实际容量（本机 Samsung · 5.91 GB）\n- **出处标注**：每条都写清是「字段直读」还是「前缀对照」；对照表未命中的只显示原始编号，不推测厂商\n\n## 之前版本已有\n\nApp 页（按 app 归类 + 14 天时间带）、事件页（汇总 + 按天二级页）、文件页（同名归组 + 三级下钻）、电池页（保持率 / 循环 / Ra / 温度）、sysdiagnose 与 Analytics 双导入、编号说明、深浅色与三态图标。\n\n## 安装\n\n未签名 ipa，需自行签名。`application-identifier` 必须以 `.<bundle id>` 结尾\n（通配符 profile，或 bundle id 等于 profile 里的精确 App ID）。\n\n## 构建\n\nGitHub Actions，`.github/workflows/build.yml`（仅手动触发）。",
+      "downloadURL": "https://github.com/soci-art/Blackbox/releases/download/v1.0.3/Blackbox-1.0.3-unsigned.ipa",
+      "size": 813233,
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-14T09:16:24Z",
+          "localizedDescription": "1.0.3\n\n## 这一版新增\n\n- **硬件页「核心配置」**：屏幕 / 电池 / 硬盘 / 内存 一屏看完\n  - 屏幕：`raw-panel-serial-number` 前缀 → 厂商（`G9N` → 三星显示），附面板序列号、盖板序列号\n  - 电池：`BatteryData.MfgData` 前缀 → 电芯厂（`GWL` → 惠州德赛），附电芯序列号与循环次数\n  - 硬盘：ioreg NAND 节点的 `vendor-name` / `chip-id`（本机 `Hynix` / `S5E` → 海力士 · S5E）\n  - 内存：`dram-vendor` + 实际容量（本机 Samsung · 5.91 GB）\n- **出处标注**：每条都写清是「字段直读」还是「前缀对照」；对照表未命中的只显示原始编号，不推测厂商\n\n## 之前版本已有\n\nApp 页（按 app 归类 + 14 天时间带）、事件页（汇总 + 按天二级页）、文件页（同名归组 + 三级下钻）、电池页（保持率 / 循环 / Ra / 温度）、sysdiagnose 与 Analytics 双导入、编号说明、深浅色与三态图标。\n\n## 安装\n\n未签名 ipa，需自行签名。`application-identifier` 必须以 `.<bundle id>` 结尾\n（通配符 profile，或 bundle id 等于 profile 里的精确 App ID）。\n\n## 构建\n\nGitHub Actions，`.github/workflows/build.yml`（仅手动触发）。",
+          "downloadURL": "https://github.com/soci-art/Blackbox/releases/download/v1.0.3/Blackbox-1.0.3-unsigned.ipa",
+          "size": 813233
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-13T20:47:33Z",
+          "localizedDescription": "1.0.2\n\n## 改动\n\n- **shim 换成 Facet 版**（`huami1314/Facet`，同一条 GPL-3.0 lineage）：连接复用、`interrupted` / `invalidated` 之后自动重连，不再一次失败就整段作废\n- 其余功能与 1.0.1 一致：App 页（时间带 + 按 app + 过滤 + 过程）、事件页（汇总 + 按天二级页）、文件页（同名归组 + 三级下钻）、电池页、硬件页、sysdiagnose 与 Analytics 导入\n\n## 这一版没有令牌功能\n\n令牌持久化（`LogAccess` / 读取权限面板 / `hd_consume_token` / `hd_issue_token`）整段已移除，App 里也没有对应入口。\n\n## 安装\n\n未签名 ipa，需自行签名。`application-identifier` 必须以 `.<bundle id>` 结尾\n（通配符 profile，或 bundle id 等于 profile 里的精确 App ID）。\n\n## 构建\n\nGitHub Actions，`.github/workflows/build.yml`（仅手动触发）。构建号 33。",
+          "downloadURL": "https://github.com/soci-art/Blackbox/releases/download/v1.0.2/Blackbox-1.0.2-unsigned.ipa",
+          "size": 808249
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-13T15:27:18Z",
+          "localizedDescription": "1.0.1\n\n## 改动\n\n- **事件页加了汇总与二级页**：顶部总条数、类型比例条、各类计数与覆盖天数；列表按天一行（日期 + 星期 + 条数 + 当天比例条），点进二级页看当天逐条事件，再点一条进原始文件\n- README 去掉下载入口那一行\n\n## 安装\n\n附件为未签名 ipa，需自行签名（SideStore / AltStore / Xcode / 自签工具）。\n\n签名硬要求：`application-identifier` 必须以 `.<bundle id>` 结尾 —— 通配符 profile，或让 bundle id 等于 profile 里的精确 App ID。不匹配时 hotd0g 的连接会在 1 ms 内被拒。\n\n## 构建\n\nGitHub Actions（`.github/workflows/build.yml`，macos-latest，未签名）。",
+          "downloadURL": "https://github.com/soci-art/Blackbox/releases/download/v1.0.1/Blackbox-1.0.1-unsigned.ipa",
+          "size": 808250
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-13T15:18:59Z",
+          "localizedDescription": "首个公开版本。\n\n## 有什么\n\n- **App 页**：按 app 归类崩溃（`bug_type` 109/210/211）、内存不足（298）、卡死（308/309/288）；顶部一条 14 天时间带按类型堆叠；每条事件带编号与一句人话，标题栏 ⓘ 是完整对照表\n- **事件页**：所有文件里的事件按天列出，点开看到它来自哪一份 `.ips`\n- **文件页**：磁盘上每一份分析日志都在清单里，解析失败的也留位置；同名文件按前缀归组，组 → 文件 → 明细三级\n- **电池页**：真实保持率（满充 ÷ 这块电芯自己的历史峰值）、循环、内阻 Ra 表、温度、电芯是否原装\n- **硬件页**：机型 / 屏幕 / 摄像头镜头类型直接从系统接口读；导入 sysdiagnose 后加出面板厂商、面板序列号、盖板序列号、光感序列号、内存颗粒厂商、Wi-Fi 芯片、电芯序列号与厂商码\n\n## 只读\n\n全部读取经 hotd0g 取得的只读沙盒扩展，不写、不删任何系统文件，不需要越狱。\n\n## 安装\n\n附件为未签名 ipa，需自行签名（SideStore / AltStore / Xcode / 自签工具）。\n\n签名硬要求：`application-identifier` 必须以 `.<bundle id>` 结尾 —— 通配符 profile，或让 bundle id 等于 profile 里的精确 App ID。不匹配时 hotd0g 的连接会在 1 ms 内被拒，界面会停在「读不到分析日志」。\n\n## 已知边界\n\n- 面板厂商来自 `raw-panel-serial-number` 的前缀对照，社区经验表，不是 Apple 官方字段\n- 摄像头传感器 / 模组厂商、NAND 闪存供应商在用户态读不到，界面上直接写「读不到」，不按机型猜\n\n## 构建\n\nGitHub Actions（`.github/workflows/build.yml`，macos-latest，未签名）。",
+          "downloadURL": "https://github.com/soci-art/Blackbox/releases/download/v1.0.0/Blackbox-1.0.0-unsigned.ipa",
+          "size": 762407
         }
       ]
     },
