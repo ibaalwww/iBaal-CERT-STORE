@@ -342,12 +342,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.21.0",
-      "versionDate": "2026-12-17T08:14:31Z",
-      "versionDescription": "astral 0.21.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: run addon commands, suggest while typing and search messages on the simulated phone (#1320)\n- studio: open Discord's settings pages on the simulated phone (#1319)\n- tools: score how many of Discord's controls the studio draws (#1318)\n- studio: act as anyone on the simulated Discord (#1317)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.21.0/astral-0.21.0-slim.ipa",
-      "size": 84075855,
+      "version": "0.22.0",
+      "versionDate": "2026-12-17T09:23:07Z",
+      "versionDescription": "astral 0.22.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: forums, direct messages, friends and notifications on the simulated phone (#1321)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.22.0/astral-0.22.0-slim.ipa",
+      "size": 84075637,
       "versions": [
+        {
+          "version": "0.22.0",
+          "date": "2026-12-17T09:23:07Z",
+          "localizedDescription": "astral 0.22.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: forums, direct messages, friends and notifications on the simulated phone (#1321)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.22.0/astral-0.22.0-slim.ipa",
+          "size": 84075637
+        },
         {
           "version": "0.21.0",
           "date": "2026-12-17T08:14:31Z",
@@ -410,13 +417,6 @@
           "localizedDescription": "astral 0.14.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: long_action on inserted nodes answers a long press (#1125)\n- lua: animate inserted nodes' opacity, position and scale with an ease or a spring (#1119)\n\n### Fixed\n\n- tools: keep Debug formatting in release builds so HTTP requests carry their version (#1128)\n\n6 internal changes (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA (114 MB) or the -slim IPA (86 MB), which leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account. Or add the source https://astral.llc/app-repo.json to Feather, SideStore or AltStore, or add the APT repo https://astral.llc/repo/ to Sileo or Zebra on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks (160 MB) or astral-slim.apks (139 MB), which leaves out React Native's bundle, with SAI or another split installer, or the module APK with Vector (",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.14.0/astral-0.14.0-slim.ipa",
           "size": 86057875
-        },
-        {
-          "version": "0.13.0",
-          "date": "2026-12-12T23:26:02Z",
-          "localizedDescription": "astral 0.13.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- compat: find Phoenix's gateway reducer table on iOS and report it per build (#1116)\n- compat: diff Phoenix struct layouts per build and rewrite signature reviews (#1113)\n- compat: name the locator that found each seam and flag fallbacks (#1107)\n- lsp: check astral call arguments and nested returns against the annotations (#1104)\n- lua: type-check unsigned plugins' astral calls against the SDK annotations (#1103)\n- lua: add astral.files.info (#1102)\n- studio: step back through storage and the running event in the debugger (#1099)\n- studio: show each handler's time and Lua instructions in the sim timeline (#1098)\n- studio: read the editor's API entries from the language server (#1095)\n- tools: diff Phoenix's exported symbols in the iOS compat scan (#1089)\n- lint: suggest <const> for literal locals that are never reassigned (#1083)\n- web: vim keys in the studio editor (#1078)\n- android: hook ART methods in ",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.13.0/astral-0.13.0-slim.ipa",
-          "size": 85950072
         }
       ]
     },
