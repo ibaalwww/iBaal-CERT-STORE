@@ -342,12 +342,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.20.0",
-      "versionDate": "2026-12-17T07:00:37Z",
-      "versionDescription": "astral 0.20.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: keep addon storage and relay blocked requests (#1316)\n- studio: run every studio tool on astral's real core (#1315)\n- studio: score the simulated phone against a real one (#1314)\n- studio: run the real core in the simulated phone (#1313)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.20.0/astral-0.20.0-slim.ipa",
-      "size": 84075676,
+      "version": "0.21.0",
+      "versionDate": "2026-12-17T08:14:31Z",
+      "versionDescription": "astral 0.21.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: run addon commands, suggest while typing and search messages on the simulated phone (#1320)\n- studio: open Discord's settings pages on the simulated phone (#1319)\n- tools: score how many of Discord's controls the studio draws (#1318)\n- studio: act as anyone on the simulated Discord (#1317)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.21.0/astral-0.21.0-slim.ipa",
+      "size": 84075855,
       "versions": [
+        {
+          "version": "0.21.0",
+          "date": "2026-12-17T08:14:31Z",
+          "localizedDescription": "astral 0.21.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: run addon commands, suggest while typing and search messages on the simulated phone (#1320)\n- studio: open Discord's settings pages on the simulated phone (#1319)\n- tools: score how many of Discord's controls the studio draws (#1318)\n- studio: act as anyone on the simulated Discord (#1317)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.21.0/astral-0.21.0-slim.ipa",
+          "size": 84075855
+        },
         {
           "version": "0.20.0",
           "date": "2026-12-17T07:00:37Z",
@@ -410,13 +417,6 @@
           "localizedDescription": "astral 0.13.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- compat: find Phoenix's gateway reducer table on iOS and report it per build (#1116)\n- compat: diff Phoenix struct layouts per build and rewrite signature reviews (#1113)\n- compat: name the locator that found each seam and flag fallbacks (#1107)\n- lsp: check astral call arguments and nested returns against the annotations (#1104)\n- lua: type-check unsigned plugins' astral calls against the SDK annotations (#1103)\n- lua: add astral.files.info (#1102)\n- studio: step back through storage and the running event in the debugger (#1099)\n- studio: show each handler's time and Lua instructions in the sim timeline (#1098)\n- studio: read the editor's API entries from the language server (#1095)\n- tools: diff Phoenix's exported symbols in the iOS compat scan (#1089)\n- lint: suggest <const> for literal locals that are never reassigned (#1083)\n- web: vim keys in the studio editor (#1078)\n- android: hook ART methods in ",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.13.0/astral-0.13.0-slim.ipa",
           "size": 85950072
-        },
-        {
-          "version": "0.12.0",
-          "date": "2026-12-09T05:32:31Z",
-          "localizedDescription": "astral 0.12.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- docs: add the astral website under apps/web (#928)\n- tools: property-based plugin tests (#924)\n- tools: check --fix codemods and plugin API floors (#923)\n- core: library addons and depends (#922)\n- core: compile-time platform constants (#921)\n- core: astral.bus and astral.task.group (#920)\n- core: toast and sheet options (#918)\n- core: host events and astral.device.silent_mode (#917)\n- plugins: port Call Join Confirmation and Privacy Screen (#916)\n\n### Fixed\n\n- tools: android compat scan for the leyline GuestHost (#925)\n- android: run plugin web scripts in every frame (#915)\n- send-timestamps: match Unbound's styles sheet with a subtitle and round copy buttons (#914)\n- expression-tools: name the clone before uploading and use Unbound's labels (#913)\n- custom-commands: keep command media in plugin files instead of a 360 KB storage budget (#912)\n- pronoundb: call the text style After the time, as Unbound d",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.12.0/astral-0.12.0.ipa",
-          "size": 111784344
         }
       ]
     },
