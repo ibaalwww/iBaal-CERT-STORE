@@ -342,12 +342,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.25.0",
-      "versionDate": "2026-12-17T17:26:46Z",
-      "versionDescription": "astral 0.25.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- parity: score every plugin on every screen and publish the results (#1346)\n- studio: add the picker, themes, long press menus and more pages (#1345)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.25.0/astral-0.25.0-slim.ipa",
-      "size": 84077355,
+      "version": "0.26.0",
+      "versionDate": "2026-12-17T18:33:43Z",
+      "versionDescription": "astral 0.26.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: add server, profile, favorites and search filter pages (#1347)\n\n### Fixed\n\n- studio: drop a server name from the recorded favorites (#1348)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.26.0/astral-0.26.0-slim.ipa",
+      "size": 84077954,
       "versions": [
+        {
+          "version": "0.26.0",
+          "date": "2026-12-17T18:33:43Z",
+          "localizedDescription": "astral 0.26.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: add server, profile, favorites and search filter pages (#1347)\n\n### Fixed\n\n- studio: drop a server name from the recorded favorites (#1348)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.26.0/astral-0.26.0-slim.ipa",
+          "size": 84077954
+        },
         {
           "version": "0.25.0",
           "date": "2026-12-17T17:26:46Z",
@@ -410,13 +417,6 @@
           "localizedDescription": "astral 0.17.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: springs motion kind settles kind-1 spring records (#1263)\n- ios: transitions motion kind turns off Discord's native slides (#1262)\n- web: draw the studio phone with WebGPU by default (#1259)\n- web: play Lottie, Rive and video on the WebGPU phone (#1258)\n- web: scroll the WebGPU phone with the wheel or a drag (#1256)\n- web: WebGPU phone wraps styled text runs (#1255)\n- web: WebGPU phone draws pictures, gradients and scrolled, clipped lists (#1254)\n- web: draw the simulated phone with WebGPU from core's draw list (#1253)\n- core: springs motion kind settles Phoenix's viewMotion curves (#1251)\n- web: two-way GitHub sync for studio plugins (#1249)\n- tools: deploy astral.llc from main through a self-hosted runner (#1244)\n- tools: wire-words dumps Phoenix's viewMotion programs (#1246)\n- web: editable Phoenix props in the studio component gallery (#1243)\n- sdk: typed Phoenix kinds and props for native inse",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.17.0/astral-0.17.0-slim.ipa",
           "size": 83811007
-        },
-        {
-          "version": "0.16.0",
-          "date": "2026-12-15T13:41:10Z",
-          "localizedDescription": "astral 0.16.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: platforms in plugin manifests and the catalog (#1191)\n\n### Fixed\n\n- plugins: use real message ids in Mark All As Read (#1186)\n\n12 internal changes (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA (112 MB) or the -slim IPA (84 MB), which leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account. Or add the source https://astral.llc/app-repo.json to Feather, SideStore or AltStore, or add the APT repo https://astral.llc/repo/ to Sileo or Zebra on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks (160 MB) or astral-slim.apks (139 MB), which leaves out React Native's bundle, with SAI or another split installer, or the module APK with Vector (recommended) or another Xposed framework. Obtainium can track either one from this repository's releases for updates.",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.16.0/astral-0.16.0-slim.ipa",
-          "size": 83793652
         }
       ]
     },
