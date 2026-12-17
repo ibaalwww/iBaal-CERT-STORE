@@ -342,12 +342,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.24.0",
-      "versionDate": "2026-12-17T15:41:22Z",
-      "versionDescription": "astral 0.24.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mark what the phone cannot simulate (#1337)\n- studio: say which addon changed what you click (#1336)\n- studio: switch what the simulated phone runs under (#1334)\n- studio: go back in time and save what happened as a scenario (#1332)\n- studio: report what each new Discord build changes (#1331)\n- studio: compare the simulated Android phone with a real one (#1330)\n- studio: simulate Android and all four app themes (#1328)\n\n### Fixed\n\n- core: recolour the messages already shown (#1338)\n- service: keep the Sponsor role when GitHub gives no answer (#1335)\n- android: follow another framework's hook instead of writing over it (#1327)\n\n5 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.24.0/astral-0.24.0-slim.ipa",
-      "size": 84078648,
+      "version": "0.25.0",
+      "versionDate": "2026-12-17T17:26:46Z",
+      "versionDescription": "astral 0.25.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- parity: score every plugin on every screen and publish the results (#1346)\n- studio: add the picker, themes, long press menus and more pages (#1345)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.25.0/astral-0.25.0-slim.ipa",
+      "size": 84077355,
       "versions": [
+        {
+          "version": "0.25.0",
+          "date": "2026-12-17T17:26:46Z",
+          "localizedDescription": "astral 0.25.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- parity: score every plugin on every screen and publish the results (#1346)\n- studio: add the picker, themes, long press menus and more pages (#1345)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.25.0/astral-0.25.0-slim.ipa",
+          "size": 84077355
+        },
         {
           "version": "0.24.0",
           "date": "2026-12-17T15:41:22Z",
@@ -410,13 +417,6 @@
           "localizedDescription": "astral 0.16.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: platforms in plugin manifests and the catalog (#1191)\n\n### Fixed\n\n- plugins: use real message ids in Mark All As Read (#1186)\n\n12 internal changes (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA (112 MB) or the -slim IPA (84 MB), which leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account. Or add the source https://astral.llc/app-repo.json to Feather, SideStore or AltStore, or add the APT repo https://astral.llc/repo/ to Sileo or Zebra on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks (160 MB) or astral-slim.apks (139 MB), which leaves out React Native's bundle, with SAI or another split installer, or the module APK with Vector (recommended) or another Xposed framework. Obtainium can track either one from this repository's releases for updates.",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.16.0/astral-0.16.0-slim.ipa",
           "size": 83793652
-        },
-        {
-          "version": "0.15.1",
-          "date": "2026-12-13T18:13:20Z",
-          "localizedDescription": "astral 0.15.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- service: keep the Sponsor role for people who sponsored before (#1175)\n\n1 internal change (refactors, builds, CI, docs).\n\n- iOS: sideload the IPA (112 MB) or the -slim IPA (84 MB), which leaves out React Native and Hermes because Discord runs on its native client; take the full one if Discord turns that off for your account. Or add the source https://astral.llc/app-repo.json to Feather, SideStore or AltStore, or add the APT repo https://astral.llc/repo/ to Sileo or Zebra on a jailbroken device (the -roothide deb is for roothide jailbreaks).\n- Android: install astral.apks (160 MB) or astral-slim.apks (139 MB), which leaves out React Native's bundle, with SAI or another split installer, or the module APK with Vector (recommended) or another Xposed framework. Obtainium can track either one from this repository's releases for updates.",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.15.1/astral-0.15.1-slim.ipa",
-          "size": 83793775
         }
       ]
     },
@@ -1798,6 +1798,13 @@
           "size": 4032978
         },
         {
+          "version": "0.9.74-preview-114",
+          "date": "2026-12-17T17:25:58Z",
+          "localizedDescription": "Test build for #114: choose how many results a search collects.\n\nIn a search's **⋯** menu, **Search Limit** offers **1,000** (the default, as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. A higher limit also searches through more items, and No Limit removes both limits. Very large folders with No Limit can take a long time and use a lot of memory.\n\nThis is 0.9.74 (140) built from commit d3bf91e. Settings › About shows `d3bf91e`. Install it over 0.9.74.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-114/WQFiles.ipa",
+          "size": 4040482
+        },
+        {
           "version": "0.9.73",
           "date": "2026-12-16T11:50:24Z",
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.73\n\nFolders can be shown as icons, pictures and videos get thumbnails, and search results can be selected to move or delete several at once. Files that iOS won't let you save now open read-only instead of failing at Save.\n\n## New\n\n- **Icons view:** in any folder, ••• › **List** or **Icons**. Icons is a grid of tiles with the same tap, long-press menu and Select as the list.\n- **Thumbnails",
@@ -1852,13 +1859,6 @@
           "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query (or hotd0g with **Prefer hotd0g**); iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g. Tested through hotd0g on iOS 16 and 18.5.\n> **hotd0g needs:** a signature and provisioning profile with `com.apple.developer.siri`. On iOS 18 and iOS 27 it also needs a FileProvider carrier bookmark; iOS 16/17 reach the folders without one. Where worse_query works (iOS 26/27), the carrier is optional and only speeds up listing. Without Siri the app still opens its own folders and says why other apps' data stays closed; see [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.60\n\nWQ Files now runs on iOS 16, 17 and 18, and keeps working on iOS 27.3 beta 2 and later, through a second sandbox escape: hotd0g. It lists app folders directly, so the hours-long \"Scan all files?\" pass isn't needed where it works. This release also adds a Shortcuts action to clear every app's c",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.60/WQFiles.ipa",
           "size": 3719354
-        },
-        {
-          "version": "0.9.51",
-          "date": "2026-12-10T17:56:22Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\n## New\n\n- **Choose Icon:** long-press an app in **Apps** → **Choose Icon…**, search the App Store and pick the app whose icon it should show. Made for sideloaded apps re-signed under another bundle ID. **Reset Icon** goes back. Works with **App Store Icons** off too; nothing is sent until you tap **Search**, and then only ",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
-          "size": 3678660
         }
       ]
     },
