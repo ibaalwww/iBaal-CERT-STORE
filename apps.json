@@ -1807,12 +1807,19 @@
       "localizedDescription": "iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkSword kernel primitive.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kolbicz-cyanide.png",
       "tintColor": "#007AFF",
-      "version": "1.42.0",
-      "versionDate": "2026-12-14T00:17:10Z",
-      "versionDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.42.0\n\nHide the \"Running your automation\" banner, and share the live log in one tap.\n\n## New\n\n- **Automation Banners (System tool):** Bluetooth, Wi-Fi, Location, Email and Message automations always show a \"Running your automation\" banner, and iOS doesn't list Shortcuts in Settings › Notifications, so it can't be turned off there. Tap **Hide Automation Banners** to turn Shortcuts' notifications off, as that switch would; the automations still run. It's a one-time action like OTA Updates, with no Run or Apply step: iOS saves the setting, so it stays after a respring and a reboot. **Show Automation Banners** turns them back on, and **Read Current Status** tells you which is set. It also hides Shortcut",
-      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
-      "size": 7389946,
+      "version": "1.42.0-test1",
+      "versionDate": "2026-12-18T22:41:31Z",
+      "versionDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.42.0 test 1 (build 1042001)\n\n**Test build for [#28](https://github.com/kolbicz/Cyanide/issues/28), not an update.** The update check and AltStore keep offering 1.42.0. Only install it if you were asked to.\n\nSame as [1.42.0](https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0), plus:\n\n- **Edited system files keep their data-protection class.** Cyanide replaced a file by writing a temp file and renaming it over the original. The temp file got the app's default class (readable only after the first unlock), so files that system services read during boot became unreadable until then. For the MobileGestalt cache this meant MobileGestaltHelper hit `Operation not permitted`, treated the cache as invali",
+      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test1/Cyanide-1.42.0.ipa",
+      "size": 9887890,
       "versions": [
+        {
+          "version": "1.42.0-test1",
+          "date": "2026-12-18T22:41:31Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.42.0 test 1 (build 1042001)\n\n**Test build for [#28](https://github.com/kolbicz/Cyanide/issues/28), not an update.** The update check and AltStore keep offering 1.42.0. Only install it if you were asked to.\n\nSame as [1.42.0](https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0), plus:\n\n- **Edited system files keep their data-protection class.** Cyanide replaced a file by writing a temp file and renaming it over the original. The temp file got the app's default class (readable only after the first unlock), so files that system services read during boot became unreadable until then. For the MobileGestalt cache this meant MobileGestaltHelper hit `Operation not permitted`, treated the cache as invali",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test1/Cyanide-1.42.0.ipa",
+          "size": 9887890
+        },
         {
           "version": "1.42.0",
           "date": "2026-12-14T00:17:10Z",
@@ -1875,13 +1882,6 @@
           "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.30.0\n\nCarPlay without Siri, and the results of a full review of the app: safer writes, fewer crashes, and a lot of small things that now do what they say.\n\n## New\n\n- **CarPlay without Siri** (package, off until you turn it on): since iOS 18, CarPlay shows \"CarPlay Not Available — To use CarPlay, enable Siri\" while Siri is off. This lifts that screen, and Siri stays off. It is applied per connection: with the **CarPlay** Control Center button (iOS 18), the **CarPlay without Siri** Shortcuts action, a `cyanide://carplay` link, or Run while the car is connected. For hands-free use, create a Shortcuts automation **CarPlay → Connects → Run Immediately** with that action. It needs kernel access from an e",
           "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.30.0/Cyanide-1.30.0.ipa",
           "size": 7080735
-        },
-        {
-          "version": "1.21.0-test1",
-          "date": "2026-11-21T19:18:10Z",
-          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.21.0 test 1 (build 1021004)\n\n**Test build for [#22](https://github.com/kolbicz/Cyanide/issues/22), not an update.** The update check and AltStore keep offering 1.21.0. Only install it if you were asked to.\n\nSame as [1.21.0](https://github.com/kolbicz/Cyanide/releases/tag/v1.21.0), plus:\n\n- **SnowBoard Lite on iOS 26:** icons shown in the App Library (Suggestions, Recent) came back unthemed after swiping back to the Home Screen and stayed that way for up to 30 seconds. SnowBoard Lite now re-themes the page as soon as it changes, as it already did on iOS 18.\n- Also included: the upcoming **CarPlay without Siri** package (off unless you turn it on).\n\nSHA-256 of Cyanide-1.21.0.ipa: `33078c85409bce878f2",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.21.0-test1/Cyanide-1.21.0.ipa",
-          "size": 7227593
         }
       ]
     },
