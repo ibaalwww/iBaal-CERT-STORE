@@ -2151,12 +2151,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "2.4",
-      "versionDate": "2026-12-17T15:00:01Z",
-      "versionDescription": "## 🪩 Samae 2.4\r\n\r\nEverything since 2.0 — reliable app names on iOS 27, full app theming, new Control Center controls, and a status-bar fix.\r\n\r\n### 📱 App names & icons\r\n- App names now come from the LaunchServices store (CSStore) instead of `LSApplicationWorkspace`, so **App Badges** and the **Cleaner** show correct names on iOS 27.\r\n- App Badges and App Caches now show each app's real icon (letter avatar for sideloaded apps).\r\n\r\n### 🎨 App themes (new)\r\n- Theme picker with accent presets matched to the app icon.\r\n- **Light / Dark / Automatic** override for Samae only.\r\n- **Custom card color** + a **card transparency** slider.\r\n- **Photo background** from your library (readability scrim); removable.\r\n\r\n### 🧊 Liquid Glass\r\n- Rebuilt around **X (Twitter)** — the heavy WeChat/QQ/Weibo/Taobao/RED engine was removed; X's redesign is now lean Swift.\r\n- Native glass switches + the X redesign on one page.\r\n- New **Floating tab bar** toggle; Icon visibility override moved to System Tweaks.\r\n\r\n###",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.4/Samae-v2.4.ipa",
-      "size": 6963445,
+      "version": "2.5",
+      "versionDate": "2026-12-18T08:35:49Z",
+      "versionDescription": "# Samae 2.5 🎉\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New **Display**, **Device**, **Intelligence**, **iPadOS** and **Advanced** groups with **35 capability flags**\r\n- 🏝️ Dynamic Island, 🌙 Always-On Display (incl. flipbook + high-luminance), 🔋 Charge Limit, 🔔 Boot Chime, 🚨 Crash Detection, 📸 Camera Control, 🔘 Action Button, 🖼️ HDR Photo Display, PWM, 🔌 DisplayPort, 💧 Liquid Glass low-power rendering, 🎚️ Audio Mix, 🎧 Spatial FaceTime Audio\r\n- ✨ Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal Translator, Photos Clean Up, Handwriting Synthesis, Always-Listening Hey Siri\r\n- ✏️ Apple Pencil, 🪟 Stage Manager, 📱 iPad App Compatibility, **Enable iPadOS UI** (Medusa capabilities)\r\n- 🏗 Apple Internal Features, Internal Build, SRD, Internal Settings Bundle, 🏬 **Store Demo Mode**\r\n- 🔑 Routed through **MCMExploit**'s class-7 token for reliable access on supported iOS\r\n\r\n## 💾 MobileGestalt — Backup & Restore\r\n- Automatic snapshot of your original `CacheExtra` before",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.5/Samae-v2.5.ipa",
+      "size": 7212513,
       "versions": [
+        {
+          "version": "2.5",
+          "date": "2026-12-18T08:35:49Z",
+          "localizedDescription": "# Samae 2.5 🎉\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New **Display**, **Device**, **Intelligence**, **iPadOS** and **Advanced** groups with **35 capability flags**\r\n- 🏝️ Dynamic Island, 🌙 Always-On Display (incl. flipbook + high-luminance), 🔋 Charge Limit, 🔔 Boot Chime, 🚨 Crash Detection, 📸 Camera Control, 🔘 Action Button, 🖼️ HDR Photo Display, PWM, 🔌 DisplayPort, 💧 Liquid Glass low-power rendering, 🎚️ Audio Mix, 🎧 Spatial FaceTime Audio\r\n- ✨ Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal Translator, Photos Clean Up, Handwriting Synthesis, Always-Listening Hey Siri\r\n- ✏️ Apple Pencil, 🪟 Stage Manager, 📱 iPad App Compatibility, **Enable iPadOS UI** (Medusa capabilities)\r\n- 🏗 Apple Internal Features, Internal Build, SRD, Internal Settings Bundle, 🏬 **Store Demo Mode**\r\n- 🔑 Routed through **MCMExploit**'s class-7 token for reliable access on supported iOS\r\n\r\n## 💾 MobileGestalt — Backup & Restore\r\n- Automatic snapshot of your original `CacheExtra` before",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.5/Samae-v2.5.ipa",
+          "size": 7212513
+        },
         {
           "version": "2.4",
           "date": "2026-12-17T15:00:01Z",
