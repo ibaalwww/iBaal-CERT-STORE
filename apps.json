@@ -974,12 +974,19 @@
       "localizedDescription": "Unlock the fullest potential of your device, without PC. Powered by simpleidevice",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/goldenshq-goldennugget-mobile.png",
       "tintColor": "#007AFF",
-      "version": "9.7.12",
-      "versionDate": "2026-12-05T20:00:41Z",
-      "versionDescription": "# GoldenNugget Mobile 9.7.12\r\nProbably final release for 9.7.x\r\n## General\r\n- Add Simplified and Traditional Chinese (by @xiaohejs)\r\n- Give Status Bar tweaks place on bar (replaces Media)\r\n- Add option to disable encryption on-device\r\n## Fixes\r\n- Make Status Bar tweak count as tweak (Apply Button)",
-      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.12/GoldenNuggetMobile.ipa",
-      "size": 15863939,
+      "version": "10.0",
+      "versionDate": "2026-12-18T20:31:06Z",
+      "versionDescription": "# GoldenNugget Mobile 10.0\r\n\r\nA big refactor of everything\r\n\r\n## General\r\n- Successful apply shows a Discord invite prompt; a crash during apply opens a crash report sheet\r\n- Home page shows an update card when a newer mobile release is available\r\n- HotLoad caches mobile safety rules for offline use; Settings keeps its master switch, manual rule refresh and update checks\r\n- Remove airlift\r\n- Hotd0g writes directly into the PosterBoard container instead of a protective backup\r\n- More tweaks on iOS 27\r\n- Apple Wallet card skins written straight into Passbook through Hotd0g\r\n- Card IDs parsed from Passbook syslog; invalid stored IDs purged, saves debounced, list rendered lazily\r\n- Wallet view reworked around Hotd0g writes\r\n- Move to hotd0g\r\n- First-run tunnel slide exports a complete Clash Mi loopback profile (`GoldenNugget-Loopback.yaml`) via the system save picker\r\n- Preset export offers the merged `.gnmpreset` document (recommended), v3 YAML ,plain v2 JSON and portable `.gnpreset` ZIP\r",
+      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.0/GoldenNuggetMobile.ipa",
+      "size": 20309389,
       "versions": [
+        {
+          "version": "10.0",
+          "date": "2026-12-18T20:31:06Z",
+          "localizedDescription": "# GoldenNugget Mobile 10.0\r\n\r\nA big refactor of everything\r\n\r\n## General\r\n- Successful apply shows a Discord invite prompt; a crash during apply opens a crash report sheet\r\n- Home page shows an update card when a newer mobile release is available\r\n- HotLoad caches mobile safety rules for offline use; Settings keeps its master switch, manual rule refresh and update checks\r\n- Remove airlift\r\n- Hotd0g writes directly into the PosterBoard container instead of a protective backup\r\n- More tweaks on iOS 27\r\n- Apple Wallet card skins written straight into Passbook through Hotd0g\r\n- Card IDs parsed from Passbook syslog; invalid stored IDs purged, saves debounced, list rendered lazily\r\n- Wallet view reworked around Hotd0g writes\r\n- Move to hotd0g\r\n- First-run tunnel slide exports a complete Clash Mi loopback profile (`GoldenNugget-Loopback.yaml`) via the system save picker\r\n- Preset export offers the merged `.gnmpreset` document (recommended), v3 YAML ,plain v2 JSON and portable `.gnpreset` ZIP\r",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.0/GoldenNuggetMobile.ipa",
+          "size": 20309389
+        },
         {
           "version": "9.7.12",
           "date": "2026-12-05T20:00:41Z",
@@ -1042,13 +1049,6 @@
           "localizedDescription": "# GoldenNugget Mobile 9.6.0\r\n## General\r\n- Preset manager page\r\n- Operation history\r\n- Search in tweak and daemon lists\r\n- Conflicting tweak warnings and validation of imported presets.\r\n- Rollback preset and warnings for unsafe device setups.\r\n- Time estimate are shown before applying\r\n## PosterBoard\r\n- Improve converter\r\n## UI\r\n- First run experience",
           "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.6.0/GoldenNuggetMobile.ipa",
           "size": 16098888
-        },
-        {
-          "version": "9.5.3",
-          "date": "2026-10-04T20:56:58Z",
-          "localizedDescription": "# GoldenNugget Mobile 9.5.3\r\n  ## General\r\n     - Add wallpaper converter to fix depth effect (experimental, except bugs)\r\n     - Now you can download wallpapers right from app\r\n     - Improve stability overall\r\n     - Make logs use custom widget instead of flooding page\r\n   ## Fixes\r\n     - Fix file picker (by @ACOPS1206)",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.5.3/GoldenNuggetMobile.ipa",
-          "size": 16201830
         }
       ]
     },
