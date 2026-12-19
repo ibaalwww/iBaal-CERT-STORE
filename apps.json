@@ -710,7 +710,7 @@
     },
     {
       "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "bundleIdentifier": "com.frizzle.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
@@ -3424,7 +3424,7 @@
     },
     {
       "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiiii.enswilde",
+      "bundleIdentifier": "com.yangjiii.EnsWilde",
       "developerName": "YangJiiii",
       "subtitle": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and i",
       "localizedDescription": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.",
@@ -12328,12 +12328,19 @@
       "localizedDescription": "Air by herbrine8403",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.air-devs.air-4b7ef4e2f050.png",
       "tintColor": "#007AFF",
-      "version": "76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca",
-      "versionDate": "2026-12-13T10:36:06Z",
+      "version": "da5602eb922d6bc56af4b3576412132edd77e4f0",
+      "versionDate": "2026-12-19T12:43:12Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca-a8c5ac36c5d6.ipa",
-      "size": 256050757,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-da5602eb922d6bc56af4b3576412132edd77e4f0-8b696bdd2820.ipa",
+      "size": 255596969,
       "versions": [
+        {
+          "version": "da5602eb922d6bc56af4b3576412132edd77e4f0",
+          "date": "2026-12-19T12:43:12Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-da5602eb922d6bc56af4b3576412132edd77e4f0-8b696bdd2820.ipa",
+          "size": 255596969
+        },
         {
           "version": "76baae8bb3bd2bef1cd8a92428bfadd0ecfd0fca",
           "date": "2026-12-13T10:36:06Z",
@@ -12396,13 +12403,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-8bc784897fe573ca1d76df7971c0b8eb63e4c1b3-6ef14181f68c.ipa",
           "size": 252632830
-        },
-        {
-          "version": "80afca7fe68fc5541b6025e5877da482f726e091",
-          "date": "2026-10-07T02:09:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-80afca7fe68fc5541b6025e5877da482f726e091-2bba58394986.ipa",
-          "size": 252631708
         }
       ]
     },
@@ -14816,6 +14816,150 @@
           "localizedDescription": "",
           "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
           "size": 701527656
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "SideInstaller by FrizzleM",
+      "localizedDescription": "SideInstaller by FrizzleM",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
+      "tintColor": "#FF2D55",
+      "version": "2.5.0",
+      "versionDate": "2026-12-10T11:15:15Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+      "size": 12088921,
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+          "size": 12088921
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T09:15:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
+          "size": 12014652
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
+          "size": 11996821
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30T22:11:26Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
+          "size": 11989802
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-11-16T18:27:35Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
+          "size": 10860622
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-11-12T20:00:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
+          "size": 10770716
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-12T16:22:11Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.0-f07738dc8bd1.ipa",
+          "size": 10634541
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-09T17:55:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v1.7.0-47b88cb666a4.ipa",
+          "size": 10739837
+        },
+        {
+          "version": "1.6.5",
+          "date": "2026-11-02T22:21:12Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.5/SideInstaller.ipa",
+          "size": 10380171
+        },
+        {
+          "version": "1.6.4",
+          "date": "2026-10-31T14:30:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.4/SideInstaller.ipa",
+          "size": 10345806
+        }
+      ]
+    },
+    {
+      "name": "EnsWilde",
+      "bundleIdentifier": "com.yangjiiii.enswilde",
+      "developerName": "YangJiiii",
+      "subtitle": "EnsWilde by YangJiiii",
+      "localizedDescription": "EnsWilde by YangJiiii",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/EnsWilde-icon.png",
+      "tintColor": "#FF9900",
+      "version": "EnsWilde3.1.3",
+      "versionDate": "2026-02-25T15:28:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+      "size": 13591314,
+      "versions": [
+        {
+          "version": "EnsWilde3.1.3",
+          "date": "2026-02-25T15:28:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        },
+        {
+          "version": "EnsWilde3.1.3",
+          "date": "2026-02-25T15:28:02Z",
+          "localizedDescription": "# EnsWilde v3.1.3 ## Updates - You can now download DDI, fully resolving all DDI-related issues (updated via Settings) ## Features - Added an option to hide the Dynamic Island in Theme UI *(A device restart is required for this feature to take effect)* - Added Feature Flags for in-app functionalities *(A device restart is required for this feature to take effect)* - zpatch Custom no longer requires a password ## Guides - Updated the guide for obtaining default passcode files and Apple Wallet files *(You will need a Mac or a device that can receive AirDrop)* *(The guide is available in Settings)*",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        },
+        {
+          "version": "EnsWilde3.1.2",
+          "date": "2026-02-01T14:58:19Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.2/EnsWilde.ipa",
+          "size": 13615407
+        },
+        {
+          "version": "EnsWilde3.1.1",
+          "date": "2026-01-22T11:37:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.1/EnsWilde.ipa",
+          "size": 13564791
+        },
+        {
+          "version": "EnsWilde3.1",
+          "date": "2026-01-19T15:53:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1/EnsWilde.ipa",
+          "size": 13311776
+        },
+        {
+          "version": "EnsWilde3.0",
+          "date": "2026-01-18T07:14:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.0/EnsWilde.ipa",
+          "size": 12773718
         }
       ]
     },
@@ -27088,14 +27232,14 @@
       "localizedDescription": "LiveContainer\nAn app launcher that runs iOS apps without actually installing them! \n\n\n\nCrowdin Project: [![Crowdin](https://badges.crowdin.net/livecontainer/localized.svg)](https://crowdin.com/project/livecontainer)  |   Documentation:[livecontainer.github.io](https://livecontainer.github.io/docs/intro)\n\n# LiveContainer\n\n- LiveContainer is an app launcher (not emulator or hypervisor) that allows you to run iOS apps inside it.\n- Allows you to install unlimited apps (3 app/10 app id free developer account limit does not apply here) with only one app & app id. You can also have multiple versions of an app installed with multiple data containers.\n- (Below iOS 26) When JIT is available, codesign is entirely bypassed, no need to sign your apps before installing. Otherwise, your app will be signed with the same certificate used by LiveContainer.\n\n> [!CAUTION]\n> **Important Notice Regarding Third-Party Builds of LiveContainer**\n>\n> We have recently noticed the appearance of certain closed-source third-party builds of LiveContainer. Please be aware that all your apps are installed within LiveContainer, which means these third-party builds **have full access to your data, including sensitive information such as keychain items and login credentials**. \n> \n> Furthermore, please note that we do not provide any support for issues of these third-party builds.\n\n\n# Installation\n**LiveContainer comes with a standalone version and a version with built-in SideStore. [Please read the install guide here](https://livecontainer.github.io/docs/installation)**\n\nIf you encounter any issue please [read our FAQ here](https://livecontainer.github.io/docs/faq)\n\n### Standalone \n\n\n\nStable\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNightly\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n### LiveContainer+SideStore\n|Stable|Nightly|\n|:-:|:-:|\n|||\n\n\n## Requirements\n\n- iOS/iPadOS 15+\n   + Multitasking requires iOS/iPadOS 16.0+\n- AltStore 2.0+ / SideStore 0.6.0+\n\n\n# Features & Guides\n\n### Installing Apps\n- Open LiveContainer, tap the plus icon in the upper right hand corner and select IPA files to install.\n- Choose the app you want to open in the next launch.\n- You can long-press the app to manage it.\n\n### [Add Apps to Home Screen](https://livecontainer.github.io/docs/guides/add-to-home-screen)\n\n### [Multiple LiveContainers](https://livecontainer.github.io/docs/guides/multiple-livecontainers)\nUsing multiple LiveContainers allows you to run multiples different apps simultaneously, with *almost* seamless data transfer between the LiveContainers.\n\n### [Multitasking](https://livecontainer.github.io/docs/guides/multitask)\nYou can now launch multiple apps simultaneously in in-app virtual windows. These windows can be resized, scaled, and even displayed using the native Picture-in-Picture (PiP) feature. On iPads, apps can run in native window mode, displaying each app in a separate system window. And if you wish, you can choose to run apps in multitasking mode by default in settings.\n\nTo use multitasking, hold its banner and tap **\"Multitask\"**. You can also make Multitask the default launch mode in settings.\n\n>[!Note]\n>1. To use multitasking, ensure you select **\"Keep App Extensions\"** when installing via SideStore/AltStore.  \n>2. If you want to enable JIT for multitasked apps, you’ll need a JIT enabler that supports attaching by PID. (StikDebug)\n\n### [JIT Support](https://livecontainer.github.io/docs/guides/jit-support)\n### [Installing external tweaks](https://livecontainer.github.io/docs/guides/tweaks)\n### [Multiple Containers/External Containers](https://livecontainer.github.io/docs/guides/containers-and-external-data)\n### [Hiding Apps](https://livecontainer.github.io/docs/guides/lock-app)\n\n### Fix File Picker & Local Notification\nSome apps may experience issues with their file pickers or not be able to apply for notification permission in LiveContainer. To resolve this, enable \"Fix File Picker\" & \"Fix Local Notifications\" accordingly in the app-specific settings.\n\n### \"Open In App\" Support\n- You can simply share a URL or a file to app simply by using iOS's native share sheet. In share sheet, select LiveContainer, and LiveContainer will ask you which app you'd like to open that URL/file in.\n- What's more, you also can tap the link icon in the top-right corner of the \"Apps\" tab and input the URL. LiveContainer will detect the appropriate app and ask if you want to launch it.\n\n## Compatibility\nUnfortunately, not all apps work in LiveContainer, so we have a [compatibility list](https://github.com/LiveContainer/LiveContainer/labels/compatibility) to tell if there is apps that have issues. If they aren't on this list, then it's likely going run. However, if it doesn't work, please make an [issue](https://github.com/LiveContainer/LiveContainer/issues/new/choose) about it.\n\n## Building\nOpen Xcode, edit `DEVELOPMENT_TEAM[config=Debug]` in `xcconfigs/Global.xcconfig` to your team id and compile.\n\n## Project structure\n### Main executable\n- Core of LiveContainer\n- Contains the logic of setting up guest environment and loading guest app.\n- If no app is selected, it loads LiveContainerSwiftUI.\n\n### LiveContainerSwiftUI\n- SwiftUI rewrite of LiveContainerUI (by @hugeBlack)\n- Language file `Localizable.xcstrings` is in here for multilingual support. To help us translate LiveContainer, please visit [our crowdin project](https://crowdin.com/project/livecontainer)\n\n### MultitaskSupport\n- Contains the implementation of multitasking feature.\n- Based on [FrontBoardAppLauncher](https://github.com/khanhduytran0/FrontBoardAppLauncher)\n\n### SideStore\n- Supporting code for SideStore's app refreshing integration\n\n### TweakLoader\n- A simple tweak injector, which loads CydiaSubstrate and loads tweaks.\n- Injected to every app you install in LiveContainer.\n\n### codesign\n- Uses Apple's Security.framework to sign apps and tweaks on-device.\n\n## How does it work?\n\n### Patching guest executable\n- Patch `__PAGEZERO` segment:\n  + Change `vmaddr` to `0xFFFFC000` (`0x100000000 - 0x4000`)\n  + Change `vmsize` to `0x4000`\n- Change `MH_EXECUTE` to `MH_DYLIB`.\n- Inject a load command to load `TweakLoader.dylib`\n\n### Patching `@executable_path`\n- Hook `dyld4::APIs::_NSGetExecutablePath`\n- Call `_NSGetExecutablePath`\n- Replace `config.process.mainExecutablePath`\n  - Calculate address of `config.process.mainExecutablePath` using `dyld4::APIs` instance (passed as first parameter)\n  - Use `builtin_vm_protect` or TPRO unlock to make it writable\n  - Replace the address with one we have control of\n- Put the original `dyld4::APIs::_NSGetExecutablePath` back\n\n> Old Method\n>- Call `_NSGetExecutablePath` with an invalid buffer pointer input -> SIGSEGV\n>- Do some [magic stuff](https://github.com/khanhduytran0/LiveContainer/blob/5ef1e6a/main.m#L74-L115) to overwrite the contents of executable_path.\n\n### Patching `NSBundle.mainBundle`\n- This property is overwritten with the guest app's bundle.\n\n### Bypassing Library Validation\n- JIT is optional to bypass codesigning. In JIT-less mode, all executables are signed so this does not apply.\n- Derived from [Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n\n### dlopening the executable\n- Call `dlopen` with the guest app's executable\n- TweakLoader loads all tweaks in the selected folder\n- Find the entry point\n- Jump to the entry point\n- The guest app's entry point calls `UIApplicationMain` and start up like any other iOS apps.\n\n### Multi-Account support & Keychain Semi-Separation\n[128 keychain access groups](./entitlements.xml) are created and LiveContainer allocates them randomly to each container of the same app. So you can create 128 container with different keychain access groups.\n\n## Limitations\n- Entitlements from the guest app are not applied to the host app. This isn't a big deal since sideloaded apps requires only basic entitlements.\n- App Permissions are globally applied.\n- Guest app containers are not sandboxed. This means one guest app can access other guest apps' data.\n- App extensions aren't supported. they cannot be registered because: LiveContainer is sandboxed, SpringBoard doesn't know what apps are installed in LiveContainer, and they take up App ID.\n- Multitasking can be achieved by using multiple LiveContainer and the multitasking feature. However, while we were able to fix physical keyboard input issue on iPadOS (https://github.com/LiveContainer/LiveContainer/issues/524), iPhone Mirroring uses different checks which still broke it (https://github.com/LiveContainer/LiveContainer/issues/793).\n- Remote push notification will not work\n- Querying custom URL schemes might not work(?)\n\n## TODO\n- Use ChOma instead of custom MachO parser\n\n## License\n[GNU Affero General Public License v3.0](https://github.com/LiveContainer/LiveContainer/blob/main/LICENSE)\n\n## Credits\n- [xpn's blogpost: Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n- [LinusHenze's CFastFind](https://github.com/pinauten/PatchfinderUtils/blob/master/Sources/CFastFind/CFastFind.c): [MIT license](https://github.com/pinauten/PatchfinderUtils/blob/master/LICENSE)\n- [litehook](https://github.com/opa334/litehook): [MIT license](https://github.com/opa334/litehook/blob/main/LICENSE)\n- @haxi0 & @m1337v for icon\n- @Vishram1123 for the initial shortcut implementation.\n- @hugeBlack for SwiftUI contribution\n- @Staubgeborener for automatic AltStore/SideStore source updater\n- @fkunn1326 for improved app hiding\n- @slds1 for dynamic color feature\n- @Vishram1123 for iOS 26+ JIT Script Support\n- @StephenDev0 for AltStore source support\n- @SideStore for P12 pasring code\n- @claration for original Security.framework signer implementation\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.kdt.l%21vecontainer.png",
       "tintColor": "000000",
-      "version": "3.8.16",
+      "version": "nightly",
       "versionDate": "2026-10-20",
       "versionDescription": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
       "size": 22029601,
       "versions": [
         {
-          "version": "3.8.16",
+          "version": "nightly",
           "date": "2026-10-20",
           "localizedDescription": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
@@ -45983,29 +46127,6 @@
           "localizedDescription": "@blatants | Scanner – Scan PDF, ID & Docs • Bundle ID: scannerapp.free • Updated to: 2.12.14 • Minimum iOS: 16.4 • Patched • Modifier: Premium…",
           "downloadURL": "https://fastsign.dev/d/v2wl3g9v/blatants/14054-Scanner_%E2%80%93_Scan_PDF,_ID_&_Docs_v2_12_14_Premium_Unlocked_blatant.ipa",
           "size": 130358583
-        }
-      ]
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzle.sideinstaller",
-      "developerName": "FrizzleM",
-      "subtitle": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-      "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
-      "tintColor": "000000",
-      "version": "2.5.0",
-      "versionDate": "2026-12-19",
-      "versionDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-      "size": 12088921,
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-19",
-          "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-          "size": 12088921
         }
       ]
     },
@@ -98699,29 +98820,6 @@
           "localizedDescription": "Madari is a modular media center for all platforms with support for Stremio Addons.",
           "downloadURL": "https://downloads.madari.media/nightly/12626708682/ios/app.ipa",
           "size": 41721988
-        }
-      ]
-    },
-    {
-      "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiii.EnsWilde",
-      "developerName": "YangJiiii",
-      "subtitle": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-      "localizedDescription": "EnsWilde (Mobile)\nEnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.\nIt operates as a standalone on-device application, functioning independently like modern apps. It leverages the sparserestore exploit to write data to files situated outside of the intended restore location.\n\n[!WARNING]\nDISCLAIMER:\nI am not responsible if your device enters a bootloop. Use this software with caution.\nPlease back up your data before using!\n\n\nFeatures\n\nDisable call recording notification sound: Turns off the audible alert when call recording starts.\nChange Apple Wallet background image: Customize the background appearance of Wallet passes/cards.\nEdit MobileGestalt file (advanced): Modify MobileGestalt configuration values (for advanced users).\nChange Passcode background: Customize the numeric keypad appearance using the .passthm interface.\nOn-device patching (no PC required): Operates as a standalone app after the initial setup.\nMore features coming soon: Development is ongoing to introduce additional capabilities.\n\n\nUsage Guides\nApple Wallet Background Guide\nStep-by-step guide for changing Apple Wallet pass/card backgrounds using EnsWilde:\n🔗 https://gist.github.com/YangJiiii/06daf0c2d0fa11002757e501622353ea\n\nPasscode Background Guide\nDetailed instructions on customizing the passcode keypad background using .passthm:\n🔗 https://gist.github.com/YangJiiii/67c6323cf4b7fd8487fcd6e2c8fb4233\n\nGetting Your .mobiledevicepairing File (Impactor)\nEnsWilde uses Impactor to automatically handle pairing.\n🔗 https://github.com/khcrysalis/Impactor\nSteps\n\nDownload and open Impactor on your computer.\nConnect your iPhone or iPad via USB.\nIn Impactor, select EnsWilde.\nClick Import.\nImpactor will automatically generate and inject the required pairing data.\n\nNo manual export or file transfer is required.\n\nSetting Up VPN\n\nDownload LocaldevVPN from the iOS App Store.\nEnable the VPN inside the app.\nLaunch EnsWilde.\n\n\nCredits\nSpecial thanks to the following for their contributions and support:\n\nCarrot1211: For cheering me on and supporting me during development\n@khanhduytran0: SparseBox\n@Little_34306: Original concept for \"Disable Call Recording\"\n@SideStore team: idevice and C bindings from StikDebug\n@JJTech0130: SparseRestore and backup exploit\n@hanakim3945: bl_sbx exploit files and writeup\n@Lakr233: BBackupp\n@libimobiledevice: Underlying communication libraries\n@PoomSmart: MobileGestalt dump\n@paragonarsi: Apple Wallet Get\n@iTechExpert21: Hide Dynamic Island\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.yangjiii.EnsWilde.png",
-      "tintColor": "000000",
-      "version": "3.1.3",
-      "versionDate": "2026-10-14",
-      "versionDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-      "size": 13591314,
-      "versions": [
-        {
-          "version": "3.1.3",
-          "date": "2026-10-14",
-          "localizedDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-          "size": 13591314
         }
       ]
     },
