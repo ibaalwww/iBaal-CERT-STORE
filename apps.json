@@ -630,12 +630,19 @@
       "localizedDescription": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network analysis, IPA auditing and developer utilities.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "5.7.0",
-      "versionDate": "2026-12-19T10:56:59Z",
-      "versionDescription": "# 紫序 LilaShift 5.7.0 正式版（Build 57000016）\n\n已通过真机验收。\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- Native 风格界面重构，主页功能重新排序归类，新功能全部放到主页\n- Apple ID 签名、证书导入、自动续签与到期提醒\n- 内置 VPN 连接：订阅、节点、扫码导入；VPN 保活与连接竞态修复\n- Facet：状态栏、自定义图标、角标、钱包卡面、重新整理 SpringBoard\n- 微信液态玻璃、Siri 大模型一键配置（默认 gpt-6-astra）\n- 新增：系统铃声导入、应用容器管理、真清缓存、相机专业开关、Metal 性能 HUD、时钟秒针冻结、应用数据迁移、重复文件查找、Wi-Fi 文件分享\n- 简体中文锁定、hotd0g 令牌导入诊断、导入 IPA 安装等修复\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0/LilaShift_Free_5.7.0_57000016_unsigned.ipa",
-      "size": 21108341,
+      "version": "5.8.0",
+      "versionDate": "2026-12-19T18:38:55Z",
+      "versionDescription": "# 紫序 LilaShift 5.8.0 正式版（Build 58000005）\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- 界面极致美化保留，渲染优化：静态光栅化背景、去卡片背景模糊、单阴影，解锁 120Hz 流畅滑动\n- 微信液态玻璃改专用条目，缓存锁定改可选且默认关；QQ 液态玻璃容器识别修复\n- 通话录音提示音静音与一键还原\n- 视频壁纸生成、桌面布局备份与恢复、字体安装器、SpringBoard 调整\n- 真清缓存按占用排行、应用容器最大文件下钻\n- VPN 规则配置导入：支持小火箭/Surge 配置、Clash YAML 与纯规则文本\n- 抖音液态玻璃只读探查（开关尚未核实，不写入文件）\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000005_unsigned.ipa",
+      "size": 21491765,
       "versions": [
+        {
+          "version": "5.8.0",
+          "date": "2026-12-19T18:38:55Z",
+          "localizedDescription": "# 紫序 LilaShift 5.8.0 正式版（Build 58000005）\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- 界面极致美化保留，渲染优化：静态光栅化背景、去卡片背景模糊、单阴影，解锁 120Hz 流畅滑动\n- 微信液态玻璃改专用条目，缓存锁定改可选且默认关；QQ 液态玻璃容器识别修复\n- 通话录音提示音静音与一键还原\n- 视频壁纸生成、桌面布局备份与恢复、字体安装器、SpringBoard 调整\n- 真清缓存按占用排行、应用容器最大文件下钻\n- VPN 规则配置导入：支持小火箭/Surge 配置、Clash YAML 与纯规则文本\n- 抖音液态玻璃只读探查（开关尚未核实，不写入文件）\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000005_unsigned.ipa",
+          "size": 21491765
+        },
         {
           "version": "5.7.0",
           "date": "2026-12-19T10:56:59Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "Build 55010001 · 正式版\n\n# 紫序 LilaShift 5.5.1（Build 55010001）正式版\n\n紫序 LilaShift 5.5.1 Aurora 正式版，构建号 55010001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版修复与变化\n\n- **虚拟定位端口发现修复**：修复 DVT 虚拟定位端口发现问题，重新检查更容易连上。\n- **装包管线改进**：装包流程与 FFI 管线更新。\n- **OTA 续传校验**：resumeData 校验加强，避免坏包续传。\n- **诊断日志脱敏**：诊断纪律与日志白名单脱敏，敏感信息不乱记。\n- **本地化补齐**：本地化治理与缺失词条补齐，少出现英文残留。\n\n## CI 验证结论\n\nGitHub Actions run 48904139503（提交 df81af5）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.5.1_55010001_unsigned.ipa`\n- 大小：22,891,703 字节\n- SHA-256：`dc62d903f441f506d7dc949130f4c9354e142d07b5dbdcff5a5ff81ab5e191ac`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.1/LilaShift_Aurora_5.5.1_55010001_unsigned.ipa",
           "size": 22891703
-        },
-        {
-          "version": "5.5.0",
-          "date": "2026-12-08T07:43:45Z",
-          "localizedDescription": "Build 55000020 · 正式版\n\n# 紫序 LilaShift 5.5.0（Build 55000020）正式版\n\n紫序 LilaShift 5.5.0 Aurora 正式版，构建号 55000020，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版修复与变化\n\n- **修复真机写入被拒（EPERM）**：修复 55000019 真机验收暴露的启动画面失败——store 在取得设备访问租约之前就打开目标 App 数据容器构造目录句柄，沙盒以 EPERM（「未经允许的作业」）拒绝全部操作。现目录构造移入租约闭包内；通知音 store 存在完全相同的顺序错误，同批修复。两个 store 均新增「调用顺序」源码回归钉。\n- **租约内文件操作**：跨应用文件浏览器（W6）的目录枚举与度量改走持租约入口，残余词法门全部删除；启动广告路径检查与跨应用缓存统计在容器不可直读时改在租约内扫描；租约候选组保留签名原序；语音备忘录导出改在租约内拷贝；模型缓存探针改为报告真实拒绝原因。\n- **通知音采集紫序化**：采集页复用应用自身的 DVT 配对记录，依次检查 LocalDevVPN 回环隧道与设备日志服务，并接入应用音频库。本构建的设备库尚不能打开日志流本体，采集页会跑完全部检查后明示该原因并停止，绝不假装已采集到声音。W12 指南整段改写为紫序自有配对与采集流程。\n- **本地化修复（D-33 / D-34）**：补齐 8 个语言文件（es/fa/ja/ko/ru/vi/zh-Hant-HK/zh-Hant-TW）缺失的 W12 指南字符串，并清理生成脚本主表与各语言文件中 16 条旧版措辞键，使本地化目录一致性校验通过。\n- **快照测试定案（D-32）**：首页无障碍快照单项失败经三轮重跑定案为亚像素快照抖动，非代码回归，未改测试代码、未放宽阈值。\n- **品牌与设计全量落地**：原 logo 透明版成为应用图标、应用内标志与关于页品牌图；状态色与品牌色改 trait 适配（浅色、深色、增加对比度三态均有实算对比度）；内容卡改不透明表面，Liquid Glass 只保留在功能层；首页重排为设备概览、重点功能、最近修改、全部分类四段；新增首启品牌页与三页介绍，安全须知增加「先随便看看」只读出口；关",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.0/LilaShift_Aurora_5.5.0_55000020_resign.ipa",
-          "size": 23208173
         }
       ]
     },
@@ -7803,12 +7803,19 @@
       "localizedDescription": "Neroli by JMillz269",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "8c1e3bbe984bcec8886d27749e1ca58825cbb5b9",
-      "versionDate": "2026-12-19T17:36:23Z",
+      "version": "c3625df3ffef08755189cdf059d17bc5e2b03b3c",
+      "versionDate": "2026-12-19T18:25:34Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-8c1e3bbe984bcec8886d27749e1ca58825cbb5b9-4615185b2b3e.ipa",
-      "size": 12545633,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c3625df3ffef08755189cdf059d17bc5e2b03b3c-256219f7bfd3.ipa",
+      "size": 12545112,
       "versions": [
+        {
+          "version": "c3625df3ffef08755189cdf059d17bc5e2b03b3c",
+          "date": "2026-12-19T18:25:34Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c3625df3ffef08755189cdf059d17bc5e2b03b3c-256219f7bfd3.ipa",
+          "size": 12545112
+        },
         {
           "version": "8c1e3bbe984bcec8886d27749e1ca58825cbb5b9",
           "date": "2026-12-19T17:36:23Z",
@@ -7871,13 +7878,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.1/Neroli-1.2.1.ipa",
           "size": 12494921
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-06T17:53:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.0/Neroli-1.2.0.ipa",
-          "size": 12281603
         }
       ]
     },
@@ -10152,12 +10152,19 @@
       "localizedDescription": "AltLoad by mirazbakis",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
-      "version": "2.6.0",
-      "versionDate": "2026-12-19T05:55:12Z",
+      "version": "2.7.0",
+      "versionDate": "2026-12-19T18:54:08Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
-      "size": 13624072,
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+      "size": 13782775,
       "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-19T18:54:08Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
+          "size": 13782775
+        },
         {
           "version": "2.6.0",
           "date": "2026-12-19T05:55:12Z",
@@ -10220,13 +10227,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
           "size": 13689198
-        },
-        {
-          "version": "1.9.0",
-          "date": "2026-11-29T15:55:34Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.9.0/AltLoad.ipa",
-          "size": 13338108
         }
       ]
     },
@@ -13911,12 +13911,19 @@
       "localizedDescription": "Factorio by MyNameIsArko",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/pl.adrian.FactorioPad-f1da14c96d0e.png",
       "tintColor": "#007AFF",
-      "version": "2.3.0",
-      "versionDate": "2026-11-22T18:04:42Z",
+      "version": "2.4.0",
+      "versionDate": "2026-12-19T18:29:48Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.3.0/FactorioPad-template.ipa",
-      "size": 367407,
+      "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.0/FactorioPad-template.ipa",
+      "size": 3338639,
       "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-12-19T18:29:48Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.0/FactorioPad-template.ipa",
+          "size": 3338639
+        },
         {
           "version": "2.3.0",
           "date": "2026-11-22T18:04:42Z",
@@ -13979,13 +13986,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1.1/FactorioPad-template.ipa",
           "size": 2884063
-        },
-        {
-          "version": "2.1",
-          "date": "2026-10-05T19:51:07Z",
-          "localizedDescription": "Moved app files to Documents for easy access to saves and mods WARNING: Back up your saves and mods before updating because v2.1 does not migrate existing data. (Or use cloud save sync)",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1/FactorioPad-template.ipa",
-          "size": 2884327
         }
       ]
     },
