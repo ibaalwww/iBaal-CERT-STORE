@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.29.0",
-      "versionDate": "2026-12-19T18:16:30Z",
-      "versionDescription": "astral 0.29.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- pluto-vm: cycle collector with __gc finalizers, weak tables and collectgarbage (#1485)\n- lua: astral.task.scope for structured cancellation of events, bus, taps, workers and tasks (#1484)\n- lua: CLDR plural forms in t(), plus astral.i18n.number and astral.i18n.date via ICU4X (#1483)\n- tools: astral check --text runs only the text lints, in well under a second (#1480)\n- pluto-vm: run Pluto bytecode on a Rust VM that builds for wasm32-unknown-unknown (#1475)\n- studio: sign addons with a passkey when publishing to your own repository (#1474)\n- devices: check GuestHost.invoke in the Android compat scan (#1472)\n- studio: AI pair that writes, runs and fixes plugins in the sim (#1471)\n- studio: start the sim from your Discord data package (#1470)\n- studio: Lua notebook with live values, inline tables and screen snapshots (#1468)\n- lua: astral.ui.region mounts a whole Phoenix subtree (#1466)\n- lua: ordered selec",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.29.0/astral-0.29.0-slim.ipa",
-      "size": 85038064,
+      "version": "0.30.0",
+      "versionDate": "2026-12-19T21:59:51Z",
+      "versionDescription": "astral 0.30.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: open the phone from a wasm memory snapshot in OPFS (#1495)\n- studio: offline PWA with a service worker that precaches the studio (#1494)\n- studio: cross-origin isolation and shared-memory frames between the phone worker and the painter (#1493)\n- studio: run Lua on pluto-vm through a Rust Lua C API (#1486)\n\n### Faster\n\n- pluto-vm: prologue-free hot handlers (#1492)\n- pluto-vm: more opcodes on the fast path, inline drops (#1491)\n- pluto-vm: 16-byte values and fused branches (#1490)\n- pluto-vm: threaded dispatch toward C parity (#1489)\n- pluto-vm: cut pluto-vm from 6.3x to 2.8x C Pluto's time (#1487)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.30.0/astral-0.30.0-slim.ipa",
+      "size": 85035661,
       "versions": [
+        {
+          "version": "0.30.0",
+          "date": "2026-12-19T21:59:51Z",
+          "localizedDescription": "astral 0.30.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: open the phone from a wasm memory snapshot in OPFS (#1495)\n- studio: offline PWA with a service worker that precaches the studio (#1494)\n- studio: cross-origin isolation and shared-memory frames between the phone worker and the painter (#1493)\n- studio: run Lua on pluto-vm through a Rust Lua C API (#1486)\n\n### Faster\n\n- pluto-vm: prologue-free hot handlers (#1492)\n- pluto-vm: more opcodes on the fast path, inline drops (#1491)\n- pluto-vm: 16-byte values and fused branches (#1490)\n- pluto-vm: threaded dispatch toward C parity (#1489)\n- pluto-vm: cut pluto-vm from 6.3x to 2.8x C Pluto's time (#1487)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.30.0/astral-0.30.0-slim.ipa",
+          "size": 85035661
+        },
         {
           "version": "0.29.0",
           "date": "2026-12-19T18:16:30Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.22.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: forums, direct messages, friends and notifications on the simulated phone (#1321)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.22.0/astral-0.22.0-slim.ipa",
           "size": 84075637
-        },
-        {
-          "version": "0.21.0",
-          "date": "2026-12-17T08:14:31Z",
-          "localizedDescription": "astral 0.21.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: run addon commands, suggest while typing and search messages on the simulated phone (#1320)\n- studio: open Discord's settings pages on the simulated phone (#1319)\n- tools: score how many of Discord's controls the studio draws (#1318)\n- studio: act as anyone on the simulated Discord (#1317)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.21.0/astral-0.21.0-slim.ipa",
-          "size": 84075855
         }
       ]
     },
@@ -974,12 +974,19 @@
       "localizedDescription": "Unlock the fullest potential of your device, without PC. Powered by simpleidevice",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/goldenshq-goldennugget-mobile.png",
       "tintColor": "#007AFF",
-      "version": "10.0",
-      "versionDate": "2026-12-18T20:31:06Z",
-      "versionDescription": "# GoldenNugget Mobile 10.0\r\n\r\n# A SERIOUS BUG IS IN THIS VERSION, USE 9.7.x INSTEAD\r\n\r\nA big refactor of everything\r\n\r\n## General\r\n- Successful apply shows a Discord invite prompt; a crash during apply opens a crash report sheet\r\n- Home page shows an update card when a newer mobile release is available\r\n- HotLoad caches mobile safety rules for offline use; Settings keeps its master switch, manual rule refresh and update checks\r\n- Remove airlift\r\n- Hotd0g writes directly into the PosterBoard container instead of a protective backup\r\n- More tweaks on iOS 27\r\n- Apple Wallet card skins written straight into Passbook through Hotd0g\r\n- Card IDs parsed from Passbook syslog; invalid stored IDs purged, saves debounced, list rendered lazily\r\n- Wallet view reworked around Hotd0g writes\r\n- Move to hotd0g\r\n- First-run tunnel slide exports a complete Clash Mi loopback profile (`GoldenNugget-Loopback.yaml`) via the system save picker\r\n- Preset export offers the merged `.gnmpreset` document (recommend",
-      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.0/GoldenNuggetMobile.ipa",
-      "size": 20309389,
+      "version": "10.1",
+      "versionDate": "2026-12-19T21:49:52Z",
+      "versionDescription": "# GoldenNugget Mobile 10.1\r\n## General\r\n- Get rid of airlift\r\n- Get rid of AirCardFFI\r\n- Move wireless pairing to simpleidevice\r\n- Add Apply/Reset gate\r\n- Unify Apply and Reset behaviour\r\n- Rework Download Wallpapers page fully\r\n- Add icon themes (Sync with desktop)\r\n- Remove apply method switch from settings\r\n- Replace profile save button with copy button for remote\r\n- Add Find My gate\r\n- Added Herobrine\r\n- Add desktop like hold on restore phase if find my enabled\r\n## Bug Fixes\r\n- Retry on MBErrorDomain 1\r\n- Report more host space on MBErrorDomain 105\r\n- Stop handling any errors as Crash Report",
+      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.1/GoldenNuggetMobile.ipa",
+      "size": 10044632,
       "versions": [
+        {
+          "version": "10.1",
+          "date": "2026-12-19T21:49:52Z",
+          "localizedDescription": "# GoldenNugget Mobile 10.1\r\n## General\r\n- Get rid of airlift\r\n- Get rid of AirCardFFI\r\n- Move wireless pairing to simpleidevice\r\n- Add Apply/Reset gate\r\n- Unify Apply and Reset behaviour\r\n- Rework Download Wallpapers page fully\r\n- Add icon themes (Sync with desktop)\r\n- Remove apply method switch from settings\r\n- Replace profile save button with copy button for remote\r\n- Add Find My gate\r\n- Added Herobrine\r\n- Add desktop like hold on restore phase if find my enabled\r\n## Bug Fixes\r\n- Retry on MBErrorDomain 1\r\n- Report more host space on MBErrorDomain 105\r\n- Stop handling any errors as Crash Report",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.1/GoldenNuggetMobile.ipa",
+          "size": 10044632
+        },
         {
           "version": "10.0",
           "date": "2026-12-18T20:31:06Z",
@@ -1042,13 +1049,6 @@
           "localizedDescription": "# GoldenNugget Mobile 9.7.1\r\n# Changelog\r\n## General\r\n- Add experimental Siri AI eligibility overrides for unsupported regions. \r\nExpand the preference catalog to 256 tweaks, including split keyboard controls and additional hardware-specific options.\r\nAdd an option to enable untested preference tweaks on iOS 26. Hardware restrictions and the stricter Siri AI requirements remain enforced.\r\nImprove iOS 27 network badges and cellular signal controls, including separate SIM settings and explicit zero-bar overrides.\r\nPosterBoard\r\n- Fix Full Reset failing with a sqlite_sequence error on empty databases.\r\n- Preserve native PosterBoard snapshots and manifest metadata when applying wallpaper changes.\r\n- Improve handling of damaged or invalid .tendies ZIP archives with readable import errors.\r\n## UI\r\nBrowse tweaks and daemon groups in collapsible categories using the native SwiftUI interface.\r\nShow experimental warnings, hardware requirements, and conflicting-tweak restrictions before applying c",
           "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.1/GoldenNuggetMobile.ipa",
           "size": 14620896
-        },
-        {
-          "version": "9.6.0",
-          "date": "2026-10-13T22:54:54Z",
-          "localizedDescription": "# GoldenNugget Mobile 9.6.0\r\n## General\r\n- Preset manager page\r\n- Operation history\r\n- Search in tweak and daemon lists\r\n- Conflicting tweak warnings and validation of imported presets.\r\n- Rollback preset and warnings for unsafe device setups.\r\n- Time estimate are shown before applying\r\n## PosterBoard\r\n- Improve converter\r\n## UI\r\n- First run experience",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.6.0/GoldenNuggetMobile.ipa",
-          "size": 16098888
         }
       ]
     },
@@ -1494,12 +1494,19 @@
       "localizedDescription": "YTMACE is a free, open-source YouTube Music enhancer and downloader for iOS with background playback, no ads, SponsorBlock, Return YouTube Dislike, and Liquid Glass.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/itzzace-ytmace.png",
       "tintColor": "#007AFF",
-      "version": "0.1.4",
-      "versionDate": "2026-12-13T21:39:42Z",
-      "versionDescription": "⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Built on YouTube Music 9.50\n• Pause and resume downloads from the Downloads list\n• Start From Beginning: play downloads from the start (Downloads settings)\n• YTMACE Compact tab bar option (Liquid Glass › Tab Bar)\n• Explore can be added as a tab (Tabs)\n• Upgrade tab is hidden by default\n• Cast to TVs on sideloaded installs\n\nFixed:\n• Liked Music downloads only got about 20 songs\n• Tab bar is black with OLED on\n• Removed the YouTube tab bar option, which was broken\n\nThe IPA is built on YouTube Music 9.50 and needs iOS 17 or newer.",
-      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.1.4/YTMACE_0.1.4_YouTubeMusic_9.50.2.ipa",
-      "size": 105209684,
+      "version": "0.2.0",
+      "versionDate": "2026-12-19T21:58:14Z",
+      "versionDescription": "What's new:\n• Built on YouTube Music 9.51\n• Experiments: turn YouTube Music's test features on or off, with search and topic filters (Settings › Experiments)\n• Save Cover: hold the artwork in the player to save the album art to Photos (Player)\n• Low Contrast: softer text and icons in dark mode, in gray or a color you pick (Appearance)\n• iPhone Duo Layout: pages are no longer cut off by the clock column (Appearance)\n• iPhone Duo System Tab Bar: show the tabs in the side bar next to the clock (Appearance)\n\nFixed:\n• Mini player sitting a whole tab bar too high on some iPhones\n• + New button in Library hidden behind the mini player\n• Download button doing nothing on some accounts\n• Glass tab bar showing the wrong tab selected after quick drags\n• Renamed tabs showing up blank\n\nThe IPA is built on YouTube Music 9.51 and needs iOS 17 or newer.",
+      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.0/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa",
+      "size": 106334662,
       "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-19T21:58:14Z",
+          "localizedDescription": "What's new:\n• Built on YouTube Music 9.51\n• Experiments: turn YouTube Music's test features on or off, with search and topic filters (Settings › Experiments)\n• Save Cover: hold the artwork in the player to save the album art to Photos (Player)\n• Low Contrast: softer text and icons in dark mode, in gray or a color you pick (Appearance)\n• iPhone Duo Layout: pages are no longer cut off by the clock column (Appearance)\n• iPhone Duo System Tab Bar: show the tabs in the side bar next to the clock (Appearance)\n\nFixed:\n• Mini player sitting a whole tab bar too high on some iPhones\n• + New button in Library hidden behind the mini player\n• Download button doing nothing on some accounts\n• Glass tab bar showing the wrong tab selected after quick drags\n• Renamed tabs showing up blank\n\nThe IPA is built on YouTube Music 9.51 and needs iOS 17 or newer.",
+          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.0/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa",
+          "size": 106334662
+        },
         {
           "version": "0.1.4",
           "date": "2026-12-13T21:39:42Z",
@@ -7803,12 +7810,19 @@
       "localizedDescription": "Neroli by JMillz269",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "7bcb765765f8a46f9bd3dcf5c747e428c965ee22",
-      "versionDate": "2026-12-19T20:32:55Z",
+      "version": "60bf4282b120e31090ced84c08284d8bd6c63345",
+      "versionDate": "2026-12-19T21:34:09Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-7bcb765765f8a46f9bd3dcf5c747e428c965ee22-d5ff32db4398.ipa",
-      "size": 12545604,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-60bf4282b120e31090ced84c08284d8bd6c63345-1c85bd711432.ipa",
+      "size": 12545053,
       "versions": [
+        {
+          "version": "60bf4282b120e31090ced84c08284d8bd6c63345",
+          "date": "2026-12-19T21:34:09Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-60bf4282b120e31090ced84c08284d8bd6c63345-1c85bd711432.ipa",
+          "size": 12545053
+        },
         {
           "version": "7bcb765765f8a46f9bd3dcf5c747e428c965ee22",
           "date": "2026-12-19T20:32:55Z",
@@ -7871,13 +7885,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d9245690744755464fd810cb8379f84c7a6d9c96-e4d3918e8d6d.ipa",
           "size": 12532742
-        },
-        {
-          "version": "c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7",
-          "date": "2026-12-08T05:12:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7-d9f7da6142a5.ipa",
-          "size": 12495850
         }
       ]
     },
