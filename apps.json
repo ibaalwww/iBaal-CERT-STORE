@@ -6676,12 +6676,19 @@
       "localizedDescription": "A cross-platform music app using YouTube Music for backend",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.maxrave.simpmusic-febd13a14e62.png",
       "tintColor": "#007AFF",
-      "version": "2.8.0",
-      "versionDate": "2026-12-12T10:26:05Z",
-      "versionDescription": "### Full changelogs here: https://www.simpmusic.org/blogs/new-update-simpmusic-v280",
-      "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
-      "size": 33894555,
+      "version": "2.9.0",
+      "versionDate": "2026-12-19T06:24:45Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+      "size": 34695327,
       "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-12-19T06:24:45Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+          "size": 34695327
+        },
         {
           "version": "2.8.0",
           "date": "2026-12-12T10:26:05Z",
@@ -9897,12 +9904,19 @@
       "localizedDescription": "AltLoad by mirazbakis",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
-      "version": "2.5.0",
-      "versionDate": "2026-12-18T05:28:34Z",
+      "version": "2.6.0",
+      "versionDate": "2026-12-19T05:55:12Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
-      "size": 13204286,
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+      "size": 13624072,
       "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-19T05:55:12Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
+          "size": 13624072
+        },
         {
           "version": "2.5.0",
           "date": "2026-12-18T05:28:34Z",
@@ -9965,13 +9979,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.9.0/AltLoad.ipa",
           "size": 13338108
-        },
-        {
-          "version": "1.8.1",
-          "date": "2026-11-25T16:11:37Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.1/AltLoad.ipa",
-          "size": 12840783
         }
       ]
     },
