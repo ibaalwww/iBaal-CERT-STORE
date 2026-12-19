@@ -7803,12 +7803,19 @@
       "localizedDescription": "Neroli by JMillz269",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "c3625df3ffef08755189cdf059d17bc5e2b03b3c",
-      "versionDate": "2026-12-19T18:25:34Z",
+      "version": "4f69d8010f999dc7f84b34b4927d80c94c1c3f33",
+      "versionDate": "2026-12-19T19:13:38Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c3625df3ffef08755189cdf059d17bc5e2b03b3c-256219f7bfd3.ipa",
-      "size": 12545112,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-4f69d8010f999dc7f84b34b4927d80c94c1c3f33-2121fecaf73b.ipa",
+      "size": 12545955,
       "versions": [
+        {
+          "version": "4f69d8010f999dc7f84b34b4927d80c94c1c3f33",
+          "date": "2026-12-19T19:13:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-4f69d8010f999dc7f84b34b4927d80c94c1c3f33-2121fecaf73b.ipa",
+          "size": 12545955
+        },
         {
           "version": "c3625df3ffef08755189cdf059d17bc5e2b03b3c",
           "date": "2026-12-19T18:25:34Z",
@@ -7871,13 +7878,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-4ba40a5a5dfb84be5bcfa7cd550cc212c6ea464f-aba974045d84.ipa",
           "size": 12497937
-        },
-        {
-          "version": "1.2.1",
-          "date": "2026-12-06T18:20:14Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.1/Neroli-1.2.1.ipa",
-          "size": 12494921
         }
       ]
     },
