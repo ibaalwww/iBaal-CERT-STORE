@@ -710,7 +710,7 @@
     },
     {
       "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzle.sideinstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
@@ -3424,7 +3424,7 @@
     },
     {
       "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiii.EnsWilde",
+      "bundleIdentifier": "com.yangjiiii.enswilde",
       "developerName": "YangJiiii",
       "subtitle": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and i",
       "localizedDescription": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.",
@@ -4708,18 +4708,18 @@
       "localizedDescription": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery browsing with filters, gallery details with tags & related galleries, posting / editing / replying to comments, H@H archiving, torrent listing, E-Hentai settings, and SNI-bypass (domain fronting) for restricted networks. Localization is built in and the app icon and accent color are customizable.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
       "tintColor": "#0f766e",
-      "version": "2.8.1",
-      "versionDate": "2026-07-20T12:12:04Z",
-      "versionDescription": "1. feat: Adapt to the new Liquid Glass design.\r\n3. fix: Gesture issue in the reading page.\r\n4. fix: Crash issue in eh setting page.\r\n5. fix: A minor issue in search page.",
-      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa",
-      "size": 7352364,
+      "version": "3.1.0",
+      "versionDate": "2026-11-30T09:08:57Z",
+      "versionDescription": "EhPanda 3.1.0 includes the following improvements.\n\n- Tags you keep in My Tags are marked in every list and on gallery pages. Add or remove a tag from its menu, and manage your tag sets in Settings.\n- Webtoons can always be read vertically. Turn it on in Reading settings, and EhPanda switches when a gallery's pages are tall.\n- Waiting downloads are listed in the order they will run, and each gallery's menu can download it now, next or at another place in the queue.\n- The Read button shows the page you will resume at and how far you've read. Lists mark the galleries you've favorited and strike through the date of an expunged gallery. Each E-Hentai setting saves on its own, the Sort Order menu in Favorites shows the order in use, and editing a comment keeps its formatting.\n- Save a search keyword as a saved search, and get tag suggestions in the saved search editor. Crash reports are sent, with personal details removed, so crashes can be fixed. Plus pointer hover effects on iPad and many fixes.\n\n<details>\n<summary>Deutsch</summary>\n\nEhPanda 3.1.0 bringt folgende Verbesserungen:\n\n- Tags, die du bei E-Hentai in „Meine Tags“ gespeichert hast, sind jetzt in allen Galerielisten und auf den Galerieseiten markiert. Über das Menü eines Tags fügst du ihn zu „Meine Tags“ hinzu oder entfernst ihn daraus. Deine Tag-Sets verwaltest du auf der neuen Seite „Meine Tags“ in den Einstellungen.\n- Neu in den Einstellungen unter „Lesen“ ist die Option „Webtoons immer vertikal lesen“. Ist sie eingeschaltet, wechselt EhPanda bei Galerien mit besonders hohen Seiten automatisch zum vertikalen Lesen.\n- Downloads in der Warteschlange stehen jetzt in der Reihenfolge, in der sie starten. Im Menü einer Galerie kannst du sie sofort oder als Nächstes laden und in der Warteschlange nach oben oder unten verschieben.\n- Der Button „Lesen“ zeigt jetzt, auf welcher Seite du weiterliest und wie viel du schon gelesen hast. In Listen sind Galerien aus deinen Favoriten markiert. Bei Galerien, die E-Hentai entfernt hat, ist das Datum durchgestrichen. In den „E-Hentai-Einstellungen“ wird jetzt jede Option einzeln gespeichert. Das Menü „Sortierung“ in den Favoriten zeigt die gerade gewählte Reihenfolge an. Beim Bearbeiten eines Kommentars bleibt die Formatierung erhalten.\n- Mit „Suche speichern“ machst du jetzt aus einem Suchbegriff eine gespeicherte Suche, und beim Bearbeiten einer gespeicherten Suche werden dir passende Tags vorgeschlagen. EhPanda sendet jetzt Absturzberichte ohne persönliche Daten, damit Abstürze behoben werden können. Neu auf dem iPad sind Hover-Effekte für den Zeiger. Außerdem wurden viele Fehler behoben.\n\n</details>\n\n<details>\n<summary>日本語</summary>\n\nEhPanda 3.1.0 では、次の点を改善しました。\n\n- E-Hentai アカウントのマイタグに登録しているタグに、どのギャラリー一覧でもギャラリーの詳細画面でも目印が付くようになりました。タグのメニューから、そのタグをマイタグに追加したり外したりできるようになりました。タグセットは「設定」に新しく加わった「マイタグ」で管理できます。\n- 「設定」の「閲覧」に「Webtoonは常に縦読みで表示」を追加しました。オンにすると、ページが縦に長いギャラリーでは自動で縦読みに切り替わります。\n- 待機中のダウンロードが、始まる順に並ぶようになりました。ギャラリーごとのメニューから「今すぐダウンロード」や「次にダウンロード」を選べるようになり、「上へ移動」と「下へ移動」で順番も変えられます。\n- 「読む」ボタンに、再開するページとどこまで読んだかが表示されるようになりました。ギャラリー一覧では、お気に入りに追加したギャラリーにマークが付き、削除済みのギャラリーは日付に取り消し線が引かれるようになりました。「E-Hentai 設定」は項目ごとに保存されるようになりました。「お気に入り」の「並び順」メニューで、選択中の並び順が分かるようになりました。コメントを編集しても書式が崩れなくなりました。\n- 検索キーワードを「検索を保存」から「保存した検索」に追加できるようになりました。「保存した検索」の編集画面では、タグの候補が表示されるようになりました。クラッシュの修正に役立てるため、個人情報を取り除いたクラッシュレポートを送信するようになりました。iPad ではポインタのホバー効果に対応しました。このほか、多くの不具合を修正しました。\n\n</details>\n\n<details>\n<summary>한국어</summary>\n\nEhPanda 3.1.0의 개선 사항은 다음과 같습니다.\n\n- E-Hentai 계정의 '내 태그'에 등록한 태그가 이제 모든 갤러리 목록과 갤러리 페이지에서 구분되어 표시됩니다. 태그 메뉴에서 해당 태그를 '내 태그'에 추가하거나 '내 태그'에서 제거할 수 있습니다. 태그 세트는 '설정'에 새로 추가된 '내 태그' 페이지에서 관리할 수 있습니다.\n- 이제 웹툰을 항상 세로로 읽을 수 있습니다. '설정'의 '읽기'에서 '웹툰은 항상 위에서 아래로 읽기'를 켜면, 페이지가 세로로 긴 갤러리는 자동으로 세로 읽기로 전환됩니다.\n- '다운로드'에서 대기 중인 갤러리가 이제 다운로드될 순서대로 표시됩니다. 각 갤러리 메뉴에서 '지금 다운로드'나 '다음에 다운로드'를 고르거나, '위로 이동'과 '아래로 이동'으로 대기열 순서를 바꿀 수 있습니다.\n- 이제 '읽기' 버튼에 이어서 읽을 페이지와 진행률이 표시됩니다. 목록에서 즐겨찾기한 갤러리를 바로 알 수 있고, 삭제된 갤러리는 날짜에 취소선이 그어집니다. 'E-Hentai 설정'은 이제 항목마다 따로 저장됩니다. '즐겨찾기'의 '정렬 순서' 메뉴에서 현재 적용된 순서를 확인할 수 있습니다. 댓글을 수정할 때 서식이 유지됩니다.\n- '검색 저장'으로 검색어를 '저장된 검색'에 추가하고, 저장된 검색을 편집할 때 태그를 추천받을 수 있습니다. 이제 앱이 비정상적으로 종료되면 문제 해결을 위해 개인 정보를 제외한 오류 보고서가 전송됩니다. iPad에서는 포인터 호버 효과를 지원합니다. 그 밖에도 여러 버그를 수정했습니다.\n\n</details>\n\n<details>\n<summary>简体中文</summary>\n\nEhPanda 3.1.0 带来以下改进。\n\n- 你在 E-Hentai 账号“我的标签”里的标签，现在会在所有画廊列表和画廊页面中标出来。在标签的菜单里，可以把它加入“我的标签”或从中移除。标签组可以在“设置”里新增的“我的标签”页面管理。\n- 条漫现在可以始终垂直阅读。在“阅读”设置中打开“条漫一律垂直阅读”后，只要画廊的页面是长图，EhPanda 就会自动切换为垂直阅读。\n- “下载”里排队等待的画廊，现在按将要下载的顺序排列。在每个画廊的菜单里，“立即下载”会马上开始下载，“接着下载”会把它排到下一位，“往前移”和“往后移”则可以调整它在队列中的位置。\n- “阅读”按钮现在会显示你将从第几页继续读，以及已读进度。列表会把你已收藏的画廊标出来，已下架画廊的日期会加上删除线。“E-Hentai 设置”中的每一项都会单独保存。“收藏”里的“排序方式”菜单会显示当前使用的排序。编辑评论时会保留原有格式。\n- 现在可以用“保存为快速搜索”把搜索关键词存起来，编辑快速搜索时还会给出标签建议。EhPanda 现在会先去除个人信息，再发送崩溃报告，以便修复崩溃。在 iPad 上新增了指针悬停效果。此外还修复了许多问题。\n\n</details>\n\n<details>\n<summary>繁體中文</summary>\n\nEhPanda 3.1.0 帶來以下改進。\n\n- 你 E-Hentai 帳號「我的標籤」裡的標籤，現在會在所有畫廊列表和畫廊頁面上標示出來。在標籤的選單裡，也可以直接把它加入或移出「我的標籤」。標籤組可以在「設定」裡新的「我的標籤」頁面管理。\n- 條漫現在可以一律垂直閱讀。在「設定」的「閱讀」裡打開「條漫一律垂直閱讀」後，只要畫廊的頁面是長圖，EhPanda 就會自動切換成垂直閱讀。\n- 「下載」裡等待中的畫廊，現在會依照輪到下載的順序排列。在每個畫廊的選單裡，「立即下載」會馬上開始下載，「接著下載」會把它排到下一個，「往前移」和「往後移」則可以調整它在佇列中的位置。\n- 「閱讀」按鈕現在會顯示接下來從第幾頁繼續讀，以及目前的閱讀進度。列表會標出你收藏的畫廊，已下架畫廊的日期也會加上刪除線。「E-Hentai 設定」的每個項目都會個別儲存。「收藏」的「排序方式」選單會標示目前使用的排序。編輯留言時會保留原本的格式。\n- 你可以用「儲存為快速搜尋」把搜尋關鍵字存起來，編輯快速搜尋時也會提供標籤建議。EhPanda 現在會先移除個人資料，再傳送閃退報告，以便修正閃退問題。iPad 版加入了游標懸停效果。另外也修正了許多錯誤。\n\n</details>",
+      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+      "size": 21045449,
       "versions": [
         {
-          "version": "2.8.1",
-          "date": "2026-07-20T12:12:04Z",
-          "localizedDescription": "1. feat: Adapt to the new Liquid Glass design.\r\n3. fix: Gesture issue in the reading page.\r\n4. fix: Crash issue in eh setting page.\r\n5. fix: A minor issue in search page.",
-          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa",
-          "size": 7352364
+          "version": "3.1.0",
+          "date": "2026-11-30T09:08:57Z",
+          "localizedDescription": "EhPanda 3.1.0 includes the following improvements.\n\n- Tags you keep in My Tags are marked in every list and on gallery pages. Add or remove a tag from its menu, and manage your tag sets in Settings.\n- Webtoons can always be read vertically. Turn it on in Reading settings, and EhPanda switches when a gallery's pages are tall.\n- Waiting downloads are listed in the order they will run, and each gallery's menu can download it now, next or at another place in the queue.\n- The Read button shows the page you will resume at and how far you've read. Lists mark the galleries you've favorited and strike through the date of an expunged gallery. Each E-Hentai setting saves on its own, the Sort Order menu in Favorites shows the order in use, and editing a comment keeps its formatting.\n- Save a search keyword as a saved search, and get tag suggestions in the saved search editor. Crash reports are sent, with personal details removed, so crashes can be fixed. Plus pointer hover effects on iPad and many fixes.\n\n<details>\n<summary>Deutsch</summary>\n\nEhPanda 3.1.0 bringt folgende Verbesserungen:\n\n- Tags, die du bei E-Hentai in „Meine Tags“ gespeichert hast, sind jetzt in allen Galerielisten und auf den Galerieseiten markiert. Über das Menü eines Tags fügst du ihn zu „Meine Tags“ hinzu oder entfernst ihn daraus. Deine Tag-Sets verwaltest du auf der neuen Seite „Meine Tags“ in den Einstellungen.\n- Neu in den Einstellungen unter „Lesen“ ist die Option „Webtoons immer vertikal lesen“. Ist sie eingeschaltet, wechselt EhPanda bei Galerien mit besonders hohen Seiten automatisch zum vertikalen Lesen.\n- Downloads in der Warteschlange stehen jetzt in der Reihenfolge, in der sie starten. Im Menü einer Galerie kannst du sie sofort oder als Nächstes laden und in der Warteschlange nach oben oder unten verschieben.\n- Der Button „Lesen“ zeigt jetzt, auf welcher Seite du weiterliest und wie viel du schon gelesen hast. In Listen sind Galerien aus deinen Favoriten markiert. Bei Galerien, die E-Hentai entfernt hat, ist das Datum durchgestrichen. In den „E-Hentai-Einstellungen“ wird jetzt jede Option einzeln gespeichert. Das Menü „Sortierung“ in den Favoriten zeigt die gerade gewählte Reihenfolge an. Beim Bearbeiten eines Kommentars bleibt die Formatierung erhalten.\n- Mit „Suche speichern“ machst du jetzt aus einem Suchbegriff eine gespeicherte Suche, und beim Bearbeiten einer gespeicherten Suche werden dir passende Tags vorgeschlagen. EhPanda sendet jetzt Absturzberichte ohne persönliche Daten, damit Abstürze behoben werden können. Neu auf dem iPad sind Hover-Effekte für den Zeiger. Außerdem wurden viele Fehler behoben.\n\n</details>\n\n<details>\n<summary>日本語</summary>\n\nEhPanda 3.1.0 では、次の点を改善しました。\n\n- E-Hentai アカウントのマイタグに登録しているタグに、どのギャラリー一覧でもギャラリーの詳細画面でも目印が付くようになりました。タグのメニューから、そのタグをマイタグに追加したり外したりできるようになりました。タグセットは「設定」に新しく加わった「マイタグ」で管理できます。\n- 「設定」の「閲覧」に「Webtoonは常に縦読みで表示」を追加しました。オンにすると、ページが縦に長いギャラリーでは自動で縦読みに切り替わります。\n- 待機中のダウンロードが、始まる順に並ぶようになりました。ギャラリーごとのメニューから「今すぐダウンロード」や「次にダウンロード」を選べるようになり、「上へ移動」と「下へ移動」で順番も変えられます。\n- 「読む」ボタンに、再開するページとどこまで読んだかが表示されるようになりました。ギャラリー一覧では、お気に入りに追加したギャラリーにマークが付き、削除済みのギャラリーは日付に取り消し線が引かれるようになりました。「E-Hentai 設定」は項目ごとに保存されるようになりました。「お気に入り」の「並び順」メニューで、選択中の並び順が分かるようになりました。コメントを編集しても書式が崩れなくなりました。\n- 検索キーワードを「検索を保存」から「保存した検索」に追加できるようになりました。「保存した検索」の編集画面では、タグの候補が表示されるようになりました。クラッシュの修正に役立てるため、個人情報を取り除いたクラッシュレポートを送信するようになりました。iPad ではポインタのホバー効果に対応しました。このほか、多くの不具合を修正しました。\n\n</details>\n\n<details>\n<summary>한국어</summary>\n\nEhPanda 3.1.0의 개선 사항은 다음과 같습니다.\n\n- E-Hentai 계정의 '내 태그'에 등록한 태그가 이제 모든 갤러리 목록과 갤러리 페이지에서 구분되어 표시됩니다. 태그 메뉴에서 해당 태그를 '내 태그'에 추가하거나 '내 태그'에서 제거할 수 있습니다. 태그 세트는 '설정'에 새로 추가된 '내 태그' 페이지에서 관리할 수 있습니다.\n- 이제 웹툰을 항상 세로로 읽을 수 있습니다. '설정'의 '읽기'에서 '웹툰은 항상 위에서 아래로 읽기'를 켜면, 페이지가 세로로 긴 갤러리는 자동으로 세로 읽기로 전환됩니다.\n- '다운로드'에서 대기 중인 갤러리가 이제 다운로드될 순서대로 표시됩니다. 각 갤러리 메뉴에서 '지금 다운로드'나 '다음에 다운로드'를 고르거나, '위로 이동'과 '아래로 이동'으로 대기열 순서를 바꿀 수 있습니다.\n- 이제 '읽기' 버튼에 이어서 읽을 페이지와 진행률이 표시됩니다. 목록에서 즐겨찾기한 갤러리를 바로 알 수 있고, 삭제된 갤러리는 날짜에 취소선이 그어집니다. 'E-Hentai 설정'은 이제 항목마다 따로 저장됩니다. '즐겨찾기'의 '정렬 순서' 메뉴에서 현재 적용된 순서를 확인할 수 있습니다. 댓글을 수정할 때 서식이 유지됩니다.\n- '검색 저장'으로 검색어를 '저장된 검색'에 추가하고, 저장된 검색을 편집할 때 태그를 추천받을 수 있습니다. 이제 앱이 비정상적으로 종료되면 문제 해결을 위해 개인 정보를 제외한 오류 보고서가 전송됩니다. iPad에서는 포인터 호버 효과를 지원합니다. 그 밖에도 여러 버그를 수정했습니다.\n\n</details>\n\n<details>\n<summary>简体中文</summary>\n\nEhPanda 3.1.0 带来以下改进。\n\n- 你在 E-Hentai 账号“我的标签”里的标签，现在会在所有画廊列表和画廊页面中标出来。在标签的菜单里，可以把它加入“我的标签”或从中移除。标签组可以在“设置”里新增的“我的标签”页面管理。\n- 条漫现在可以始终垂直阅读。在“阅读”设置中打开“条漫一律垂直阅读”后，只要画廊的页面是长图，EhPanda 就会自动切换为垂直阅读。\n- “下载”里排队等待的画廊，现在按将要下载的顺序排列。在每个画廊的菜单里，“立即下载”会马上开始下载，“接着下载”会把它排到下一位，“往前移”和“往后移”则可以调整它在队列中的位置。\n- “阅读”按钮现在会显示你将从第几页继续读，以及已读进度。列表会把你已收藏的画廊标出来，已下架画廊的日期会加上删除线。“E-Hentai 设置”中的每一项都会单独保存。“收藏”里的“排序方式”菜单会显示当前使用的排序。编辑评论时会保留原有格式。\n- 现在可以用“保存为快速搜索”把搜索关键词存起来，编辑快速搜索时还会给出标签建议。EhPanda 现在会先去除个人信息，再发送崩溃报告，以便修复崩溃。在 iPad 上新增了指针悬停效果。此外还修复了许多问题。\n\n</details>\n\n<details>\n<summary>繁體中文</summary>\n\nEhPanda 3.1.0 帶來以下改進。\n\n- 你 E-Hentai 帳號「我的標籤」裡的標籤，現在會在所有畫廊列表和畫廊頁面上標示出來。在標籤的選單裡，也可以直接把它加入或移出「我的標籤」。標籤組可以在「設定」裡新的「我的標籤」頁面管理。\n- 條漫現在可以一律垂直閱讀。在「設定」的「閱讀」裡打開「條漫一律垂直閱讀」後，只要畫廊的頁面是長圖，EhPanda 就會自動切換成垂直閱讀。\n- 「下載」裡等待中的畫廊，現在會依照輪到下載的順序排列。在每個畫廊的選單裡，「立即下載」會馬上開始下載，「接著下載」會把它排到下一個，「往前移」和「往後移」則可以調整它在佇列中的位置。\n- 「閱讀」按鈕現在會顯示接下來從第幾頁繼續讀，以及目前的閱讀進度。列表會標出你收藏的畫廊，已下架畫廊的日期也會加上刪除線。「E-Hentai 設定」的每個項目都會個別儲存。「收藏」的「排序方式」選單會標示目前使用的排序。編輯留言時會保留原本的格式。\n- 你可以用「儲存為快速搜尋」把搜尋關鍵字存起來，編輯快速搜尋時也會提供標籤建議。EhPanda 現在會先移除個人資料，再傳送閃退報告，以便修正閃退問題。iPad 版加入了游標懸停效果。另外也修正了許多錯誤。\n\n</details>",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+          "size": 21045449
         }
       ]
     },
@@ -4823,18 +4823,18 @@
       "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "tintColor": "#7030E0",
-      "version": "1.5.0",
-      "versionDate": "2026-12-19T07:47:56Z",
-      "versionDescription": "## 更新内容\r\n\r\n- 桌宠商店化（分类/搜索/筛选/排序/详情页）\r\n- 远程清单 v2 共33只形象\r\n- 镜像更新\r\n\r\nGetipa v1.5.0 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.0/Getipa-unsigned.ipa",
-      "size": 2554073,
+      "version": "1.5.1",
+      "versionDate": "2026-12-19T08:06:02Z",
+      "versionDescription": "桌宠商店直连上游扩池186只（动漫/游戏全纳入，含蕾姆/阿尼亚/哆啦A梦），远程清单共219只；直连形象经镜像拉取图集本地组装；原33只自有包不变。\r\n\r\nGetipa v1.5.1 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.1/Getipa-unsigned.ipa",
+      "size": 2560947,
       "versions": [
         {
-          "version": "1.5.0",
-          "date": "2026-12-19T07:47:56Z",
-          "localizedDescription": "## 更新内容\r\n\r\n- 桌宠商店化（分类/搜索/筛选/排序/详情页）\r\n- 远程清单 v2 共33只形象\r\n- 镜像更新\r\n\r\nGetipa v1.5.0 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.0/Getipa-unsigned.ipa",
-          "size": 2554073
+          "version": "1.5.1",
+          "date": "2026-12-19T08:06:02Z",
+          "localizedDescription": "桌宠商店直连上游扩池186只（动漫/游戏全纳入，含蕾姆/阿尼亚/哆啦A梦），远程清单共219只；直连形象经镜像拉取图集本地组装；原33只自有包不变。\r\n\r\nGetipa v1.5.1 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.1/Getipa-unsigned.ipa",
+          "size": 2560947
         }
       ]
     },
@@ -14809,150 +14809,6 @@
           "localizedDescription": "",
           "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
           "size": 701527656
-        }
-      ]
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "subtitle": "SideInstaller by FrizzleM",
-      "localizedDescription": "SideInstaller by FrizzleM",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
-      "tintColor": "#FF2D55",
-      "version": "2.5.0",
-      "versionDate": "2026-12-10T11:15:15Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
-      "size": 12088921,
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-10T11:15:15Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
-          "size": 12088921
-        },
-        {
-          "version": "2.4.2",
-          "date": "2026-12-07T09:15:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
-          "size": 12014652
-        },
-        {
-          "version": "2.4.1",
-          "date": "2026-12-04T08:36:13Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
-          "size": 11996821
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-11-30T22:11:26Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
-          "size": 11989802
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-11-16T18:27:35Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
-          "size": 10860622
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-11-12T20:00:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
-          "size": 10770716
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-11-12T16:22:11Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.0-f07738dc8bd1.ipa",
-          "size": 10634541
-        },
-        {
-          "version": "1.7.0",
-          "date": "2026-11-09T17:55:39Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v1.7.0-47b88cb666a4.ipa",
-          "size": 10739837
-        },
-        {
-          "version": "1.6.5",
-          "date": "2026-11-02T22:21:12Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.5/SideInstaller.ipa",
-          "size": 10380171
-        },
-        {
-          "version": "1.6.4",
-          "date": "2026-10-31T14:30:24Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.4/SideInstaller.ipa",
-          "size": 10345806
-        }
-      ]
-    },
-    {
-      "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiiii.enswilde",
-      "developerName": "YangJiiii",
-      "subtitle": "EnsWilde by YangJiiii",
-      "localizedDescription": "EnsWilde by YangJiiii",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/EnsWilde-icon.png",
-      "tintColor": "#FF9900",
-      "version": "EnsWilde3.1.3",
-      "versionDate": "2026-02-25T15:28:02Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-      "size": 13591314,
-      "versions": [
-        {
-          "version": "EnsWilde3.1.3",
-          "date": "2026-02-25T15:28:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-          "size": 13591314
-        },
-        {
-          "version": "EnsWilde3.1.3",
-          "date": "2026-02-25T15:28:02Z",
-          "localizedDescription": "# EnsWilde v3.1.3 ## Updates - You can now download DDI, fully resolving all DDI-related issues (updated via Settings) ## Features - Added an option to hide the Dynamic Island in Theme UI *(A device restart is required for this feature to take effect)* - Added Feature Flags for in-app functionalities *(A device restart is required for this feature to take effect)* - zpatch Custom no longer requires a password ## Guides - Updated the guide for obtaining default passcode files and Apple Wallet files *(You will need a Mac or a device that can receive AirDrop)* *(The guide is available in Settings)*",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-          "size": 13591314
-        },
-        {
-          "version": "EnsWilde3.1.2",
-          "date": "2026-02-01T14:58:19Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.2/EnsWilde.ipa",
-          "size": 13615407
-        },
-        {
-          "version": "EnsWilde3.1.1",
-          "date": "2026-01-22T11:37:58Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.1/EnsWilde.ipa",
-          "size": 13564791
-        },
-        {
-          "version": "EnsWilde3.1",
-          "date": "2026-01-19T15:53:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1/EnsWilde.ipa",
-          "size": 13311776
-        },
-        {
-          "version": "EnsWilde3.0",
-          "date": "2026-01-18T07:14:23Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.0/EnsWilde.ipa",
-          "size": 12773718
         }
       ]
     },
@@ -25880,6 +25736,29 @@
           "localizedDescription": "Pre-loaded certificates and repos, app descriptions, and Show Apple's Prompt Again works again.",
           "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.0.6-8.ipa",
           "size": 5137487
+        }
+      ]
+    },
+    {
+      "name": "NC v19.32.21",
+      "bundleIdentifier": "nt.nc.ios",
+      "developerName": "@kamohacks",
+      "subtitle": "@kamohacks | Clash Of Clans 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Town Hall 19🆕 ✅Infinity Gems 💎 ✅Infinity Coin 🪙 ✅Infinity resources 💎 ✅Private Server [Nulls]…",
+      "localizedDescription": "@kamohacks | Clash Of Clans 🆕⬆️⬆️\n\n🔩Hack Features🔩\n✅Town Hall 19🆕\n✅Infinity Gems 💎\n✅Infinity Coin 🪙\n✅Infinity resources 💎\n✅Private Server [Nulls]\n✅Multiplayer \n\n📄Buy Your Own Certificate Tap Here\n🛒Apple ID With Paid Games Tap here\n💬Group Chat Tap Here \n🎬YouTube Channel Tap Here \n📱TikTok Channel Tap Here \n🏪KamoShop Tap Here\n\n🛒👍🔥🔥🔥🔥🔥🔥✅\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17158.png",
+      "tintColor": "000000",
+      "version": "19.32.21",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@kamohacks | Clash Of Clans 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Town Hall 19🆕 ✅Infinity Gems 💎 ✅Infinity Coin 🪙 ✅Infinity resources 💎 ✅Private Server [Nulls]…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/kamohacks/17158-Clash%20of%20Clans%20-%20KamoHacks%20%5B19.32.21%5D.ipa",
+      "size": 564888852,
+      "versions": [
+        {
+          "version": "19.32.21",
+          "date": "2026-12-19",
+          "localizedDescription": "@kamohacks | Clash Of Clans 🆕⬆️⬆️ 🔩Hack Features🔩 ✅Town Hall 19🆕 ✅Infinity Gems 💎 ✅Infinity Coin 🪙 ✅Infinity resources 💎 ✅Private Server [Nulls]…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/kamohacks/17158-Clash%20of%20Clans%20-%20KamoHacks%20%5B19.32.21%5D.ipa",
+          "size": 564888852
         }
       ]
     },
@@ -46097,6 +45976,29 @@
           "localizedDescription": "@blatants | Scanner – Scan PDF, ID & Docs • Bundle ID: scannerapp.free • Updated to: 2.12.14 • Minimum iOS: 16.4 • Patched • Modifier: Premium…",
           "downloadURL": "https://fastsign.dev/d/v2wl3g9v/blatants/14054-Scanner_%E2%80%93_Scan_PDF,_ID_&_Docs_v2_12_14_Premium_Unlocked_blatant.ipa",
           "size": 130358583
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzle.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
+      "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
+      "tintColor": "000000",
+      "version": "2.5.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+      "size": 12088921,
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-19",
+          "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+          "size": 12088921
         }
       ]
     },
@@ -73448,29 +73350,6 @@
       ]
     },
     {
-      "name": "Null’s Brawl",
-      "bundleIdentifier": "nt.nc.ios",
-      "developerName": "Mango",
-      "subtitle": "Null’s Brawl",
-      "localizedDescription": "Null’s Brawl\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://repo.mongo.id/i/Z7WmlG2c4zQzZ1l3HCfAGp.png",
-      "tintColor": "000000",
-      "version": "18.600.7",
-      "versionDate": "2026-12-12",
-      "versionDescription": "Null’s Brawl",
-      "downloadURL": "https://repo.mongo.id/d/Z7WmlG2c4zQzZ1l3HCfAGp/Nulls%20Clash%2018.600.7%20iOS.ipa",
-      "size": 560668822,
-      "versions": [
-        {
-          "version": "18.600.7",
-          "date": "2026-12-12",
-          "localizedDescription": "Null’s Brawl",
-          "downloadURL": "https://repo.mongo.id/d/Z7WmlG2c4zQzZ1l3HCfAGp/Nulls%20Clash%2018.600.7%20iOS.ipa",
-          "size": 560668822
-        }
-      ]
-    },
-    {
       "name": "FitNotes",
       "bundleIdentifier": "xyz.gingertech.fitnotes",
       "developerName": "AppTesters IPA Repo",
@@ -98813,6 +98692,29 @@
           "localizedDescription": "Madari is a modular media center for all platforms with support for Stremio Addons.",
           "downloadURL": "https://downloads.madari.media/nightly/12626708682/ios/app.ipa",
           "size": 41721988
+        }
+      ]
+    },
+    {
+      "name": "EnsWilde",
+      "bundleIdentifier": "com.yangjiii.EnsWilde",
+      "developerName": "YangJiiii",
+      "subtitle": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
+      "localizedDescription": "EnsWilde (Mobile)\nEnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.\nIt operates as a standalone on-device application, functioning independently like modern apps. It leverages the sparserestore exploit to write data to files situated outside of the intended restore location.\n\n[!WARNING]\nDISCLAIMER:\nI am not responsible if your device enters a bootloop. Use this software with caution.\nPlease back up your data before using!\n\n\nFeatures\n\nDisable call recording notification sound: Turns off the audible alert when call recording starts.\nChange Apple Wallet background image: Customize the background appearance of Wallet passes/cards.\nEdit MobileGestalt file (advanced): Modify MobileGestalt configuration values (for advanced users).\nChange Passcode background: Customize the numeric keypad appearance using the .passthm interface.\nOn-device patching (no PC required): Operates as a standalone app after the initial setup.\nMore features coming soon: Development is ongoing to introduce additional capabilities.\n\n\nUsage Guides\nApple Wallet Background Guide\nStep-by-step guide for changing Apple Wallet pass/card backgrounds using EnsWilde:\n🔗 https://gist.github.com/YangJiiii/06daf0c2d0fa11002757e501622353ea\n\nPasscode Background Guide\nDetailed instructions on customizing the passcode keypad background using .passthm:\n🔗 https://gist.github.com/YangJiiii/67c6323cf4b7fd8487fcd6e2c8fb4233\n\nGetting Your .mobiledevicepairing File (Impactor)\nEnsWilde uses Impactor to automatically handle pairing.\n🔗 https://github.com/khcrysalis/Impactor\nSteps\n\nDownload and open Impactor on your computer.\nConnect your iPhone or iPad via USB.\nIn Impactor, select EnsWilde.\nClick Import.\nImpactor will automatically generate and inject the required pairing data.\n\nNo manual export or file transfer is required.\n\nSetting Up VPN\n\nDownload LocaldevVPN from the iOS App Store.\nEnable the VPN inside the app.\nLaunch EnsWilde.\n\n\nCredits\nSpecial thanks to the following for their contributions and support:\n\nCarrot1211: For cheering me on and supporting me during development\n@khanhduytran0: SparseBox\n@Little_34306: Original concept for \"Disable Call Recording\"\n@SideStore team: idevice and C bindings from StikDebug\n@JJTech0130: SparseRestore and backup exploit\n@hanakim3945: bl_sbx exploit files and writeup\n@Lakr233: BBackupp\n@libimobiledevice: Underlying communication libraries\n@PoomSmart: MobileGestalt dump\n@paragonarsi: Apple Wallet Get\n@iTechExpert21: Hide Dynamic Island\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.yangjiii.EnsWilde.png",
+      "tintColor": "000000",
+      "version": "3.1.3",
+      "versionDate": "2026-10-14",
+      "versionDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
+      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+      "size": 13591314,
+      "versions": [
+        {
+          "version": "3.1.3",
+          "date": "2026-10-14",
+          "localizedDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
         }
       ]
     },
