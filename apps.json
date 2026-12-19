@@ -710,7 +710,7 @@
     },
     {
       "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "bundleIdentifier": "com.frizzle.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
@@ -3424,7 +3424,7 @@
     },
     {
       "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiiii.enswilde",
+      "bundleIdentifier": "com.yangjiii.EnsWilde",
       "developerName": "YangJiiii",
       "subtitle": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and i",
       "localizedDescription": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.",
@@ -5605,18 +5605,18 @@
       "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
       "tintColor": "#25F4EE",
-      "version": "0.4.4",
-      "versionDate": "2026-12-18T12:24:58Z",
-      "versionDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.4-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.4-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **YouTube 全套进阶体验、直播 SABR 切流与 Twitch 去广告提速** Android 手机与 TV 端 YouTube 全面落地：媒体库个人播放列表支持横滑分页与队列播放、搜索按上传时间/排序/类型筛选、订阅页「隐藏 Shorts」（跨重启保留）与单频道筛选、手机与 TV 拖动进度条实时雪碧图预览、YouTube **空降助手（SponsorBlock）** 自动跳过赞助/片头/片尾与进度条标色（支持 5 秒内一键/OK 撤销）、推荐「不感兴趣 / 不看此频道」及观看记录单条删除与清空（#758）；同步修复 YouTube 评论区 `HTTP 403`（#1027）与 YouTube 直播 403 改走签名 SABR。Twitch 直播同步切换 `popout` 令牌消除开屏广告并预连接 Usher 提速进房（#1025）。\n- **Android 手机抖音横屏观看、浅色主题修复与红果 / 番茄 / 电台美化** Android 手机抖音「推荐」单列流新增「横屏 / 竖屏」按钮、横屏态「锁定横屏」与设置项「横屏视频自动横屏播放」（兼容多窗口与固定方向，#1021）；修复浅色主题下 `PhoneText` 覆掉黑色视频舞台白字导致作者名与右侧计数深灰糊底的问题，并将浅色评论/更多/选集面板底色改为不透明（#1022）。Android 红果短剧底栏「画质倍速」改名「播放设置」并补齐弹幕开关与样式设置，评论面板新增「弹幕」查看标签（支持点击跳转时间点，#1019）；红果多端进度同步改为最靠前进度优先防倒退（#1026）。修复 Android 番茄小说预取第 2 章原位替换因 Compose 记忆局部函数引用 `::turn` 导致跨章翻页跳过第 2 章的 Bug（#1012）；Android 网络收音机新增仿 PC 风格的 `PhoneRadioStage` 氛围渐变与呼吸光环卡片舞台告别纯黑底（#1011）。\n- **Android TV 红果题材筛选、MTK 竖屏防分裂、换集提速与 B 站刷新修复** Android TV 红果「推荐」页新增 PC 同源横排可滚动题材分类筛选栏并完整适配遥控器方向键焦点（#1052）；红果自动换集改为提前将下一集排入 ExoPlayer 列表预缓冲减少 3–7 秒起播卡顿并防闪封面（#1028）。新增 `DecoderSizeWatch` 按视频真实方向校验解码器 `isSizeSupported(w, h)`，修复旧款 Sony MTK 电视硬解被 Media3 倒转放行 `1080×1920` 竖屏导致画面横向分裂双屏的问题（#1030）。修复 Android TV 误切「触屏模式」后二级选择弹窗遥控器焦点卡死在底层列表无法切回 TV 模式的 Bug（#1029）。修复 B 站首页空 cursor 刷新重置 `fresh_idx` 导致反复刷出重复视频的问题（#1034）。同步隔离 `mp4_opus` 构建标签保持 iOS / Android 内核零桌面依赖，并内置小红书 `v0.2.5` 与微信读书 `v0.2.5` 最新修复（#1023 #1051）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.4/mydouyin-ios-0.4.4-unsigned.ipa",
-      "size": 19406503,
+      "version": "0.4.5",
+      "versionDate": "2026-12-19T08:40:20Z",
+      "versionDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.5-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.5-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 手机防烧屏外观、四象限手势与抖音/红果交互全面升级** 设置新增 **「界面显隐与防烧屏」**（顶部导航栏支持显示 / 仅保留搜索 / 全部隐藏、右侧操作栏与简介均可单独隐藏并支持 10%–100% 透明度调节，含返回键安全兜底）与 **「四象限自定义手势」**（左上/右上/左下/右下 4 象限 × 双击/长按共 8 槽自由绑定点赞、评论、收藏、分享、作者主页、2×倍速、清屏等，#1032）。修复手机刷抖音与红果时右侧操作栏吞掉长按无法 2× 倍速的问题，并为嵌入式推荐/刷剧页补齐「▶▶ 2× 倍速中」浮层（#1070）。手机端 **红果短剧** 切集接入 `ShortSlide` 1:1 跟手整页过渡动画、落定淡入「第 N 集」提示与可关闭的切集触感开关（#1069）；选集面板新增「多选」批量下载（长按直入、全选/反选/区间选、防重复）与离线下载页按剧归组本地连播（#1068）；非低内存手机切后台静音暂停保活 90 秒，回前台秒续播不再黑屏重载（#1067）；恢复红果/抖音横屏全屏左 40% 调亮度、右 40% 调音量滑动手势（#1081）。手机 **抖音** 横屏播放默认隐藏作者与覆盖层（保留左下角「竖屏/锁定横屏」与进度条），单击显隐并显示明显暂停/播放键（#1080）。\n- **Android TV 多账号切换、默认清晰度、老电视/索尼 MTK 专项修复与 iPad 侧边栏** 共享内核补齐 **B 站多账号**（老单账号无缝迁移），**Android TV**「设置 → 平台与账号」正式上线遥控器友好的 **多账号切换面板**（支持抖音 / B 站 / YouTube 一键切换、扫码新增与两步确认防误删，#1074）。Android TV 与手机同步补齐抖音视频（「智能 / 最高画质」）与新增 **抖音直播清晰度**（`douyinLiveQuality`）默认档位设置并跨平台持久化（#835）。针对索尼旧款 MTK 电视 4K 正常、仅 1080P 竖屏分裂问题，精准收窄至 `OMX.MTK.VIDEO.DECODER.AVC` 优先在 1080P 原画质切软件解码器播放、仅软解不可播时再安全降 720P（不误伤 4K HEVC，#1030）。修复 Android 5.1（API 22）海思电视 `release` 默认 500ms 超时卡死下个视频的问题（低版本/低内存全应用放宽至 4s、先摘监听清 Surface 并支持 `ERROR_CODE_TIMEOUT` 自动重建，#1054）。修复 OkHttp 环回默认并发上限 5 被慢封面占满导致「内核桥接状态 / 检查更新」卡死在「检测中…」（API 提至 64、封面独立隔离、健康检查绕过队列，#1062）。修复 Android 10–14 应用内更新在后台被静默吞掉安装确认页与 Android 8 以前漏检全局「未知来源」开关（#1065）。**iOS / iPad** 宽屏左侧边栏新增一键收起与顶栏/左边缘滑动/键盘 `⌘\\` 唤回（记住折叠状态，#1073）。\n- **共享内核全端修复（Android / iOS / Web）** 修复 YouTube 点播 `/player` 风控无 `WebCookies` 时不回退匿名 `/watch` 导致 TV 误报「要求验证当前网络」（#1071）；人人视频不可播画质自动标注 `· 登录 / · VIP` 并拦截提示不再静默降标清（#1089）；红果多季追剧按季独立不再吞季（#1078）；伴侣 JVM 引擎遇到 `DexClassLoader` 带壳 T3 源明确说明原因，并自动回退电视本机 ART 解析或提供错误页一键开启入口（#1058）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+      "size": 19432956,
       "versions": [
         {
-          "version": "0.4.4",
-          "date": "2026-12-18T12:24:58Z",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.4-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.4-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **YouTube 全套进阶体验、直播 SABR 切流与 Twitch 去广告提速** Android 手机与 TV 端 YouTube 全面落地：媒体库个人播放列表支持横滑分页与队列播放、搜索按上传时间/排序/类型筛选、订阅页「隐藏 Shorts」（跨重启保留）与单频道筛选、手机与 TV 拖动进度条实时雪碧图预览、YouTube **空降助手（SponsorBlock）** 自动跳过赞助/片头/片尾与进度条标色（支持 5 秒内一键/OK 撤销）、推荐「不感兴趣 / 不看此频道」及观看记录单条删除与清空（#758）；同步修复 YouTube 评论区 `HTTP 403`（#1027）与 YouTube 直播 403 改走签名 SABR。Twitch 直播同步切换 `popout` 令牌消除开屏广告并预连接 Usher 提速进房（#1025）。\n- **Android 手机抖音横屏观看、浅色主题修复与红果 / 番茄 / 电台美化** Android 手机抖音「推荐」单列流新增「横屏 / 竖屏」按钮、横屏态「锁定横屏」与设置项「横屏视频自动横屏播放」（兼容多窗口与固定方向，#1021）；修复浅色主题下 `PhoneText` 覆掉黑色视频舞台白字导致作者名与右侧计数深灰糊底的问题，并将浅色评论/更多/选集面板底色改为不透明（#1022）。Android 红果短剧底栏「画质倍速」改名「播放设置」并补齐弹幕开关与样式设置，评论面板新增「弹幕」查看标签（支持点击跳转时间点，#1019）；红果多端进度同步改为最靠前进度优先防倒退（#1026）。修复 Android 番茄小说预取第 2 章原位替换因 Compose 记忆局部函数引用 `::turn` 导致跨章翻页跳过第 2 章的 Bug（#1012）；Android 网络收音机新增仿 PC 风格的 `PhoneRadioStage` 氛围渐变与呼吸光环卡片舞台告别纯黑底（#1011）。\n- **Android TV 红果题材筛选、MTK 竖屏防分裂、换集提速与 B 站刷新修复** Android TV 红果「推荐」页新增 PC 同源横排可滚动题材分类筛选栏并完整适配遥控器方向键焦点（#1052）；红果自动换集改为提前将下一集排入 ExoPlayer 列表预缓冲减少 3–7 秒起播卡顿并防闪封面（#1028）。新增 `DecoderSizeWatch` 按视频真实方向校验解码器 `isSizeSupported(w, h)`，修复旧款 Sony MTK 电视硬解被 Media3 倒转放行 `1080×1920` 竖屏导致画面横向分裂双屏的问题（#1030）。修复 Android TV 误切「触屏模式」后二级选择弹窗遥控器焦点卡死在底层列表无法切回 TV 模式的 Bug（#1029）。修复 B 站首页空 cursor 刷新重置 `fresh_idx` 导致反复刷出重复视频的问题（#1034）。同步隔离 `mp4_opus` 构建标签保持 iOS / Android 内核零桌面依赖，并内置小红书 `v0.2.5` 与微信读书 `v0.2.5` 最新修复（#1023 #1051）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.4/mydouyin-ios-0.4.4-unsigned.ipa",
-          "size": 19406503
+          "version": "0.4.5",
+          "date": "2026-12-19T08:40:20Z",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.5-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.5-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 手机防烧屏外观、四象限手势与抖音/红果交互全面升级** 设置新增 **「界面显隐与防烧屏」**（顶部导航栏支持显示 / 仅保留搜索 / 全部隐藏、右侧操作栏与简介均可单独隐藏并支持 10%–100% 透明度调节，含返回键安全兜底）与 **「四象限自定义手势」**（左上/右上/左下/右下 4 象限 × 双击/长按共 8 槽自由绑定点赞、评论、收藏、分享、作者主页、2×倍速、清屏等，#1032）。修复手机刷抖音与红果时右侧操作栏吞掉长按无法 2× 倍速的问题，并为嵌入式推荐/刷剧页补齐「▶▶ 2× 倍速中」浮层（#1070）。手机端 **红果短剧** 切集接入 `ShortSlide` 1:1 跟手整页过渡动画、落定淡入「第 N 集」提示与可关闭的切集触感开关（#1069）；选集面板新增「多选」批量下载（长按直入、全选/反选/区间选、防重复）与离线下载页按剧归组本地连播（#1068）；非低内存手机切后台静音暂停保活 90 秒，回前台秒续播不再黑屏重载（#1067）；恢复红果/抖音横屏全屏左 40% 调亮度、右 40% 调音量滑动手势（#1081）。手机 **抖音** 横屏播放默认隐藏作者与覆盖层（保留左下角「竖屏/锁定横屏」与进度条），单击显隐并显示明显暂停/播放键（#1080）。\n- **Android TV 多账号切换、默认清晰度、老电视/索尼 MTK 专项修复与 iPad 侧边栏** 共享内核补齐 **B 站多账号**（老单账号无缝迁移），**Android TV**「设置 → 平台与账号」正式上线遥控器友好的 **多账号切换面板**（支持抖音 / B 站 / YouTube 一键切换、扫码新增与两步确认防误删，#1074）。Android TV 与手机同步补齐抖音视频（「智能 / 最高画质」）与新增 **抖音直播清晰度**（`douyinLiveQuality`）默认档位设置并跨平台持久化（#835）。针对索尼旧款 MTK 电视 4K 正常、仅 1080P 竖屏分裂问题，精准收窄至 `OMX.MTK.VIDEO.DECODER.AVC` 优先在 1080P 原画质切软件解码器播放、仅软解不可播时再安全降 720P（不误伤 4K HEVC，#1030）。修复 Android 5.1（API 22）海思电视 `release` 默认 500ms 超时卡死下个视频的问题（低版本/低内存全应用放宽至 4s、先摘监听清 Surface 并支持 `ERROR_CODE_TIMEOUT` 自动重建，#1054）。修复 OkHttp 环回默认并发上限 5 被慢封面占满导致「内核桥接状态 / 检查更新」卡死在「检测中…」（API 提至 64、封面独立隔离、健康检查绕过队列，#1062）。修复 Android 10–14 应用内更新在后台被静默吞掉安装确认页与 Android 8 以前漏检全局「未知来源」开关（#1065）。**iOS / iPad** 宽屏左侧边栏新增一键收起与顶栏/左边缘滑动/键盘 `⌘\\` 唤回（记住折叠状态，#1073）。\n- **共享内核全端修复（Android / iOS / Web）** 修复 YouTube 点播 `/player` 风控无 `WebCookies` 时不回退匿名 `/watch` 导致 TV 误报「要求验证当前网络」（#1071）；人人视频不可播画质自动标注 `· 登录 / · VIP` 并拦截提示不再静默降标清（#1089）；红果多季追剧按季独立不再吞季（#1078）；伴侣 JVM 引擎遇到 `DexClassLoader` 带壳 T3 源明确说明原因，并自动回退电视本机 ART 解析或提供错误页一键开启入口（#1058）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+          "size": 19432956
         }
       ]
     },
@@ -14809,6 +14809,150 @@
           "localizedDescription": "",
           "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
           "size": 701527656
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "SideInstaller by FrizzleM",
+      "localizedDescription": "SideInstaller by FrizzleM",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
+      "tintColor": "#FF2D55",
+      "version": "2.5.0",
+      "versionDate": "2026-12-10T11:15:15Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+      "size": 12088921,
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+          "size": 12088921
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T09:15:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
+          "size": 12014652
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
+          "size": 11996821
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30T22:11:26Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
+          "size": 11989802
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-11-16T18:27:35Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
+          "size": 10860622
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-11-12T20:00:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
+          "size": 10770716
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-12T16:22:11Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.0-f07738dc8bd1.ipa",
+          "size": 10634541
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-09T17:55:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v1.7.0-47b88cb666a4.ipa",
+          "size": 10739837
+        },
+        {
+          "version": "1.6.5",
+          "date": "2026-11-02T22:21:12Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.5/SideInstaller.ipa",
+          "size": 10380171
+        },
+        {
+          "version": "1.6.4",
+          "date": "2026-10-31T14:30:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.4/SideInstaller.ipa",
+          "size": 10345806
+        }
+      ]
+    },
+    {
+      "name": "EnsWilde",
+      "bundleIdentifier": "com.yangjiiii.enswilde",
+      "developerName": "YangJiiii",
+      "subtitle": "EnsWilde by YangJiiii",
+      "localizedDescription": "EnsWilde by YangJiiii",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/EnsWilde-icon.png",
+      "tintColor": "#FF9900",
+      "version": "EnsWilde3.1.3",
+      "versionDate": "2026-02-25T15:28:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+      "size": 13591314,
+      "versions": [
+        {
+          "version": "EnsWilde3.1.3",
+          "date": "2026-02-25T15:28:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        },
+        {
+          "version": "EnsWilde3.1.3",
+          "date": "2026-02-25T15:28:02Z",
+          "localizedDescription": "# EnsWilde v3.1.3 ## Updates - You can now download DDI, fully resolving all DDI-related issues (updated via Settings) ## Features - Added an option to hide the Dynamic Island in Theme UI *(A device restart is required for this feature to take effect)* - Added Feature Flags for in-app functionalities *(A device restart is required for this feature to take effect)* - zpatch Custom no longer requires a password ## Guides - Updated the guide for obtaining default passcode files and Apple Wallet files *(You will need a Mac or a device that can receive AirDrop)* *(The guide is available in Settings)*",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        },
+        {
+          "version": "EnsWilde3.1.2",
+          "date": "2026-02-01T14:58:19Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.2/EnsWilde.ipa",
+          "size": 13615407
+        },
+        {
+          "version": "EnsWilde3.1.1",
+          "date": "2026-01-22T11:37:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.1/EnsWilde.ipa",
+          "size": 13564791
+        },
+        {
+          "version": "EnsWilde3.1",
+          "date": "2026-01-19T15:53:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1/EnsWilde.ipa",
+          "size": 13311776
+        },
+        {
+          "version": "EnsWilde3.0",
+          "date": "2026-01-18T07:14:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.0/EnsWilde.ipa",
+          "size": 12773718
         }
       ]
     },
@@ -27081,14 +27225,14 @@
       "localizedDescription": "LiveContainer\nAn app launcher that runs iOS apps without actually installing them! \n\n\n\nCrowdin Project: [![Crowdin](https://badges.crowdin.net/livecontainer/localized.svg)](https://crowdin.com/project/livecontainer)  |   Documentation:[livecontainer.github.io](https://livecontainer.github.io/docs/intro)\n\n# LiveContainer\n\n- LiveContainer is an app launcher (not emulator or hypervisor) that allows you to run iOS apps inside it.\n- Allows you to install unlimited apps (3 app/10 app id free developer account limit does not apply here) with only one app & app id. You can also have multiple versions of an app installed with multiple data containers.\n- (Below iOS 26) When JIT is available, codesign is entirely bypassed, no need to sign your apps before installing. Otherwise, your app will be signed with the same certificate used by LiveContainer.\n\n> [!CAUTION]\n> **Important Notice Regarding Third-Party Builds of LiveContainer**\n>\n> We have recently noticed the appearance of certain closed-source third-party builds of LiveContainer. Please be aware that all your apps are installed within LiveContainer, which means these third-party builds **have full access to your data, including sensitive information such as keychain items and login credentials**. \n> \n> Furthermore, please note that we do not provide any support for issues of these third-party builds.\n\n\n# Installation\n**LiveContainer comes with a standalone version and a version with built-in SideStore. [Please read the install guide here](https://livecontainer.github.io/docs/installation)**\n\nIf you encounter any issue please [read our FAQ here](https://livecontainer.github.io/docs/faq)\n\n### Standalone \n\n\n\nStable\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNightly\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n### LiveContainer+SideStore\n|Stable|Nightly|\n|:-:|:-:|\n|||\n\n\n## Requirements\n\n- iOS/iPadOS 15+\n   + Multitasking requires iOS/iPadOS 16.0+\n- AltStore 2.0+ / SideStore 0.6.0+\n\n\n# Features & Guides\n\n### Installing Apps\n- Open LiveContainer, tap the plus icon in the upper right hand corner and select IPA files to install.\n- Choose the app you want to open in the next launch.\n- You can long-press the app to manage it.\n\n### [Add Apps to Home Screen](https://livecontainer.github.io/docs/guides/add-to-home-screen)\n\n### [Multiple LiveContainers](https://livecontainer.github.io/docs/guides/multiple-livecontainers)\nUsing multiple LiveContainers allows you to run multiples different apps simultaneously, with *almost* seamless data transfer between the LiveContainers.\n\n### [Multitasking](https://livecontainer.github.io/docs/guides/multitask)\nYou can now launch multiple apps simultaneously in in-app virtual windows. These windows can be resized, scaled, and even displayed using the native Picture-in-Picture (PiP) feature. On iPads, apps can run in native window mode, displaying each app in a separate system window. And if you wish, you can choose to run apps in multitasking mode by default in settings.\n\nTo use multitasking, hold its banner and tap **\"Multitask\"**. You can also make Multitask the default launch mode in settings.\n\n>[!Note]\n>1. To use multitasking, ensure you select **\"Keep App Extensions\"** when installing via SideStore/AltStore.  \n>2. If you want to enable JIT for multitasked apps, you’ll need a JIT enabler that supports attaching by PID. (StikDebug)\n\n### [JIT Support](https://livecontainer.github.io/docs/guides/jit-support)\n### [Installing external tweaks](https://livecontainer.github.io/docs/guides/tweaks)\n### [Multiple Containers/External Containers](https://livecontainer.github.io/docs/guides/containers-and-external-data)\n### [Hiding Apps](https://livecontainer.github.io/docs/guides/lock-app)\n\n### Fix File Picker & Local Notification\nSome apps may experience issues with their file pickers or not be able to apply for notification permission in LiveContainer. To resolve this, enable \"Fix File Picker\" & \"Fix Local Notifications\" accordingly in the app-specific settings.\n\n### \"Open In App\" Support\n- You can simply share a URL or a file to app simply by using iOS's native share sheet. In share sheet, select LiveContainer, and LiveContainer will ask you which app you'd like to open that URL/file in.\n- What's more, you also can tap the link icon in the top-right corner of the \"Apps\" tab and input the URL. LiveContainer will detect the appropriate app and ask if you want to launch it.\n\n## Compatibility\nUnfortunately, not all apps work in LiveContainer, so we have a [compatibility list](https://github.com/LiveContainer/LiveContainer/labels/compatibility) to tell if there is apps that have issues. If they aren't on this list, then it's likely going run. However, if it doesn't work, please make an [issue](https://github.com/LiveContainer/LiveContainer/issues/new/choose) about it.\n\n## Building\nOpen Xcode, edit `DEVELOPMENT_TEAM[config=Debug]` in `xcconfigs/Global.xcconfig` to your team id and compile.\n\n## Project structure\n### Main executable\n- Core of LiveContainer\n- Contains the logic of setting up guest environment and loading guest app.\n- If no app is selected, it loads LiveContainerSwiftUI.\n\n### LiveContainerSwiftUI\n- SwiftUI rewrite of LiveContainerUI (by @hugeBlack)\n- Language file `Localizable.xcstrings` is in here for multilingual support. To help us translate LiveContainer, please visit [our crowdin project](https://crowdin.com/project/livecontainer)\n\n### MultitaskSupport\n- Contains the implementation of multitasking feature.\n- Based on [FrontBoardAppLauncher](https://github.com/khanhduytran0/FrontBoardAppLauncher)\n\n### SideStore\n- Supporting code for SideStore's app refreshing integration\n\n### TweakLoader\n- A simple tweak injector, which loads CydiaSubstrate and loads tweaks.\n- Injected to every app you install in LiveContainer.\n\n### codesign\n- Uses Apple's Security.framework to sign apps and tweaks on-device.\n\n## How does it work?\n\n### Patching guest executable\n- Patch `__PAGEZERO` segment:\n  + Change `vmaddr` to `0xFFFFC000` (`0x100000000 - 0x4000`)\n  + Change `vmsize` to `0x4000`\n- Change `MH_EXECUTE` to `MH_DYLIB`.\n- Inject a load command to load `TweakLoader.dylib`\n\n### Patching `@executable_path`\n- Hook `dyld4::APIs::_NSGetExecutablePath`\n- Call `_NSGetExecutablePath`\n- Replace `config.process.mainExecutablePath`\n  - Calculate address of `config.process.mainExecutablePath` using `dyld4::APIs` instance (passed as first parameter)\n  - Use `builtin_vm_protect` or TPRO unlock to make it writable\n  - Replace the address with one we have control of\n- Put the original `dyld4::APIs::_NSGetExecutablePath` back\n\n> Old Method\n>- Call `_NSGetExecutablePath` with an invalid buffer pointer input -> SIGSEGV\n>- Do some [magic stuff](https://github.com/khanhduytran0/LiveContainer/blob/5ef1e6a/main.m#L74-L115) to overwrite the contents of executable_path.\n\n### Patching `NSBundle.mainBundle`\n- This property is overwritten with the guest app's bundle.\n\n### Bypassing Library Validation\n- JIT is optional to bypass codesigning. In JIT-less mode, all executables are signed so this does not apply.\n- Derived from [Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n\n### dlopening the executable\n- Call `dlopen` with the guest app's executable\n- TweakLoader loads all tweaks in the selected folder\n- Find the entry point\n- Jump to the entry point\n- The guest app's entry point calls `UIApplicationMain` and start up like any other iOS apps.\n\n### Multi-Account support & Keychain Semi-Separation\n[128 keychain access groups](./entitlements.xml) are created and LiveContainer allocates them randomly to each container of the same app. So you can create 128 container with different keychain access groups.\n\n## Limitations\n- Entitlements from the guest app are not applied to the host app. This isn't a big deal since sideloaded apps requires only basic entitlements.\n- App Permissions are globally applied.\n- Guest app containers are not sandboxed. This means one guest app can access other guest apps' data.\n- App extensions aren't supported. they cannot be registered because: LiveContainer is sandboxed, SpringBoard doesn't know what apps are installed in LiveContainer, and they take up App ID.\n- Multitasking can be achieved by using multiple LiveContainer and the multitasking feature. However, while we were able to fix physical keyboard input issue on iPadOS (https://github.com/LiveContainer/LiveContainer/issues/524), iPhone Mirroring uses different checks which still broke it (https://github.com/LiveContainer/LiveContainer/issues/793).\n- Remote push notification will not work\n- Querying custom URL schemes might not work(?)\n\n## TODO\n- Use ChOma instead of custom MachO parser\n\n## License\n[GNU Affero General Public License v3.0](https://github.com/LiveContainer/LiveContainer/blob/main/LICENSE)\n\n## Credits\n- [xpn's blogpost: Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n- [LinusHenze's CFastFind](https://github.com/pinauten/PatchfinderUtils/blob/master/Sources/CFastFind/CFastFind.c): [MIT license](https://github.com/pinauten/PatchfinderUtils/blob/master/LICENSE)\n- [litehook](https://github.com/opa334/litehook): [MIT license](https://github.com/opa334/litehook/blob/main/LICENSE)\n- @haxi0 & @m1337v for icon\n- @Vishram1123 for the initial shortcut implementation.\n- @hugeBlack for SwiftUI contribution\n- @Staubgeborener for automatic AltStore/SideStore source updater\n- @fkunn1326 for improved app hiding\n- @slds1 for dynamic color feature\n- @Vishram1123 for iOS 26+ JIT Script Support\n- @StephenDev0 for AltStore source support\n- @SideStore for P12 pasring code\n- @claration for original Security.framework signer implementation\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.kdt.l%21vecontainer.png",
       "tintColor": "000000",
-      "version": "3.8.16",
+      "version": "nightly",
       "versionDate": "2026-10-20",
       "versionDescription": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
       "size": 22029601,
       "versions": [
         {
-          "version": "3.8.16",
+          "version": "nightly",
           "date": "2026-10-20",
           "localizedDescription": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
@@ -45976,29 +46120,6 @@
           "localizedDescription": "@blatants | Scanner – Scan PDF, ID & Docs • Bundle ID: scannerapp.free • Updated to: 2.12.14 • Minimum iOS: 16.4 • Patched • Modifier: Premium…",
           "downloadURL": "https://fastsign.dev/d/v2wl3g9v/blatants/14054-Scanner_%E2%80%93_Scan_PDF,_ID_&_Docs_v2_12_14_Premium_Unlocked_blatant.ipa",
           "size": 130358583
-        }
-      ]
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzle.sideinstaller",
-      "developerName": "FrizzleM",
-      "subtitle": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-      "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
-      "tintColor": "000000",
-      "version": "2.5.0",
-      "versionDate": "2026-12-19",
-      "versionDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-      "size": 12088921,
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-19",
-          "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-          "size": 12088921
         }
       ]
     },
@@ -98692,29 +98813,6 @@
           "localizedDescription": "Madari is a modular media center for all platforms with support for Stremio Addons.",
           "downloadURL": "https://downloads.madari.media/nightly/12626708682/ios/app.ipa",
           "size": 41721988
-        }
-      ]
-    },
-    {
-      "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiii.EnsWilde",
-      "developerName": "YangJiiii",
-      "subtitle": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-      "localizedDescription": "EnsWilde (Mobile)\nEnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.\nIt operates as a standalone on-device application, functioning independently like modern apps. It leverages the sparserestore exploit to write data to files situated outside of the intended restore location.\n\n[!WARNING]\nDISCLAIMER:\nI am not responsible if your device enters a bootloop. Use this software with caution.\nPlease back up your data before using!\n\n\nFeatures\n\nDisable call recording notification sound: Turns off the audible alert when call recording starts.\nChange Apple Wallet background image: Customize the background appearance of Wallet passes/cards.\nEdit MobileGestalt file (advanced): Modify MobileGestalt configuration values (for advanced users).\nChange Passcode background: Customize the numeric keypad appearance using the .passthm interface.\nOn-device patching (no PC required): Operates as a standalone app after the initial setup.\nMore features coming soon: Development is ongoing to introduce additional capabilities.\n\n\nUsage Guides\nApple Wallet Background Guide\nStep-by-step guide for changing Apple Wallet pass/card backgrounds using EnsWilde:\n🔗 https://gist.github.com/YangJiiii/06daf0c2d0fa11002757e501622353ea\n\nPasscode Background Guide\nDetailed instructions on customizing the passcode keypad background using .passthm:\n🔗 https://gist.github.com/YangJiiii/67c6323cf4b7fd8487fcd6e2c8fb4233\n\nGetting Your .mobiledevicepairing File (Impactor)\nEnsWilde uses Impactor to automatically handle pairing.\n🔗 https://github.com/khcrysalis/Impactor\nSteps\n\nDownload and open Impactor on your computer.\nConnect your iPhone or iPad via USB.\nIn Impactor, select EnsWilde.\nClick Import.\nImpactor will automatically generate and inject the required pairing data.\n\nNo manual export or file transfer is required.\n\nSetting Up VPN\n\nDownload LocaldevVPN from the iOS App Store.\nEnable the VPN inside the app.\nLaunch EnsWilde.\n\n\nCredits\nSpecial thanks to the following for their contributions and support:\n\nCarrot1211: For cheering me on and supporting me during development\n@khanhduytran0: SparseBox\n@Little_34306: Original concept for \"Disable Call Recording\"\n@SideStore team: idevice and C bindings from StikDebug\n@JJTech0130: SparseRestore and backup exploit\n@hanakim3945: bl_sbx exploit files and writeup\n@Lakr233: BBackupp\n@libimobiledevice: Underlying communication libraries\n@PoomSmart: MobileGestalt dump\n@paragonarsi: Apple Wallet Get\n@iTechExpert21: Hide Dynamic Island\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.yangjiii.EnsWilde.png",
-      "tintColor": "000000",
-      "version": "3.1.3",
-      "versionDate": "2026-10-14",
-      "versionDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-      "size": 13591314,
-      "versions": [
-        {
-          "version": "3.1.3",
-          "date": "2026-10-14",
-          "localizedDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-          "size": 13591314
         }
       ]
     },
