@@ -632,16 +632,16 @@
       "tintColor": "#007AFF",
       "version": "5.7.0",
       "versionDate": "2026-12-19T10:56:59Z",
-      "versionDescription": "# 紫序 LilaShift 5.7.0 正式版（Build 57000012）\n\n已通过真机验收。\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- Native 风格界面重构，主页功能重新排序归类，新功能全部放到主页\n- Apple ID 签名、证书导入、自动续签与到期提醒\n- 内置 VPN 连接：订阅、节点、扫码导入\n- Facet：状态栏、自定义图标、角标、钱包卡面、重新整理 SpringBoard\n- 微信液态玻璃、Siri 大模型一键配置（默认 gpt-6-astra）\n- 新增：系统铃声导入、应用容器管理、真清缓存、相机专业开关、Metal 性能 HUD、时钟秒针冻结、应用数据迁移、重复文件查找、Wi-Fi 文件分享\n- 简体中文、导入 IPA 安装、分享文件分发等修复\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0/LilaShift_Free_5.7.0_57000012_unsigned.ipa",
-      "size": 21105939,
+      "versionDescription": "# 紫序 LilaShift 5.7.0 正式版（Build 57000016）\n\n已通过真机验收。\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- Native 风格界面重构，主页功能重新排序归类，新功能全部放到主页\n- Apple ID 签名、证书导入、自动续签与到期提醒\n- 内置 VPN 连接：订阅、节点、扫码导入；VPN 保活与连接竞态修复\n- Facet：状态栏、自定义图标、角标、钱包卡面、重新整理 SpringBoard\n- 微信液态玻璃、Siri 大模型一键配置（默认 gpt-6-astra）\n- 新增：系统铃声导入、应用容器管理、真清缓存、相机专业开关、Metal 性能 HUD、时钟秒针冻结、应用数据迁移、重复文件查找、Wi-Fi 文件分享\n- 简体中文锁定、hotd0g 令牌导入诊断、导入 IPA 安装等修复\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0/LilaShift_Free_5.7.0_57000016_unsigned.ipa",
+      "size": 21108341,
       "versions": [
         {
           "version": "5.7.0",
           "date": "2026-12-19T10:56:59Z",
-          "localizedDescription": "# 紫序 LilaShift 5.7.0 正式版（Build 57000012）\n\n已通过真机验收。\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- Native 风格界面重构，主页功能重新排序归类，新功能全部放到主页\n- Apple ID 签名、证书导入、自动续签与到期提醒\n- 内置 VPN 连接：订阅、节点、扫码导入\n- Facet：状态栏、自定义图标、角标、钱包卡面、重新整理 SpringBoard\n- 微信液态玻璃、Siri 大模型一键配置（默认 gpt-6-astra）\n- 新增：系统铃声导入、应用容器管理、真清缓存、相机专业开关、Metal 性能 HUD、时钟秒针冻结、应用数据迁移、重复文件查找、Wi-Fi 文件分享\n- 简体中文、导入 IPA 安装、分享文件分发等修复\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0/LilaShift_Free_5.7.0_57000012_unsigned.ipa",
-          "size": 21105939
+          "localizedDescription": "# 紫序 LilaShift 5.7.0 正式版（Build 57000016）\n\n已通过真机验收。\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- Native 风格界面重构，主页功能重新排序归类，新功能全部放到主页\n- Apple ID 签名、证书导入、自动续签与到期提醒\n- 内置 VPN 连接：订阅、节点、扫码导入；VPN 保活与连接竞态修复\n- Facet：状态栏、自定义图标、角标、钱包卡面、重新整理 SpringBoard\n- 微信液态玻璃、Siri 大模型一键配置（默认 gpt-6-astra）\n- 新增：系统铃声导入、应用容器管理、真清缓存、相机专业开关、Metal 性能 HUD、时钟秒针冻结、应用数据迁移、重复文件查找、Wi-Fi 文件分享\n- 简体中文锁定、hotd0g 令牌导入诊断、导入 IPA 安装等修复\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0/LilaShift_Free_5.7.0_57000016_unsigned.ipa",
+          "size": 21108341
         },
         {
           "version": "5.7.0-beta.57000011",
@@ -710,7 +710,7 @@
     },
     {
       "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzle.sideinstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
@@ -3424,7 +3424,7 @@
     },
     {
       "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiii.EnsWilde",
+      "bundleIdentifier": "com.yangjiiii.enswilde",
       "developerName": "YangJiiii",
       "subtitle": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and i",
       "localizedDescription": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.",
@@ -14816,150 +14816,6 @@
           "localizedDescription": "",
           "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
           "size": 701527656
-        }
-      ]
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "subtitle": "SideInstaller by FrizzleM",
-      "localizedDescription": "SideInstaller by FrizzleM",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
-      "tintColor": "#FF2D55",
-      "version": "2.5.0",
-      "versionDate": "2026-12-10T11:15:15Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
-      "size": 12088921,
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-10T11:15:15Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
-          "size": 12088921
-        },
-        {
-          "version": "2.4.2",
-          "date": "2026-12-07T09:15:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
-          "size": 12014652
-        },
-        {
-          "version": "2.4.1",
-          "date": "2026-12-04T08:36:13Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
-          "size": 11996821
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-11-30T22:11:26Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
-          "size": 11989802
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-11-16T18:27:35Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
-          "size": 10860622
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-11-12T20:00:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
-          "size": 10770716
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-11-12T16:22:11Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.0-f07738dc8bd1.ipa",
-          "size": 10634541
-        },
-        {
-          "version": "1.7.0",
-          "date": "2026-11-09T17:55:39Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v1.7.0-47b88cb666a4.ipa",
-          "size": 10739837
-        },
-        {
-          "version": "1.6.5",
-          "date": "2026-11-02T22:21:12Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.5/SideInstaller.ipa",
-          "size": 10380171
-        },
-        {
-          "version": "1.6.4",
-          "date": "2026-10-31T14:30:24Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.4/SideInstaller.ipa",
-          "size": 10345806
-        }
-      ]
-    },
-    {
-      "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiiii.enswilde",
-      "developerName": "YangJiiii",
-      "subtitle": "EnsWilde by YangJiiii",
-      "localizedDescription": "EnsWilde by YangJiiii",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/EnsWilde-icon.png",
-      "tintColor": "#FF9900",
-      "version": "EnsWilde3.1.3",
-      "versionDate": "2026-02-25T15:28:02Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-      "size": 13591314,
-      "versions": [
-        {
-          "version": "EnsWilde3.1.3",
-          "date": "2026-02-25T15:28:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-          "size": 13591314
-        },
-        {
-          "version": "EnsWilde3.1.3",
-          "date": "2026-02-25T15:28:02Z",
-          "localizedDescription": "# EnsWilde v3.1.3 ## Updates - You can now download DDI, fully resolving all DDI-related issues (updated via Settings) ## Features - Added an option to hide the Dynamic Island in Theme UI *(A device restart is required for this feature to take effect)* - Added Feature Flags for in-app functionalities *(A device restart is required for this feature to take effect)* - zpatch Custom no longer requires a password ## Guides - Updated the guide for obtaining default passcode files and Apple Wallet files *(You will need a Mac or a device that can receive AirDrop)* *(The guide is available in Settings)*",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-          "size": 13591314
-        },
-        {
-          "version": "EnsWilde3.1.2",
-          "date": "2026-02-01T14:58:19Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.2/EnsWilde.ipa",
-          "size": 13615407
-        },
-        {
-          "version": "EnsWilde3.1.1",
-          "date": "2026-01-22T11:37:58Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.1/EnsWilde.ipa",
-          "size": 13564791
-        },
-        {
-          "version": "EnsWilde3.1",
-          "date": "2026-01-19T15:53:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1/EnsWilde.ipa",
-          "size": 13311776
-        },
-        {
-          "version": "EnsWilde3.0",
-          "date": "2026-01-18T07:14:23Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.0/EnsWilde.ipa",
-          "size": 12773718
         }
       ]
     },
@@ -46127,6 +45983,29 @@
           "localizedDescription": "@blatants | Scanner – Scan PDF, ID & Docs • Bundle ID: scannerapp.free • Updated to: 2.12.14 • Minimum iOS: 16.4 • Patched • Modifier: Premium…",
           "downloadURL": "https://fastsign.dev/d/v2wl3g9v/blatants/14054-Scanner_%E2%80%93_Scan_PDF,_ID_&_Docs_v2_12_14_Premium_Unlocked_blatant.ipa",
           "size": 130358583
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzle.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
+      "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
+      "tintColor": "000000",
+      "version": "2.5.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
+      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+      "size": 12088921,
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-19",
+          "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
+          "size": 12088921
         }
       ]
     },
@@ -98824,6 +98703,29 @@
       ]
     },
     {
+      "name": "EnsWilde",
+      "bundleIdentifier": "com.yangjiii.EnsWilde",
+      "developerName": "YangJiiii",
+      "subtitle": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
+      "localizedDescription": "EnsWilde (Mobile)\nEnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.\nIt operates as a standalone on-device application, functioning independently like modern apps. It leverages the sparserestore exploit to write data to files situated outside of the intended restore location.\n\n[!WARNING]\nDISCLAIMER:\nI am not responsible if your device enters a bootloop. Use this software with caution.\nPlease back up your data before using!\n\n\nFeatures\n\nDisable call recording notification sound: Turns off the audible alert when call recording starts.\nChange Apple Wallet background image: Customize the background appearance of Wallet passes/cards.\nEdit MobileGestalt file (advanced): Modify MobileGestalt configuration values (for advanced users).\nChange Passcode background: Customize the numeric keypad appearance using the .passthm interface.\nOn-device patching (no PC required): Operates as a standalone app after the initial setup.\nMore features coming soon: Development is ongoing to introduce additional capabilities.\n\n\nUsage Guides\nApple Wallet Background Guide\nStep-by-step guide for changing Apple Wallet pass/card backgrounds using EnsWilde:\n🔗 https://gist.github.com/YangJiiii/06daf0c2d0fa11002757e501622353ea\n\nPasscode Background Guide\nDetailed instructions on customizing the passcode keypad background using .passthm:\n🔗 https://gist.github.com/YangJiiii/67c6323cf4b7fd8487fcd6e2c8fb4233\n\nGetting Your .mobiledevicepairing File (Impactor)\nEnsWilde uses Impactor to automatically handle pairing.\n🔗 https://github.com/khcrysalis/Impactor\nSteps\n\nDownload and open Impactor on your computer.\nConnect your iPhone or iPad via USB.\nIn Impactor, select EnsWilde.\nClick Import.\nImpactor will automatically generate and inject the required pairing data.\n\nNo manual export or file transfer is required.\n\nSetting Up VPN\n\nDownload LocaldevVPN from the iOS App Store.\nEnable the VPN inside the app.\nLaunch EnsWilde.\n\n\nCredits\nSpecial thanks to the following for their contributions and support:\n\nCarrot1211: For cheering me on and supporting me during development\n@khanhduytran0: SparseBox\n@Little_34306: Original concept for \"Disable Call Recording\"\n@SideStore team: idevice and C bindings from StikDebug\n@JJTech0130: SparseRestore and backup exploit\n@hanakim3945: bl_sbx exploit files and writeup\n@Lakr233: BBackupp\n@libimobiledevice: Underlying communication libraries\n@PoomSmart: MobileGestalt dump\n@paragonarsi: Apple Wallet Get\n@iTechExpert21: Hide Dynamic Island\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.yangjiii.EnsWilde.png",
+      "tintColor": "000000",
+      "version": "3.1.3",
+      "versionDate": "2026-10-14",
+      "versionDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
+      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+      "size": 13591314,
+      "versions": [
+        {
+          "version": "3.1.3",
+          "date": "2026-10-14",
+          "localizedDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        }
+      ]
+    },
+    {
       "name": "Stremio-1.3.6",
       "bundleIdentifier": "com.stremio.ios",
       "developerName": "Stremio-1.3.6 x CyPwn",
@@ -105471,6 +105373,52 @@
       ]
     },
     {
+      "name": "DT2",
+      "bundleIdentifier": "com.TDMbest.DT2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | DT2 port Updated to 1.6v! - DT2 iOS port updated! - saves visible in files! - .sav’s transferable PC/Android - iOS - DT2’s Itch.io…",
+      "localizedDescription": "@tdmbest_ipas | DT2 port Updated to 1.6v!\n- DT2 iOS port updated!\n- saves visible in files!\n- .sav’s transferable PC/Android - iOS \n- DT2’s Itch.io page\n- DT2’s Discord\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/127.png",
+      "tintColor": "000000",
+      "version": "1.0.6",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | DT2 port Updated to 1.6v! - DT2 iOS port updated! - saves visible in files! - .sav’s transferable PC/Android - iOS - DT2’s Itch.io…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/127-DT2%201.6-TDMbest%E2%80%99d.ipa",
+      "size": 322791826,
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | DT2 port Updated to 1.6v! - DT2 iOS port updated! - saves visible in files! - .sav’s transferable PC/Android - iOS - DT2’s Itch.io…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/127-DT2%201.6-TDMbest%E2%80%99d.ipa",
+          "size": 322791826
+        }
+      ]
+    },
+    {
+      "name": "Uncanny Cat Golf (UCG TDMbest’d updated)",
+      "bundleIdentifier": "con.TDMbest.UCG",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Uncanny Cat Golf Updated! - mobile port made by fog waves - game made by slappyhappy2000(SH2K) - updated to include mini games (cvgd…",
+      "localizedDescription": "@tdmbest_ipas | Uncanny Cat Golf Updated!\n- mobile port made by fog waves \n- game made by slappyhappy2000(SH2K)\n- updated to include mini games (cvgd did this I just ported this to iOS)\n- forgot\n- UCG’s Itch.io page \n- UCG’s Discord\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/126.png",
+      "tintColor": "000000",
+      "version": "1.0.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Uncanny Cat Golf Updated! - mobile port made by fog waves - game made by slappyhappy2000(SH2K) - updated to include mini games (cvgd…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/126-UCG-TDMbest%E2%80%99d%20updated.ipa",
+      "size": 69052733,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Uncanny Cat Golf Updated! - mobile port made by fog waves - game made by slappyhappy2000(SH2K) - updated to include mini games (cvgd…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/126-UCG-TDMbest%E2%80%99d%20updated.ipa",
+          "size": 69052733
+        }
+      ]
+    },
+    {
       "name": "Screens_4.12.11",
       "bundleIdentifier": "com.edovia.screens.3.ios",
       "developerName": "Screens_4.12.11 x CyPwn",
@@ -105582,6 +105530,29 @@
           "localizedDescription": "Reveil",
           "downloadURL": "https://ipa.cypwn.xyz/ipas/Reveil_2_0_6.ipa",
           "size": 1618997
+        }
+      ]
+    },
+    {
+      "name": "DeeeerSimulatorFuture",
+      "bundleIdentifier": "com.gibiergames.deeeersimulator2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: Satella Jailed, Adblock",
+      "localizedDescription": "Tweaks: Satella Jailed, Adblock\n\n@tdmbest_ipas | DEEER simulator - No Ads\n- DEEER simulator from AppStore\n- not available in most regions\n- Satella injected\n- Click premium/DLC then voilà\n- App Store link\n- Steam link\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/123.png",
+      "tintColor": "000000",
+      "version": "6.5.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Tweaks: Satella Jailed, Adblock\n\n@tdmbest_ipas | DEEER simulator - No Ads - DEEER simulator from AppStore - not available in most regions - Satella injected - Click premium/DLC then…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/123-DEEEERSimulator-TDMbest%E2%80%99d.ipa",
+      "size": 215065699,
+      "versions": [
+        {
+          "version": "6.5.0",
+          "date": "2026-12-19",
+          "localizedDescription": "Tweaks: Satella Jailed, Adblock\n\n@tdmbest_ipas | DEEER simulator - No Ads - DEEER simulator from AppStore - not available in most regions - Satella injected - Click premium/DLC then…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/123-DEEEERSimulator-TDMbest%E2%80%99d.ipa",
+          "size": 215065699
         }
       ]
     },
@@ -105770,6 +105741,29 @@
       ]
     },
     {
+      "name": "I.RULE",
+      "bundleIdentifier": "com.TDMbest(toncho_).Irule",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | I.RULE Ported to IOS - toncho_’s I.RULE android version ported to iOS - Requested port - Supports sav data transfer from PC…",
+      "localizedDescription": "@tdmbest_ipas | I.RULE Ported to IOS\n- toncho_’s I.RULE android version ported to iOS\n- Requested port\n- Supports sav data transfer from PC\n- I.RULE’s Discord\n- I.RULE’s Itch.io page\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/121.png",
+      "tintColor": "000000",
+      "version": "2.0.77",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | I.RULE Ported to IOS - toncho_’s I.RULE android version ported to iOS - Requested port - Supports sav data transfer from PC…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/121-I.RULE-toncho_TDMbest%E2%80%99d.ipa",
+      "size": 22526443,
+      "versions": [
+        {
+          "version": "2.0.77",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | I.RULE Ported to IOS - toncho_’s I.RULE android version ported to iOS - Requested port - Supports sav data transfer from PC…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/121-I.RULE-toncho_TDMbest%E2%80%99d.ipa",
+          "size": 22526443
+        }
+      ]
+    },
+    {
       "name": "Mirarr",
       "bundleIdentifier": "com.example.mirarr",
       "developerName": "Mirarr-App",
@@ -105885,6 +105879,29 @@
       ]
     },
     {
+      "name": "FAITH",
+      "bundleIdentifier": "com.TDMbest.faith",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: FAITH unholy trinity ported to iOS Fact: Credit to spriter(guy that made the fnaf port) for the art without him the port would…",
+      "localizedDescription": "@tdmbest_ipas | Info: FAITH unholy trinity ported to iOS\nFact: Credit to spriter(guy that made the fnaf port) for the art without him the port would look weird\n\nThis is my greatest work yet not much more to say\n\nIt’s still on the 1.4 version of the game It updated while I was working on it keep that in mind\n\n⚠️ONLY can run on 3-4gb+ devices⚠️\n\n⚠️Heavy on ram game will crash with other stuff open keep that in mind⚠️\n\nhttps://store.steampowered.com/app/1179080/FAITH_The_Unholy_Trinity/\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/116.png",
+      "tintColor": "000000",
+      "version": "1.0.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: FAITH unholy trinity ported to iOS Fact: Credit to spriter(guy that made the fnaf port) for the art without him the port would…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/116-FAITH-TDMbest%E2%80%99d&spriter.ipa",
+      "size": 139584496,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: FAITH unholy trinity ported to iOS Fact: Credit to spriter(guy that made the fnaf port) for the art without him the port would…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/116-FAITH-TDMbest%E2%80%99d&spriter.ipa",
+          "size": 139584496
+        }
+      ]
+    },
+    {
       "name": "Mindustry",
       "bundleIdentifier": "io.anuke.mindustry.be",
       "developerName": "Unofficial Mindustry repository",
@@ -105950,6 +105967,52 @@
           "localizedDescription": "Browser - visionOS Style Browser Built with SwiftUI and WebView",
           "downloadURL": "https://github.com/timi2506/Browser/releases/download/0.5/Browser-0.5-beta-iOS.ipa",
           "size": 3008565
+        }
+      ]
+    },
+    {
+      "name": "NEW throne",
+      "bundleIdentifier": "com.TDMbest.NEWthrone",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Variant: fixed NEW Nuclear throne - TDMbest toncho",
+      "localizedDescription": "Variant: fixed NEW Nuclear throne - TDMbest toncho\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/108.png",
+      "tintColor": "000000",
+      "version": "1.0.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Variant: fixed NEW Nuclear throne - TDMbest toncho",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/108-%28fixed%29%20NEW%20Nuclear%20throne%20-%20TDMbest%20%28toncho_%29.ipa",
+      "size": 123179560,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-19",
+          "localizedDescription": "Variant: fixed NEW Nuclear throne - TDMbest toncho",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/108-%28fixed%29%20NEW%20Nuclear%20throne%20-%20TDMbest%20%28toncho_%29.ipa",
+          "size": 123179560
+        }
+      ]
+    },
+    {
+      "name": "DT1",
+      "bundleIdentifier": "com.tdmbest.DT1",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: DT2 port Updated! Fact:It now appears in files so you can easily transfer data without needing to backup and import I messaged…",
+      "localizedDescription": "@tdmbest_ipas | Info: DT2 port Updated!\nFact:It now appears in files so you can easily transfer data without needing to backup and import\n\nI messaged the guy that made this. He didn’t want it on his itchio cause if something went wrong it would go under him instead of me.\n\nhttps://dragonrod342.itch.io/digital-tamers-reborn\n\nhttps://dragonrod342.itch.io/digital-tamers-2\n\nhttps://discord.gg/3x36UrRPR4\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/103.png",
+      "tintColor": "000000",
+      "version": "1.0.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: DT2 port Updated! Fact:It now appears in files so you can easily transfer data without needing to backup and import I messaged…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/103-DT1-TDMbest%E2%80%99d.ipa",
+      "size": 217267197,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: DT2 port Updated! Fact:It now appears in files so you can easily transfer data without needing to backup and import I messaged…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/103-DT1-TDMbest%E2%80%99d.ipa",
+          "size": 217267197
         }
       ]
     },
@@ -106023,6 +106086,29 @@
       ]
     },
     {
+      "name": "Risk Of Rain",
+      "bundleIdentifier": "com.tdmbest.ROR1",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: risk of rain 1 android port ported to iOS WARNING not 100% tested not sure if controller works BUT online works Fact: I just…",
+      "localizedDescription": "@tdmbest_ipas | Info: risk of rain 1 android port ported to iOS \nWARNING not 100% tested not sure if controller works BUT online works\nFact: I just ported it to iOS I didn’t make the controls and other fancy stuff toncho_ did  \n\nhttps://pdalife.com/risk-of-rain-port-android-a44785.html\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/99.png",
+      "tintColor": "000000",
+      "version": "1.0.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: risk of rain 1 android port ported to iOS WARNING not 100% tested not sure if controller works BUT online works Fact: I just…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/99-Risk%20of%20Rain%201-TDMbest%E2%80%99d.ipa",
+      "size": 26372128,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: risk of rain 1 android port ported to iOS WARNING not 100% tested not sure if controller works BUT online works Fact: I just…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/99-Risk%20of%20Rain%201-TDMbest%E2%80%99d.ipa",
+          "size": 26372128
+        }
+      ]
+    },
+    {
       "name": "NOMORAW",
       "bundleIdentifier": "com.blink.academy.nomoraw",
       "developerName": "OwO Source",
@@ -106065,6 +106151,397 @@
           "localizedDescription": "ESign without its telemetry. Last updated: 07-17-2024 Status: ✅ 👍",
           "downloadURL": "https://ipa.cypwn.xyz/ipas/ESign_5.0_noLogs_V1.1.ipa",
           "size": 8042159
+        }
+      ]
+    },
+    {
+      "name": "SexyHikingModernized",
+      "bundleIdentifier": "com.tdmbest.sexyhikingmodern",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: Sexy hiking ported to iOS! Fact: this is just an update -buttons added to move -walk animation doesn’t work for some odd…",
+      "localizedDescription": "@tdmbest_ipas | Info: Sexy hiking ported to iOS!\nFact: this is just an update \n-buttons added to move\n-walk animation doesn’t work for some odd reason \n-settings save now\n-this time it’s the right file\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/97.png",
+      "tintColor": "000000",
+      "version": "1.0.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: Sexy hiking ported to iOS! Fact: this is just an update -buttons added to move -walk animation doesn’t work for some odd…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/97-SexyHikingModernized-TDMbest.ipa",
+      "size": 168033016,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: Sexy hiking ported to iOS! Fact: this is just an update -buttons added to move -walk animation doesn’t work for some odd…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/97-SexyHikingModernized-TDMbest.ipa",
+          "size": 168033016
+        }
+      ]
+    },
+    {
+      "name": "IdleBreakout",
+      "bundleIdentifier": "com.tdmbest.Idlebreakout",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: Idle Breakout ported to iOS Fact: I’m not sure if this existed before hand game looks like square if you skip ahead in your…",
+      "localizedDescription": "@tdmbest_ipas | Info: Idle Breakout ported to iOS\nFact: I’m not sure if this existed before hand \ngame looks like square \nif you skip ahead in your system clock so does in the game\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/88.png",
+      "tintColor": "000000",
+      "version": "1.0.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: Idle Breakout ported to iOS Fact: I’m not sure if this existed before hand game looks like square if you skip ahead in your…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/88-IdleBreakout-TDMbest.ipa",
+      "size": 9769219,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: Idle Breakout ported to iOS Fact: I’m not sure if this existed before hand game looks like square if you skip ahead in your…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/88-IdleBreakout-TDMbest.ipa",
+          "size": 9769219
+        }
+      ]
+    },
+    {
+      "name": "Balls?",
+      "bundleIdentifier": "com.TDMbest.balls",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: Balls? by dani Ported to iOS! Fact: Only port of this game to IOS. Also my first unity port took me like what since august I…",
+      "localizedDescription": "@tdmbest_ipas | Info: Balls? by dani Ported to iOS!\n\nFact: Only port of this game to IOS. Also my first unity port took me like what since august I thought unity was light work to learn\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/82.png",
+      "tintColor": "000000",
+      "version": "1.13",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: Balls? by dani Ported to iOS! Fact: Only port of this game to IOS. Also my first unity port took me like what since august I…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/82-Balls%3F-TDMbest.ipa",
+      "size": 30544281,
+      "versions": [
+        {
+          "version": "1.13",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: Balls? by dani Ported to iOS! Fact: Only port of this game to IOS. Also my first unity port took me like what since august I…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/82-Balls%3F-TDMbest.ipa",
+          "size": 30544281
+        }
+      ]
+    },
+    {
+      "name": "PokeRogue",
+      "bundleIdentifier": "com.pokerogue",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: Pokerouge on iOS! Fact: app version of pokerogue because going to the website is laggy Credit to TheStonedModder please join…",
+      "localizedDescription": "@tdmbest_ipas | Info: Pokerouge on iOS!\nFact: app version of pokerogue because going to the website is laggy\n\nCredit to TheStonedModder please join his discord for future updates\n\nDon’t tell them you came from me\n\nhttps://gbatemp.net/threads/release-pokerogue-ios-pokerogue-app.660745/#post-10493400\n\nhttps://discord.com/invite/pC6cGTcQ5R\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/78.png",
+      "tintColor": "000000",
+      "version": "1.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: Pokerouge on iOS! Fact: app version of pokerogue because going to the website is laggy Credit to TheStonedModder please join…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/78-PokeRogue_v1.2.1.ipa",
+      "size": 5025019,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: Pokerouge on iOS! Fact: app version of pokerogue because going to the website is laggy Credit to TheStonedModder please join…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/78-PokeRogue_v1.2.1.ipa",
+          "size": 5025019
+        }
+      ]
+    },
+    {
+      "name": "DW2",
+      "bundleIdentifier": "valsar.dungeonwarfare2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: Dungeon Warfare 2 decrypted Dungeon Warfare 2 is the definitive sequel to Dungeon Warfare, a challenging tower defense…",
+      "localizedDescription": "@tdmbest_ipas | Info: Dungeon Warfare 2 decrypted\n\nDungeon Warfare 2 is the definitive sequel to\nDungeon Warfare, a challenging tower defense\nstrategy game where you become a dungeon lord\nto defend your dungeons with the deadliest of\ntraps and insidious contraptions against greedy\nadventurers and wannabe heroes.\n\nFact: Pretty sure this the only decrypt you can find if not this one’s the only one up to date\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/74.png",
+      "tintColor": "000000",
+      "version": "1.0.2",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: Dungeon Warfare 2 decrypted Dungeon Warfare 2 is the definitive sequel to Dungeon Warfare, a challenging tower defense…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/74-DW2_1.0.2-TDMbest.ipa",
+      "size": 89859123,
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: Dungeon Warfare 2 decrypted Dungeon Warfare 2 is the definitive sequel to Dungeon Warfare, a challenging tower defense…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/74-DW2_1.0.2-TDMbest.ipa",
+          "size": 89859123
+        }
+      ]
+    },
+    {
+      "name": "Dungeon Warfare",
+      "bundleIdentifier": "valsar.dungeonwarfare",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: Dungeon Warfare decrypted Dungeon Warfare is a challenging tower defense game where you become a dungeon lord to defend your…",
+      "localizedDescription": "@tdmbest_ipas | Info: Dungeon Warfare decrypted \n\nDungeon Warfare is a challenging tower defense\ngame where you become a dungeon lord to defend\nyour dungeon against greedy adventurers.\nAs you successfully purify your dungeons\nthroughout the world from the pesky invaders, you\nwill gain access to more powerful traps and\ndevious utilities.\n\nFact: Paid app decrypted there was a decrypt before but this one’s up to date\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/73.png",
+      "tintColor": "000000",
+      "version": "1.04",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: Dungeon Warfare decrypted Dungeon Warfare is a challenging tower defense game where you become a dungeon lord to defend your…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/73-Dungeon%20Warfare1.04-TDMbest.ipa",
+      "size": 51298583,
+      "versions": [
+        {
+          "version": "1.04",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: Dungeon Warfare decrypted Dungeon Warfare is a challenging tower defense game where you become a dungeon lord to defend your…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/73-Dungeon%20Warfare1.04-TDMbest.ipa",
+          "size": 51298583
+        }
+      ]
+    },
+    {
+      "name": "GenZD",
+      "bundleIdentifier": "com.yoshisuga.genZD",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | info: GenZD decrypted fact: Paid app only decrypt you can find, you can play any doom wad/pk3 or mod Im done with doom and lowkey…",
+      "localizedDescription": "@tdmbest_ipas | info: GenZD decrypted\nfact: Paid app only decrypt you can find, you can play any doom wad/pk3 or mod\n\nIm done with doom and lowkey feel kinda bad this a small app\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/72.png",
+      "tintColor": "000000",
+      "version": "2024.8.11",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | info: GenZD decrypted fact: Paid app only decrypt you can find, you can play any doom wad/pk3 or mod Im done with doom and lowkey…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/72-GenZD-TDMbest.ipa",
+      "size": 27267873,
+      "versions": [
+        {
+          "version": "2024.8.11",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | info: GenZD decrypted fact: Paid app only decrypt you can find, you can play any doom wad/pk3 or mod Im done with doom and lowkey…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/72-GenZD-TDMbest.ipa",
+          "size": 27267873
+        }
+      ]
+    },
+    {
+      "name": "FREEDOOM2",
+      "bundleIdentifier": "com.TDMbest.freedoom2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | -info: Only Freedoom port for iOS you can find -fact: this is running the freedoom2.wad version instead watchout for the difference…",
+      "localizedDescription": "@tdmbest_ipas | -info: Only Freedoom port for iOS you can find\n-fact: this is running the freedoom2.wad version instead watchout for the difference\n\nSpecial credits to the people who made the code tomkidd and jadinTsunami\n\nhttps://github.com/tomkidd/DOOM-iOS\nhttps://github.com/JadingTsunami/FinalJudgment-iOS\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/71.png",
+      "tintColor": "000000",
+      "version": "2.7",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | -info: Only Freedoom port for iOS you can find -fact: this is running the freedoom2.wad version instead watchout for the difference…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/71-FREEDOOM2-TDMbest.ipa",
+      "size": 28520100,
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | -info: Only Freedoom port for iOS you can find -fact: this is running the freedoom2.wad version instead watchout for the difference…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/71-FREEDOOM2-TDMbest.ipa",
+          "size": 28520100
+        }
+      ]
+    },
+    {
+      "name": "FREEDOOM1",
+      "bundleIdentifier": "com.TDMbest.freedoom",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | -info: Only Freedoom port for iOS you can find -fact: I ran out of app ids to use so this is only the freedoom1.wad when I refresh…",
+      "localizedDescription": "@tdmbest_ipas | -info: Only Freedoom port for iOS you can find\n-fact: I ran out of app ids to use so this is only the freedoom1.wad when I refresh I’ll complete it give it the proper deserving sequel. I changed some files to run freedoom instead first ‘original’ thing from this channel\n\nSpecial credits to the people who made the code tomkidd and jadinTsunami\n\nhttps://github.com/tomkidd/DOOM-iOS\nhttps://github.com/JadingTsunami/FinalJudgment-iOS\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/63.png",
+      "tintColor": "000000",
+      "version": "2.7",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | -info: Only Freedoom port for iOS you can find -fact: I ran out of app ids to use so this is only the freedoom1.wad when I refresh…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/63-FREEDOOM1-TDMbest.ipa",
+      "size": 27883189,
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | -info: Only Freedoom port for iOS you can find -fact: I ran out of app ids to use so this is only the freedoom1.wad when I refresh…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/63-FREEDOOM1-TDMbest.ipa",
+          "size": 27883189
+        }
+      ]
+    },
+    {
+      "name": "FInal DOOM",
+      "bundleIdentifier": "com.TDMbest.doomfinal",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | -info: doom ported to iOS! -fact: I didn’t make this all I did was compile it",
+      "localizedDescription": "@tdmbest_ipas | -info: doom ported to iOS!\n-fact: I didn’t make this all I did was compile it\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/62.png",
+      "tintColor": "000000",
+      "version": "2.7",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | -info: doom ported to iOS! -fact: I didn’t make this all I did was compile it",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/62-Final%20DOOM-tomkidd.ipa",
+      "size": 38548980,
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | -info: doom ported to iOS! -fact: I didn’t make this all I did was compile it",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/62-Final%20DOOM-tomkidd.ipa",
+          "size": 38548980
+        }
+      ]
+    },
+    {
+      "name": "DOOM II",
+      "bundleIdentifier": "com.TDMbest.doom2",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | -info: doom ported to iOS! -fact: I didn’t make this all I did was compile it",
+      "localizedDescription": "@tdmbest_ipas | -info: doom ported to iOS!\n-fact: I didn’t make this all I did was compile it\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/61.png",
+      "tintColor": "000000",
+      "version": "2.7",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | -info: doom ported to iOS! -fact: I didn’t make this all I did was compile it",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/61-DOOM%20II-tomkidd.ipa",
+      "size": 26879374,
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | -info: doom ported to iOS! -fact: I didn’t make this all I did was compile it",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/61-DOOM%20II-tomkidd.ipa",
+          "size": 26879374
+        }
+      ]
+    },
+    {
+      "name": "DOOM",
+      "bundleIdentifier": "com.TDMbest.doom1",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | -info: doom ported to iOS! -fact: I didn’t make this all I did was compile it",
+      "localizedDescription": "@tdmbest_ipas | -info: doom ported to iOS!\n-fact: I didn’t make this all I did was compile it\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/60.png",
+      "tintColor": "000000",
+      "version": "2.7",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | -info: doom ported to iOS! -fact: I didn’t make this all I did was compile it",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/60-DOOM-tomkidd.ipa",
+      "size": 24405723,
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | -info: doom ported to iOS! -fact: I didn’t make this all I did was compile it",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/60-DOOM-tomkidd.ipa",
+          "size": 24405723
+        }
+      ]
+    },
+    {
+      "name": "Jelly Drift",
+      "bundleIdentifier": "com.Terrain.JellyDrift",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: JellyDrift by Dani dev ported to iOS! Made by sodiboo Fact: Some parts of the game are buggy like the first respawn checkpoint…",
+      "localizedDescription": "@tdmbest_ipas | Info: JellyDrift by Dani dev ported to iOS! Made by sodiboo\n\nFact: Some parts of the game are buggy like the first respawn checkpoint in pink plains\n\nI was planning to do this but I saw sobidoo already ported it credit to them \nhttps://github.com/sodiboo/Jelly-Drift\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/58.png",
+      "tintColor": "000000",
+      "version": "1.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: JellyDrift by Dani dev ported to iOS! Made by sodiboo Fact: Some parts of the game are buggy like the first respawn checkpoint…",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/58-JellyDrift-sodiboo.ipa",
+      "size": 228999108,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: JellyDrift by Dani dev ported to iOS! Made by sodiboo Fact: Some parts of the game are buggy like the first respawn checkpoint…",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/58-JellyDrift-sodiboo.ipa",
+          "size": 228999108
+        }
+      ]
+    },
+    {
+      "name": "Pocket Whip",
+      "bundleIdentifier": "com.appcity.Whiplash",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "Tweaks: SatellaJailed\n\n@tdmbest_ipas | Info: added satella\nFact: just buy the other whips then it you can whip people virtually\nDid this because I forgot I had this\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/55.png",
+      "tintColor": "000000",
+      "version": "840",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Tweaks: SatellaJailed\n\n@tdmbest_ipas | Info: added satella Fact: just buy the other whips then it you can whip people virtually Did this because I forgot I had this",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/55-Pocket%20Whip-TDMbest.ipa",
+      "size": 30727624,
+      "versions": [
+        {
+          "version": "840",
+          "date": "2026-12-19",
+          "localizedDescription": "Tweaks: SatellaJailed\n\n@tdmbest_ipas | Info: added satella Fact: just buy the other whips then it you can whip people virtually Did this because I forgot I had this",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/55-Pocket%20Whip-TDMbest.ipa",
+          "size": 30727624
+        }
+      ]
+    },
+    {
+      "name": "iSH-AOK",
+      "bundleIdentifier": "app.ish.iSH-AOK",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: ISH-AOK latest TestFlight verision Fact: it’s technically a x86_64 Linux vm",
+      "localizedDescription": "@tdmbest_ipas | Info: ISH-AOK latest TestFlight verision\nFact: it’s technically a x86_64 Linux vm\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/54.png",
+      "tintColor": "000000",
+      "version": "1.3",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: ISH-AOK latest TestFlight verision Fact: it’s technically a x86_64 Linux vm",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/54-ISH-AOK_1.3-TDMbest.ipa",
+      "size": 8387650,
+      "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: ISH-AOK latest TestFlight verision Fact: it’s technically a x86_64 Linux vm",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/54-ISH-AOK_1.3-TDMbest.ipa",
+          "size": 8387650
+        }
+      ]
+    },
+    {
+      "name": "Drifto",
+      "bundleIdentifier": "com.UnluckyDuck.Drifto",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "Tweaks: SatellaJailed",
+      "localizedDescription": "Tweaks: SatellaJailed\n\n@tdmbest_ipas | Info: added satella\nFact: you can buy dlc couldn’t manage to hack more coins with igg\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/48.png",
+      "tintColor": "000000",
+      "version": "4.19.5",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Tweaks: SatellaJailed\n\n@tdmbest_ipas | Info: added satella Fact: you can buy dlc couldn’t manage to hack more coins with igg",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/48-Drifto_4.19.5-TDMbest.ipa",
+      "size": 99602710,
+      "versions": [
+        {
+          "version": "4.19.5",
+          "date": "2026-12-19",
+          "localizedDescription": "Tweaks: SatellaJailed\n\n@tdmbest_ipas | Info: added satella Fact: you can buy dlc couldn’t manage to hack more coins with igg",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/48-Drifto_4.19.5-TDMbest.ipa",
+          "size": 99602710
+        }
+      ]
+    },
+    {
+      "name": "Niantic Wayfarer",
+      "bundleIdentifier": "com.nianticlabs.argeo.niamapapp",
+      "developerName": "@tdmbest_ipas",
+      "subtitle": "@tdmbest_ipas | Info: TestFlight app",
+      "localizedDescription": "@tdmbest_ipas | Info: TestFlight app\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/tdmbest-ipas/45.png",
+      "tintColor": "000000",
+      "version": "3.2.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "@tdmbest_ipas | Info: TestFlight app",
+      "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/45-Niantic%20Wayfarer_3.2.0-TDMbest.ipa",
+      "size": 128561820,
+      "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-19",
+          "localizedDescription": "@tdmbest_ipas | Info: TestFlight app",
+          "downloadURL": "https://fastsign.dev/d/v2wl3g9v/tdmbest-ipas/45-Niantic%20Wayfarer_3.2.0-TDMbest.ipa",
+          "size": 128561820
         }
       ]
     },
