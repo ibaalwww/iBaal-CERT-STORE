@@ -1591,12 +1591,19 @@
       "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/k007-k-bitchord.png",
       "tintColor": "#007AFF",
-      "version": "1.5.0",
-      "versionDate": "2026-12-17T18:13:47Z",
-      "versionDescription": "## What's new\n\n- Reorder Home, hide sections and use Speed dial to revisit recent music.\n- Control Shuffle, Repeat, AutoPlay and AutoMix at the top of your queue.\n- Choose a new player theme and font in Appearance.\n- Save available Canvas animations with downloaded songs for offline playback.\n\n## Home and playback\n\n- Open Settings → Content Preferences → Customize Home to arrange your sections.\n- Filter Home by category and discover fresh Top Picks based on your listening history.\n- Turn on Bluetooth auto-play to resume when a device connects. A manual pause stays paused.\n- Keep the screen awake during playback, hide the player handle or turn off haptics and looping artist videos.\n\n## Fixes and improvements\n\n- Long lyric previews scroll with the music, and duet lines appear on opposite sides.\n- Full-screen Lock Screen covers load earlier on supported iPhones.\n- Spotify sign-in and playlist imports now handle failed loads and unconfirmed tracks more clearly.\n- Restricted YouTube tracks ",
-      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.5.0/BitChord-v1.5.0.ipa",
-      "size": 54079142,
+      "version": "1.6.0",
+      "versionDate": "2026-12-19T17:38:31Z",
+      "versionDescription": "## What's new\n\n- Get song suggestions for playlists you own or import.\n- Choose Auto, Opus or AAC for new YouTube downloads.\n- Move lyrics earlier or later in 0.1-second steps with a more compact slider.\n- Find matching song titles more easily in regional search results.\n\n## Playlists and downloads\n\n- Large playlists now load every page before bulk actions and offline sync.\n- BitChord checks for duplicates across the full playlist and warns you if a save or removal fails.\n- Downloads can recover from file creation errors. Import File and Link Folder now open separate pickers.\n\n## Playback and updates\n\n- Improved crossfade transitions and playback recovery when a stream fails.\n- BitChord explains when YouTube restricts playback or downloads by age.\n- Copying logs keeps Now Playing steady. Remind Me Later silences the same update for 24 hours.\n\n## Installation\n\nBitChord requires iOS 17 or later. Download BitChord-v1.6.0.ipa and sign it with your usual sideloading app.\n\n## SHA-256\n\n```tex",
+      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.6.0/BitChord-v1.6.0.ipa",
+      "size": 54302615,
       "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-19T17:38:31Z",
+          "localizedDescription": "## What's new\n\n- Get song suggestions for playlists you own or import.\n- Choose Auto, Opus or AAC for new YouTube downloads.\n- Move lyrics earlier or later in 0.1-second steps with a more compact slider.\n- Find matching song titles more easily in regional search results.\n\n## Playlists and downloads\n\n- Large playlists now load every page before bulk actions and offline sync.\n- BitChord checks for duplicates across the full playlist and warns you if a save or removal fails.\n- Downloads can recover from file creation errors. Import File and Link Folder now open separate pickers.\n\n## Playback and updates\n\n- Improved crossfade transitions and playback recovery when a stream fails.\n- BitChord explains when YouTube restricts playback or downloads by age.\n- Copying logs keeps Now Playing steady. Remind Me Later silences the same update for 24 hours.\n\n## Installation\n\nBitChord requires iOS 17 or later. Download BitChord-v1.6.0.ipa and sign it with your usual sideloading app.\n\n## SHA-256\n\n```tex",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.6.0/BitChord-v1.6.0.ipa",
+          "size": 54302615
+        },
         {
           "version": "1.5.0",
           "date": "2026-12-17T18:13:47Z",
@@ -1659,13 +1666,6 @@
           "localizedDescription": "## Changes in v1.3.0 (Build 13)\n\n### Highlights & New Features\n- **Monochrome Theme & iOS 26 Liquid Glass Shell:** Adopted the dark monochrome theme palette alongside the floating iOS 26 Liquid Glass dock across iPhone and iPad.\n- **Radio Tab & MixesScreen:** Added the dedicated Radio tab and `MixesScreen` for iOS and iPad.\n- **Replay '26 Stories:** Added Replay '26 animated year stories with the Best-Part soundtrack and updated the Home header `REPLAY'26` pill.\n- **Search Switcher & Addons Search:** Added the YouTube / Library / Addons segmented switcher (`PillSegmentedControl`) and integrated addons search support.\n- **Modular Settings Hub & Account Switcher:** Converted Settings into a modular category hub with monochrome Theme pills, locked dark glass defaults (removing the glass transparency slider), removed upstream credits and onboarding replay from About, and redesigned the frosted Switch account overlay.\n\n### UI Overhaul (iOS & iPad)\n- **Home & Explore:** Updated Home with the",
           "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.0/BitChord-v1.3.0.ipa",
           "size": 50611258
-        },
-        {
-          "version": "1.2.1",
-          "date": "2026-12-07T14:45:07Z",
-          "localizedDescription": "## Changes in v1.2.1 (Build 12)\n\n### Bug Fixes\n- **Playback Queue Advance Fix:** Fixed an issue where finished tracks (especially downloaded tracks, tracks with Skip Silence outro trimming, or tracks sought near the end) could misread the upcoming item's `0.0s` clock or a stale periodic position tick and restart from `0:00` instead of advancing cleanly to the next song.\n- **Last.fm Sign-In, Credentials & Browser OAuth:** Fixed Last.fm connection failures by allowing per-account API Key, Shared Secret, and optional custom endpoints (e.g. Libre.fm) directly in the Last.fm sign-in prompt when build keys aren't bundled, resolving credentials dynamically on submit, adding Safari browser OAuth (`Sign in in Browser`), auto-enabling track scrobbling and Now Playing on sign-in, and wiring user-configured API keys into Replay artist genre tags.\n\n### Checksums & Install Notes\n- `BitChord-v1.2.1.ipa` (49,156,972 bytes)\n- SHA-256: `b166f6bccc250bb2614c7a6175fdbe50cec871545963f8c4bdf65fe066c9a348`\n-",
-          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.2.1/BitChord-v1.2.1.ipa",
-          "size": 49156972
         }
       ]
     },
@@ -7803,12 +7803,19 @@
       "localizedDescription": "Neroli by JMillz269",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "6ff17d5d3eb82e8ef710004c004ee5fdc13d095b",
-      "versionDate": "2026-12-19T16:46:01Z",
+      "version": "8c1e3bbe984bcec8886d27749e1ca58825cbb5b9",
+      "versionDate": "2026-12-19T17:36:23Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-6ff17d5d3eb82e8ef710004c004ee5fdc13d095b-087c1fb3741a.ipa",
-      "size": 12543637,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-8c1e3bbe984bcec8886d27749e1ca58825cbb5b9-4615185b2b3e.ipa",
+      "size": 12545633,
       "versions": [
+        {
+          "version": "8c1e3bbe984bcec8886d27749e1ca58825cbb5b9",
+          "date": "2026-12-19T17:36:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-8c1e3bbe984bcec8886d27749e1ca58825cbb5b9-4615185b2b3e.ipa",
+          "size": 12545633
+        },
         {
           "version": "6ff17d5d3eb82e8ef710004c004ee5fdc13d095b",
           "date": "2026-12-19T16:46:01Z",
@@ -7871,13 +7878,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/JMillz269/Neroli/releases/download/1.2.0/Neroli-1.2.0.ipa",
           "size": 12281603
-        },
-        {
-          "version": "471591c47a4e18a61ae0c2c0b86236fc47cb9305",
-          "date": "2026-12-06T16:00:13Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-471591c47a4e18a61ae0c2c0b86236fc47cb9305-7bdfa5e184af.ipa",
-          "size": 12503747
         }
       ]
     },
