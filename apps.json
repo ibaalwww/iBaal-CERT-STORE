@@ -7548,12 +7548,19 @@
       "localizedDescription": "Neroli by JMillz269",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7",
-      "versionDate": "2026-12-08T05:12:10Z",
+      "version": "d9245690744755464fd810cb8379f84c7a6d9c96",
+      "versionDate": "2026-12-18T23:45:46Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7-d9f7da6142a5.ipa",
-      "size": 12495850,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d9245690744755464fd810cb8379f84c7a6d9c96-e4d3918e8d6d.ipa",
+      "size": 12532742,
       "versions": [
+        {
+          "version": "d9245690744755464fd810cb8379f84c7a6d9c96",
+          "date": "2026-12-18T23:45:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d9245690744755464fd810cb8379f84c7a6d9c96-e4d3918e8d6d.ipa",
+          "size": 12532742
+        },
         {
           "version": "c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7",
           "date": "2026-12-08T05:12:10Z",
@@ -7616,13 +7623,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-008d8c1738420b233bca7a8c4a88ed41046232a5-08536a31a4d9.ipa",
           "size": 12473031
-        },
-        {
-          "version": "0a2b861de76bf194b74978d689e3c84ea5fd514c",
-          "date": "2026-12-05T23:51:49Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-0a2b861de76bf194b74978d689e3c84ea5fd514c-a4add4cce297.ipa",
-          "size": 12471715
         }
       ]
     },
