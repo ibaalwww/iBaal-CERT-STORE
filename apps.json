@@ -710,7 +710,7 @@
     },
     {
       "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "bundleIdentifier": "com.frizzle.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
@@ -3424,7 +3424,7 @@
     },
     {
       "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiiii.enswilde",
+      "bundleIdentifier": "com.yangjiii.EnsWilde",
       "developerName": "YangJiiii",
       "subtitle": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and i",
       "localizedDescription": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.",
@@ -4823,18 +4823,18 @@
       "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
       "tintColor": "#7030E0",
-      "version": "1.4.7",
-      "versionDate": "2026-12-19T07:23:27Z",
-      "versionDescription": "Getipa v1.4.7 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.4.7/Getipa-unsigned.ipa",
-      "size": 2513867,
+      "version": "1.5.0",
+      "versionDate": "2026-12-19T07:47:56Z",
+      "versionDescription": "## 更新内容\r\n\r\n- 桌宠商店化（分类/搜索/筛选/排序/详情页）\r\n- 远程清单 v2 共33只形象\r\n- 镜像更新\r\n\r\nGetipa v1.5.0 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.0/Getipa-unsigned.ipa",
+      "size": 2554073,
       "versions": [
         {
-          "version": "1.4.7",
-          "date": "2026-12-19T07:23:27Z",
-          "localizedDescription": "Getipa v1.4.7 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.4.7/Getipa-unsigned.ipa",
-          "size": 2513867
+          "version": "1.5.0",
+          "date": "2026-12-19T07:47:56Z",
+          "localizedDescription": "## 更新内容\r\n\r\n- 桌宠商店化（分类/搜索/筛选/排序/详情页）\r\n- 远程清单 v2 共33只形象\r\n- 镜像更新\r\n\r\nGetipa v1.5.0 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.0/Getipa-unsigned.ipa",
+          "size": 2554073
         }
       ]
     },
@@ -5122,18 +5122,18 @@
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "tintColor": "#D0E0F0",
-      "version": "1.29.2",
-      "versionDate": "2026-12-19T07:14:02Z",
-      "versionDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.29.2+153-g471720fb8cb0",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.2%2B153-g471720fb8cb0/Jellume-1.29.2-ios-unsigned.ipa",
-      "size": 23249019,
+      "version": "1.29.3",
+      "versionDate": "2026-12-19T07:37:05Z",
+      "versionDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.29.3+154-g0fae4536f1af",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.3%2B154-g0fae4536f1af/Jellume-1.29.3-ios-unsigned.ipa",
+      "size": 23249271,
       "versions": [
         {
-          "version": "1.29.2",
-          "date": "2026-12-19T07:14:02Z",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.29.2+153-g471720fb8cb0",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.2%2B153-g471720fb8cb0/Jellume-1.29.2-ios-unsigned.ipa",
-          "size": 23249019
+          "version": "1.29.3",
+          "date": "2026-12-19T07:37:05Z",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.29.3+154-g0fae4536f1af",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.3%2B154-g0fae4536f1af/Jellume-1.29.3-ios-unsigned.ipa",
+          "size": 23249271
         }
       ]
     },
@@ -5824,6 +5824,29 @@
           "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 图片超分, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコンの一番下にある入口をご確認ください。問題があれば、早めに Issue を作成してください。 / (최대 1시간 정도 지연될 수 있습니다. 발전한 적이 없다고 표시되면 잠시 후 새로고침해 보세요. 이후에는 자동 갱신됩니다.) 앱이 자동으로 열리지 않으면, 앱 내 번개 아이콘 섹션의 맨 아래에서 입구를 찾아주세요. 문제가 있으면 즉시 이슈를 등록해 주세요. / (Puede haber un retraso de hasta 1 hora. Si aparece que no has contribuido, actualiza después de un rato. Después, se renovará automáticamente.) Si la app no se abre automáticamente, busca la entrada al final de la sección del icono de rayo dentro de la app. Si tienes algún problema, abre un issue a tiempo. / (Il peut y avoir jusqu’à 1 heure de délai. Si l’application indique que vous n’avez pas contribué, actualisez après un moment. Ensuite, le renouvellement sera automatique.) Si l’application ne peut pas s’ouvrir automatiquement, veuillez chercher l’entrée tout en bas de la section de l’icône éclair dans l’application. En cas de problème, veuillez ouvrir une issue rapidement.\r\n- METHOD 3：[Play chat games / 通过聊天游戏 / チャットゲームで遊ぶ / 채팅 게임으로 즐기기 / Jugar a juegos de chat / Jouer à des jeux de chat](https://t.me/+7EyAiARvtENkMTU1)",
           "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.31/pikapika-v1.8.31-ios_nosign-flutter_3.38.4.ipa",
           "size": 22234580
+        }
+      ]
+    },
+    {
+      "name": "PiliNara",
+      "bundleIdentifier": "com.example.pilinara",
+      "developerName": "Starfallan",
+      "subtitle": "基于 PiliPlus 的第三方 Fork，加入个人定制改动",
+      "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+      "tintColor": "#50B070",
+      "version": "2.2.1",
+      "versionDate": "2026-12-09T05:20:14Z",
+      "versionDescription": "## 2.2.1 -[Tsaritsa] - 2026-12-09\n\n本版新增支持对评论区用户名使用关键词和正则进行屏蔽，方便过滤刷屏与广告账号。其余 fork 重点改动集中在播放与可控性：全屏播放器支持自定义布局编辑，宽屏播放页可以拖调双栏比例；弹幕个人屏蔽新增总开关且改动后即时生效，缓存视频也补上了弹幕密度进度条；推荐流支持设置单次加载上限，并新增 Linux arm64 构建。上游这轮合入了 2.2.1，带来粉丝勋章管理、直播在线心跳和离线视频音量均衡。修的问题里比较要紧的是实时音量增强与音量模式隔离、多账号续播与加载期间手动跳转被覆盖、听视频返回详情页进度不同步，以及桌面端全屏/最大化窗口配置污染与 Linux 状态栏遮挡。\n\n### Added\n\n- **全屏播放器布局编辑**：视频全屏状态下，播放器三点菜单新增「编辑布局」入口，可在预览界面拖拽调整顶部栏、操作栏（点赞/投币/收藏/缓存/分享）、底部控制栏与左右侧栏（锁定/截图，支持左右互换）的控件顺序，或点击切换各控件与时间、电量、观看人数、弹幕数的显隐，并支持恢复默认布局。首次使用自动迁移原有相关开关设置，启用自定义布局后播放设置中的对应条目仅作用于直播及小窗。\n- **播放页双栏比例调节**：平板与桌面端横屏双栏布局下，播放器三点菜单新增「页面比例」入口，可拖拽分隔线调整左右两栏宽度比例并持久化保存，支持恢复默认比例。\n- **弹幕个人屏蔽规则总开关与即时生效**：弹幕设置面板与「屏蔽规则管理」页新增「个人屏蔽规则」总开关，可一键暂停/恢复全部个人屏蔽规则；规则与云屏蔽等级改为显示前过滤，开关、增删规则或调整等级后当前画面已加载弹幕即时隐去或恢复，并在规则同步失败时保护本地规则数据。（#441）\n- **缓存视频弹幕密度进度条**：离线缓存视频播放时支持读取本地缓存弹幕生成高能（弹幕密度）进度条；高能进度条设置同步说明各来源选项在本地视频下的行为（「优先官方 / 弹幕密度」均使用本地缓存弹幕，「仅官方」在本地视频不显示）。（#453）\n- **推荐视频分批展示与单次加载上限**：推荐设置新增「单次加载视频上限」（默认不限制，可选 10/20/30 条或自定义正整数），将单次请求的推荐结果按上限分批展示，下滑到底部或刷新时优先从本地暂存批次取出。\n- **评论用户名称关键词过滤**：评论设置新增「评论用户名称关键词过滤」，按每行一条独立正则（忽略大小写）匹配评论作者的原始昵称（不匹配本地备注），受白名单及已开启的 UP 主相关保留设置豁免。\n- **简介缓存按钮显隐开关**：外观设置新增「显示缓存按钮」开关（默认开启），可控制 UGC 与番剧简介操作栏的缓存按钮显隐；同时移除「首页背景渐变」开关的重启生效提示。\n- **可关闭长按上滑锁定倍速**：倍速设置新增「长按上滑锁定倍速」开关（默认开启），关闭后仍可长按临时倍速播放，上滑不再锁定、松手即恢复原速。（#492）\n- **新增 Linux arm64 构建**：发布产物新增 Linux arm64 架构的 `.deb` 与 `.tar.gz` 安装包。（#499）\n- **（上游改动）粉丝勋章管理与自动佩戴**：个人主页菜单新增「粉丝勋章」入口，支持分页查看全部勋章、佩戴/取消佩戴、显示设置与跳转主播主页；播放设置新增「自动佩戴直播间粉丝牌」开关。\n- **（上游改动）离线缓存补全音量均衡与合集信息更新**：缓存视频时保存音量均衡数据，离线播放可正常应用音量均衡；下载管理页支持单条、分集及合集批量「更新音量均衡」（番剧与空降合并为「更新空降、音量均衡」）及「更新合集信息」。\n- **（上游改动）直播间在线心跳（Live Trace）**：接入直播间 trace 上报与签名机制，并统一直播间登录状态判定。（#2073）\n- **（上游改动）楼中楼评论树切换视图**：生成线程化评论树后可再次点击切换回普通列表；剩余未加载页数较少或已折叠时无需弹窗确认直接加载。（#3563）\n- **（上游改动）专栏文集支持倒序**：专栏文集右上角新增排序菜单，支持正序与倒序查看文章列表。（#3566）\n- **（上游改动）动态折叠全文跳转**：支持新版动态图文（Opus）的折叠跳转链接，点击直接进入专栏详情页查看全文。\n\n### Changed\n\n- **悬浮底栏样式与交互调整**：加宽选中指示器并对齐 Material 3 圆角形状与容器配色，增加底栏左右外边距，改善水波纹层叠顺序与不可点击状态表现，并补充 `tabBar` 语义无障碍支持。\n- **（上游改动）回退桌面端最小窗口尺寸计算改动**：恢复此前窗口尺寸与位置计算逻辑（回退 #3478）。\n- **（上游改动）优化 Linux MPRIS 与全局重建性能**：切换 `audio_service_mpris` 依赖分支以改进系统媒体控制（#3560）；优化各页面 `MediaQuery` 读取方式减少不必要重建，更新回复 gRPC proto（#3535）及 `image_cropper` 等依赖与 Flutter 补丁。\n\n### Fixed\n\n- 修复实时音量增强并恢复音量模式隔离：改用 `af add` / `af-command` 动态调节 `alimiter` 增益并在播放重载时自动恢复（不可用时回退原生音量），同时让视频、直播与听视频页的播放器音量调节统一走限幅增强，并在开启「应用内音量」时屏蔽播放器音量入口。（#440）\n- 修复多账号续播与加载期间手动跳转：改为并行拉取播放地址与账号历史进度并通过起播位置恢复，确认续播前暂停历史上报并保留加载期间最后一次手动跳转，同时区分 SponsorBlock 手动操作与自动跳过，避免覆盖用户进度。\n- 修复从「听视频」页面返回视频详情页后播放进度不同步：在听视频拖动进度或播完时同步回写，返回详情页复用播放器时自动跳转到最新进度。（#497）\n- 修复直播间启用「只听音频」时返回流仍带视频轨未禁用画面轨道的问题，以及从直播间切到点播视频时误继承「只听音频」及自动只听音频状态。（#442）\n- 修复 macOS 鼠标双击播放器切换全屏过早触发的问题：改为等双击确认且指针派发完成后再切全屏，避免原生全屏过渡丢失抬起事件（Windows 与 Linux 行为不变）。（#435）\n- 修复评论分享图片在大字体缩放下封面容器高度固定及日期信息行截断溢出。（#465）\n- 修复视频详情页相关推荐过早进入双栏及窄卡片下三点菜单遮挡标题、播放数与弹幕数信息的问题。\n- 修复离线缓存页（单视频/合集/分集卡片）右上角「更多」菜单位置偏移。（#485）\n- 修复关键词过滤列表为空时首次快捷屏蔽频道或标题失败（返回不可变空列表导致追加异常）。（#443）\n- 修复桌面端全屏或最大化时误覆盖保存的窗口尺寸与位置，以及 Linux（Wayland 等环境）近整屏窗口恢复后遮挡系统状态栏或面板的问题（改为最大化恢复并退出误存全屏态）。（#463）\n- **（上游改动）** 修复启用侧边栏时底部导航栏仍可能被启用显示的问题。（#3632）\n- **（上游改动）** 修复键盘/悬停触发进度条预览缩略图残留或与拖动冲突（#3522）、专栏 Opus 卡片类型为空时的空指针异常、下载分集合集索引错位、画质变更未刷新下载队列、匿名账号清除后获取 buvid3 失败，以及 DASH 视频流为空时的异常崩溃。",
+      "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1%2B6286.ipa",
+      "size": 26751816,
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-09T05:20:14Z",
+          "localizedDescription": "## 2.2.1 -[Tsaritsa] - 2026-12-09\n\n本版新增支持对评论区用户名使用关键词和正则进行屏蔽，方便过滤刷屏与广告账号。其余 fork 重点改动集中在播放与可控性：全屏播放器支持自定义布局编辑，宽屏播放页可以拖调双栏比例；弹幕个人屏蔽新增总开关且改动后即时生效，缓存视频也补上了弹幕密度进度条；推荐流支持设置单次加载上限，并新增 Linux arm64 构建。上游这轮合入了 2.2.1，带来粉丝勋章管理、直播在线心跳和离线视频音量均衡。修的问题里比较要紧的是实时音量增强与音量模式隔离、多账号续播与加载期间手动跳转被覆盖、听视频返回详情页进度不同步，以及桌面端全屏/最大化窗口配置污染与 Linux 状态栏遮挡。\n\n### Added\n\n- **全屏播放器布局编辑**：视频全屏状态下，播放器三点菜单新增「编辑布局」入口，可在预览界面拖拽调整顶部栏、操作栏（点赞/投币/收藏/缓存/分享）、底部控制栏与左右侧栏（锁定/截图，支持左右互换）的控件顺序，或点击切换各控件与时间、电量、观看人数、弹幕数的显隐，并支持恢复默认布局。首次使用自动迁移原有相关开关设置，启用自定义布局后播放设置中的对应条目仅作用于直播及小窗。\n- **播放页双栏比例调节**：平板与桌面端横屏双栏布局下，播放器三点菜单新增「页面比例」入口，可拖拽分隔线调整左右两栏宽度比例并持久化保存，支持恢复默认比例。\n- **弹幕个人屏蔽规则总开关与即时生效**：弹幕设置面板与「屏蔽规则管理」页新增「个人屏蔽规则」总开关，可一键暂停/恢复全部个人屏蔽规则；规则与云屏蔽等级改为显示前过滤，开关、增删规则或调整等级后当前画面已加载弹幕即时隐去或恢复，并在规则同步失败时保护本地规则数据。（#441）\n- **缓存视频弹幕密度进度条**：离线缓存视频播放时支持读取本地缓存弹幕生成高能（弹幕密度）进度条；高能进度条设置同步说明各来源选项在本地视频下的行为（「优先官方 / 弹幕密度」均使用本地缓存弹幕，「仅官方」在本地视频不显示）。（#453）\n- **推荐视频分批展示与单次加载上限**：推荐设置新增「单次加载视频上限」（默认不限制，可选 10/20/30 条或自定义正整数），将单次请求的推荐结果按上限分批展示，下滑到底部或刷新时优先从本地暂存批次取出。\n- **评论用户名称关键词过滤**：评论设置新增「评论用户名称关键词过滤」，按每行一条独立正则（忽略大小写）匹配评论作者的原始昵称（不匹配本地备注），受白名单及已开启的 UP 主相关保留设置豁免。\n- **简介缓存按钮显隐开关**：外观设置新增「显示缓存按钮」开关（默认开启），可控制 UGC 与番剧简介操作栏的缓存按钮显隐；同时移除「首页背景渐变」开关的重启生效提示。\n- **可关闭长按上滑锁定倍速**：倍速设置新增「长按上滑锁定倍速」开关（默认开启），关闭后仍可长按临时倍速播放，上滑不再锁定、松手即恢复原速。（#492）\n- **新增 Linux arm64 构建**：发布产物新增 Linux arm64 架构的 `.deb` 与 `.tar.gz` 安装包。（#499）\n- **（上游改动）粉丝勋章管理与自动佩戴**：个人主页菜单新增「粉丝勋章」入口，支持分页查看全部勋章、佩戴/取消佩戴、显示设置与跳转主播主页；播放设置新增「自动佩戴直播间粉丝牌」开关。\n- **（上游改动）离线缓存补全音量均衡与合集信息更新**：缓存视频时保存音量均衡数据，离线播放可正常应用音量均衡；下载管理页支持单条、分集及合集批量「更新音量均衡」（番剧与空降合并为「更新空降、音量均衡」）及「更新合集信息」。\n- **（上游改动）直播间在线心跳（Live Trace）**：接入直播间 trace 上报与签名机制，并统一直播间登录状态判定。（#2073）\n- **（上游改动）楼中楼评论树切换视图**：生成线程化评论树后可再次点击切换回普通列表；剩余未加载页数较少或已折叠时无需弹窗确认直接加载。（#3563）\n- **（上游改动）专栏文集支持倒序**：专栏文集右上角新增排序菜单，支持正序与倒序查看文章列表。（#3566）\n- **（上游改动）动态折叠全文跳转**：支持新版动态图文（Opus）的折叠跳转链接，点击直接进入专栏详情页查看全文。\n\n### Changed\n\n- **悬浮底栏样式与交互调整**：加宽选中指示器并对齐 Material 3 圆角形状与容器配色，增加底栏左右外边距，改善水波纹层叠顺序与不可点击状态表现，并补充 `tabBar` 语义无障碍支持。\n- **（上游改动）回退桌面端最小窗口尺寸计算改动**：恢复此前窗口尺寸与位置计算逻辑（回退 #3478）。\n- **（上游改动）优化 Linux MPRIS 与全局重建性能**：切换 `audio_service_mpris` 依赖分支以改进系统媒体控制（#3560）；优化各页面 `MediaQuery` 读取方式减少不必要重建，更新回复 gRPC proto（#3535）及 `image_cropper` 等依赖与 Flutter 补丁。\n\n### Fixed\n\n- 修复实时音量增强并恢复音量模式隔离：改用 `af add` / `af-command` 动态调节 `alimiter` 增益并在播放重载时自动恢复（不可用时回退原生音量），同时让视频、直播与听视频页的播放器音量调节统一走限幅增强，并在开启「应用内音量」时屏蔽播放器音量入口。（#440）\n- 修复多账号续播与加载期间手动跳转：改为并行拉取播放地址与账号历史进度并通过起播位置恢复，确认续播前暂停历史上报并保留加载期间最后一次手动跳转，同时区分 SponsorBlock 手动操作与自动跳过，避免覆盖用户进度。\n- 修复从「听视频」页面返回视频详情页后播放进度不同步：在听视频拖动进度或播完时同步回写，返回详情页复用播放器时自动跳转到最新进度。（#497）\n- 修复直播间启用「只听音频」时返回流仍带视频轨未禁用画面轨道的问题，以及从直播间切到点播视频时误继承「只听音频」及自动只听音频状态。（#442）\n- 修复 macOS 鼠标双击播放器切换全屏过早触发的问题：改为等双击确认且指针派发完成后再切全屏，避免原生全屏过渡丢失抬起事件（Windows 与 Linux 行为不变）。（#435）\n- 修复评论分享图片在大字体缩放下封面容器高度固定及日期信息行截断溢出。（#465）\n- 修复视频详情页相关推荐过早进入双栏及窄卡片下三点菜单遮挡标题、播放数与弹幕数信息的问题。\n- 修复离线缓存页（单视频/合集/分集卡片）右上角「更多」菜单位置偏移。（#485）\n- 修复关键词过滤列表为空时首次快捷屏蔽频道或标题失败（返回不可变空列表导致追加异常）。（#443）\n- 修复桌面端全屏或最大化时误覆盖保存的窗口尺寸与位置，以及 Linux（Wayland 等环境）近整屏窗口恢复后遮挡系统状态栏或面板的问题（改为最大化恢复并退出误存全屏态）。（#463）\n- **（上游改动）** 修复启用侧边栏时底部导航栏仍可能被启用显示的问题。（#3632）\n- **（上游改动）** 修复键盘/悬停触发进度条预览缩略图残留或与拖动冲突（#3522）、专栏 Opus 卡片类型为空时的空指针异常、下载分集合集索引错位、画质变更未刷新下载队列、匿名账号清除后获取 buvid3 失败，以及 DASH 视频流为空时的异常崩溃。",
+          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1%2B6286.ipa",
+          "size": 26751816
         }
       ]
     },
@@ -11243,12 +11266,26 @@
       "localizedDescription": "ico-pc by nathanialf",
       "iconURL": "https://avatars.githubusercontent.com/u/9949052?v=4",
       "tintColor": "#007AFF",
-      "version": "0.12.5",
-      "versionDate": "2026-12-15T12:28:59Z",
+      "version": "0.12.6",
+      "versionDate": "2026-12-19T07:49:18Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
-      "size": 11639890,
+      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
+      "size": 11654356,
       "versions": [
+        {
+          "version": "0.12.6",
+          "date": "2026-12-19T07:49:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
+          "size": 11654356
+        },
+        {
+          "version": "2601abb634d3d086a8ab5c6e6f96968331812102",
+          "date": "2026-12-19T07:39:44Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-2601abb634d3d086a8ab5c6e6f96968331812102-66594e0571c9.ipa",
+          "size": 11654356
+        },
         {
           "version": "0.12.5",
           "date": "2026-12-15T12:28:59Z",
@@ -11304,20 +11341,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-b25a043a053cc37fcb8290076843f4994391f465-9cceddc5fdfc.ipa",
           "size": 11131948
-        },
-        {
-          "version": "0.11.16",
-          "date": "2026-11-25T19:37:03Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.11.16/ico-pc-v0.11.16-ios-unsigned.ipa",
-          "size": 9930827
-        },
-        {
-          "version": "0.11.15",
-          "date": "2026-11-24T03:39:48Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.11.15/ico-pc-v0.11.15-ios-unsigned.ipa",
-          "size": 9889116
         }
       ]
     },
@@ -14786,6 +14809,150 @@
           "localizedDescription": "",
           "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
           "size": 701527656
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "SideInstaller by FrizzleM",
+      "localizedDescription": "SideInstaller by FrizzleM",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
+      "tintColor": "#FF2D55",
+      "version": "2.5.0",
+      "versionDate": "2026-12-10T11:15:15Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+      "size": 12088921,
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+          "size": 12088921
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T09:15:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
+          "size": 12014652
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
+          "size": 11996821
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30T22:11:26Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
+          "size": 11989802
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-11-16T18:27:35Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
+          "size": 10860622
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-11-12T20:00:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
+          "size": 10770716
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-12T16:22:11Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.0-f07738dc8bd1.ipa",
+          "size": 10634541
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-09T17:55:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v1.7.0-47b88cb666a4.ipa",
+          "size": 10739837
+        },
+        {
+          "version": "1.6.5",
+          "date": "2026-11-02T22:21:12Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.5/SideInstaller.ipa",
+          "size": 10380171
+        },
+        {
+          "version": "1.6.4",
+          "date": "2026-10-31T14:30:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.4/SideInstaller.ipa",
+          "size": 10345806
+        }
+      ]
+    },
+    {
+      "name": "EnsWilde",
+      "bundleIdentifier": "com.yangjiiii.enswilde",
+      "developerName": "YangJiiii",
+      "subtitle": "EnsWilde by YangJiiii",
+      "localizedDescription": "EnsWilde by YangJiiii",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/EnsWilde-icon.png",
+      "tintColor": "#FF9900",
+      "version": "EnsWilde3.1.3",
+      "versionDate": "2026-02-25T15:28:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+      "size": 13591314,
+      "versions": [
+        {
+          "version": "EnsWilde3.1.3",
+          "date": "2026-02-25T15:28:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        },
+        {
+          "version": "EnsWilde3.1.3",
+          "date": "2026-02-25T15:28:02Z",
+          "localizedDescription": "# EnsWilde v3.1.3 ## Updates - You can now download DDI, fully resolving all DDI-related issues (updated via Settings) ## Features - Added an option to hide the Dynamic Island in Theme UI *(A device restart is required for this feature to take effect)* - Added Feature Flags for in-app functionalities *(A device restart is required for this feature to take effect)* - zpatch Custom no longer requires a password ## Guides - Updated the guide for obtaining default passcode files and Apple Wallet files *(You will need a Mac or a device that can receive AirDrop)* *(The guide is available in Settings)*",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        },
+        {
+          "version": "EnsWilde3.1.2",
+          "date": "2026-02-01T14:58:19Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.2/EnsWilde.ipa",
+          "size": 13615407
+        },
+        {
+          "version": "EnsWilde3.1.1",
+          "date": "2026-01-22T11:37:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.1/EnsWilde.ipa",
+          "size": 13564791
+        },
+        {
+          "version": "EnsWilde3.1",
+          "date": "2026-01-19T15:53:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1/EnsWilde.ipa",
+          "size": 13311776
+        },
+        {
+          "version": "EnsWilde3.0",
+          "date": "2026-01-18T07:14:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.0/EnsWilde.ipa",
+          "size": 12773718
         }
       ]
     },
@@ -27035,14 +27202,14 @@
       "localizedDescription": "LiveContainer\nAn app launcher that runs iOS apps without actually installing them! \n\n\n\nCrowdin Project: [![Crowdin](https://badges.crowdin.net/livecontainer/localized.svg)](https://crowdin.com/project/livecontainer)  |   Documentation:[livecontainer.github.io](https://livecontainer.github.io/docs/intro)\n\n# LiveContainer\n\n- LiveContainer is an app launcher (not emulator or hypervisor) that allows you to run iOS apps inside it.\n- Allows you to install unlimited apps (3 app/10 app id free developer account limit does not apply here) with only one app & app id. You can also have multiple versions of an app installed with multiple data containers.\n- (Below iOS 26) When JIT is available, codesign is entirely bypassed, no need to sign your apps before installing. Otherwise, your app will be signed with the same certificate used by LiveContainer.\n\n> [!CAUTION]\n> **Important Notice Regarding Third-Party Builds of LiveContainer**\n>\n> We have recently noticed the appearance of certain closed-source third-party builds of LiveContainer. Please be aware that all your apps are installed within LiveContainer, which means these third-party builds **have full access to your data, including sensitive information such as keychain items and login credentials**. \n> \n> Furthermore, please note that we do not provide any support for issues of these third-party builds.\n\n\n# Installation\n**LiveContainer comes with a standalone version and a version with built-in SideStore. [Please read the install guide here](https://livecontainer.github.io/docs/installation)**\n\nIf you encounter any issue please [read our FAQ here](https://livecontainer.github.io/docs/faq)\n\n### Standalone \n\n\n\nStable\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNightly\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n### LiveContainer+SideStore\n|Stable|Nightly|\n|:-:|:-:|\n|||\n\n\n## Requirements\n\n- iOS/iPadOS 15+\n   + Multitasking requires iOS/iPadOS 16.0+\n- AltStore 2.0+ / SideStore 0.6.0+\n\n\n# Features & Guides\n\n### Installing Apps\n- Open LiveContainer, tap the plus icon in the upper right hand corner and select IPA files to install.\n- Choose the app you want to open in the next launch.\n- You can long-press the app to manage it.\n\n### [Add Apps to Home Screen](https://livecontainer.github.io/docs/guides/add-to-home-screen)\n\n### [Multiple LiveContainers](https://livecontainer.github.io/docs/guides/multiple-livecontainers)\nUsing multiple LiveContainers allows you to run multiples different apps simultaneously, with *almost* seamless data transfer between the LiveContainers.\n\n### [Multitasking](https://livecontainer.github.io/docs/guides/multitask)\nYou can now launch multiple apps simultaneously in in-app virtual windows. These windows can be resized, scaled, and even displayed using the native Picture-in-Picture (PiP) feature. On iPads, apps can run in native window mode, displaying each app in a separate system window. And if you wish, you can choose to run apps in multitasking mode by default in settings.\n\nTo use multitasking, hold its banner and tap **\"Multitask\"**. You can also make Multitask the default launch mode in settings.\n\n>[!Note]\n>1. To use multitasking, ensure you select **\"Keep App Extensions\"** when installing via SideStore/AltStore.  \n>2. If you want to enable JIT for multitasked apps, you’ll need a JIT enabler that supports attaching by PID. (StikDebug)\n\n### [JIT Support](https://livecontainer.github.io/docs/guides/jit-support)\n### [Installing external tweaks](https://livecontainer.github.io/docs/guides/tweaks)\n### [Multiple Containers/External Containers](https://livecontainer.github.io/docs/guides/containers-and-external-data)\n### [Hiding Apps](https://livecontainer.github.io/docs/guides/lock-app)\n\n### Fix File Picker & Local Notification\nSome apps may experience issues with their file pickers or not be able to apply for notification permission in LiveContainer. To resolve this, enable \"Fix File Picker\" & \"Fix Local Notifications\" accordingly in the app-specific settings.\n\n### \"Open In App\" Support\n- You can simply share a URL or a file to app simply by using iOS's native share sheet. In share sheet, select LiveContainer, and LiveContainer will ask you which app you'd like to open that URL/file in.\n- What's more, you also can tap the link icon in the top-right corner of the \"Apps\" tab and input the URL. LiveContainer will detect the appropriate app and ask if you want to launch it.\n\n## Compatibility\nUnfortunately, not all apps work in LiveContainer, so we have a [compatibility list](https://github.com/LiveContainer/LiveContainer/labels/compatibility) to tell if there is apps that have issues. If they aren't on this list, then it's likely going run. However, if it doesn't work, please make an [issue](https://github.com/LiveContainer/LiveContainer/issues/new/choose) about it.\n\n## Building\nOpen Xcode, edit `DEVELOPMENT_TEAM[config=Debug]` in `xcconfigs/Global.xcconfig` to your team id and compile.\n\n## Project structure\n### Main executable\n- Core of LiveContainer\n- Contains the logic of setting up guest environment and loading guest app.\n- If no app is selected, it loads LiveContainerSwiftUI.\n\n### LiveContainerSwiftUI\n- SwiftUI rewrite of LiveContainerUI (by @hugeBlack)\n- Language file `Localizable.xcstrings` is in here for multilingual support. To help us translate LiveContainer, please visit [our crowdin project](https://crowdin.com/project/livecontainer)\n\n### MultitaskSupport\n- Contains the implementation of multitasking feature.\n- Based on [FrontBoardAppLauncher](https://github.com/khanhduytran0/FrontBoardAppLauncher)\n\n### SideStore\n- Supporting code for SideStore's app refreshing integration\n\n### TweakLoader\n- A simple tweak injector, which loads CydiaSubstrate and loads tweaks.\n- Injected to every app you install in LiveContainer.\n\n### codesign\n- Uses Apple's Security.framework to sign apps and tweaks on-device.\n\n## How does it work?\n\n### Patching guest executable\n- Patch `__PAGEZERO` segment:\n  + Change `vmaddr` to `0xFFFFC000` (`0x100000000 - 0x4000`)\n  + Change `vmsize` to `0x4000`\n- Change `MH_EXECUTE` to `MH_DYLIB`.\n- Inject a load command to load `TweakLoader.dylib`\n\n### Patching `@executable_path`\n- Hook `dyld4::APIs::_NSGetExecutablePath`\n- Call `_NSGetExecutablePath`\n- Replace `config.process.mainExecutablePath`\n  - Calculate address of `config.process.mainExecutablePath` using `dyld4::APIs` instance (passed as first parameter)\n  - Use `builtin_vm_protect` or TPRO unlock to make it writable\n  - Replace the address with one we have control of\n- Put the original `dyld4::APIs::_NSGetExecutablePath` back\n\n> Old Method\n>- Call `_NSGetExecutablePath` with an invalid buffer pointer input -> SIGSEGV\n>- Do some [magic stuff](https://github.com/khanhduytran0/LiveContainer/blob/5ef1e6a/main.m#L74-L115) to overwrite the contents of executable_path.\n\n### Patching `NSBundle.mainBundle`\n- This property is overwritten with the guest app's bundle.\n\n### Bypassing Library Validation\n- JIT is optional to bypass codesigning. In JIT-less mode, all executables are signed so this does not apply.\n- Derived from [Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n\n### dlopening the executable\n- Call `dlopen` with the guest app's executable\n- TweakLoader loads all tweaks in the selected folder\n- Find the entry point\n- Jump to the entry point\n- The guest app's entry point calls `UIApplicationMain` and start up like any other iOS apps.\n\n### Multi-Account support & Keychain Semi-Separation\n[128 keychain access groups](./entitlements.xml) are created and LiveContainer allocates them randomly to each container of the same app. So you can create 128 container with different keychain access groups.\n\n## Limitations\n- Entitlements from the guest app are not applied to the host app. This isn't a big deal since sideloaded apps requires only basic entitlements.\n- App Permissions are globally applied.\n- Guest app containers are not sandboxed. This means one guest app can access other guest apps' data.\n- App extensions aren't supported. they cannot be registered because: LiveContainer is sandboxed, SpringBoard doesn't know what apps are installed in LiveContainer, and they take up App ID.\n- Multitasking can be achieved by using multiple LiveContainer and the multitasking feature. However, while we were able to fix physical keyboard input issue on iPadOS (https://github.com/LiveContainer/LiveContainer/issues/524), iPhone Mirroring uses different checks which still broke it (https://github.com/LiveContainer/LiveContainer/issues/793).\n- Remote push notification will not work\n- Querying custom URL schemes might not work(?)\n\n## TODO\n- Use ChOma instead of custom MachO parser\n\n## License\n[GNU Affero General Public License v3.0](https://github.com/LiveContainer/LiveContainer/blob/main/LICENSE)\n\n## Credits\n- [xpn's blogpost: Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n- [LinusHenze's CFastFind](https://github.com/pinauten/PatchfinderUtils/blob/master/Sources/CFastFind/CFastFind.c): [MIT license](https://github.com/pinauten/PatchfinderUtils/blob/master/LICENSE)\n- [litehook](https://github.com/opa334/litehook): [MIT license](https://github.com/opa334/litehook/blob/main/LICENSE)\n- @haxi0 & @m1337v for icon\n- @Vishram1123 for the initial shortcut implementation.\n- @hugeBlack for SwiftUI contribution\n- @Staubgeborener for automatic AltStore/SideStore source updater\n- @fkunn1326 for improved app hiding\n- @slds1 for dynamic color feature\n- @Vishram1123 for iOS 26+ JIT Script Support\n- @StephenDev0 for AltStore source support\n- @SideStore for P12 pasring code\n- @claration for original Security.framework signer implementation\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.kdt.l%21vecontainer.png",
       "tintColor": "000000",
-      "version": "nightly",
+      "version": "3.8.16",
       "versionDate": "2026-10-20",
       "versionDescription": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
       "size": 22029601,
       "versions": [
         {
-          "version": "nightly",
+          "version": "3.8.16",
           "date": "2026-10-20",
           "localizedDescription": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
@@ -45930,29 +46097,6 @@
           "localizedDescription": "@blatants | Scanner – Scan PDF, ID & Docs • Bundle ID: scannerapp.free • Updated to: 2.12.14 • Minimum iOS: 16.4 • Patched • Modifier: Premium…",
           "downloadURL": "https://fastsign.dev/d/v2wl3g9v/blatants/14054-Scanner_%E2%80%93_Scan_PDF,_ID_&_Docs_v2_12_14_Premium_Unlocked_blatant.ipa",
           "size": 130358583
-        }
-      ]
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzle.sideinstaller",
-      "developerName": "FrizzleM",
-      "subtitle": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-      "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
-      "tintColor": "000000",
-      "version": "2.5.0",
-      "versionDate": "2026-12-19",
-      "versionDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-      "size": 12088921,
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-19",
-          "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-          "size": 12088921
         }
       ]
     },
@@ -98669,29 +98813,6 @@
           "localizedDescription": "Madari is a modular media center for all platforms with support for Stremio Addons.",
           "downloadURL": "https://downloads.madari.media/nightly/12626708682/ios/app.ipa",
           "size": 41721988
-        }
-      ]
-    },
-    {
-      "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiii.EnsWilde",
-      "developerName": "YangJiiii",
-      "subtitle": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-      "localizedDescription": "EnsWilde (Mobile)\nEnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.\nIt operates as a standalone on-device application, functioning independently like modern apps. It leverages the sparserestore exploit to write data to files situated outside of the intended restore location.\n\n[!WARNING]\nDISCLAIMER:\nI am not responsible if your device enters a bootloop. Use this software with caution.\nPlease back up your data before using!\n\n\nFeatures\n\nDisable call recording notification sound: Turns off the audible alert when call recording starts.\nChange Apple Wallet background image: Customize the background appearance of Wallet passes/cards.\nEdit MobileGestalt file (advanced): Modify MobileGestalt configuration values (for advanced users).\nChange Passcode background: Customize the numeric keypad appearance using the .passthm interface.\nOn-device patching (no PC required): Operates as a standalone app after the initial setup.\nMore features coming soon: Development is ongoing to introduce additional capabilities.\n\n\nUsage Guides\nApple Wallet Background Guide\nStep-by-step guide for changing Apple Wallet pass/card backgrounds using EnsWilde:\n🔗 https://gist.github.com/YangJiiii/06daf0c2d0fa11002757e501622353ea\n\nPasscode Background Guide\nDetailed instructions on customizing the passcode keypad background using .passthm:\n🔗 https://gist.github.com/YangJiiii/67c6323cf4b7fd8487fcd6e2c8fb4233\n\nGetting Your .mobiledevicepairing File (Impactor)\nEnsWilde uses Impactor to automatically handle pairing.\n🔗 https://github.com/khcrysalis/Impactor\nSteps\n\nDownload and open Impactor on your computer.\nConnect your iPhone or iPad via USB.\nIn Impactor, select EnsWilde.\nClick Import.\nImpactor will automatically generate and inject the required pairing data.\n\nNo manual export or file transfer is required.\n\nSetting Up VPN\n\nDownload LocaldevVPN from the iOS App Store.\nEnable the VPN inside the app.\nLaunch EnsWilde.\n\n\nCredits\nSpecial thanks to the following for their contributions and support:\n\nCarrot1211: For cheering me on and supporting me during development\n@khanhduytran0: SparseBox\n@Little_34306: Original concept for \"Disable Call Recording\"\n@SideStore team: idevice and C bindings from StikDebug\n@JJTech0130: SparseRestore and backup exploit\n@hanakim3945: bl_sbx exploit files and writeup\n@Lakr233: BBackupp\n@libimobiledevice: Underlying communication libraries\n@PoomSmart: MobileGestalt dump\n@paragonarsi: Apple Wallet Get\n@iTechExpert21: Hide Dynamic Island\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.yangjiii.EnsWilde.png",
-      "tintColor": "000000",
-      "version": "3.1.3",
-      "versionDate": "2026-10-14",
-      "versionDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-      "size": 13591314,
-      "versions": [
-        {
-          "version": "3.1.3",
-          "date": "2026-10-14",
-          "localizedDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-          "size": 13591314
         }
       ]
     },
