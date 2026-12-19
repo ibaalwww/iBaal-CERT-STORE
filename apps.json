@@ -710,7 +710,7 @@
     },
     {
       "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "bundleIdentifier": "com.frizzle.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
@@ -1357,12 +1357,19 @@
       "localizedDescription": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/ichitaso-regitela.png",
       "tintColor": "#007AFF",
-      "version": "1.1.0",
-      "versionDate": "2026-12-13T21:39:13Z",
-      "versionDescription": "## What's New in 1.1.0\r\n\r\n- **Call Recording Tone**: a new tweak that replaces the tones iOS plays when call recording starts and stops with silence of the same length. It works sideloaded on iOS 26 and 27 through the hotd0g sandbox escape, and on jailbroken devices (call recording itself needs iOS 18.1). iOS 27 sideloaded and jailbreak are tested; iOS 26 sideloaded is not tested yet. The silenced tones are locked so iOS can't rebuild them on a restart; the originals are backed up and can be restored. Some places require everyone on a call to be told it is recorded - use this only where that's allowed.\r\n- **Browse the mobile home**: sideloaded on iOS 26 and 27 you can open /var/mobile's Containers, Media and Library, reached read-write through the hotd0g sandbox escape, even when iCloud Drive is off. App containers are listed by name in the Containers section. iOS 27 is tested; iOS 26 sideloaded is not tested yet.\r\n- **File viewers**: files open in a viewer that fits them - text editor",
-      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
-      "size": 4098466,
+      "version": "1.1.1",
+      "versionDate": "2026-12-19T14:19:51Z",
+      "versionDescription": "- Mach-O viewer: CPU, platform and minimum OS, code signature, entitlements, linked libraries and segments for executables and dylibs\r\n- Extract tar, gz, bz2, xz, deb and other archives, not just zip\r\n- Minor fixes",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+      "size": 4147230,
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-19T14:19:51Z",
+          "localizedDescription": "- Mach-O viewer: CPU, platform and minimum OS, code signature, entitlements, linked libraries and segments for executables and dylibs\r\n- Extract tar, gz, bz2, xz, deb and other archives, not just zip\r\n- Minor fixes",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+          "size": 4147230
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-13T21:39:13Z",
@@ -1425,13 +1432,6 @@
           "localizedDescription": "## What's New\r\n\r\n### Browse\r\n- Long-press a file or folder to rename, copy, move, compress or share it. Zip files can be extracted.\r\n- Paste a copied or moved item from the ••• menu (within the same container).\r\n- Search bar at the top of folders and Containers.\r\n- App containers show the app's icon.\r\n\r\n### Tweaks\r\n- **Charge Limit**, **Always On Display** and **Tap to Wake**: add the option to Settings on devices that don't have it. Reboot to apply. A tweak is hidden when the device already has the feature.\r\n- Region: added Vietnam (VN/A).\r\n\r\n### Fixes\r\n- Advanced: a newline or space at the end of the Target Path no longer breaks it.\r\n\r\n> [!NOTE]\r\n> The new tweaks were tested on iOS 26. On iOS 27, whether they stay after a reboot on a device without the feature hasn't been confirmed yet.",
           "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.2/Regitela_1.0.2.ipa",
           "size": 3584428
-        },
-        {
-          "version": "1.0.1",
-          "date": "2026-11-12T06:25:19Z",
-          "localizedDescription": "> [!IMPORTANT]\r\n> Install the IPA with [Impactor](https://github.com/claration/impactor/releases). Regitela does not work when installed with Sideloadly, because Sideloadly signs the app without its App Group.\r\n\r\n- **Region**: choose the target region from a list instead of US only: US, JP, CN, HK, TW, KR, GB, DE, FR, CA, AU, SG and IN (#2). As before, only the RegionInfo key the device already has is changed, and Restore Original returns to the values from before the first change.\r\n\r\nSupports iOS 26.0 - 26.7.2 and 27.0 - 27.2 (Supervised Mode, Region and Browse need iOS 27).\r\n\r\nBased on [worse_query](https://github.com/forcequitOS/worse_query) by forcequit. GPL-3.0.",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.1/Regitela_1.0.1.ipa",
-          "size": 3533022
         }
       ]
     },
@@ -2729,12 +2729,19 @@
       "localizedDescription": "Telegram-iOS",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/regramdev-regram-ios.png",
       "tintColor": "#007AFF",
-      "version": "13.5-b34672",
-      "versionDate": "2026-12-14T11:45:29Z",
-      "versionDescription": "## 更新内容\n\n### 问题修复\n- **重签 / 企业签包启动闪退**：\n  - 放宽 iOS 侧 `PasscodeEnvironment.configure` 对已授权 App Group 标识符的校验（允许不带 `\"group.\"` 前缀的非空已授权标识），并在 `RGAppGroupIdentifier` 中过滤空 Bundle ID 与空授权候选，修复重签/企业签包冷启动即触发 `invalidAppGroupIdentifier` 崩溃的问题。\n- **频道开启 ReSieve 向上翻页卡死（#48）**：\n  - 使用显式过滤刷新标记与 `beforeNext` 追踪的 overlay 版本替代竞态刷新 token，收紧纯过滤刷新的跳过条件（核对 `locationInput`、`isLoading`、`earlierId`、`laterId`、`holeEarlier`、`holeLater`、`anchorIndex` 及过滤统计），防止 `listView.opaqueTransactionState` 停滞。\n  - `.FillHole` 补洞期间不再挂载异步过滤刷新与 ReSieve 预处理，修复补洞 location ID 冲突并保留有界窗口扩张；限制双向导航窗口扩张上限并将 ReSieve `.historyView` 缓存容量提升至 `1024`。\n  - 修复高卡片同时触达上下边缘及 `laterId == nil` 时向上翻页被拉回最新端或死锁的问题，支持边缘再次拖动时重新触发分页。\n- **ReSieve 10,000 条上限死锁、去重与卡顿修复（#48、#49）**：\n  - 达到 10,000 条样本上限时（自动收集或手动纠错保存），自动按时间轮换清理最早的「待确认」记录，**绝不自动删除已确认纠错**；仅当全部 10,000 条均为已确认记录时才提示容量已满。\n  - 同一会话内重复命中的相同文本/按钮自动合并去重并递增命中次数（列表展示 `×N`），不再重复生成大量文件。\n  - 过滤记录页改为内存增量更新（保存、删除、左滑确认、批量确认及开关切换均不再全量重载磁盘 10,000 条文件），消除点击确认时的明显卡顿。\n\n### 功能改进\n- **ReSieve 批量管理、纠错范围与按会话记录控制（#48、#49）**",
-      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34672/Reza-13.5-b34672.ipa",
-      "size": 133504751,
+      "version": "13.5-b34673",
+      "versionDate": "2026-12-19T14:01:39Z",
+      "versionDescription": "## 更新内容\n\n### 新功能与模型更新\n\n- **ReSieve 升级至 1.6.0**：\n  - 更新为 `2026-12-19.1` 模型权重（判定阈值 `0.96`，最大转换误差 `0.001088`，Core ML SHA-256 `07a2f5a873ccce02cf904def25d1e62c7bd40c4fce38ee95cf32bdb32896a1c7`），显著收敛入群验证、欢迎消息、新闻来源标注、开源分享与去广告讨论等高频误杀。\n- **Cloudflare AltStore / SideStore 软件源与自动更新备用源（#61）**：\n  - 上线官方 AltStore / SideStore v2 软件源：`https://reza.vki.im/source.json`（一键导入页 `https://reza.vki.im`），在 **设置 → Reza Pro → 管理与工具 → Reza 更新** 页面提供「添加到 AltStore / SideStore 源」与「复制源地址」入口。\n  - 当 GitHub API 触发 403/429 限流或网络不可达时，应用内更新器自动回退至 Cloudflare 备用源（`https://reza.vki.im/update/latest.json`）及镜像下载，全程保持完整字节大小与 SHA-256 校验。\n- **不活跃群组与频道一键清理（#61）**：\n  - 新增 **设置 → Reza Pro → 管理与工具 → 不活跃群组与频道清理**（支持全局设置搜索与深链 `tg://rg/settings?page=inactiveChats`）。\n  - 支持按 30/90/180/365 天、群组/频道与归档筛选，内置**服务端核验**（分批只读核对真实最新消息时间、未读数与成员状态）、点击直达会话检查、安全全选与批量退出；退出本人创建的群组或频道时绝不会全员解散。\n- **受保护会话强制转发（#60）**：\n  - 开启「允许保存受保护内容」后，禁止转发频道/群聊的长按菜单与多选底栏提供「强制转发」与「保存到收藏夹」。\n  - 在本地拉取并克隆媒体到新本地资源，保留相册分组、格式实体、剧透与文字说明并以全新消息重发（严格排除阅后即焚私密媒体）。\n- **ReSieve 批量标为正常与",
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
+      "size": 133439467,
       "versions": [
+        {
+          "version": "13.5-b34673",
+          "date": "2026-12-19T14:01:39Z",
+          "localizedDescription": "## 更新内容\n\n### 新功能与模型更新\n\n- **ReSieve 升级至 1.6.0**：\n  - 更新为 `2026-12-19.1` 模型权重（判定阈值 `0.96`，最大转换误差 `0.001088`，Core ML SHA-256 `07a2f5a873ccce02cf904def25d1e62c7bd40c4fce38ee95cf32bdb32896a1c7`），显著收敛入群验证、欢迎消息、新闻来源标注、开源分享与去广告讨论等高频误杀。\n- **Cloudflare AltStore / SideStore 软件源与自动更新备用源（#61）**：\n  - 上线官方 AltStore / SideStore v2 软件源：`https://reza.vki.im/source.json`（一键导入页 `https://reza.vki.im`），在 **设置 → Reza Pro → 管理与工具 → Reza 更新** 页面提供「添加到 AltStore / SideStore 源」与「复制源地址」入口。\n  - 当 GitHub API 触发 403/429 限流或网络不可达时，应用内更新器自动回退至 Cloudflare 备用源（`https://reza.vki.im/update/latest.json`）及镜像下载，全程保持完整字节大小与 SHA-256 校验。\n- **不活跃群组与频道一键清理（#61）**：\n  - 新增 **设置 → Reza Pro → 管理与工具 → 不活跃群组与频道清理**（支持全局设置搜索与深链 `tg://rg/settings?page=inactiveChats`）。\n  - 支持按 30/90/180/365 天、群组/频道与归档筛选，内置**服务端核验**（分批只读核对真实最新消息时间、未读数与成员状态）、点击直达会话检查、安全全选与批量退出；退出本人创建的群组或频道时绝不会全员解散。\n- **受保护会话强制转发（#60）**：\n  - 开启「允许保存受保护内容」后，禁止转发频道/群聊的长按菜单与多选底栏提供「强制转发」与「保存到收藏夹」。\n  - 在本地拉取并克隆媒体到新本地资源，保留相册分组、格式实体、剧透与文字说明并以全新消息重发（严格排除阅后即焚私密媒体）。\n- **ReSieve 批量标为正常与",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
+          "size": 133439467
+        },
         {
           "version": "13.5-b34672",
           "date": "2026-12-14T11:45:29Z",
@@ -2797,13 +2804,6 @@
           "localizedDescription": "## 更新内容\n\n- 支持的 iPhone 上，ReSieve 使用 Neural Engine 快速识别明确正常的文本，广告候选继续由 CPU 复核。\n- 减少长消息的重复分词和窗口计算，进入聊天或查看置顶时优先处理当前内容。低电量或严重发热时沿用节流策略。\n\n## 构建与验证\n\n- iPhone 16 Pro 的独立诊断应用对照了同一批 939 条样本。919 条触发模型的消息，单条处理耗时中位数从 59.10 ms 降至 9.98 ms，过滤结果一致。\n- Xcode 27.1 本地 arm64 Release 构建通过，目标为 `//Telegram:Regram`。80 项过滤模块测试和 86 项项目检查通过。\n- 主应用和六个扩展通过严格 ad-hoc 签名、三语与模型资源、12 份匹配 dSYM 校验。七个 Bundle 的安装身份、entitlements 与 URL schemes 和 b34662 一致。\n\n应用构建提交为 `2a1be5a8b1b3d97f23d851ceaf28fcf253f69ff5`。发布标签指向包含发布文档的提交，IPA 沿用已验证的构建产物。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | ---: | --- |\n| `Regram-13.2-b34663.ipa` | 103770565 | `cbe79789a1176eccf539e93edd3298df1ec400b6566265fa24afc9ae19da62e8` |",
           "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34663/Regram-13.2-b34663.ipa",
           "size": 103770565
-        },
-        {
-          "version": "13.2-b34662",
-          "date": "2026-11-16T15:10:19Z",
-          "localizedDescription": "## 更新内容\n\n- 加快 ReSieve 在主页、置顶和聊天内容中的过滤反馈：模型推理与刷新分开，明确规则和已有结果先处理，减少排队等待。\n- 已完成的模型判断可以跨重启复用，消息变化或缓存失效后重新识别；人工纠正仍优先，缓存文件不保存消息正文。\n- 已确认样本增加索引，减少启动时对待确认记录的读取，保留原有记录、纠错和导出格式。\n- 复用相同模型窗口，控制缓存占用，减少重复计算，保留低电量与热状态调度。\n- 修正样本页连续刷新时，旧的异步结果覆盖新记录的问题。\n\n## 构建与验证\n\n- Xcode 27.1，完整 `//Telegram:Regram` arm64 Release 本地构建通过。\n- 78 项过滤模块测试、86 项项目检查，以及过滤桥接、主页预览、排队和重启专项回归通过。\n- 主应用、六个扩展、严格 ad-hoc 签名、三语与模型资源、12 份匹配 dSYM 校验通过。\n- 七个 Bundle 的安装身份、完整 entitlements 和 URL schemes 与 b34661 一致。\n\n应用构建源码：`479c438d7ffabaafdc4877aa5cfc35b41cdd3523`。Release 所在提交仅追加验证与发布文档，安装包沿用该构建产物。\n\n文件：`Regram-13.2-b34662.ipa`  \n大小：`103770926` 字节  \nSHA-256：`2c8d723dda129a33a07bf8838ffb965abb189a14a33760eb0fda23a6ffdc9f03`",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34662/Regram-13.2-b34662.ipa",
-          "size": 103770926
         }
       ]
     },
@@ -3424,7 +3424,7 @@
     },
     {
       "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiiii.enswilde",
+      "bundleIdentifier": "com.yangjiii.EnsWilde",
       "developerName": "YangJiiii",
       "subtitle": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and i",
       "localizedDescription": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.",
@@ -12328,12 +12328,19 @@
       "localizedDescription": "Air by herbrine8403",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.air-devs.air-4b7ef4e2f050.png",
       "tintColor": "#007AFF",
-      "version": "da5602eb922d6bc56af4b3576412132edd77e4f0",
-      "versionDate": "2026-12-19T12:43:12Z",
+      "version": "5f6879fb294ff00c655d3eb9ba8e4365686eff02",
+      "versionDate": "2026-12-19T13:58:40Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-da5602eb922d6bc56af4b3576412132edd77e4f0-8b696bdd2820.ipa",
-      "size": 255596969,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-5f6879fb294ff00c655d3eb9ba8e4365686eff02-80a18e131025.ipa",
+      "size": 239058846,
       "versions": [
+        {
+          "version": "5f6879fb294ff00c655d3eb9ba8e4365686eff02",
+          "date": "2026-12-19T13:58:40Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-5f6879fb294ff00c655d3eb9ba8e4365686eff02-80a18e131025.ipa",
+          "size": 239058846
+        },
         {
           "version": "da5602eb922d6bc56af4b3576412132edd77e4f0",
           "date": "2026-12-19T12:43:12Z",
@@ -12396,13 +12403,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-87bb2c86c3607932c583b308f136f39a053c70b6-e04a1682f0e8.ipa",
           "size": 252632509
-        },
-        {
-          "version": "8bc784897fe573ca1d76df7971c0b8eb63e4c1b3",
-          "date": "2026-10-07T02:20:08Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-8bc784897fe573ca1d76df7971c0b8eb63e4c1b3-6ef14181f68c.ipa",
-          "size": 252632830
         }
       ]
     },
@@ -14816,6 +14816,150 @@
           "localizedDescription": "",
           "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
           "size": 701527656
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "SideInstaller by FrizzleM",
+      "localizedDescription": "SideInstaller by FrizzleM",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
+      "tintColor": "#FF2D55",
+      "version": "2.5.0",
+      "versionDate": "2026-12-10T11:15:15Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+      "size": 12088921,
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-10T11:15:15Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.5.0-0f684287ff18.ipa",
+          "size": 12088921
+        },
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T09:15:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.2-fefb1eb935a8.ipa",
+          "size": 12014652
+        },
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
+          "size": 11996821
+        },
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30T22:11:26Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
+          "size": 11989802
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-11-16T18:27:35Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
+          "size": 10860622
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-11-12T20:00:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.1-7637cdf901bf.ipa",
+          "size": 10770716
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-12T16:22:11Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.0.0-f07738dc8bd1.ipa",
+          "size": 10634541
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-09T17:55:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v1.7.0-47b88cb666a4.ipa",
+          "size": 10739837
+        },
+        {
+          "version": "1.6.5",
+          "date": "2026-11-02T22:21:12Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.5/SideInstaller.ipa",
+          "size": 10380171
+        },
+        {
+          "version": "1.6.4",
+          "date": "2026-10-31T14:30:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v1.6.4/SideInstaller.ipa",
+          "size": 10345806
+        }
+      ]
+    },
+    {
+      "name": "EnsWilde",
+      "bundleIdentifier": "com.yangjiiii.enswilde",
+      "developerName": "YangJiiii",
+      "subtitle": "EnsWilde by YangJiiii",
+      "localizedDescription": "EnsWilde by YangJiiii",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/EnsWilde-icon.png",
+      "tintColor": "#FF9900",
+      "version": "EnsWilde3.1.3",
+      "versionDate": "2026-02-25T15:28:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+      "size": 13591314,
+      "versions": [
+        {
+          "version": "EnsWilde3.1.3",
+          "date": "2026-02-25T15:28:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        },
+        {
+          "version": "EnsWilde3.1.3",
+          "date": "2026-02-25T15:28:02Z",
+          "localizedDescription": "# EnsWilde v3.1.3 ## Updates - You can now download DDI, fully resolving all DDI-related issues (updated via Settings) ## Features - Added an option to hide the Dynamic Island in Theme UI *(A device restart is required for this feature to take effect)* - Added Feature Flags for in-app functionalities *(A device restart is required for this feature to take effect)* - zpatch Custom no longer requires a password ## Guides - Updated the guide for obtaining default passcode files and Apple Wallet files *(You will need a Mac or a device that can receive AirDrop)* *(The guide is available in Settings)*",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "size": 13591314
+        },
+        {
+          "version": "EnsWilde3.1.2",
+          "date": "2026-02-01T14:58:19Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.2/EnsWilde.ipa",
+          "size": 13615407
+        },
+        {
+          "version": "EnsWilde3.1.1",
+          "date": "2026-01-22T11:37:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.1/EnsWilde.ipa",
+          "size": 13564791
+        },
+        {
+          "version": "EnsWilde3.1",
+          "date": "2026-01-19T15:53:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1/EnsWilde.ipa",
+          "size": 13311776
+        },
+        {
+          "version": "EnsWilde3.0",
+          "date": "2026-01-18T07:14:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.0/EnsWilde.ipa",
+          "size": 12773718
         }
       ]
     },
@@ -45983,29 +46127,6 @@
           "localizedDescription": "@blatants | Scanner – Scan PDF, ID & Docs • Bundle ID: scannerapp.free • Updated to: 2.12.14 • Minimum iOS: 16.4 • Patched • Modifier: Premium…",
           "downloadURL": "https://fastsign.dev/d/v2wl3g9v/blatants/14054-Scanner_%E2%80%93_Scan_PDF,_ID_&_Docs_v2_12_14_Premium_Unlocked_blatant.ipa",
           "size": 130358583
-        }
-      ]
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzle.sideinstaller",
-      "developerName": "FrizzleM",
-      "subtitle": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-      "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
-      "tintColor": "000000",
-      "version": "2.5.0",
-      "versionDate": "2026-12-19",
-      "versionDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-      "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-      "size": 12088921,
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-19",
-          "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
-          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-          "size": 12088921
         }
       ]
     },
@@ -98699,29 +98820,6 @@
           "localizedDescription": "Madari is a modular media center for all platforms with support for Stremio Addons.",
           "downloadURL": "https://downloads.madari.media/nightly/12626708682/ios/app.ipa",
           "size": 41721988
-        }
-      ]
-    },
-    {
-      "name": "EnsWilde",
-      "bundleIdentifier": "com.yangjiii.EnsWilde",
-      "developerName": "YangJiiii",
-      "subtitle": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-      "localizedDescription": "EnsWilde (Mobile)\nEnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.\nIt operates as a standalone on-device application, functioning independently like modern apps. It leverages the sparserestore exploit to write data to files situated outside of the intended restore location.\n\n[!WARNING]\nDISCLAIMER:\nI am not responsible if your device enters a bootloop. Use this software with caution.\nPlease back up your data before using!\n\n\nFeatures\n\nDisable call recording notification sound: Turns off the audible alert when call recording starts.\nChange Apple Wallet background image: Customize the background appearance of Wallet passes/cards.\nEdit MobileGestalt file (advanced): Modify MobileGestalt configuration values (for advanced users).\nChange Passcode background: Customize the numeric keypad appearance using the .passthm interface.\nOn-device patching (no PC required): Operates as a standalone app after the initial setup.\nMore features coming soon: Development is ongoing to introduce additional capabilities.\n\n\nUsage Guides\nApple Wallet Background Guide\nStep-by-step guide for changing Apple Wallet pass/card backgrounds using EnsWilde:\n🔗 https://gist.github.com/YangJiiii/06daf0c2d0fa11002757e501622353ea\n\nPasscode Background Guide\nDetailed instructions on customizing the passcode keypad background using .passthm:\n🔗 https://gist.github.com/YangJiiii/67c6323cf4b7fd8487fcd6e2c8fb4233\n\nGetting Your .mobiledevicepairing File (Impactor)\nEnsWilde uses Impactor to automatically handle pairing.\n🔗 https://github.com/khcrysalis/Impactor\nSteps\n\nDownload and open Impactor on your computer.\nConnect your iPhone or iPad via USB.\nIn Impactor, select EnsWilde.\nClick Import.\nImpactor will automatically generate and inject the required pairing data.\n\nNo manual export or file transfer is required.\n\nSetting Up VPN\n\nDownload LocaldevVPN from the iOS App Store.\nEnable the VPN inside the app.\nLaunch EnsWilde.\n\n\nCredits\nSpecial thanks to the following for their contributions and support:\n\nCarrot1211: For cheering me on and supporting me during development\n@khanhduytran0: SparseBox\n@Little_34306: Original concept for \"Disable Call Recording\"\n@SideStore team: idevice and C bindings from StikDebug\n@JJTech0130: SparseRestore and backup exploit\n@hanakim3945: bl_sbx exploit files and writeup\n@Lakr233: BBackupp\n@libimobiledevice: Underlying communication libraries\n@PoomSmart: MobileGestalt dump\n@paragonarsi: Apple Wallet Get\n@iTechExpert21: Hide Dynamic Island\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.yangjiii.EnsWilde.png",
-      "tintColor": "000000",
-      "version": "3.1.3",
-      "versionDate": "2026-10-14",
-      "versionDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-      "size": 13591314,
-      "versions": [
-        {
-          "version": "3.1.3",
-          "date": "2026-10-14",
-          "localizedDescription": "EnsWilde (Mobile) EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version…",
-          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-          "size": 13591314
         }
       ]
     },
