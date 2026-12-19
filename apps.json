@@ -1807,12 +1807,19 @@
       "localizedDescription": "iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkSword kernel primitive.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kolbicz-cyanide.png",
       "tintColor": "#007AFF",
-      "version": "1.42.0-test1",
-      "versionDate": "2026-12-18T22:41:31Z",
-      "versionDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.42.0 test 1 (build 1042001)\n\n**Test build for [#28](https://github.com/kolbicz/Cyanide/issues/28), not an update.** The update check and AltStore keep offering 1.42.0. Only install it if you were asked to.\n\nSame as [1.42.0](https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0), plus:\n\n- **Edited system files keep their data-protection class.** Cyanide replaced a file by writing a temp file and renaming it over the original. The temp file got the app's default class (readable only after the first unlock), so files that system services read during boot became unreadable until then. For the MobileGestalt cache this meant MobileGestaltHelper hit `Operation not permitted`, treated the cache as invali",
-      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test1/Cyanide-1.42.0.ipa",
-      "size": 9887890,
+      "version": "1.42.0-test2",
+      "versionDate": "2026-12-19T01:09:22Z",
+      "versionDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.42.0 test 2 (build 1042002)\n\n**Test build for [#28](https://github.com/kolbicz/Cyanide/issues/28), not an update.** The update check and AltStore keep offering 1.42.0. Only install it if you were asked to.\n\nSame as [test 1](https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0-test1), plus:\n\n- **The MobileGestalt cache is now written in place** ([#29](https://github.com/kolbicz/Cyanide/pull/29) by @nildeveloper). Instead of a temp file renamed over the cache, the existing file is rewritten, so it keeps its data-protection class and all other metadata. The write checks the file still holds the backed-up bytes, trims only after the full payload is written, reads the result back, and restores the pr",
+      "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test2/Cyanide-1.42.0.ipa",
+      "size": 7391420,
       "versions": [
+        {
+          "version": "1.42.0-test2",
+          "date": "2026-12-19T01:09:22Z",
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.42.0 test 2 (build 1042002)\n\n**Test build for [#28](https://github.com/kolbicz/Cyanide/issues/28), not an update.** The update check and AltStore keep offering 1.42.0. Only install it if you were asked to.\n\nSame as [test 1](https://github.com/kolbicz/Cyanide/releases/tag/v1.42.0-test1), plus:\n\n- **The MobileGestalt cache is now written in place** ([#29](https://github.com/kolbicz/Cyanide/pull/29) by @nildeveloper). Instead of a temp file renamed over the cache, the existing file is rewritten, so it keeps its data-protection class and all other metadata. The write checks the file still holds the backed-up bytes, trims only after the full payload is written, reads the result back, and restores the pr",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test2/Cyanide-1.42.0.ipa",
+          "size": 7391420
+        },
         {
           "version": "1.42.0-test1",
           "date": "2026-12-18T22:41:31Z",
@@ -1875,13 +1882,6 @@
           "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.31.0\n\nFixes for the install queue, CarPlay without Siri and Arrange Pages.\n\n## Fixed\n\n- **Re-apply button (↻ in Packages):** it now also appears after reopening Cyanide, and puts every applied tweak back in the queue, including the ones still active from an earlier session. Before, those could only be applied again after a respring.\n- **CarPlay without Siri in the queue:** it no longer stays pending forever. Before, the queue never emptied, applying it did nothing, and removing the package made the whole queue (with its Already Active list) disappear. Adding the package now goes through the queue once like any other: with a car connected it also lifts the Siri lock-out, otherwise it is simply turne",
           "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.31.0/Cyanide-1.31.0.ipa",
           "size": 7081563
-        },
-        {
-          "version": "1.30.0",
-          "date": "2026-11-21T21:37:01Z",
-          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`.\n> **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement.\n> Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices)\n\n# Cyanide 1.30.0\n\nCarPlay without Siri, and the results of a full review of the app: safer writes, fewer crashes, and a lot of small things that now do what they say.\n\n## New\n\n- **CarPlay without Siri** (package, off until you turn it on): since iOS 18, CarPlay shows \"CarPlay Not Available — To use CarPlay, enable Siri\" while Siri is off. This lifts that screen, and Siri stays off. It is applied per connection: with the **CarPlay** Control Center button (iOS 18), the **CarPlay without Siri** Shortcuts action, a `cyanide://carplay` link, or Run while the car is connected. For hands-free use, create a Shortcuts automation **CarPlay → Connects → Run Immediately** with that action. It needs kernel access from an e",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.30.0/Cyanide-1.30.0.ipa",
-          "size": 7080735
         }
       ]
     },
@@ -6699,12 +6699,19 @@
       "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.2.9-build274",
-      "versionDate": "2026-12-18T07:05:18Z",
+      "version": "1.2.10-build279",
+      "versionDate": "2026-12-19T01:00:17Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build274/ALink-Apps-Plus-1.2.9-build274.ipa",
-      "size": 579193870,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build279/ALink-Apps-Plus-1.2.10-build279.ipa",
+      "size": 579224459,
       "versions": [
+        {
+          "version": "1.2.10-build279",
+          "date": "2026-12-19T01:00:17Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.10-build279/ALink-Apps-Plus-1.2.10-build279.ipa",
+          "size": 579224459
+        },
         {
           "version": "1.2.9-build274",
           "date": "2026-12-18T07:05:18Z",
@@ -6767,13 +6774,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.3-build250/ALink-Apps-Plus-1.2.3-build250.ipa",
           "size": 578893342
-        },
-        {
-          "version": "1.2.2-build249",
-          "date": "2026-12-13T02:15:03Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.2-build249/ALink-Apps-Plus-1.2.2-build249.ipa",
-          "size": 578894044
         }
       ]
     },
