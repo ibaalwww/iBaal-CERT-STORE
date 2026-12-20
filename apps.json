@@ -10181,17 +10181,17 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
       "version": "2.8.0",
-      "versionDate": "2026-12-20T10:53:07Z",
+      "versionDate": "2026-12-20T12:28:24Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
-      "size": 14196145,
+      "size": 14257703,
       "versions": [
         {
           "version": "2.8.0",
-          "date": "2026-12-20T10:53:07Z",
+          "date": "2026-12-20T12:28:24Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
-          "size": 14196145
+          "size": 14257703
         },
         {
           "version": "2.7.0",
