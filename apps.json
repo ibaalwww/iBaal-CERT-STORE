@@ -14639,12 +14639,19 @@
       "localizedDescription": "Xenios XBOX360 emulator port for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
       "tintColor": "#FF5733",
-      "version": "release-v2.4.4-build-12561",
-      "versionDate": "2026-12-20T07:46:22Z",
+      "version": "release-v2.4.5-build-12570",
+      "versionDate": "2026-12-20T11:23:09Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.4-build-12561-e6b9b3782f3a.ipa",
-      "size": 46424308,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.5-build-12570-31704d7631d6.ipa",
+      "size": 46836401,
       "versions": [
+        {
+          "version": "release-v2.4.5-build-12570",
+          "date": "2026-12-20T11:23:09Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.5-build-12570-31704d7631d6.ipa",
+          "size": 46836401
+        },
         {
           "version": "release-v2.4.4-build-12561",
           "date": "2026-12-20T07:46:22Z",
@@ -14707,13 +14714,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12426-07e884ae17fe.ipa",
           "size": 46116679
-        },
-        {
-          "version": "release-v2.3.5-build-12326",
-          "date": "2026-11-26T14:30:13Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.3.5-build-12326-d5f30d9cf8d7.ipa",
-          "size": 41096850
         }
       ]
     },
@@ -14999,12 +14999,19 @@
       "localizedDescription": "Nightly builds from 8 Oct 2026 use a new iOS app identifier and install alongside older ARMSX2 iOS nightlies. Copy your saves to ARMSX2 Nightly with the Files app.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ARMSX2-icon.png",
       "tintColor": "#1B1280",
-      "version": "Nightly-2026.12.14",
-      "versionDate": "2026-12-14T05:14:54Z",
+      "version": "Nightly-2026.12.20",
+      "versionDate": "2026-12-20T11:08:48Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.12.14-0bd05695c95e.ipa",
-      "size": 42483616,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.12.20-81ef4afd57a9.ipa",
+      "size": 43185569,
       "versions": [
+        {
+          "version": "Nightly-2026.12.20",
+          "date": "2026-12-20T11:08:48Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.12.20-81ef4afd57a9.ipa",
+          "size": 43185569
+        },
         {
           "version": "Nightly-2026.12.14",
           "date": "2026-12-14T05:14:54Z",
@@ -15067,13 +15074,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/armsx2-nightly-Nightly-2026.11.20-73c26362521f.ipa",
           "size": 40427581
-        },
-        {
-          "version": "Nightly-2026.11.14",
-          "date": "2026-11-14T15:41:20Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/armsx2-nightly-Nightly-2026.11.14-d278d980f9b8.ipa",
-          "size": 40717380
         }
       ]
     },
