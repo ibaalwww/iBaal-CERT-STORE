@@ -2267,12 +2267,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "2.6",
-      "versionDate": "2026-12-20T11:53:36Z",
-      "versionDescription": "# ✨ Samae 2.6\r\n\r\n## 🧩 New tool — UIKit\r\n- Private UIKit preference keys, writable per-app or globally, with an app picker that shows real app icons.\r\n- Liquid Glass / Solarium tuning: background fills, specular-highlight and unfocused-border opacity, override sliders and min/max transform thresholds.\r\n- Human-readable names for every key (no raw key strings), fully localized.\r\n\r\n## 🔄 New tool — Software Updates\r\n- softwareupdateservicesd keys grouped into Auto Update, Install & Delay, Version & MDM, Battery & Power, Space & Reserve, Splat & Rollback, SSO & Personalization and Advanced & Testing — with clear named options, fully localized.\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New groups: Display, Device, Intelligence, Dynamic Island, Always-On Display (flipbook + vibrancy), Action Button, Camera Control, HDR Photo Display, Pulse Width Modulation, DisplayPort Output, Audio Mix, Apple Pencil, Advanced.\r\n- Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6/Samae-v2.6.ipa",
-      "size": 8113947,
+      "version": "2.6.2",
+      "versionDate": "2026-12-20T16:20:07Z",
+      "versionDescription": "# 🩹 Samae 2.6.2\r\n\r\n## 🖼️ PosterBoard — stuck-on-apply fixed\r\n- Applying a wallpaper no longer freezes PosterBoard or stops it from opening. Collections wallpapers now install to a **single** provider — the active one (the extension that has `ProviderInfo.plist`) — instead of being written to both the legacy and the modern Posters extension. The duplicate UUID across both folders was making PosterBoard trap in `+[PFPosterCollection postersByUUID:]`.\r\n- Falls back to the modern `Posters.CollectionsPosterApp` provider when the legacy one isn't active, creating its `ProviderInfo.plist` if needed.\r\n\r\n## 🧠 MobileGestalt — Device artwork (Subtype)\r\n- New **Subtype** spoof: write `ArtworkDeviceSubType` into the `ArtworkTraits` dictionary to relocate the Dynamic Island or mimic another device's artwork — iPhone 14 Pro, 14 Pro Max, 15 Pro Max, 16 Pro / Pro Max, iPhone Air, 18 Pro Max. iPhone only, version-aware, with the usual automatic backup and Restore.",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+      "size": 8206274,
       "versions": [
+        {
+          "version": "2.6.2",
+          "date": "2026-12-20T16:20:07Z",
+          "localizedDescription": "# 🩹 Samae 2.6.2\r\n\r\n## 🖼️ PosterBoard — stuck-on-apply fixed\r\n- Applying a wallpaper no longer freezes PosterBoard or stops it from opening. Collections wallpapers now install to a **single** provider — the active one (the extension that has `ProviderInfo.plist`) — instead of being written to both the legacy and the modern Posters extension. The duplicate UUID across both folders was making PosterBoard trap in `+[PFPosterCollection postersByUUID:]`.\r\n- Falls back to the modern `Posters.CollectionsPosterApp` provider when the legacy one isn't active, creating its `ProviderInfo.plist` if needed.\r\n\r\n## 🧠 MobileGestalt — Device artwork (Subtype)\r\n- New **Subtype** spoof: write `ArtworkDeviceSubType` into the `ArtworkTraits` dictionary to relocate the Dynamic Island or mimic another device's artwork — iPhone 14 Pro, 14 Pro Max, 15 Pro Max, 16 Pro / Pro Max, iPhone Air, 18 Pro Max. iPhone only, version-aware, with the usual automatic backup and Restore.",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+          "size": 8206274
+        },
         {
           "version": "2.6",
           "date": "2026-12-20T11:53:36Z",
@@ -2328,13 +2335,6 @@
           "localizedDescription": "## Samae 1.5\r\n\r\n### ✨ New\r\n- **Dialer Theme** — a new tool to replace the Phone dialpad key artwork (all 12 keys, light/dark/bold variants), with automatic backup and one-tap restore.\r\n- **Change Resolution** — set a custom render resolution with built-in device presets (searchable) or custom dimensions, backed up and restorable.\r\n- **Apply passcode themes to the dialer** — reuse any saved Passcode Theme's key images (0–9) on the dialpad in one tap.\r\n- **In-app update notifications** — Samae now checks GitHub Releases and shows a banner when a newer version is available, plus a manual “Check for updates” in Settings.\r\n\r\n### 🛠️ Fixes\r\n- **Set Up Access** now reliably accepts folders under *On My iPhone* — fixed the folder picker so it opens in place and keeps the FileProvider bookmark.\r\n- **Configuration Profiles** switch names now read correctly (e.g. *Allow iPhone*, *Wi-Fi*, *VPN*) instead of mangled labels like “Allowi Phone”.\r\n- Fixed build/compile issues from invalid characters in ",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.5/Samae-v1.5.ipa",
           "size": 6168297
-        },
-        {
-          "version": "1.4",
-          "date": "2026-12-14T19:29:29Z",
-          "localizedDescription": "Initial Release",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.4/Samae.ipa",
-          "size": 5990466
         }
       ]
     },
@@ -3234,17 +3234,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-20T15:27:34Z",
-      "versionDescription": "* Update SwiptermKit to 0.2.2026122004\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional sudo installation in container setup\n* Expand swipterm CLI with file, syst",
+      "versionDate": "2026-12-20T16:19:02Z",
+      "versionDescription": "* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional s",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 29904825,
+      "size": 29902728,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-20T15:27:34Z",
-          "localizedDescription": "* Update SwiptermKit to 0.2.2026122004\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional sudo installation in container setup\n* Expand swipterm CLI with file, syst",
+          "date": "2026-12-20T16:19:02Z",
+          "localizedDescription": "* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional s",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 29904825
+          "size": 29902728
         },
         {
           "version": "0.1.1",
