@@ -3227,17 +3227,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-08T13:17:00Z",
-      "versionDescription": "* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional sudo installation in container setup\n* Expand swipterm CLI with file, system, and terminal commands\n* Add host directory mounts\n* Fix repeated port forwarding badge notifications across launches\n* Support unsandboxed memory, background, and network privileges\n* Enable multicast networking entitlement and Bonjour service discovery",
+      "versionDate": "2026-12-20T10:58:57Z",
+      "versionDescription": "* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional sudo installation in container setup\n* Expand swipterm CLI with file, system, and terminal commands\n* Add host directory mounts\n* Fix repeated port forwarding badge notifications across launches\n* Support unsandboxed memory, background, and network privileges\n* Enabl",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 27901369,
+      "size": 28821557,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-08T13:17:00Z",
-          "localizedDescription": "* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional sudo installation in container setup\n* Expand swipterm CLI with file, system, and terminal commands\n* Add host directory mounts\n* Fix repeated port forwarding badge notifications across launches\n* Support unsandboxed memory, background, and network privileges\n* Enable multicast networking entitlement and Bonjour service discovery",
+          "date": "2026-12-20T10:58:57Z",
+          "localizedDescription": "* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount button to the empty mounts section\n* Update SwiptermKit to 0.2.2026120401\n* Fix unconditional sudo installation in container setup\n* Expand swipterm CLI with file, system, and terminal commands\n* Add host directory mounts\n* Fix repeated port forwarding badge notifications across launches\n* Support unsandboxed memory, background, and network privileges\n* Enabl",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 27901369
+          "size": 28821557
         },
         {
           "version": "0.1.1",
@@ -10173,12 +10173,19 @@
       "localizedDescription": "AltLoad by mirazbakis",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
-      "version": "2.7.0",
-      "versionDate": "2026-12-19T18:54:08Z",
+      "version": "2.8.0",
+      "versionDate": "2026-12-20T10:53:07Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
-      "size": 13782775,
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
+      "size": 14196145,
       "versions": [
+        {
+          "version": "2.8.0",
+          "date": "2026-12-20T10:53:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.8.0/AltLoad.ipa",
+          "size": 14196145
+        },
         {
           "version": "2.7.0",
           "date": "2026-12-19T18:54:08Z",
@@ -10241,13 +10248,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.1.0/AltLoad.ipa",
           "size": 12394782
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-11-30T08:15:15Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
-          "size": 13689198
         }
       ]
     },
