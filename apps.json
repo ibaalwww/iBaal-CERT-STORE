@@ -2634,12 +2634,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.2.5",
-      "versionDate": "2026-12-19T23:44:18Z",
-      "versionDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n\r\n```",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
-      "size": 70327636,
+      "version": "3.2.6",
+      "versionDate": "2026-12-20T14:50:23Z",
+      "versionDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n2.新增：TF页-更多“历史版本”\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/faeaf527-b96c-4766-bba1-0872967a4547\" />",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+      "size": 70396121,
       "versions": [
+        {
+          "version": "3.2.6",
+          "date": "2026-12-20T14:50:23Z",
+          "localizedDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n2.新增：TF页-更多“历史版本”\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/faeaf527-b96c-4766-bba1-0872967a4547\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+          "size": 70396121
+        },
         {
           "version": "3.2.5",
           "date": "2026-12-19T23:44:18Z",
@@ -2702,13 +2709,6 @@
           "localizedDescription": "```js\r\n\r\n1.新增：1～2个功能\r\n\r\n```\r\n<img width=\"1320\" height=\"2682\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bb8155ee-7104-42f9-bba5-28772414326d\" />\r\n<img width=\"1320\" height=\"2118\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec1ebe3d-fbec-4c34-905c-6e5ffd8e28c5\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
           "size": 74997979
-        },
-        {
-          "version": "3.1.6",
-          "date": "2026-12-14T01:11:36Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-          "size": 74832004
         }
       ]
     },
