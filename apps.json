@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.30.0",
-      "versionDate": "2026-12-19T21:59:51Z",
-      "versionDescription": "astral 0.30.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: open the phone from a wasm memory snapshot in OPFS (#1495)\n- studio: offline PWA with a service worker that precaches the studio (#1494)\n- studio: cross-origin isolation and shared-memory frames between the phone worker and the painter (#1493)\n- studio: run Lua on pluto-vm through a Rust Lua C API (#1486)\n\n### Faster\n\n- pluto-vm: prologue-free hot handlers (#1492)\n- pluto-vm: more opcodes on the fast path, inline drops (#1491)\n- pluto-vm: 16-byte values and fused branches (#1490)\n- pluto-vm: threaded dispatch toward C parity (#1489)\n- pluto-vm: cut pluto-vm from 6.3x to 2.8x C Pluto's time (#1487)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.30.0/astral-0.30.0-slim.ipa",
-      "size": 85035661,
+      "version": "0.31.0",
+      "versionDate": "2026-12-20T01:42:31Z",
+      "versionDescription": "astral 0.31.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: theme Phoenix tokens through its colour pointer table (#1501)\n\n### Faster\n\n- pluto-vm: fetch the next instruction before handler stores (#1500)\n- pluto-vm: match C Pluto with packed arrays and leaner calls (#1499)\n- pluto-vm: cheap quick returns (#1498)\n- pluto-vm: quick string natives and gmatch (#1497)\n- pluto-vm: cheaper copies, a fast SELF and quick natives (#1496)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.31.0/astral-0.31.0-slim.ipa",
+      "size": 85067625,
       "versions": [
+        {
+          "version": "0.31.0",
+          "date": "2026-12-20T01:42:31Z",
+          "localizedDescription": "astral 0.31.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: theme Phoenix tokens through its colour pointer table (#1501)\n\n### Faster\n\n- pluto-vm: fetch the next instruction before handler stores (#1500)\n- pluto-vm: match C Pluto with packed arrays and leaner calls (#1499)\n- pluto-vm: cheap quick returns (#1498)\n- pluto-vm: quick string natives and gmatch (#1497)\n- pluto-vm: cheaper copies, a fast SELF and quick natives (#1496)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.31.0/astral-0.31.0-slim.ipa",
+          "size": 85067625
+        },
         {
           "version": "0.30.0",
           "date": "2026-12-19T21:59:51Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.23.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: tap links, mentions and spoilers, and score which controls answer (#1325)\n- studio: move pages, sheets, replies and lists the way the phone does (#1324)\n- studio: server settings, new groups, forum tags and a frame budget on the simulated phone (#1322)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.23.0/astral-0.23.0-slim.ipa",
           "size": 84075644
-        },
-        {
-          "version": "0.22.0",
-          "date": "2026-12-17T09:23:07Z",
-          "localizedDescription": "astral 0.22.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: forums, direct messages, friends and notifications on the simulated phone (#1321)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.22.0/astral-0.22.0-slim.ipa",
-          "size": 84075637
         }
       ]
     },
@@ -7810,12 +7810,19 @@
       "localizedDescription": "Neroli by JMillz269",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "a56df626bc93a5113406797ad9f1315e0bc9354b",
-      "versionDate": "2026-12-20T01:01:08Z",
+      "version": "43dd41d5b1875ded4cab11632e2990d77b9f3ea0",
+      "versionDate": "2026-12-20T01:27:24Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a56df626bc93a5113406797ad9f1315e0bc9354b-a81e8485ba51.ipa",
-      "size": 12550348,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-43dd41d5b1875ded4cab11632e2990d77b9f3ea0-86b8012ca4a4.ipa",
+      "size": 12551997,
       "versions": [
+        {
+          "version": "43dd41d5b1875ded4cab11632e2990d77b9f3ea0",
+          "date": "2026-12-20T01:27:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-43dd41d5b1875ded4cab11632e2990d77b9f3ea0-86b8012ca4a4.ipa",
+          "size": 12551997
+        },
         {
           "version": "a56df626bc93a5113406797ad9f1315e0bc9354b",
           "date": "2026-12-20T01:01:08Z",
@@ -7878,13 +7885,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c3625df3ffef08755189cdf059d17bc5e2b03b3c-256219f7bfd3.ipa",
           "size": 12545112
-        },
-        {
-          "version": "8c1e3bbe984bcec8886d27749e1ca58825cbb5b9",
-          "date": "2026-12-19T17:36:23Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-8c1e3bbe984bcec8886d27749e1ca58825cbb5b9-4615185b2b3e.ipa",
-          "size": 12545633
         }
       ]
     },
