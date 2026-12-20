@@ -11063,17 +11063,17 @@
       "iconURL": "https://repo.getzeus.app/assets/apps/ipogo/icon.jpg",
       "tintColor": "#007AFF",
       "version": "0.441.2",
-      "versionDate": "2026-12-15T00:00:00Z",
+      "versionDate": "2026-12-20T00:00:00Z",
       "versionDescription": "",
-      "downloadURL": "https://ipogo.app/download/ipogo-4.8.2.ipa",
-      "size": 148606630,
+      "downloadURL": "https://ipogo.app/download/ipogo-4.8.3.ipa",
+      "size": 148638437,
       "versions": [
         {
           "version": "0.441.2",
-          "date": "2026-12-15T00:00:00Z",
+          "date": "2026-12-20T00:00:00Z",
           "localizedDescription": "",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.8.2.ipa",
-          "size": 148606630
+          "downloadURL": "https://ipogo.app/download/ipogo-4.8.3.ipa",
+          "size": 148638437
         },
         {
           "version": "0.441.1",
@@ -14625,12 +14625,19 @@
       "localizedDescription": "Xenios XBOX360 emulator port for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
       "tintColor": "#FF5733",
-      "version": "release-v2.4.2-build-12542",
-      "versionDate": "2026-12-19T16:40:45Z",
+      "version": "release-v2.4.3-build-12550",
+      "versionDate": "2026-12-20T04:11:11Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.2-build-12542-0bce818378d0.ipa",
-      "size": 46409091,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.3-build-12550-c95550d240c4.ipa",
+      "size": 46417616,
       "versions": [
+        {
+          "version": "release-v2.4.3-build-12550",
+          "date": "2026-12-20T04:11:11Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.3-build-12550-c95550d240c4.ipa",
+          "size": 46417616
+        },
         {
           "version": "release-v2.4.2-build-12542",
           "date": "2026-12-19T16:40:45Z",
@@ -14693,13 +14700,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/xenios-release-v2.3.3-build-11940-de943a84026d.ipa",
           "size": 49667563
-        },
-        {
-          "version": "release-v2.3.2-build-11934",
-          "date": "2026-11-12T15:28:59Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/xenios-release-v2.3.2-build-11934-3f80bb1506cb.ipa",
-          "size": 49641629
         }
       ]
     },
