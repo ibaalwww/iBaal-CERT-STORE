@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.31.0",
-      "versionDate": "2026-12-20T01:42:31Z",
-      "versionDescription": "astral 0.31.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: theme Phoenix tokens through its colour pointer table (#1501)\n\n### Faster\n\n- pluto-vm: fetch the next instruction before handler stores (#1500)\n- pluto-vm: match C Pluto with packed arrays and leaner calls (#1499)\n- pluto-vm: cheap quick returns (#1498)\n- pluto-vm: quick string natives and gmatch (#1497)\n- pluto-vm: cheaper copies, a fast SELF and quick natives (#1496)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.31.0/astral-0.31.0-slim.ipa",
-      "size": 85067625,
+      "version": "0.32.0",
+      "versionDate": "2026-12-20T07:55:22Z",
+      "versionDescription": "astral 0.32.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mirror the paired phone's screen beside the sim (#1506)\n- studio: pair astral.llc with a phone directly over WebRTC (#1505)\n- studio: record half a million lines for time-travel debugging and step back over calls (#1504)\n- lua: astral.ui.animate springs views on Phoenix's animation thread (#1502)\n\n### Fixed\n\n- core: build the token tables on wasm32 again (#1503)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.32.0/astral-0.32.0-slim.ipa",
+      "size": 86138938,
       "versions": [
+        {
+          "version": "0.32.0",
+          "date": "2026-12-20T07:55:22Z",
+          "localizedDescription": "astral 0.32.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mirror the paired phone's screen beside the sim (#1506)\n- studio: pair astral.llc with a phone directly over WebRTC (#1505)\n- studio: record half a million lines for time-travel debugging and step back over calls (#1504)\n- lua: astral.ui.animate springs views on Phoenix's animation thread (#1502)\n\n### Fixed\n\n- core: build the token tables on wasm32 again (#1503)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.32.0/astral-0.32.0-slim.ipa",
+          "size": 86138938
+        },
         {
           "version": "0.31.0",
           "date": "2026-12-20T01:42:31Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.24.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mark what the phone cannot simulate (#1337)\n- studio: say which addon changed what you click (#1336)\n- studio: switch what the simulated phone runs under (#1334)\n- studio: go back in time and save what happened as a scenario (#1332)\n- studio: report what each new Discord build changes (#1331)\n- studio: compare the simulated Android phone with a real one (#1330)\n- studio: simulate Android and all four app themes (#1328)\n\n### Fixed\n\n- core: recolour the messages already shown (#1338)\n- service: keep the Sponsor role when GitHub gives no answer (#1335)\n- android: follow another framework's hook instead of writing over it (#1327)\n\n5 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.24.0/astral-0.24.0-slim.ipa",
           "size": 84078648
-        },
-        {
-          "version": "0.23.0",
-          "date": "2026-12-17T12:14:12Z",
-          "localizedDescription": "astral 0.23.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: tap links, mentions and spoilers, and score which controls answer (#1325)\n- studio: move pages, sheets, replies and lists the way the phone does (#1324)\n- studio: server settings, new groups, forum tags and a frame budget on the simulated phone (#1322)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.23.0/astral-0.23.0-slim.ipa",
-          "size": 84075644
         }
       ]
     },
@@ -14632,12 +14632,19 @@
       "localizedDescription": "Xenios XBOX360 emulator port for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
       "tintColor": "#FF5733",
-      "version": "release-v2.4.3-build-12550",
-      "versionDate": "2026-12-20T04:11:11Z",
+      "version": "release-v2.4.4-build-12561",
+      "versionDate": "2026-12-20T07:46:22Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.3-build-12550-c95550d240c4.ipa",
-      "size": 46417616,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.4-build-12561-e6b9b3782f3a.ipa",
+      "size": 46424308,
       "versions": [
+        {
+          "version": "release-v2.4.4-build-12561",
+          "date": "2026-12-20T07:46:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.4-build-12561-e6b9b3782f3a.ipa",
+          "size": 46424308
+        },
         {
           "version": "release-v2.4.3-build-12550",
           "date": "2026-12-20T04:11:11Z",
@@ -14700,13 +14707,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.3.5-build-12326-d5f30d9cf8d7.ipa",
           "size": 41096850
-        },
-        {
-          "version": "release-v2.3.3-build-11940",
-          "date": "2026-11-15T10:21:49Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/xenios-release-v2.3.3-build-11940-de943a84026d.ipa",
-          "size": 49667563
         }
       ]
     },
