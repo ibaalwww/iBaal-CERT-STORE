@@ -12335,12 +12335,19 @@
       "localizedDescription": "Air by herbrine8403",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.air-devs.air-4b7ef4e2f050.png",
       "tintColor": "#007AFF",
-      "version": "5f6879fb294ff00c655d3eb9ba8e4365686eff02",
-      "versionDate": "2026-12-19T13:58:40Z",
+      "version": "919ce2c295d229c0f4f5524ebca426409d3af12e",
+      "versionDate": "2026-12-20T02:56:01Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-5f6879fb294ff00c655d3eb9ba8e4365686eff02-80a18e131025.ipa",
-      "size": 239058846,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-919ce2c295d229c0f4f5524ebca426409d3af12e-1d93300b864b.ipa",
+      "size": 239069723,
       "versions": [
+        {
+          "version": "919ce2c295d229c0f4f5524ebca426409d3af12e",
+          "date": "2026-12-20T02:56:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-919ce2c295d229c0f4f5524ebca426409d3af12e-1d93300b864b.ipa",
+          "size": 239069723
+        },
         {
           "version": "5f6879fb294ff00c655d3eb9ba8e4365686eff02",
           "date": "2026-12-19T13:58:40Z",
@@ -12403,13 +12410,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-e2e0517d684021b91bc71a7cc6c31fba2c4587d7-de2cab30d45e.ipa",
           "size": 252631945
-        },
-        {
-          "version": "87bb2c86c3607932c583b308f136f39a053c70b6",
-          "date": "2026-10-07T02:20:49Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-87bb2c86c3607932c583b308f136f39a053c70b6-e04a1682f0e8.ipa",
-          "size": 252632509
         }
       ]
     },
