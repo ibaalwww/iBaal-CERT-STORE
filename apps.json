@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.32.0",
-      "versionDate": "2026-12-20T07:55:22Z",
-      "versionDescription": "astral 0.32.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mirror the paired phone's screen beside the sim (#1506)\n- studio: pair astral.llc with a phone directly over WebRTC (#1505)\n- studio: record half a million lines for time-travel debugging and step back over calls (#1504)\n- lua: astral.ui.animate springs views on Phoenix's animation thread (#1502)\n\n### Fixed\n\n- core: build the token tables on wasm32 again (#1503)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.32.0/astral-0.32.0-slim.ipa",
-      "size": 86138938,
+      "version": "0.33.0",
+      "versionDate": "2026-12-20T19:07:51Z",
+      "versionDescription": "astral 0.33.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: click the mirrored phone to pick the real view and jump to the code that names it (#1578)\n- better-you-bar: port Favorites and Settings shortcuts to the You bar (#1575)\n- studio: pick colours in our own popover with the hex field always open (#1572)\n- studio: reload the preview for every addon type (#1568)\n- studio: type a hex value beside every colour picker (#1564)\n- studio: right-click the phone to find the colour token under it (#1562)\n- studio: push and hot reload over the bridge's WebTransport session (#1559)\n- studio: play Discord's own sounds in the sound pack builder (#1557)\n- studio: reset buttons beside builder controls (#1553)\n- lua: background holds keep the refresh slot open for plugin work (#1549)\n- studio: Android fling physics on the simulated Android phone (#1548)\n- studio: offline assistant on the browser's on-device model (#1547)\n- studio: compare the simulated screen with the",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.33.0/astral-0.33.0-slim.ipa",
+      "size": 86235098,
       "versions": [
+        {
+          "version": "0.33.0",
+          "date": "2026-12-20T19:07:51Z",
+          "localizedDescription": "astral 0.33.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: click the mirrored phone to pick the real view and jump to the code that names it (#1578)\n- better-you-bar: port Favorites and Settings shortcuts to the You bar (#1575)\n- studio: pick colours in our own popover with the hex field always open (#1572)\n- studio: reload the preview for every addon type (#1568)\n- studio: type a hex value beside every colour picker (#1564)\n- studio: right-click the phone to find the colour token under it (#1562)\n- studio: push and hot reload over the bridge's WebTransport session (#1559)\n- studio: play Discord's own sounds in the sound pack builder (#1557)\n- studio: reset buttons beside builder controls (#1553)\n- lua: background holds keep the refresh slot open for plugin work (#1549)\n- studio: Android fling physics on the simulated Android phone (#1548)\n- studio: offline assistant on the browser's on-device model (#1547)\n- studio: compare the simulated screen with the",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.33.0/astral-0.33.0-slim.ipa",
+          "size": 86235098
+        },
         {
           "version": "0.32.0",
           "date": "2026-12-20T07:55:22Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.25.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- parity: score every plugin on every screen and publish the results (#1346)\n- studio: add the picker, themes, long press menus and more pages (#1345)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.25.0/astral-0.25.0-slim.ipa",
           "size": 84077355
-        },
-        {
-          "version": "0.24.0",
-          "date": "2026-12-17T15:41:22Z",
-          "localizedDescription": "astral 0.24.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mark what the phone cannot simulate (#1337)\n- studio: say which addon changed what you click (#1336)\n- studio: switch what the simulated phone runs under (#1334)\n- studio: go back in time and save what happened as a scenario (#1332)\n- studio: report what each new Discord build changes (#1331)\n- studio: compare the simulated Android phone with a real one (#1330)\n- studio: simulate Android and all four app themes (#1328)\n\n### Fixed\n\n- core: recolour the messages already shown (#1338)\n- service: keep the Sponsor role when GitHub gives no answer (#1335)\n- android: follow another framework's hook instead of writing over it (#1327)\n\n5 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.24.0/astral-0.24.0-slim.ipa",
-          "size": 84078648
         }
       ]
     },
@@ -1178,14 +1178,14 @@
       "tintColor": "#007AFF",
       "version": "0.2.6",
       "versionDate": "2026-12-20T17:15:54Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### 📖 Switch Operation & Verification Guide (PDF) / 全开关操作与生效验证指引\n\n23-page reference manual covering **all 76 switches across 5 modules** (AirDrop, Watch Pairing, Liquid Glass, System Tweaks, and Camera), verified directly against retail iOS 27.3 system binaries — detailing exact activation actions (`Refresh SpringBoard` / relaunch target app / instant Darwin notification / Watch re-pair), prerequisites, retail vs. internal-gated status, and step-by-step confirmation criteria:\n\n- **English Guide (PDF)**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文指引（PDF）**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute au",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older ",
       "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
       "size": 2621336,
       "versions": [
         {
           "version": "0.2.6",
           "date": "2026-12-20T17:15:54Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### 📖 Switch Operation & Verification Guide (PDF) / 全开关操作与生效验证指引\n\n23-page reference manual covering **all 76 switches across 5 modules** (AirDrop, Watch Pairing, Liquid Glass, System Tweaks, and Camera), verified directly against retail iOS 27.3 system binaries — detailing exact activation actions (`Refresh SpringBoard` / relaunch target app / instant Darwin notification / Watch re-pair), prerequisites, retail vs. internal-gated status, and step-by-step confirmation criteria:\n\n- **English Guide (PDF)**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文指引（PDF）**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute au",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older ",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
           "size": 2621336
         },
@@ -7859,12 +7859,19 @@
       "localizedDescription": "Neroli by JMillz269",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "38afab4692969ef8b7b46e7f83dc1c993d9e9b73",
-      "versionDate": "2026-12-20T17:01:39Z",
+      "version": "06d247bd892bebe3e933435a1a39d73ebcac2718",
+      "versionDate": "2026-12-20T18:49:05Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-38afab4692969ef8b7b46e7f83dc1c993d9e9b73-8f4e7208ed35.ipa",
-      "size": 12561527,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-06d247bd892bebe3e933435a1a39d73ebcac2718-4430ea76badf.ipa",
+      "size": 12557771,
       "versions": [
+        {
+          "version": "06d247bd892bebe3e933435a1a39d73ebcac2718",
+          "date": "2026-12-20T18:49:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-06d247bd892bebe3e933435a1a39d73ebcac2718-4430ea76badf.ipa",
+          "size": 12557771
+        },
         {
           "version": "38afab4692969ef8b7b46e7f83dc1c993d9e9b73",
           "date": "2026-12-20T17:01:39Z",
@@ -7927,13 +7934,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-076eff671429f7923e5deffe9ccd9b3000cd1152-e39f2eb4f3cc.ipa",
           "size": 12547059
-        },
-        {
-          "version": "60bf4282b120e31090ced84c08284d8bd6c63345",
-          "date": "2026-12-19T21:34:09Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-60bf4282b120e31090ced84c08284d8bd6c63345-1c85bd711432.ipa",
-          "size": 12545053
         }
       ]
     },
