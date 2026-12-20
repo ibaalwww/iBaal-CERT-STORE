@@ -7331,12 +7331,19 @@
       "localizedDescription": "Please add IPA Watch, a free, open-source app that tracks updates for sideloaded iOS apps. Please use the original IPA from GitHub Releases",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.ipawatch.app-512c14ab13d2.png",
       "tintColor": "#007AFF",
-      "version": "1.3.6",
-      "versionDate": "2026-12-16T12:15:59Z",
+      "version": "1.3.7",
+      "versionDate": "2026-12-20T08:15:20Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
-      "size": 6921220,
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
+      "size": 10948741,
       "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-20T08:15:20Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.7/IPA-Watch-1.3.7-unsigned.ipa",
+          "size": 10948741
+        },
         {
           "version": "1.3.6",
           "date": "2026-12-16T12:15:59Z",
