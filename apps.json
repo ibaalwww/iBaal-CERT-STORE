@@ -716,12 +716,19 @@
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/frizzlem-sideinstaller.png",
       "tintColor": "#007AFF",
-      "version": "2.5.0",
-      "versionDate": "2026-12-10T11:15:15Z",
-      "versionDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loo",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-      "size": 12088921,
+      "version": "2.6.0",
+      "versionDate": "2026-12-20T18:52:22Z",
+      "versionDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+      "size": 13030842,
       "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-20T18:52:22Z",
+          "localizedDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+          "size": 13030842
+        },
         {
           "version": "2.5.0",
           "date": "2026-12-10T11:15:15Z",
@@ -784,13 +791,6 @@
           "localizedDescription": "### Changed\n- **Blue is back.** The greys from 2.0.0 are blues again: night-blue pages, cards and popups under a still navy wash at the top, a solid blue main button, and a lighter blue for progress, links, selections and switches. The app icon and the logo tiles have their colour back, in a brighter blue than before 2.0.0. The Live Activities and sideinstaller.net match.",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.0.1/SideInstaller.ipa",
           "size": 10770716
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-11-12T16:22:11Z",
-          "localizedDescription": "# The main change\r\nThe reason why I have chosen v2.0.0 for this release is because of the huge change in the way SideInstaller is now installed. Enterprise certs are no longer needed as I have developed a method that is no longer subject to blacklists. Full info is at https://sideinstaller.net/install.html\r\n\r\n# App changes\r\n\r\n### Added\r\n- **AltStore.** AltStore Classic is on the Install tab and in Side by Side, from AltStore's own source, with the download checked against the SHA-256 it lists. Its pairing file goes where AltStore reads it, so setting up Remote AltServer skips pairing.\r\n\r\n### Changed\r\n- **A quieter look.** A still, near-black background with plain cards and an off-white main button. Blue marks only progress, selections and links. The pairing code shows one key per digit, on the Lock Screen too, and nothing pulses, breathes or bounces any more.\r\n- **Setup takes three pages** (the terms, the sideinstaller.net question and your Apple ID) under a progress bar, and picks up ",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.0.0/SideInstaller.ipa",
-          "size": 10634541
         }
       ]
     },
@@ -1178,14 +1178,14 @@
       "tintColor": "#007AFF",
       "version": "0.2.6",
       "versionDate": "2026-12-20T17:15:54Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.6/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance.\n  - **Per-surface rim highlight ",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### 📖 Switch Operation & Verification Guide (PDF) / 全开关操作与生效验证指引\n\n23-page reference manual covering **all 76 switches across 5 modules** (AirDrop, Watch Pairing, Liquid Glass, System Tweaks, and Camera), verified directly against retail iOS 27.3 system binaries — detailing exact activation actions (`Refresh SpringBoard` / relaunch target app / instant Darwin notification / Watch re-pair), prerequisites, retail vs. internal-gated status, and step-by-step confirmation criteria:\n\n- **English Guide (PDF)**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文指引（PDF）**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute au",
       "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
       "size": 2621336,
       "versions": [
         {
           "version": "0.2.6",
           "date": "2026-12-20T17:15:54Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.6/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance.\n  - **Per-surface rim highlight ",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### 📖 Switch Operation & Verification Guide (PDF) / 全开关操作与生效验证指引\n\n23-page reference manual covering **all 76 switches across 5 modules** (AirDrop, Watch Pairing, Liquid Glass, System Tweaks, and Camera), verified directly against retail iOS 27.3 system binaries — detailing exact activation actions (`Refresh SpringBoard` / relaunch target app / instant Darwin notification / Watch re-pair), prerequisites, retail vs. internal-gated status, and step-by-step confirmation criteria:\n\n- **English Guide (PDF)**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文指引（PDF）**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute au",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
           "size": 2621336
         },
@@ -12623,12 +12623,19 @@
       "localizedDescription": "GitHub project request: RyanYuuki/AnymeX.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ryan.anymex-b844eba2cde7.png",
       "tintColor": "#007AFF",
-      "version": "3.2.2",
-      "versionDate": "2026-11-30T20:04:01Z",
+      "version": "3.2.3",
+      "versionDate": "2026-12-20T18:53:33Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
-      "size": 88779730,
+      "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+      "size": 91007343,
       "versions": [
+        {
+          "version": "3.2.3",
+          "date": "2026-12-20T18:53:33Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
+          "size": 91007343
+        },
         {
           "version": "3.2.2",
           "date": "2026-11-30T20:04:01Z",
@@ -12691,13 +12698,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-8db2c3605eae44bc87ee9ea3d15d9c43-3081f6e575437847ba18e4fe3f0c10f5d01ad0ce-b844eba2cde7.ipa",
           "size": 39830598
-        },
-        {
-          "version": "3.1.7",
-          "date": "2026-08-30T18:47:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.1.7/AnymeX-iOS-v3.1.7.ipa",
-          "size": 39662751
         }
       ]
     },
