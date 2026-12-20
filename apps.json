@@ -12335,12 +12335,26 @@
       "localizedDescription": "Air by herbrine8403",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.air-devs.air-4b7ef4e2f050.png",
       "tintColor": "#007AFF",
-      "version": "919ce2c295d229c0f4f5524ebca426409d3af12e",
-      "versionDate": "2026-12-20T02:56:01Z",
+      "version": "b977e62b5cbecbe324296bc7db842fa30be8d1a3",
+      "versionDate": "2026-12-20T03:14:51Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-919ce2c295d229c0f4f5524ebca426409d3af12e-1d93300b864b.ipa",
-      "size": 239069723,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-b977e62b5cbecbe324296bc7db842fa30be8d1a3-602e44538906.ipa",
+      "size": 239103362,
       "versions": [
+        {
+          "version": "b977e62b5cbecbe324296bc7db842fa30be8d1a3",
+          "date": "2026-12-20T03:14:51Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-b977e62b5cbecbe324296bc7db842fa30be8d1a3-602e44538906.ipa",
+          "size": 239103362
+        },
+        {
+          "version": "dc3eb81e9a720cfcc549e85f5795771b61b0e8ac",
+          "date": "2026-12-20T03:10:48Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-dc3eb81e9a720cfcc549e85f5795771b61b0e8ac-875171b0130e.ipa",
+          "size": 239070690
+        },
         {
           "version": "919ce2c295d229c0f4f5524ebca426409d3af12e",
           "date": "2026-12-20T02:56:01Z",
@@ -12396,20 +12410,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-c4797387ca9a81f31fdcdd2723ec1050ca35fdb3-c4e03c185919.ipa",
           "size": 252649503
-        },
-        {
-          "version": "37a952a4d6a3aa79b760ab84a750438037b3db0e",
-          "date": "2026-10-07T04:19:12Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-37a952a4d6a3aa79b760ab84a750438037b3db0e-0645d9c79019.ipa",
-          "size": 252633926
-        },
-        {
-          "version": "e2e0517d684021b91bc71a7cc6c31fba2c4587d7",
-          "date": "2026-10-07T03:48:09Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-e2e0517d684021b91bc71a7cc6c31fba2c4587d7-de2cab30d45e.ipa",
-          "size": 252631945
         }
       ]
     },
