@@ -632,16 +632,16 @@
       "tintColor": "#007AFF",
       "version": "5.8.0",
       "versionDate": "2026-12-19T18:38:55Z",
-      "versionDescription": "# 紫序 LilaShift 5.8.0 正式版（Build 58000005）\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- 界面极致美化保留，渲染优化：静态光栅化背景、去卡片背景模糊、单阴影，解锁 120Hz 流畅滑动\n- 微信液态玻璃改专用条目，缓存锁定改可选且默认关；QQ 液态玻璃容器识别修复\n- 通话录音提示音静音与一键还原\n- 视频壁纸生成、桌面布局备份与恢复、字体安装器、SpringBoard 调整\n- 真清缓存按占用排行、应用容器最大文件下钻\n- VPN 规则配置导入：支持小火箭/Surge 配置、Clash YAML 与纯规则文本\n- 抖音液态玻璃只读探查（开关尚未核实，不写入文件）\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000005_unsigned.ipa",
-      "size": 21491765,
+      "versionDescription": "# 紫序 LilaShift 5.8.0 正式版（Build 58000047）\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名。\n\n## 本版更新\n- 备份导入修复：历史备份凭证无法验证时警告确认后可导入成完整卡片并恢复到设备（真机已恢复成功）\n- 全局高刷修复：改视频通话型极小透明画中画，不再巨大黑块\n- 温控状态区分真缺失与无权限，不再误报未找到\n- Duo 全屏适配目标 SDK 匹配系统版本，修复抖音布局错位黑边\n- 首页重排常用 8 入口、状态卡真实读取、俗称搜索、收藏最近\n- 网络环境与泄露检测、VPN 规则上限 20000 条、解锁后自动恢复\n- 签名体检、证书到期读取、软件更新包型识别修复\n- 应用液态玻璃（微信/QQ/微博/X/企业微信等）、配对文件通道\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装；随机包名证书须改包名为证书绑定包名。\n- SHA-256 见附件 SHA256SUMS。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
+      "size": 22451561,
       "versions": [
         {
           "version": "5.8.0",
           "date": "2026-12-19T18:38:55Z",
-          "localizedDescription": "# 紫序 LilaShift 5.8.0 正式版（Build 58000005）\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- 界面极致美化保留，渲染优化：静态光栅化背景、去卡片背景模糊、单阴影，解锁 120Hz 流畅滑动\n- 微信液态玻璃改专用条目，缓存锁定改可选且默认关；QQ 液态玻璃容器识别修复\n- 通话录音提示音静音与一键还原\n- 视频壁纸生成、桌面布局备份与恢复、字体安装器、SpringBoard 调整\n- 真清缓存按占用排行、应用容器最大文件下钻\n- VPN 规则配置导入：支持小火箭/Surge 配置、Clash YAML 与纯规则文本\n- 抖音液态玻璃只读探查（开关尚未核实，不写入文件）\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000005_unsigned.ipa",
-          "size": 21491765
+          "localizedDescription": "# 紫序 LilaShift 5.8.0 正式版（Build 58000047）\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名。\n\n## 本版更新\n- 备份导入修复：历史备份凭证无法验证时警告确认后可导入成完整卡片并恢复到设备（真机已恢复成功）\n- 全局高刷修复：改视频通话型极小透明画中画，不再巨大黑块\n- 温控状态区分真缺失与无权限，不再误报未找到\n- Duo 全屏适配目标 SDK 匹配系统版本，修复抖音布局错位黑边\n- 首页重排常用 8 入口、状态卡真实读取、俗称搜索、收藏最近\n- 网络环境与泄露检测、VPN 规则上限 20000 条、解锁后自动恢复\n- 签名体检、证书到期读取、软件更新包型识别修复\n- 应用液态玻璃（微信/QQ/微博/X/企业微信等）、配对文件通道\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装；随机包名证书须改包名为证书绑定包名。\n- SHA-256 见附件 SHA256SUMS。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
+          "size": 22451561
         },
         {
           "version": "5.7.0",
@@ -7576,12 +7576,19 @@
       "localizedDescription": "Horizon ios port made with much better controls and care.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.horizon.pocketedition-082f097ed6bc.png",
       "tintColor": "#007AFF",
-      "version": "1.1.4",
-      "versionDate": "2026-12-02T23:54:19Z",
+      "version": "1.1.5",
+      "versionDate": "2026-12-20T05:16:53Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.4/HorizonPE-1.1.4.ipa",
-      "size": 55629460,
+      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.5/HorizonPE-1.1.5.ipa",
+      "size": 55808647,
       "versions": [
+        {
+          "version": "1.1.5",
+          "date": "2026-12-20T05:16:53Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.5/HorizonPE-1.1.5.ipa",
+          "size": 55808647
+        },
         {
           "version": "1.1.4",
           "date": "2026-12-02T23:54:19Z",
