@@ -2072,12 +2072,19 @@
       "localizedDescription": "Overwrite CarPlay wallpaper caches with your own images.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/linkpass888-carcanvas.png",
       "tintColor": "#007AFF",
-      "version": "3.0.3",
-      "versionDate": "2026-12-16T08:42:45Z",
-      "versionDescription": "### 简体中文\n\n#### 修复\n- **iOS 16 无法打开（#3）。** 构建目标误设为 iOS 26，导致低版本系统闪退；已改回 iOS 16.0 编译。\n\n#### 变更\n- **README 教程与已知限制更新。** 教程对齐锁定缓存、备份页与替换按钮；删掉已不存在的「最多 6 个缓存」限制。\n\n### English\n\n#### Fixed\n- **Would not open on iOS 16 (#3).** The build target was mistakenly set to iOS 26, crashing on older systems; it now builds for iOS 16.0.\n\n#### Changed\n- **README tutorial and limitations updated.** The guide now matches cache locking, the Backups tab and the Replace button; the obsolete six-wallpaper cache limit is gone.\n\n### 日本語\n\n#### 修正\n- **iOS 16 で起動しない問題（#3）。** ビルドターゲットが誤って iOS 26 になっており、旧システムでクラッシュしていました。iOS 16.0 向けビルドに戻しました。\n\n#### 変更\n- **README のチュートリアルと既知の制限を更新。** ロック、バックアップタブ、置き換えボタンに合わせ、存在しない「キャッシュ最大6枚」の制限を削除しました。",
-      "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.3/CarCanvas-v3.0.3-unsigned.ipa",
-      "size": 871922,
+      "version": "3.0.4",
+      "versionDate": "2026-12-20T06:20:23Z",
+      "versionDescription": "### 简体中文\n\n#### 新增\n- **漏洞利用切换。** 设置里可选 worse_query（默认，支持 iOS/iPadOS 26.0–27.2.1）或 hotd0g（15.0–27.3）。\n\n### English\n\n#### Added\n- **Exploit switch.** Settings now offers worse_query (default, iOS/iPadOS 26.0–27.2.1) or hotd0g (15.0–27.3).\n\n### 日本語\n\n#### 追加\n- **脆弱性の切り替え。** 設定で worse_query（デフォルト、iOS/iPadOS 26.0–27.2.1）または hotd0g（15.0–27.3）を選べます。",
+      "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+      "size": 890438,
       "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-20T06:20:23Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **漏洞利用切换。** 设置里可选 worse_query（默认，支持 iOS/iPadOS 26.0–27.2.1）或 hotd0g（15.0–27.3）。\n\n### English\n\n#### Added\n- **Exploit switch.** Settings now offers worse_query (default, iOS/iPadOS 26.0–27.2.1) or hotd0g (15.0–27.3).\n\n### 日本語\n\n#### 追加\n- **脆弱性の切り替え。** 設定で worse_query（デフォルト、iOS/iPadOS 26.0–27.2.1）または hotd0g（15.0–27.3）を選べます。",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa",
+          "size": 890438
+        },
         {
           "version": "3.0.3",
           "date": "2026-12-16T08:42:45Z",
@@ -2140,13 +2147,6 @@
           "localizedDescription": "### 简体中文\n**本次为非必要更新，可按需升级。**\n\n- **兼容性调整**：支持提示更新至 iOS 27.2.1；放行 27.3（含 Beta 1）的壁纸操作，同时保留原有不支持提示。\n- **完善首次启动引导**：应用内教程与 README 统一为五步简版，首次安装后打开自动展示。\n\n### English\n**This is an optional update. Upgrade as needed.**\n\n- **Compatibility update:** The supported-version label is updated to iOS 27.2.1. Wallpaper operations are allowed on iOS 27.3, including Beta 1, while the existing unsupported-version warning remains.\n- **Improved first-launch guide:** The in-app tutorial now matches the simplified five-step README guide and appears automatically on the first launch after installation.\n\n### 日本語\n**任意のアップデートです。必要に応じて更新してください。**\n\n- **互換性の調整**：対応範囲の表示を iOS 27.2.1 まで更新。iOS 27.3（Beta 1 を含む）での壁紙操作を許可し、従来の非対応表示は維持します。\n- **初回起動ガイドの改善**：アプリ内の手順を README と同じ簡潔な5ステップに統一し、インストール後の初回起動時に自動表示します。",
           "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.0.1/CarCanvas-unsigned.ipa",
           "size": 976269
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-11-14T17:39:21Z",
-          "localizedDescription": "### 简体中文\n\n- **完整开源重写**：提供 Swift、SwiftUI 与 Objective-C 源码工程，替代仅分发预编译 IPA 的旧版，并接入 GitHub Actions 自动构建。\n- **更换底层后端**：使用 worse_query 替代 MobileHouseArrest / FilzaSlop，重写 CarPlay 容器定位、授权与缓存访问逻辑；旧版 iOS 不再支持。\n- **重构壁纸写入链路**：按目标文件生成 CPBitmap，支持修改暂存与统一应用、写后校验、失败文件回滚及重试，保留已成功写入的修改。\n- **新增原始缓存备份与恢复**：自动增量备份新发现的缓存，支持单文件及统一恢复；清除缓存时同步清除备份和修改状态。\n\n### English\n\n- **Full open-source rewrite:** A complete Swift, SwiftUI and Objective-C project replaces the previous prebuilt-IPA-only distribution, with automated GitHub Actions builds.\n- **New backend:** worse_query replaces MobileHouseArrest / FilzaSlop, with rewritten CarPlay container discovery, authorization and cache access. Older iOS versions are no longer supported.\n- **Reworked wallpaper write pipeline:** Generates CPBitmap data for each target file, stages changes for unified application, verifies writes and supports rollback and retry of failed files without undoing successful changes.\n- **Original-cache backup and restore:** Automatically backs u",
-          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.0.0/CarCanvas-unsigned.ipa",
-          "size": 973481
         }
       ]
     },
