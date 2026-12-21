@@ -1598,12 +1598,19 @@
       "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/k007-k-bitchord.png",
       "tintColor": "#007AFF",
-      "version": "1.6.0",
-      "versionDate": "2026-12-19T17:38:31Z",
-      "versionDescription": "## What's new\n\n- Get song suggestions for playlists you own or import.\n- Choose Auto, Opus or AAC for new YouTube downloads.\n- Move lyrics earlier or later in 0.1-second steps with a more compact slider.\n- Find matching song titles more easily in regional search results.\n\n## Playlists and downloads\n\n- Large playlists now load every page before bulk actions and offline sync.\n- BitChord checks for duplicates across the full playlist and warns you if a save or removal fails.\n- Downloads can recover from file creation errors. Import File and Link Folder now open separate pickers.\n\n## Playback and updates\n\n- Improved crossfade transitions and playback recovery when a stream fails.\n- BitChord explains when YouTube restricts playback or downloads by age.\n- Copying logs keeps Now Playing steady. Remind Me Later silences the same update for 24 hours.\n\n## Installation\n\nBitChord requires iOS 17 or later. Download BitChord-v1.6.0.ipa and sign it with your usual sideloading app.\n\n## SHA-256\n\n```tex",
-      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.6.0/BitChord-v1.6.0.ipa",
-      "size": 54302615,
+      "version": "1.7.0",
+      "versionDate": "2026-12-21T06:14:36Z",
+      "versionDescription": "## What's new\n\n- Pure Audio Mode plays at normal speed with effects and transitions off. Turn it off to restore your settings.\n- Choose Liquid Glass, lighter frosted controls or progressive blur in Appearance.\n- Schedule playlist downloads and Google Drive backups. iOS decides when background tasks run.\n\n## Playback and library\n\n- Wide video artwork now leaves less empty space between the artist and progress bar.\n- Automix avoids repeated audio filter resets that can cause clicking after a transition.\n- Choose AAC downloads independently of your streaming format.\n- Include non-music files when importing local audio, or keep the filter on.\n- Configure an optional HTTP or SOCKS5 proxy for music traffic.\n\n## Installation\n\nRequires iOS 17 or later. Sign BitChord-v1.7.0.ipa with your usual sideloading app.\n\n## SHA-256\n\n```text\n5b5aa37933b9a481f3af7a82af44c4238db4ead3adc614bce7c1bbdada2c11c1  BitChord-v1.7.0.ipa\n```",
+      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.7.0/BitChord-v1.7.0.ipa",
+      "size": 54487180,
       "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-21T06:14:36Z",
+          "localizedDescription": "## What's new\n\n- Pure Audio Mode plays at normal speed with effects and transitions off. Turn it off to restore your settings.\n- Choose Liquid Glass, lighter frosted controls or progressive blur in Appearance.\n- Schedule playlist downloads and Google Drive backups. iOS decides when background tasks run.\n\n## Playback and library\n\n- Wide video artwork now leaves less empty space between the artist and progress bar.\n- Automix avoids repeated audio filter resets that can cause clicking after a transition.\n- Choose AAC downloads independently of your streaming format.\n- Include non-music files when importing local audio, or keep the filter on.\n- Configure an optional HTTP or SOCKS5 proxy for music traffic.\n\n## Installation\n\nRequires iOS 17 or later. Sign BitChord-v1.7.0.ipa with your usual sideloading app.\n\n## SHA-256\n\n```text\n5b5aa37933b9a481f3af7a82af44c4238db4ead3adc614bce7c1bbdada2c11c1  BitChord-v1.7.0.ipa\n```",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.7.0/BitChord-v1.7.0.ipa",
+          "size": 54487180
+        },
         {
           "version": "1.6.0",
           "date": "2026-12-19T17:38:31Z",
@@ -1666,13 +1673,6 @@
           "localizedDescription": "## Changes in v1.3.1 (Build 14)\n\n### Widgets, Live Activity & Playback Lifecycle\n- **Stop Playback & Reset Widgets on App Removal / 15-Minute Pause (`0acf7ae`, `54ca020`):**\n  - **Scene Lifecycle & Termination:** Set `UIApplicationSupportsMultipleScenes` to `false` so swiping BitChord out of the App Switcher terminates the audio session/process cleanly (instead of leaving a windowless process running), and wired `didDiscardSceneSessions`, `applicationWillTerminate`, and `UIScene.didDisconnectNotification` to stop playback immediately on window discard (unless CarPlay is active).\n  - **Clean Engine & Audio Session Stop:** Added `AudioSessionController.deactivate()`, wired it into `AudioPlayerEngine.stop()`, and added `PlayerController.stopPlaybackForIdle()`.\n  - **Widget & Live Activity Idle Reset:** Added `WidgetSnapshotObserver.clearSnapshot()`, stopped pushing dormant restored queues to widgets on cold launch, and added a 15-minute paused idle timeout (`NowPlayingSnapshot.pausedIdleT",
           "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.1/BitChord-v1.3.1.ipa",
           "size": 50962521
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-09T18:10:57Z",
-          "localizedDescription": "## Changes in v1.3.0 (Build 13)\n\n### Highlights & New Features\n- **Monochrome Theme & iOS 26 Liquid Glass Shell:** Adopted the dark monochrome theme palette alongside the floating iOS 26 Liquid Glass dock across iPhone and iPad.\n- **Radio Tab & MixesScreen:** Added the dedicated Radio tab and `MixesScreen` for iOS and iPad.\n- **Replay '26 Stories:** Added Replay '26 animated year stories with the Best-Part soundtrack and updated the Home header `REPLAY'26` pill.\n- **Search Switcher & Addons Search:** Added the YouTube / Library / Addons segmented switcher (`PillSegmentedControl`) and integrated addons search support.\n- **Modular Settings Hub & Account Switcher:** Converted Settings into a modular category hub with monochrome Theme pills, locked dark glass defaults (removing the glass transparency slider), removed upstream credits and onboarding replay from About, and redesigned the frosted Switch account overlay.\n\n### UI Overhaul (iOS & iPad)\n- **Home & Explore:** Updated Home with the",
-          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.0/BitChord-v1.3.0.ipa",
-          "size": 50611258
         }
       ]
     },
