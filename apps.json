@@ -14704,12 +14704,19 @@
       "localizedDescription": "Xenios XBOX360 emulator port for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
       "tintColor": "#FF5733",
-      "version": "release-v2.4.5-build-12570",
-      "versionDate": "2026-12-20T11:23:09Z",
+      "version": "release-v2.4.6-build-12579",
+      "versionDate": "2026-12-21T16:38:32Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.5-build-12570-31704d7631d6.ipa",
-      "size": 46836401,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.6-build-12579-35da51dfcfe0.ipa",
+      "size": 46913181,
       "versions": [
+        {
+          "version": "release-v2.4.6-build-12579",
+          "date": "2026-12-21T16:38:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.6-build-12579-35da51dfcfe0.ipa",
+          "size": 46913181
+        },
         {
           "version": "release-v2.4.5-build-12570",
           "date": "2026-12-20T11:23:09Z",
@@ -14772,13 +14779,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12433-be7f3ce0e56f.ipa",
           "size": 46117319
-        },
-        {
-          "version": "release-v2.4.0-build-12426",
-          "date": "2026-12-17T06:45:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12426-07e884ae17fe.ipa",
-          "size": 46116679
         }
       ]
     },
