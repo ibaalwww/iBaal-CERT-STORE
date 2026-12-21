@@ -1172,8 +1172,8 @@
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "developerName": "huami1314",
-      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta)",
-      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta)",
+      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & Trol",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-facet.png",
       "tintColor": "#007AFF",
       "version": "0.2.6",
@@ -10239,17 +10239,17 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
       "version": "2.9.0",
-      "versionDate": "2026-12-21T14:14:29Z",
+      "versionDate": "2026-12-21T18:15:22Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
-      "size": 15738256,
+      "size": 15765806,
       "versions": [
         {
           "version": "2.9.0",
-          "date": "2026-12-21T14:14:29Z",
+          "date": "2026-12-21T18:15:22Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
-          "size": 15738256
+          "size": 15765806
         },
         {
           "version": "2.8.0",
