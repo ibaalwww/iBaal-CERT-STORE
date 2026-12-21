@@ -263,12 +263,19 @@
       "localizedDescription": "MobileGestalt tweak app for iOS 26/27, built on the worse_query sandbox escape. Native SwiftUI, with per-key backup & restore.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/adnan120hz-worktweaks.png",
       "tintColor": "#007AFF",
-      "version": "10.0",
-      "versionDate": "2026-12-15T12:28:49Z",
-      "versionDescription": "Introducing WorkTweaks v10.0\r\n\r\nNew:\r\n- Camera Features — 22 camera switches in its own menu, including the iOS 26 pill Camera layout. 17 are free, only 5 are Plus/Pro: Live histogram, Single shot on timer (no 10-burst), Dual front & rear video, Auto Smart Framing, and Personal Photographer mode. Telephoto zoom PIP and Preserve all Camera settings are free\r\n- Backup Thermal can now be shared as a file and imported back after a revoke/reinstall, so Enable Thermal can work again. The existing backup system is unchanged\r\n- Google login in the app — redeem your code on the website first, then Plus/Pro activates automatically in the app, including inside LiveContainer\r\n- Animation Speed — fully free\r\n- Disable OTA now uses a profile inside the app + guide, no Partial Restore, no HIGH RISK\r\n- Successful Apply now shows the emoji Success popup in Status Bar, SpringBoard Tweaks, SpringBoard Appearance, Animation Speed, Daemons, iOS 18 Icon Pack, Airlift, Passcode Theme, Apple Wallet Image, and",
-      "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.0/WorkTweaks-1d5c9e95.ipa",
-      "size": 35191242,
+      "version": "10.5",
+      "versionDate": "2026-12-21T22:41:46Z",
+      "versionDescription": "Introducing WorkTweaks v10.5\r\n\r\nSupport\r\n- iOS 15 to iOS 27.4 beta 1\r\n- PosterBoard support updated up to iOS 27.4 beta 1\r\n- Compatibility information updated for each iOS version and feature type\r\n\r\nImproved UI\r\n- New animated wave accent at the top of the background, with Half and Full options\r\n- Theme color follows your selected language automatically, and you can still change it manually\r\n- New Icon Color menu: change the center and edge colors separately, with live preview and Reset to Default Blue\r\n- New Layout and Config menu: adjust corner radius, UI shape, UI size, and spacing\r\n- Back up your layout, restore it, or reset it to normal\r\n- Export and import your UI config as a zip file\r\n- Smoother menus and clearer feature sections, including SystemFeature and Partial Restore Feature\r\n\r\nLiquid Glass\r\n- Liquid Glass now has its own menu\r\n- New interactive preview with a real beach photo background\r\n- Preview elements react to the switches, and the buttons in the preview can be tap",
+      "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.5/WorkTweaks-3baae0aa.2.ipa",
+      "size": 49669114,
       "versions": [
+        {
+          "version": "10.5",
+          "date": "2026-12-21T22:41:46Z",
+          "localizedDescription": "Introducing WorkTweaks v10.5\r\n\r\nSupport\r\n- iOS 15 to iOS 27.4 beta 1\r\n- PosterBoard support updated up to iOS 27.4 beta 1\r\n- Compatibility information updated for each iOS version and feature type\r\n\r\nImproved UI\r\n- New animated wave accent at the top of the background, with Half and Full options\r\n- Theme color follows your selected language automatically, and you can still change it manually\r\n- New Icon Color menu: change the center and edge colors separately, with live preview and Reset to Default Blue\r\n- New Layout and Config menu: adjust corner radius, UI shape, UI size, and spacing\r\n- Back up your layout, restore it, or reset it to normal\r\n- Export and import your UI config as a zip file\r\n- Smoother menus and clearer feature sections, including SystemFeature and Partial Restore Feature\r\n\r\nLiquid Glass\r\n- Liquid Glass now has its own menu\r\n- New interactive preview with a real beach photo background\r\n- Preview elements react to the switches, and the buttons in the preview can be tap",
+          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.5/WorkTweaks-3baae0aa.2.ipa",
+          "size": 49669114
+        },
         {
           "version": "10.0",
           "date": "2026-12-15T12:28:49Z",
@@ -324,13 +331,6 @@
           "localizedDescription": "WorkTweaks v4.2 — install without manual signing, PosterBoard wallpaper maker, and a Tweaks UI choice.\r\n\r\n**Install without manual signing — SideStore / AltStore + LiveContainer (new in v4.0)**\r\n- WorkTweaks now reads its App Group dynamically from the entitlements of the running process (via the csops syscall) and tries every App Group in the signature until one works (multi-group fallback) — so it no longer depends on a manually-signed provisioning profile with a registered App Group.\r\n- Install the unsigned IPA with SideStore, AltStore, or LiveContainer and the tweaks work. Device-verified in LiveContainer (v4.0.1): \"MobileGestalt loaded — Sandbox extension is ready (directory grant held)\", Dynamic Island and Always-On Display on.\r\n- Signing with iLoader or Signed Apps still works exactly as before.\r\n\r\n**PosterBoard wallpaper maker (new in v4.1)**\r\n- Sandbox → Utilities → PosterBoard → Create Wallpaper: build a PosterBoard wallpaper on-device from a photo (single still frame) or a v",
           "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v4.2/WorkTweaks-unsigned.6.ipa",
           "size": 9757333
-        },
-        {
-          "version": "3.13",
-          "date": "2026-11-11T15:05:47Z",
-          "localizedDescription": "## What's new in v3.13\r\n\r\n**Cache Data Cleaner** — a new utility in **Sandbox → Utilities**. Pick any app on your device and see how much cache it keeps in the two places cache actually lives inside its data container: `Library/Caches` and `tmp`. Clean one folder or both, always after a confirmation that shows the amount first.\r\n\r\n- Only the **contents** of `Library/Caches` and `tmp` are deleted — the folders themselves stay, and **Documents and the rest of Library are never touched**\r\n- The freed space is **measured** (sizes are read before and after the clean), never estimated\r\n- Files that cannot be removed (in use or protected) are counted and written to the Log — nothing is silently reported as cleaned when it wasn't\r\n- The app list comes from the same container scan as App Data, so no extra setup is needed\r\n\r\nCredit: the Cache Data Cleaner references **Xo File** (see the Reference section in License & Credits, next to 3105 by YangJiii).\r\n\r\n## Also in the 3.x series since v1.0\r\n\r\n",
-          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v3.13/Signed_Apps_By_adnan.120hz.ipa",
-          "size": 615255
         }
       ]
     },
@@ -974,12 +974,19 @@
       "localizedDescription": "Unlock the fullest potential of your device, without PC. Powered by simpleidevice",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/goldenshq-goldennugget-mobile.png",
       "tintColor": "#007AFF",
-      "version": "10.1",
-      "versionDate": "2026-12-19T21:49:52Z",
-      "versionDescription": "# GoldenNugget Mobile 10.1\r\n## General\r\n- Get rid of airlift\r\n- Get rid of AirCardFFI\r\n- Move wireless pairing to simpleidevice\r\n- Add Apply/Reset gate\r\n- Unify Apply and Reset behaviour\r\n- Rework Download Wallpapers page fully\r\n- Add icon themes (Sync with desktop)\r\n- Remove apply method switch from settings\r\n- Replace profile save button with copy button for remote\r\n- Add Find My gate\r\n- Added Herobrine\r\n- Add desktop like hold on restore phase if find my enabled\r\n## Bug Fixes\r\n- Retry on MBErrorDomain 1\r\n- Report more host space on MBErrorDomain 105\r\n- Stop handling any errors as Crash Report",
-      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.1/GoldenNuggetMobile.ipa",
-      "size": 10044632,
+      "version": "10.1.1",
+      "versionDate": "2026-12-21T22:50:26Z",
+      "versionDescription": "# GoldenNugget Mobile 10.1.1\r\n## General\r\n- Update simpleidevice\r\n- Move to blobswap for hotd0g\r\n## Bug Fixes\r\n- Videos imported are being black.",
+      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.1.1/GoldenNuggetMobile.ipa",
+      "size": 10095765,
       "versions": [
+        {
+          "version": "10.1.1",
+          "date": "2026-12-21T22:50:26Z",
+          "localizedDescription": "# GoldenNugget Mobile 10.1.1\r\n## General\r\n- Update simpleidevice\r\n- Move to blobswap for hotd0g\r\n## Bug Fixes\r\n- Videos imported are being black.",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.1.1/GoldenNuggetMobile.ipa",
+          "size": 10095765
+        },
         {
           "version": "10.1",
           "date": "2026-12-19T21:49:52Z",
@@ -1042,13 +1049,6 @@
           "localizedDescription": "# GoldenNugget Mobile 9.7.2\r\n\r\n## HotLoad and updates\r\n\r\n- Ported the desktop HotLoad safety rules to Swift: remote rules are cached offline and scoped by app version, iOS version and device model. They can warn on or block flagged tweaks, hide a whole feature, force-disable specific daemons, warn about risks on the apply sheet, require an update (badNews) or act as a kill switch.\r\n- GoldenNugget Mobile now checks its own GitHub releases automatically and from Settings, showing release notes with IPA download links. Installation stays in the existing sideloading workflow.\r\n\r\n## General\r\n\r\n- Preference catalog regenerated to desktop 9.7.2 parity: 258 tweaks and 53 daemon groups. Adds the experimental Limit Frame Rate to 60 FPS (ProMotion) and the replacement Hide Home Screen Search Button setting for iOS 27.1+ (the old key stays for earlier versions).\r\n- Removed the obsolete Disable Apple Watch Face Sync, Disable Apple Watch Connection Helpers, Disable Translation Helper, Disable App De",
           "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.2/GoldenNuggetMobile.ipa",
           "size": 15413242
-        },
-        {
-          "version": "9.7.1",
-          "date": "2026-10-21T21:41:24Z",
-          "localizedDescription": "# GoldenNugget Mobile 9.7.1\r\n# Changelog\r\n## General\r\n- Add experimental Siri AI eligibility overrides for unsupported regions. \r\nExpand the preference catalog to 256 tweaks, including split keyboard controls and additional hardware-specific options.\r\nAdd an option to enable untested preference tweaks on iOS 26. Hardware restrictions and the stricter Siri AI requirements remain enforced.\r\nImprove iOS 27 network badges and cellular signal controls, including separate SIM settings and explicit zero-bar overrides.\r\nPosterBoard\r\n- Fix Full Reset failing with a sqlite_sequence error on empty databases.\r\n- Preserve native PosterBoard snapshots and manifest metadata when applying wallpaper changes.\r\n- Improve handling of damaged or invalid .tendies ZIP archives with readable import errors.\r\n## UI\r\nBrowse tweaks and daemon groups in collapsible categories using the native SwiftUI interface.\r\nShow experimental warnings, hardware requirements, and conflicting-tweak restrictions before applying c",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.1/GoldenNuggetMobile.ipa",
-          "size": 14620896
         }
       ]
     },
@@ -7105,12 +7105,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "d416bc4c5bf51a4c2e624dfe1818cd2256944c61",
-      "versionDate": "2026-12-21T19:38:32Z",
+      "version": "1.7.5",
+      "versionDate": "2026-12-21T22:31:42Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d416bc4c5bf51a4c2e624dfe1818cd2256944c61-faf92a5657d0.tipa",
-      "size": 25283319,
+      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
+      "size": 25197182,
       "versions": [
+        {
+          "version": "1.7.5",
+          "date": "2026-12-21T22:31:42Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
+          "size": 25197182
+        },
+        {
+          "version": "1.7.5",
+          "date": "2026-12-21T22:31:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.tipa",
+          "size": 25283297
+        },
         {
           "version": "d416bc4c5bf51a4c2e624dfe1818cd2256944c61",
           "date": "2026-12-21T19:38:32Z",
@@ -7166,20 +7180,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-736d81115d7b0c5e50ec3714375e535a90ce0bcd-db1573926567.tipa",
           "size": 20755712
-        },
-        {
-          "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
-          "date": "2026-12-17T19:33:17Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-6b843eea0cc9d3b2c55c6d1fb172dd40301943ae-4e270fb4fb6a.tipa",
-          "size": 20763060
-        },
-        {
-          "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
-          "date": "2026-12-17T19:33:17Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-6b843eea0cc9d3b2c55c6d1fb172dd40301943ae-472feb633238.ipa",
-          "size": 20677501
         }
       ]
     },
