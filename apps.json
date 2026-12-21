@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.33.0",
-      "versionDate": "2026-12-20T19:07:51Z",
-      "versionDescription": "astral 0.33.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: click the mirrored phone to pick the real view and jump to the code that names it (#1578)\n- better-you-bar: port Favorites and Settings shortcuts to the You bar (#1575)\n- studio: pick colours in our own popover with the hex field always open (#1572)\n- studio: reload the preview for every addon type (#1568)\n- studio: type a hex value beside every colour picker (#1564)\n- studio: right-click the phone to find the colour token under it (#1562)\n- studio: push and hot reload over the bridge's WebTransport session (#1559)\n- studio: play Discord's own sounds in the sound pack builder (#1557)\n- studio: reset buttons beside builder controls (#1553)\n- lua: background holds keep the refresh slot open for plugin work (#1549)\n- studio: Android fling physics on the simulated Android phone (#1548)\n- studio: offline assistant on the browser's on-device model (#1547)\n- studio: compare the simulated screen with the",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.33.0/astral-0.33.0-slim.ipa",
-      "size": 86235098,
+      "version": "0.34.0",
+      "versionDate": "2026-12-20T23:59:28Z",
+      "versionDescription": "astral 0.34.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: slice long astral.async tasks across ticks (#1603)\n- service: usage ranks from Iron to Transcendent (#1601)\n- lua: astral.ui.open_settings; Better You Bar opens Settings directly (#1596)\n- lua: menu actions on a profile's three-dot menu; View Raw moves there (#1594)\n- reviewdb: reviews in their own scrolling profile tab (#1593)\n- lua: astral.gateway.dispatch_many for batched local gateway events (#1592)\n- core: one Rust driver plays recordings on the simulator and the phone (#1583)\n- studio: record a real phone session and replay it in the simulator (#1582)\n- studio: tap and type on the paired phone from its mirror (#1580)\n\n### Fixed\n\n- service: name usage ranks Iron Rank to Transcendent Rank (#1604)\n- ios: follow-system theme schedules apply on launch (#1598)\n- catalog: match Better You Bar and View Raw entries to their manifests (#1597)\n- arrange: drag handles and pick-and-place reordering (#1595)",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.34.0/astral-0.34.0-slim.ipa",
+      "size": 104353301,
       "versions": [
+        {
+          "version": "0.34.0",
+          "date": "2026-12-20T23:59:28Z",
+          "localizedDescription": "astral 0.34.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: slice long astral.async tasks across ticks (#1603)\n- service: usage ranks from Iron to Transcendent (#1601)\n- lua: astral.ui.open_settings; Better You Bar opens Settings directly (#1596)\n- lua: menu actions on a profile's three-dot menu; View Raw moves there (#1594)\n- reviewdb: reviews in their own scrolling profile tab (#1593)\n- lua: astral.gateway.dispatch_many for batched local gateway events (#1592)\n- core: one Rust driver plays recordings on the simulator and the phone (#1583)\n- studio: record a real phone session and replay it in the simulator (#1582)\n- studio: tap and type on the paired phone from its mirror (#1580)\n\n### Fixed\n\n- service: name usage ranks Iron Rank to Transcendent Rank (#1604)\n- ios: follow-system theme schedules apply on launch (#1598)\n- catalog: match Better You Bar and View Raw entries to their manifests (#1597)\n- arrange: drag handles and pick-and-place reordering (#1595)",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.34.0/astral-0.34.0-slim.ipa",
+          "size": 104353301
+        },
         {
           "version": "0.33.0",
           "date": "2026-12-20T19:07:51Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.26.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: add server, profile, favorites and search filter pages (#1347)\n\n### Fixed\n\n- studio: drop a server name from the recorded favorites (#1348)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.26.0/astral-0.26.0-slim.ipa",
           "size": 84077954
-        },
-        {
-          "version": "0.25.0",
-          "date": "2026-12-17T17:26:46Z",
-          "localizedDescription": "astral 0.25.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- parity: score every plugin on every screen and publish the results (#1346)\n- studio: add the picker, themes, long press menus and more pages (#1345)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.25.0/astral-0.25.0-slim.ipa",
-          "size": 84077355
         }
       ]
     },
