@@ -2634,12 +2634,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.2.7",
-      "versionDate": "2026-12-21T03:26:03Z",
-      "versionDescription": "```js\r\n\r\n1.修改：改动一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/67fc2085-ddc3-4c2c-b2a0-f20bea0d2e6b\" />",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
-      "size": 70386762,
+      "version": "3.2.8",
+      "versionDate": "2026-12-21T17:31:01Z",
+      "versionDescription": "```js\r\n\r\n1.修改：修复已知问题\r\n1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；\r\n1.2 一个导致崩溃问题的低级错误；\r\n1.3 清理几个“残留无用的语言字符串”；\r\n\r\n```",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+      "size": 70067686,
       "versions": [
+        {
+          "version": "3.2.8",
+          "date": "2026-12-21T17:31:01Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修复已知问题\r\n1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；\r\n1.2 一个导致崩溃问题的低级错误；\r\n1.3 清理几个“残留无用的语言字符串”；\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+          "size": 70067686
+        },
         {
           "version": "3.2.7",
           "date": "2026-12-21T03:26:03Z",
@@ -2702,13 +2709,6 @@
           "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2408\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8447bc59-a1c1-4d3d-be11-05ecae2bdf76\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
           "size": 75021634
-        },
-        {
-          "version": "3.1.8",
-          "date": "2026-12-15T01:49:10Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2727\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bdffcfd9-b432-4ae9-905a-68e3485ab10f\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
-          "size": 74982730
         }
       ]
     },
