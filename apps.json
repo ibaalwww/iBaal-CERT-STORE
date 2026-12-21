@@ -8865,12 +8865,26 @@
       "localizedDescription": "GitHub project request: pwnapplehat/TetherlessiOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ipaside.tetherless-460838b00ee7.png",
       "tintColor": "#007AFF",
-      "version": "1.2.7",
-      "versionDate": "2026-12-09T12:23:12Z",
+      "version": "1.2.8",
+      "versionDate": "2026-12-21T05:01:49Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.7/Tetherless-1.2.7-Legacy.ipa",
-      "size": 7227462,
+      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.8/Tetherless-1.2.8-Legacy.ipa",
+      "size": 7240365,
       "versions": [
+        {
+          "version": "1.2.8",
+          "date": "2026-12-21T05:01:49Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.8/Tetherless-1.2.8-Legacy.ipa",
+          "size": 7240365
+        },
+        {
+          "version": "1.2.8",
+          "date": "2026-12-21T05:01:49Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.8/Tetherless-1.2.8-Modern.ipa",
+          "size": 7233786
+        },
         {
           "version": "1.2.7",
           "date": "2026-12-09T12:23:12Z",
@@ -8926,20 +8940,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.3/Tetherless-1.2.3-Modern.ipa",
           "size": 7128314
-        },
-        {
-          "version": "1.2.2",
-          "date": "2026-11-15T14:47:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.2/Tetherless-1.2.2-Legacy.ipa",
-          "size": 7091439
-        },
-        {
-          "version": "1.2.2",
-          "date": "2026-11-15T14:47:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.2/Tetherless-1.2.2-Modern.ipa",
-          "size": 7086101
         }
       ]
     },
