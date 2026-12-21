@@ -263,19 +263,12 @@
       "localizedDescription": "MobileGestalt tweak app for iOS 26/27, built on the worse_query sandbox escape. Native SwiftUI, with per-key backup & restore.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/adnan120hz-worktweaks.png",
       "tintColor": "#007AFF",
-      "version": "10.5",
-      "versionDate": "2026-12-21T22:41:46Z",
-      "versionDescription": "Introducing WorkTweaks v10.5\r\n\r\nSupport\r\n- iOS 15 to iOS 27.4 beta 1\r\n- PosterBoard support updated up to iOS 27.4 beta 1\r\n- Compatibility information updated for each iOS version and feature type\r\n\r\nImproved UI\r\n- New animated wave accent at the top of the background, with Half and Full options\r\n- Theme color follows your selected language automatically, and you can still change it manually\r\n- New Icon Color menu: change the center and edge colors separately, with live preview and Reset to Default Blue\r\n- New Layout and Config menu: adjust corner radius, UI shape, UI size, and spacing\r\n- Back up your layout, restore it, or reset it to normal\r\n- Export and import your UI config as a zip file\r\n- Smoother menus and clearer feature sections, including SystemFeature and Partial Restore Feature\r\n\r\nLiquid Glass\r\n- Liquid Glass now has its own menu\r\n- New interactive preview with a real beach photo background\r\n- Preview elements react to the switches, and the buttons in the preview can be tap",
-      "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.5/WorkTweaks-3baae0aa.2.ipa",
-      "size": 49669114,
+      "version": "10.0",
+      "versionDate": "2026-12-15T12:28:49Z",
+      "versionDescription": "Introducing WorkTweaks v10.0\r\n\r\nNew:\r\n- Camera Features — 22 camera switches in its own menu, including the iOS 26 pill Camera layout. 17 are free, only 5 are Plus/Pro: Live histogram, Single shot on timer (no 10-burst), Dual front & rear video, Auto Smart Framing, and Personal Photographer mode. Telephoto zoom PIP and Preserve all Camera settings are free\r\n- Backup Thermal can now be shared as a file and imported back after a revoke/reinstall, so Enable Thermal can work again. The existing backup system is unchanged\r\n- Google login in the app — redeem your code on the website first, then Plus/Pro activates automatically in the app, including inside LiveContainer\r\n- Animation Speed — fully free\r\n- Disable OTA now uses a profile inside the app + guide, no Partial Restore, no HIGH RISK\r\n- Successful Apply now shows the emoji Success popup in Status Bar, SpringBoard Tweaks, SpringBoard Appearance, Animation Speed, Daemons, iOS 18 Icon Pack, Airlift, Passcode Theme, Apple Wallet Image, and",
+      "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.0/WorkTweaks-1d5c9e95.ipa",
+      "size": 35191242,
       "versions": [
-        {
-          "version": "10.5",
-          "date": "2026-12-21T22:41:46Z",
-          "localizedDescription": "Introducing WorkTweaks v10.5\r\n\r\nSupport\r\n- iOS 15 to iOS 27.4 beta 1\r\n- PosterBoard support updated up to iOS 27.4 beta 1\r\n- Compatibility information updated for each iOS version and feature type\r\n\r\nImproved UI\r\n- New animated wave accent at the top of the background, with Half and Full options\r\n- Theme color follows your selected language automatically, and you can still change it manually\r\n- New Icon Color menu: change the center and edge colors separately, with live preview and Reset to Default Blue\r\n- New Layout and Config menu: adjust corner radius, UI shape, UI size, and spacing\r\n- Back up your layout, restore it, or reset it to normal\r\n- Export and import your UI config as a zip file\r\n- Smoother menus and clearer feature sections, including SystemFeature and Partial Restore Feature\r\n\r\nLiquid Glass\r\n- Liquid Glass now has its own menu\r\n- New interactive preview with a real beach photo background\r\n- Preview elements react to the switches, and the buttons in the preview can be tap",
-          "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v10.5/WorkTweaks-3baae0aa.2.ipa",
-          "size": 49669114
-        },
         {
           "version": "10.0",
           "date": "2026-12-15T12:28:49Z",
