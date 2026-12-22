@@ -1054,18 +1054,25 @@
     },
     {
       "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.WQManager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
       "developerName": "hseons",
       "subtitle": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
       "localizedDescription": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/hseons-wqmanager.png",
       "tintColor": "#007AFF",
-      "version": "0.7.1",
-      "versionDate": "2026-12-10T10:02:06Z",
-      "versionDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
-      "size": 1725248,
+      "version": "0.7.2",
+      "versionDate": "2026-12-22T04:30:47Z",
+      "versionDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 11），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 13），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\ndf15fd5bbc556e5c44e2f772e489532a4fd4675150a6d1abebdc7d2e273e8eb7  WQManager-0.7.2.ipa\n7ba8e79392afe786cddc45843f6172e45da3f2d1f065f3c15bcf7e7afe0afa81  HDmanager-0.7.2.ipa\n```\n\n**升",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+      "size": 1852373,
       "versions": [
+        {
+          "version": "0.7.2",
+          "date": "2026-12-22T04:30:47Z",
+          "localizedDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 11），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 13），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\ndf15fd5bbc556e5c44e2f772e489532a4fd4675150a6d1abebdc7d2e273e8eb7  WQManager-0.7.2.ipa\n7ba8e79392afe786cddc45843f6172e45da3f2d1f065f3c15bcf7e7afe0afa81  HDmanager-0.7.2.ipa\n```\n\n**升",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+          "size": 1852373
+        },
         {
           "version": "0.7.1",
           "date": "2026-12-10T10:02:06Z",
@@ -1128,13 +1135,6 @@
           "localizedDescription": "显示版本 **0.4**，构建 **15**；内部发布修订 **0.4.3**。\n\n- App 扫描逐步显示结果，新增单 App 刷新，取消保留原索引。\n- 文件搜索后台筛选并防抖；文本/JSON 与图片解码移到后台，修复截断提示布局和 UTF-8 边界。\n- 批量备份队列持久保存，重开后可明确继续未完成任务，重新校验目标身份与备份范围。\n- App 操作面板及备份/恢复失败提示可直接进入访问能力诊断。\n- 新增二进制/XML plist 树、SQLite 表结构与 100 行分页、用户所选表的 CSV 导出。SQLite 只打开工具工作副本。\n- 新增 GitHub Actions 构建、配置检查、可移植回归及模拟器 UI 测试。\n\n验证：22 个本地测试程序、5 条模拟器 UI 流程、Debug 模拟器/Release arm64 构建与静态分析均完成。新代码无编译/分析警告，已有两条分析提示见发布记录。\n\n文本最多预览 64 KiB，完整文件可分享；plist 上限 8 MiB，数据库与 WAL 合计上限 512 MiB。关闭来源 App 后再制作工作副本。CSV 最多 10000 行/16 MiB，每值最多 4 KiB，BLOB 仅导出大小。后台执行时间由 iOS 决定，进程重启后需明确恢复队列。真机签名、容器访问和后台中断矩阵仍待验收。\n\n附件为 **未签名 IPA**，适合按项目说明保留 App Group 权限重新签名安装。\n\nSHA-256：`f8b5fd1bed114eb5ec7581cfd310358877120c95b126f9710a32302f87226e1d`\n\n[详细发布验证](https://github.com/hseons/WQManager/blob/v0.4.3/docs/RELEASE_0.4.3.md)",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.4.3/WQManager-0.4-build15-unsigned.ipa",
           "size": 898803
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-11-16T03:02:25Z",
-          "localizedDescription": "界面版本固定为 **0.4（构建 14）**。本次 GitHub 发布修订为 v0.4.2，供版本追踪和旧版检测更新使用。\n\n新增设置 →「访问能力」：\n\n- 显示设备与系统 build、当前签名的 App Group 证据、共享目录可用性与受保护数据状态。\n- 从已有 App 索引选择一个目标，分别检查 token、容器身份、目录打开／读取和文件读取样本。\n- 区分查询无结果、缺 token、token 消费失败、系统拒绝读取及容器身份变化，给出对应处理建议。\n- 支持停止检查与导出脱敏 JSON；报告去除 App 名、Bundle ID、路径、token、原始日志和文件内容。\n\n诊断每个目录最多检查 64 个直接条目，Documents／Library／tmp 各尝试读取一个普通文件的最多 1 字节；不写入目标 App，不启动全盘扫描。抽样通过不表示整个容器可读。共享 App Groups、扩展、系统容器及写入能力仍标记未验证。\n\n验证：20 组可移植测试通过；Debug 模拟器和 arm64 Release 构建通过，编译日志无警告；新增诊断代码无静态分析提示。iOS 26.0（23A343）模拟器中文浅色／英文深色、选择目标、检查结果和 JSON 分享流程通过，实际报告脱敏检查通过。\n\n静态分析保留两条原有提示：WQAccess 的 NSNumber 指针转 BOOL，以及空间透镜菜单可能加入空对象。真机签名／权限兼容性矩阵尚待安装验证。\n\n安装包为 **WQManager 0.4（14）未签名 IPA**，包含分享扩展；签名安装时请保留 App Group。\n\nSHA-256: `2072acd37e752b6740d295980c1ecbdd98f46dd135e46d1d5495d04c4e16a291`",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.4.2/WQManager-0.4-build14-unsigned.ipa",
-          "size": 873753
         }
       ]
     },
@@ -2634,12 +2634,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.2.8",
-      "versionDate": "2026-12-21T17:31:01Z",
-      "versionDescription": "```js\r\n\r\n1.修改：修复已知问题\r\n1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；\r\n1.2 一个导致崩溃问题的低级错误；\r\n1.3 清理几个“残留无用的语言字符串”；\r\n\r\n```",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
-      "size": 70067686,
+      "version": "3.2.9",
+      "versionDate": "2026-12-22T04:48:11Z",
+      "versionDescription": "```js\r\n\r\n1.新增：搜索页- APP ID查询 + 可以使用ID搜索\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"457\" alt=\"image\" src=\"https://github.com/user-attachments/assets/14874c37-b66f-4591-8fd4-38a5c8a12a70\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/afd33fa0-4600-4332-9022-55db93f2d3b2\" />",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
+      "size": 70114894,
       "versions": [
+        {
+          "version": "3.2.9",
+          "date": "2026-12-22T04:48:11Z",
+          "localizedDescription": "```js\r\n\r\n1.新增：搜索页- APP ID查询 + 可以使用ID搜索\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"457\" alt=\"image\" src=\"https://github.com/user-attachments/assets/14874c37-b66f-4591-8fd4-38a5c8a12a70\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/afd33fa0-4600-4332-9022-55db93f2d3b2\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
+          "size": 70114894
+        },
         {
           "version": "3.2.8",
           "date": "2026-12-21T17:31:01Z",
@@ -2702,13 +2709,6 @@
           "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
           "size": 75200140
-        },
-        {
-          "version": "3.1.9",
-          "date": "2026-12-15T19:09:24Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2408\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8447bc59-a1c1-4d3d-be11-05ecae2bdf76\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
-          "size": 75021634
         }
       ]
     },
@@ -6652,6 +6652,29 @@
       ]
     },
     {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "subtitle": "无需越狱的 App 数据备份与缓存清理工具",
+      "localizedDescription": "一款面向 iOS 26+ 的开源 App 数据管理、备份与单应用缓存清理工具，无需越狱。可把某个 App 的数据目录打包成可校验的备份并写回原 App，也能只清理所选 App 的缓存与临时目录。所有数据都在本机处理，没有账号、没有统计、没有云端。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
+      "tintColor": "#242529",
+      "version": "0.7.1",
+      "versionDate": "2026-12-10T10:02:06Z",
+      "versionDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+      "size": 1725248,
+      "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2026-12-10T10:02:06Z",
+          "localizedDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "size": 1725248
+        }
+      ]
+    },
+    {
       "name": "WQToolkit",
       "bundleIdentifier": "com.zhangfuhao.wqtoolkit",
       "developerName": "MchinaMd57764",
@@ -6786,6 +6809,144 @@
           "localizedDescription": "### 新增\n- 首页新增「真人剧」频道，发现页可左右滑动切换短剧、漫剧和 AI 剧。\n- 片单新增「概览」和「追更」，可查看连载更新、批量取消追更，并自定义四个频道的顺序。\n- 「我的」新增观看统计，可查看每日观看时长、连续观看天数和近 16 周热力图。\n- 播放器支持 0.5× 至 3× 无级调速，可按 0.01× 微调，并提供三种倍速面板。\n- 播放时可切换「原始比例」和「等比铺满」，下次播放沿用上次选择。\n- 支持境外手机号验证码登录，可直接粘贴带国际区号的号码。\n\n### 优化\n- 沉浸暗场首页可按观看进度续播，开启自动连播后可接着看下一集。推荐预加载可单独关闭。\n- 优化首页竖屏试看画幅。横屏时评论从右侧展开，按住亮度或音量按钮上下滑动即可调节。\n- 改进云端收藏和取消收藏，支持在预约榜直接预约或取消预约真人剧，也可从新剧日历、剧集详情和「我的预约」取消预约。\n- 提升深色模式下搜索框、上新日历和热门榜单的文字辨识度。\n\n### 修复\n- 修复部分分集因播放信息为空而无法开始播放的问题。\n- 修复部分剧集在首页试看和正片播放时声音偏小的问题。\n- 修复返回首页后试看进度丢失、顶部频道偶尔无法点击的问题。",
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
           "size": 4545893
+        }
+      ]
+    },
+    {
+      "name": "Postal 2",
+      "bundleIdentifier": "com.postal2.ios",
+      "developerName": "erdogan-k",
+      "subtitle": "Postal 2 for ios",
+      "localizedDescription": "Postal 2 for ios",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.postal2.ios-4e1024de255f.png",
+      "tintColor": "#007AFF",
+      "version": "0.1.0",
+      "versionDate": "2026-12-21T18:41:05Z",
+      "versionDescription": "Add a native iOS keyboard prompt to enter game console commands. Unsigned IPA; physical device testing pending.",
+      "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa",
+      "size": 38285021,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-21T18:41:05Z",
+          "localizedDescription": "Add a native iOS keyboard prompt to enter game console commands. Unsigned IPA; physical device testing pending.",
+          "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa",
+          "size": 38285021
+        }
+      ]
+    },
+    {
+      "name": "Hacki",
+      "bundleIdentifier": "com.jiaqi.hacki",
+      "developerName": "asac123",
+      "subtitle": "GitHub project request: asac123/Hacki.",
+      "localizedDescription": "GitHub project request: asac123/Hacki.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.jiaqi.hacki-5d0c81f8ec63.png",
+      "tintColor": "#007AFF",
+      "version": "4.0.0",
+      "versionDate": "2026-12-09T17:41:14Z",
+      "versionDescription": "Hacki 中文翻译版 v4.0.0-zh1：内置中文翻译（帖子标题与评论），未签名 IPA，适用于 LiveContainer / SideStore / AltStore 等侧载安装。",
+      "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
+      "size": 19244300,
+      "versions": [
+        {
+          "version": "4.0.0",
+          "date": "2026-12-09T17:41:14Z",
+          "localizedDescription": "Hacki 中文翻译版 v4.0.0-zh1：内置中文翻译（帖子标题与评论），未签名 IPA，适用于 LiveContainer / SideStore / AltStore 等侧载安装。",
+          "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
+          "size": 19244300
+        }
+      ]
+    },
+    {
+      "name": "Nsfmw ios",
+      "bundleIdentifier": "com.bep1s.nfsmwios",
+      "developerName": "erdogan-k",
+      "subtitle": "Nsfmw ios fork for Europe rom support",
+      "localizedDescription": "Nsfmw ios fork for Europe rom support",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bep1s.nfsmwios-1c49f472f2ec.png",
+      "tintColor": "#007AFF",
+      "version": "0.6.2",
+      "versionDate": "2026-12-15T16:58:26Z",
+      "versionDescription": "PAL Europe (English, \\pal_eu\\, \\default.xex\\ SHA-256 \\e2ea2ff1...\\) build of NFSMW Recompiled for iOS v0.6.2, with bundled \\NativeShaders\\ and \\HudUpscale.mlmodelc\\.",
+      "downloadURL": "https://github.com/erdogan-k/nfsmw-ios/releases/download/v0.6.2-pal-eu/NFSMW-PAL-EU-0.6.2.ipa",
+      "size": 30800476,
+      "versions": [
+        {
+          "version": "0.6.2",
+          "date": "2026-12-15T16:58:26Z",
+          "localizedDescription": "PAL Europe (English, \\pal_eu\\, \\default.xex\\ SHA-256 \\e2ea2ff1...\\) build of NFSMW Recompiled for iOS v0.6.2, with bundled \\NativeShaders\\ and \\HudUpscale.mlmodelc\\.",
+          "downloadURL": "https://github.com/erdogan-k/nfsmw-ios/releases/download/v0.6.2-pal-eu/NFSMW-PAL-EU-0.6.2.ipa",
+          "size": 30800476
+        }
+      ]
+    },
+    {
+      "name": "Guitar-Hero-III-for-iOS",
+      "bundleIdentifier": "com.bc.gh3ios",
+      "developerName": "b4ttycre4se",
+      "subtitle": "GitHub project request: b4ttycre4se/Guitar-Hero-III-for-iOS.",
+      "localizedDescription": "GitHub project request: b4ttycre4se/Guitar-Hero-III-for-iOS.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bc.gh3ios-6b8240054c51.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.2",
+      "versionDate": "2026-12-18T23:50:38Z",
+      "versionDescription": "Update to the unofficial iPhone and iPad port. This version has a NEW bundle ID, so it installs as a separate app and does not replace your old copy. This is the last time the bundle ID changes: from now on, updates install over your existi",
+      "downloadURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS/releases/download/v1.0.2/Guitar.Hero.III.ipa",
+      "size": 1800808,
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-18T23:50:38Z",
+          "localizedDescription": "Update to the unofficial iPhone and iPad port. This version has a NEW bundle ID, so it installs as a separate app and does not replace your old copy. This is the last time the bundle ID changes: from now on, updates install over your existi",
+          "downloadURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS/releases/download/v1.0.2/Guitar.Hero.III.ipa",
+          "size": 1800808
+        }
+      ]
+    },
+    {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "subtitle": "> **aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。**",
+      "localizedDescription": "> **aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。**",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.6",
+      "versionDate": "2026-12-21T16:20:45Z",
+      "versionDescription": "> **aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。**",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+      "size": 6033058,
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-21T16:20:45Z",
+          "localizedDescription": "> **aid 不是 3uTools 的完全替代品，它是 3uTools 接口挂掉后的可用替代。**",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "size": 6033058
+        }
+      ]
+    },
+    {
+      "name": "TrollSign",
+      "bundleIdentifier": "com.trollsign.app",
+      "developerName": "nayefss16",
+      "subtitle": "TrollSign by nayefss16",
+      "localizedDescription": "TrollSign by nayefss16",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.trollsign.app-b7fe9205a977.png",
+      "tintColor": "#007AFF",
+      "version": "1.0",
+      "versionDate": "2026-12-21T13:03:05Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/nayefss16/TrollSign/releases/download/latest/TrollSign.ipa",
+      "size": 7237103,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-21T13:03:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/nayefss16/TrollSign/releases/download/latest/TrollSign.ipa",
+          "size": 7237103
         }
       ]
     },
@@ -11142,17 +11303,17 @@
       "iconURL": "https://repo.getzeus.app/assets/apps/ipogo/icon.jpg",
       "tintColor": "#007AFF",
       "version": "0.441.2",
-      "versionDate": "2026-12-20T00:00:00Z",
+      "versionDate": "2026-12-22T00:00:00Z",
       "versionDescription": "",
-      "downloadURL": "https://ipogo.app/download/ipogo-4.8.3.ipa",
-      "size": 148638437,
+      "downloadURL": "https://ipogo.app/download/ipogo-4.8.4.ipa",
+      "size": 148655361,
       "versions": [
         {
           "version": "0.441.2",
-          "date": "2026-12-20T00:00:00Z",
+          "date": "2026-12-22T00:00:00Z",
           "localizedDescription": "",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.8.3.ipa",
-          "size": 148638437
+          "downloadURL": "https://ipogo.app/download/ipogo-4.8.4.ipa",
+          "size": 148655361
         },
         {
           "version": "0.441.1",
@@ -12324,85 +12485,6 @@
           "localizedDescription": "## What's Changed 🧐 ### 摘要 - 优化视频详情页、系列横向滚动和相关推荐布局。 - 改进播放列表弹窗交互。 - 改进 Cloudflare 验证恢复、收藏同步、下载删除失败处理。 - 更改后台下载会话标识。 - 调整订阅控件、标签标题、间距和界面适配。 - 增加 Cloudflare、会话、收藏、滚动布局等测试。 ### 工程 - 仓库迁移到 celia-sh 下，欢迎 PR。 ## 说明 小修小补。 macOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行： ```bash xattr -dr com.apple.quarantine /Applications/Hana.app open /Applications/Hana.app ``` 喜欢不妨点亮仓库的小星星～🌟 方便的管理更新：[**添加到侧载工具**](https://sideload.celia.sh) ↗️ 了解其它项目：[**celia-sh/Novella**](https://github.com/celia-sh/Novella) 📚 闲聊吹水 / 反馈问题：[**点此加入**](https://t.me/+xNDJEfc_naRlMGEx) ✈️",
           "downloadURL": "https://github.com/celia-sh/Hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
           "size": 5181163
-        }
-      ]
-    },
-    {
-      "name": "Need for Speed Most Wanted (2005)",
-      "bundleIdentifier": "com.bep1s.nfsmwios",
-      "developerName": "bep1s69",
-      "subtitle": "This is the static recompilation port for NFSMW 2005 I’m actively working on and maintaining on GitHub",
-      "localizedDescription": "This is the static recompilation port for NFSMW 2005 I’m actively working on and maintaining on GitHub",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bep1s.nfsmwios-5823fd26d7b9.png",
-      "tintColor": "#007AFF",
-      "version": "0.6.2",
-      "versionDate": "2026-11-18T10:49:34Z",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.6.2/NFSMW.ipa",
-      "size": 39518642,
-      "versions": [
-        {
-          "version": "0.6.2",
-          "date": "2026-11-18T10:49:34Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.6.2/NFSMW.ipa",
-          "size": 39518642
-        },
-        {
-          "version": "0.6.1",
-          "date": "2026-11-17T16:30:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.6.1/NFSMW.ipa",
-          "size": 39180016
-        },
-        {
-          "version": "0.6.0",
-          "date": "2026-11-06T15:20:33Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.6.0/NFSMW.ipa",
-          "size": 30669422
-        },
-        {
-          "version": "0.5.2",
-          "date": "2026-11-04T15:18:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.5.2/NFSMW.ipa",
-          "size": 30186591
-        },
-        {
-          "version": "0.4.2",
-          "date": "2026-10-28T23:01:31Z",
-          "localizedDescription": "- **\"Appears to be damaged\" careers load.** A career saved on another device or install carries another player ID, and the game refused it as damaged although the file was fine. It now loads, and is saved with this device's ID from then on. - **Black Edition cars no longer invisible after loading a career.** The extra car records kept beside a save were only put back if the career matched them exactly, so one changed record left the cars invisible and without their upgrades. They now come back whenever the records that need them match. Thanks to [Lunquell](https://github.com/Lunquell) for reporting these ([issue 8](https://github.com/bep1s69/nfsmw-ios/issues/8)) and sending the save files and logs that found them. - **Smooth motion at 60 fps.** The game world and camera could judder, as if running at 30 fps, even though the fps counter showed a steady 60: worst in places you visit for the first time and right after restarting the device. The game timed each frame unevenly and moved the world by those uneven steps while the screen showed the frames evenly. Each frame now moves the world by exactly one screen refresh. - **Smoother 40 fps.** At the 40 fps cap the world moved in alternating short and long steps (the game's 60 Hz steps do not divide into 40), so it looked closer to 30 than the mirror and the map. The 40 cap now runs the game's simulation at 120 Hz: three even steps per frame. - **Battery mode lets you choose 30 or 40 fps** (it always forced 30). - **Custom HUD switch.** The HUD size and position settings now sit behind one Custom HUD switch, off by default: the game's own HUD unless you turn it on (your earlier changes come back when you do). - **No more stutter from the touch controls.** Steering or pressing the on-screen controls made a frame arrive one refresh late, so donuts and quick steering stuttered. The controls are now drawn as part of the game's picture. - **extra_args.txt saved as UTF-16 now works.** A file that went through the Mac (TextEdit, the clipboard) could be UTF-16, and every argument in it was ignored.",
-          "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.4.2/NFSMW.ipa",
-          "size": 30121770
-        },
-        {
-          "version": "0.4.1",
-          "date": "2026-10-27T22:07:56Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.4.1/NFSMW.ipa",
-          "size": 30101026
-        },
-        {
-          "version": "0.4.0",
-          "date": "2026-10-27T19:01:59Z",
-          "localizedDescription": "- **Import PC saves.** The save manager's Import also takes a save from the PC game (v1.3, the file inside the profile's folder, or a .zip of it): it is converted to the Xbox 360 layout. Needs one career of this game on the device already (its options are reused). - **Motion blur switch.** Motion blur can be turned off in the launcher and in the in-game options; off, the picture stays sharp when driving fast. - **Save sync between devices fixed.** Part of a Black Edition career was kept in a separate file the save manager ignored, so a newer save (for example one more challenge event) did not show as newer on the other device, and could arrive incomplete. That file now travels with the save everywhere, and saves are copied to your iCloud Drive folder shortly after the game saves, not only when the launcher opens. - **Delete saves from iCloud.** A save that is only in iCloud can now be deleted from the save manager (tap it), instead of only downloaded. - **Simpler save manager.** One list of careers. Each shows its cash, bounty and when and on which device it was last saved, including careers only in iCloud. When another device has a newer save, the career says so and tapping it offers \"Use the save from iPad\" first. Sync now is the button at the top right. - **Import saves from the internet.** The save manager's Import button takes an Xbox 360 save file, a Xenia save folder or .zip, a .zip exported from the app, or the bare save file. - **Achievements follow you between devices.** With an iCloud Drive folder chosen, an achievement unlocked on one device now shows as unlocked on the others too. - **Black Edition content now actually turns on.** The switch set the wrong byte of the game's memory, so the content stayed hidden. Now the 70th Challenge Series event (the Camaro) and the Black Edition cars in Quick Race appear, and starting a career works. It is always on now: the launcher no longer has a switch for it. - **Smoother frame pacing with the FPS counter on.** Each counter update delayed a frame, a small stutter up to twice a second; the counter is now drawn into the game's picture (a square dark box). At the 60 fps cap frames are also made in step with the screen's refresh, as at 30 and 40. - **120 Hz simulation switch.** The game can move its world 120 times a second instead of 60 (Advanced tab, off by default; always on with the 120 fps cap). - **Options while playing.** In a menu or the pause screen, tap the gear at the top right (or press L3+R3 on a controller) to change the render resolution, MetalFX, the 30/60 fps cap, anti-aliasing and the battery settings without restarting. Settings that need a restart (40/120 fps, MSAA) are marked \"next launch\". - **HUD size and position.** New HUD settings (launcher Graphics tab and the options while playing): the race HUD's size and safe zone (how close to the screen's edges it sits), and the minimap, the speedometer and the race info (standings, laps, times) moved left, right, up or down on their own. - **Post-processing switch fixed.** Turning it off now really removes the colour filter, bloom and vignette; it can also be changed while playing. - **Battery mode now caps the game at 30 fps**, along with its other savings. - **New setting: reflection and mirror resolution.** The reflections on the cars and the rear-view mirror are drawn at the Xbox 360's size (the default, lighter) or follow the render resolution (a sharper mirror). - **About a quarter less battery drain while playing**, with the same picture, resolution and frame rate: the game's threads ask iOS for a lower priority, so the CPU runs at cheaper speeds (measured on an iPad Pro M4 at 1.5x / 60 fps). On by default on devices with at least 6 efficiency cores (M-series iPads); off on iPhones, where it made the game stutter. Override with `--ios_utility_qos=true|false --ios_utility_qos_guest=true|false`. - **Smoother police pursuits on iPhones.** Pursuits dropped to about 22 fps because some game threads stayed on t",
-          "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.4.0/NFSMW.ipa",
-          "size": 30093267
-        },
-        {
-          "version": "0.3.0",
-          "date": "2026-10-14T16:35:17Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.3.0/NFSMW.ipa",
-          "size": 29891937
-        },
-        {
-          "version": "0.2.0",
-          "date": "2026-10-13T12:50:04Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.2.0/NFSMW.ipa",
-          "size": 29409516
         }
       ]
     },
