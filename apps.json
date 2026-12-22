@@ -632,14 +632,14 @@
       "tintColor": "#007AFF",
       "version": "5.8.0",
       "versionDate": "2026-12-19T18:38:55Z",
-      "versionDescription": "**5.8.0 · Build 58000060** · 2026-12-22 · Full\n\n这次更新主要处理一个问题：添加自定义图标时，即使已经选好图片，最后一步仍可能提示「Operation not permitted」。新版调整了图标目录的创建与写入流程，遇到这类错误会自动重试。\n\n> **真机验证尚未完成。** 这个构建已完成编译打包，新增与修复项目仍待真机确认，尚无完整 Swift 测试全部通过的记录。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000060` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000060_unsigned.ipa`\n- SHA-256：`f4b80c0d21d90a4afed76c52a7df19271575ae2d7a6e5cd4e09572924d4e54ee`\n\n## 前两个构建的改动\n\n**58000059**\n\n- 首页先显示设备概况，再显示版本与证书状态。令牌助手更新至 1.0.3，并配有中文说明。\n- 自定义图标恢复后，暂未移除的项目会标记为「待清理」。钱包卡面改为分批处理图片和 PDF，减少大图占用的内存。\n- 网络中心改进了订阅、单节点和二维码内容的格式识别，错误提示改为简体中文。SSR、WireGuard 和 AnyTLS 目前只",
+      "versionDescription": "**5.8.0 · Build 58000063** · 2026-12-23 · Full\n\n这一版先把 58000062 的稳定版内容完整带上：钱包点卡、应用源、缓存页、节点导入四项回归修复，缓存真清理，签名体检精简，教程移入「我的」，影像与健康功能三态自动识别。在此基础上，钱包卡片直接对回 Facet 开源原版实现（此前自改的缩略图管线整套移除），首页去掉问号与说明小字，并合入性能优化第一批。另新增 GestaltX 父授权移植（splork 路线，位于实验入口），为 iOS 27.3 及以上提供一条新的令牌获取通道：父授权走直书签、Photos 遍历与 fid 三通道，令牌按系统版本分流，27.3+ 走竞态路线、失败回退旧路。\n\n> **真机验证尚未完成。** 钱包点卡与 GestaltX 父授权未经真机验证，尚无完整 Swift 测试全部通过的记录。Duo 抖音布局、温控状态回读不在本版修复范围。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000063` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000063_unsigned.ipa`\n- SHA-256：`0254d090f4ff9c2204917c254d6f75a74ce3787046d64749dfd3ed2426e97",
       "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
       "size": 22451561,
       "versions": [
         {
           "version": "5.8.0",
           "date": "2026-12-19T18:38:55Z",
-          "localizedDescription": "**5.8.0 · Build 58000060** · 2026-12-22 · Full\n\n这次更新主要处理一个问题：添加自定义图标时，即使已经选好图片，最后一步仍可能提示「Operation not permitted」。新版调整了图标目录的创建与写入流程，遇到这类错误会自动重试。\n\n> **真机验证尚未完成。** 这个构建已完成编译打包，新增与修复项目仍待真机确认，尚无完整 Swift 测试全部通过的记录。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000060` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000060_unsigned.ipa`\n- SHA-256：`f4b80c0d21d90a4afed76c52a7df19271575ae2d7a6e5cd4e09572924d4e54ee`\n\n## 前两个构建的改动\n\n**58000059**\n\n- 首页先显示设备概况，再显示版本与证书状态。令牌助手更新至 1.0.3，并配有中文说明。\n- 自定义图标恢复后，暂未移除的项目会标记为「待清理」。钱包卡面改为分批处理图片和 PDF，减少大图占用的内存。\n- 网络中心改进了订阅、单节点和二维码内容的格式识别，错误提示改为简体中文。SSR、WireGuard 和 AnyTLS 目前只",
+          "localizedDescription": "**5.8.0 · Build 58000063** · 2026-12-23 · Full\n\n这一版先把 58000062 的稳定版内容完整带上：钱包点卡、应用源、缓存页、节点导入四项回归修复，缓存真清理，签名体检精简，教程移入「我的」，影像与健康功能三态自动识别。在此基础上，钱包卡片直接对回 Facet 开源原版实现（此前自改的缩略图管线整套移除），首页去掉问号与说明小字，并合入性能优化第一批。另新增 GestaltX 父授权移植（splork 路线，位于实验入口），为 iOS 27.3 及以上提供一条新的令牌获取通道：父授权走直书签、Photos 遍历与 fid 三通道，令牌按系统版本分流，27.3+ 走竞态路线、失败回退旧路。\n\n> **真机验证尚未完成。** 钱包点卡与 GestaltX 父授权未经真机验证，尚无完整 Swift 测试全部通过的记录。Duo 抖音布局、温控状态回读不在本版修复范围。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000063` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000063_unsigned.ipa`\n- SHA-256：`0254d090f4ff9c2204917c254d6f75a74ce3787046d64749dfd3ed2426e97",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
           "size": 22451561
         },
@@ -1262,25 +1262,25 @@
       "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-gestaltx.png",
       "tintColor": "#007AFF",
-      "version": "1.2.1",
-      "versionDate": "2026-12-22T15:46:48Z",
-      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.1/CHANGELOG_ZH-CN.md)\n\nBuild `12222343`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.\n\n### Fixed\n\n- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.\n- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.1/GestaltX_1.2.1.ipa",
-      "size": 7143454,
+      "version": "1.2.3",
+      "versionDate": "2026-12-22T16:22:43Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.3/CHANGELOG_ZH-CN.md)\n\nBuild `12230022`.\n\n### Fixed\n\n- Fixed several LiveContainer issues.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.3/GestaltX_1.2.3.ipa",
+      "size": 7141652,
       "versions": [
         {
-          "version": "1.2.1",
-          "date": "2026-12-22T15:46:48Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.1/CHANGELOG_ZH-CN.md)\n\nBuild `12222343`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.\n\n### Fixed\n\n- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.\n- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.1/GestaltX_1.2.1.ipa",
-          "size": 7143454
+          "version": "1.2.3",
+          "date": "2026-12-22T16:22:43Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.3/CHANGELOG_ZH-CN.md)\n\nBuild `12230022`.\n\n### Fixed\n\n- Fixed several LiveContainer issues.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.3/GestaltX_1.2.3.ipa",
+          "size": 7141652
         },
         {
           "version": "1.2.0",
           "date": "2026-12-22T15:48:17Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222343`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.\n\n### Fixed\n\n- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.\n- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.1.ipa",
-          "size": 7143453
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.3.ipa",
+          "size": 7140803
         },
         {
           "version": "1.1.1",
@@ -1928,6 +1928,13 @@
           "size": 4304521
         },
         {
+          "version": "0.9.90-preview-101",
+          "date": "2026-12-22T16:19:02Z",
+          "localizedDescription": "Test build for [#101](https://github.com/kolbicz/WQFiles/issues/101), based on 0.9.90. Settings › About shows `cc6fdfe`. For everyday use, please stay on [0.9.90](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90).\n\n**New since 0.9.90**\n\n- **Lock a file (#101):** Get Info › **Locked** sets the user immutable flag, so the file can't be changed, replaced, renamed or deleted until it's unlocked. Files only, no folders. Not tested on a real device yet: iOS may refuse it or remove the lock.\n- **Merge and Replace when moving folders (#134):** Move Here offers it when a folder of the same name is already there.\n\n`WQFiles.ipa` needs to be signed with your sideloading tool, like the normal release. There is no TrollStore file for this test build.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90-preview-101/WQFiles.ipa",
+          "size": 4327648
+        },
+        {
           "version": "0.9.80",
           "date": "2026-12-20T15:32:46Z",
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like wi",
@@ -1982,13 +1989,6 @@
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, and a long list of fixes from a code review: restores, moves, cache cleaning, the editors and Wi-Fi Sharing.\n\n## New\n\n- **Favorites at the top:** in the new design, the Favorites heading has a menu with **Show at the Top**, which moves Favorites above Containers.\n- **Wi-Fi Sharing lockout:** wrong passwords in a row lock the browser out for longer each time, and each address can hold at most 8 conn",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
           "size": 3775340
-        },
-        {
-          "version": "0.9.62",
-          "date": "2026-12-12T16:02:27Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.62\n\nWQ Files now runs on iOS 15. The Cache Cleaner deletes crash logs from both folders iOS keeps them in, and lists and scans no longer sit on an empty or full bar while they wait.\n\n## New\n\n- **iOS 15 support:** tested on an iPad (iPad5,3) with iOS 15.8.8 through hotd0g, signed with a free certificate. Apps, App Data, App Groups, Extension Data and the Cache Cleaner work as on iOS 16. App names come from LaunchServices itself, because the app database is out of hot",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
-          "size": 3755035
         }
       ]
     },
