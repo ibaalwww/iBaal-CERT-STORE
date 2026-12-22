@@ -2267,12 +2267,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "2.6.2",
-      "versionDate": "2026-12-20T16:20:07Z",
-      "versionDescription": "# 🩹 Samae 2.6.2\r\n\r\n## 🖼️ PosterBoard — stuck-on-apply fixed\r\n- Applying a wallpaper no longer freezes PosterBoard or stops it from opening. Collections wallpapers now install to a **single** provider — the active one (the extension that has `ProviderInfo.plist`) — instead of being written to both the legacy and the modern Posters extension. The duplicate UUID across both folders was making PosterBoard trap in `+[PFPosterCollection postersByUUID:]`.\r\n- Falls back to the modern `Posters.CollectionsPosterApp` provider when the legacy one isn't active, creating its `ProviderInfo.plist` if needed.\r\n\r\n## 🧠 MobileGestalt — Device artwork (Subtype)\r\n- New **Subtype** spoof: write `ArtworkDeviceSubType` into the `ArtworkTraits` dictionary to relocate the Dynamic Island or mimic another device's artwork — iPhone 14 Pro, 14 Pro Max, 15 Pro Max, 16 Pro / Pro Max, iPhone Air, 18 Pro Max. iPhone only, version-aware, with the usual automatic backup and Restore.",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
-      "size": 8206274,
+      "version": "2.7",
+      "versionDate": "2026-12-22T03:37:58Z",
+      "versionDescription": "Release 2.7",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
+      "size": 8624989,
       "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-22T03:37:58Z",
+          "localizedDescription": "Release 2.7",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
+          "size": 8624989
+        },
         {
           "version": "2.6.2",
           "date": "2026-12-20T16:20:07Z",
@@ -2328,13 +2335,6 @@
           "localizedDescription": "## Samae v1.6\r\n\r\n### ✨ Highlights\r\n- **Sandbox Token compatibility (blobswap).** New **Sandbox Token** screen: paste a token copied from the blobswap hotd0g helper and run Samae under **any Bundle ID** — no need to match the profile's App ID. When a token covers a path, file access skips the XPC grant dance and uses a direct syscall, so it's faster. Saved tokens are consumed automatically on launch.\r\n- **System Actions (new screen).** One-tap **Neutralize Screen Time Agent** (replaces `ScreenTimeAgent.plist` with an empty file) and **Enable watchOS Compatibility** (writes the NanoRegistry pairing keys, creating the file if it's missing). Both back up the original and can be restored.\r\n- **Configuration Profiles → Lock Screen Footnote.** Type any text for the Lock Screen footnote (`LockScreenFootnote`).\r\n- **Rebranded bundle ID** from `com.huami.facet` to `com.hitori.samae`.\r\n\r\n### 🧩 New System Tweaks keys\r\n- **Dynamic Island:** `SBAlwaysRenderSystemApertureFillOnGPU`, `SBNeverRenderSys",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.6/Samae-v1.6.ipa",
           "size": 6247063
-        },
-        {
-          "version": "1.5",
-          "date": "2026-12-15T03:28:26Z",
-          "localizedDescription": "## Samae 1.5\r\n\r\n### ✨ New\r\n- **Dialer Theme** — a new tool to replace the Phone dialpad key artwork (all 12 keys, light/dark/bold variants), with automatic backup and one-tap restore.\r\n- **Change Resolution** — set a custom render resolution with built-in device presets (searchable) or custom dimensions, backed up and restorable.\r\n- **Apply passcode themes to the dialer** — reuse any saved Passcode Theme's key images (0–9) on the dialpad in one tap.\r\n- **In-app update notifications** — Samae now checks GitHub Releases and shows a banner when a newer version is available, plus a manual “Check for updates” in Settings.\r\n\r\n### 🛠️ Fixes\r\n- **Set Up Access** now reliably accepts folders under *On My iPhone* — fixed the folder picker so it opens in place and keeps the FileProvider bookmark.\r\n- **Configuration Profiles** switch names now read correctly (e.g. *Allow iPhone*, *Wi-Fi*, *VPN*) instead of mangled labels like “Allowi Phone”.\r\n- Fixed build/compile issues from invalid characters in ",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.5/Samae-v1.5.ipa",
-          "size": 6168297
         }
       ]
     },
