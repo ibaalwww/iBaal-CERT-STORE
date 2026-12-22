@@ -2274,12 +2274,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "2.7",
-      "versionDate": "2026-12-22T03:37:58Z",
-      "versionDescription": "Release 2.7",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
-      "size": 8624989,
+      "version": "2.7.1",
+      "versionDate": "2026-12-22T15:27:07Z",
+      "versionDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+      "size": 8638961,
       "versions": [
+        {
+          "version": "2.7.1",
+          "date": "2026-12-22T15:27:07Z",
+          "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "size": 8638961
+        },
         {
           "version": "2.7",
           "date": "2026-12-22T03:37:58Z",
@@ -2335,13 +2342,6 @@
           "localizedDescription": "## Samae v1.7\r\n\r\n### ✨ New: Cleaner\r\nA new **Cleaner** section in Tools to free up space:\r\n- **App Caches** — scans every app's `Library/Caches` + `tmp`, lists each app with the exact space it will free (largest first), and cleans one app or all at once.\r\n- **Logs** — shows the size of `/var/mobile/Library/Logs` (crash, diagnostic and system logs) and clears it on demand.\r\n\r\nDeletion uses direct `unlink`/`rmdir` syscalls through the process-wide hotd0g sandbox extension, so it reliably removes files FileManager can't.\r\n\r\n### 🎨 Icon theming\r\n- **Real app names.** Themed icons now read each app's actual display name straight from its bundle `Info.plist` (`CFBundleDisplayName`/`CFBundleName`), instead of guessing from the bundle id's last component. Fixes wrong labels like *MobileAddressBook* (→ Contacts) and *Tachyon* (→ Google Meet).\r\n- Themed-app launch URL is now `https://samae.local` (Wallet kept empty), so themed icons stop opening stray links/actions.\r\n\r\n### 🧩 System Tweaks\r\n- **`S",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.7/Samae-v1.7.ipa",
           "size": 6304190
-        },
-        {
-          "version": "1.6",
-          "date": "2026-12-15T15:56:53Z",
-          "localizedDescription": "## Samae v1.6\r\n\r\n### ✨ Highlights\r\n- **Sandbox Token compatibility (blobswap).** New **Sandbox Token** screen: paste a token copied from the blobswap hotd0g helper and run Samae under **any Bundle ID** — no need to match the profile's App ID. When a token covers a path, file access skips the XPC grant dance and uses a direct syscall, so it's faster. Saved tokens are consumed automatically on launch.\r\n- **System Actions (new screen).** One-tap **Neutralize Screen Time Agent** (replaces `ScreenTimeAgent.plist` with an empty file) and **Enable watchOS Compatibility** (writes the NanoRegistry pairing keys, creating the file if it's missing). Both back up the original and can be restored.\r\n- **Configuration Profiles → Lock Screen Footnote.** Type any text for the Lock Screen footnote (`LockScreenFootnote`).\r\n- **Rebranded bundle ID** from `com.huami.facet` to `com.hitori.samae`.\r\n\r\n### 🧩 New System Tweaks keys\r\n- **Dynamic Island:** `SBAlwaysRenderSystemApertureFillOnGPU`, `SBNeverRenderSys",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.6/Samae-v1.6.ipa",
-          "size": 6247063
         }
       ]
     },
@@ -3241,17 +3241,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-22T14:15:20Z",
+      "versionDate": "2026-12-22T15:23:06Z",
       "versionDescription": "* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount butt",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 30756491,
+      "size": 30756608,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-22T14:15:20Z",
+          "date": "2026-12-22T15:23:06Z",
           "localizedDescription": "* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount butt",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 30756491
+          "size": 30756608
         },
         {
           "version": "0.1.1",
