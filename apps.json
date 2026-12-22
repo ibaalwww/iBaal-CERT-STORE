@@ -2634,12 +2634,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.2.9",
-      "versionDate": "2026-12-22T04:48:11Z",
-      "versionDescription": "```js\r\n\r\n1.新增：搜索页- APP ID查询 + 可以使用ID搜索\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"457\" alt=\"image\" src=\"https://github.com/user-attachments/assets/14874c37-b66f-4591-8fd4-38a5c8a12a70\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/afd33fa0-4600-4332-9022-55db93f2d3b2\" />",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
-      "size": 70114894,
+      "version": "3.3.0",
+      "versionDate": "2026-12-22T09:21:21Z",
+      "versionDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+      "size": 70074513,
       "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-22T09:21:21Z",
+          "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+          "size": 70074513
+        },
         {
           "version": "3.2.9",
           "date": "2026-12-22T04:48:11Z",
@@ -2702,13 +2709,6 @@
           "localizedDescription": "```js\r\n\r\n1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1f67080f-f0ad-4303-af68-0e32430a76eb\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
           "size": 75207197
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T19:19:13Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
-          "size": 75200140
         }
       ]
     },
