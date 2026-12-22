@@ -1900,12 +1900,19 @@
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kolbicz-wqfiles.png",
       "tintColor": "#007AFF",
-      "version": "0.9.80",
-      "versionDate": "2026-12-20T15:32:46Z",
-      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like wi",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-      "size": 4250537,
+      "version": "0.9.90",
+      "versionDate": "2026-12-22T12:24:13Z",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of ",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+      "size": 4304521,
       "versions": [
+        {
+          "version": "0.9.90",
+          "date": "2026-12-22T12:24:13Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of ",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521
+        },
         {
           "version": "0.9.80",
           "date": "2026-12-20T15:32:46Z",
@@ -1968,13 +1975,6 @@
           "localizedDescription": "> **Requires:** iOS 15.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested with a free Apple ID certificate on iOS 15.8.8, 16, 17, 18 and iPadOS 27.0.1). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.62\n\nWQ Files now runs on iOS 15. The Cache Cleaner deletes crash logs from both folders iOS keeps them in, and lists and scans no longer sit on an empty or full bar while they wait.\n\n## New\n\n- **iOS 15 support:** tested on an iPad (iPad5,3) with iOS 15.8.8 through hotd0g, signed with a free certificate. Apps, App Data, App Groups, Extension Data and the Cache Cleaner work as on iOS 16. App names come from LaunchServices itself, because the app database is out of hot",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
           "size": 3755035
-        },
-        {
-          "version": "0.9.61",
-          "date": "2026-12-12T14:41:36Z",
-          "localizedDescription": "> **Requires:** iOS 16.0 or later. iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 16/17/18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement (tested on iPadOS 27.0.1 with free, development and Ad Hoc distribution signatures). On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.61\n\nhotd0g needs less than 0.9.60 said: no Siri entitlement, and a signature without an App Group now falls back to hotd0g instead of failing the startup check. Choose Icon also takes your own images.\n\n## New\n\n- **Choose Icon from Photos or Files:** touch and hold an app → **Choose Icon…** now also offers **From Photos** and **From Files**, for apps the App Store doesn't have (sideloaded, removed, extensions). The image is cropped to its centered square and kept on the d",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.61/WQFiles.ipa",
-          "size": 3725934
         }
       ]
     },
