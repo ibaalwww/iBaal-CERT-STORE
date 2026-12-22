@@ -1279,8 +1279,8 @@
           "version": "1.2.0",
           "date": "2026-12-22T15:48:17Z",
           "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.3.ipa",
-          "size": 7141221
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.4.ipa",
+          "size": 7142403
         },
         {
           "version": "1.1.1",
@@ -10453,12 +10453,19 @@
       "localizedDescription": "AltLoad by mirazbakis",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
-      "version": "2.9.0",
-      "versionDate": "2026-12-21T18:15:22Z",
+      "version": "3.0.0",
+      "versionDate": "2026-12-22T17:13:29Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
-      "size": 15765806,
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
+      "size": 17076506,
       "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-22T17:13:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
+          "size": 17076506
+        },
         {
           "version": "2.9.0",
           "date": "2026-12-21T18:15:22Z",
@@ -10521,13 +10528,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
           "size": 12843797
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-11T20:08:05Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.2.0/AltLoad.ipa",
-          "size": 12655110
         }
       ]
     },
@@ -12095,12 +12095,19 @@
       "localizedDescription": "tendiemaker by mikevillarroel",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mikevillarroel.tendiemaker-21484800d6c0.png",
       "tintColor": "#007AFF",
-      "version": "1.1.1",
-      "versionDate": "2026-11-28T14:31:31Z",
+      "version": "1.1.2",
+      "versionDate": "2026-12-22T17:15:41Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-      "size": 108570045,
+      "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+      "size": 108613970,
       "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-22T17:15:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+          "size": 108613970
+        },
         {
           "version": "1.1.1",
           "date": "2026-11-28T14:31:31Z",
@@ -12163,13 +12170,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.0.5/TendieMaker-1.0.5.ipa",
           "size": 4146025
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-10-15T18:22:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.0.3/TendieMaker-v1.0.3.ipa",
-          "size": 3527893
         }
       ]
     },
