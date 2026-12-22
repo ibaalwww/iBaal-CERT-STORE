@@ -623,92 +623,6 @@
       ]
     },
     {
-      "name": "LilaShift-3.0",
-      "bundleIdentifier": "com.fafa.lilashift.aurora",
-      "developerName": "fafa888uk",
-      "subtitle": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
-      "localizedDescription": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
-      "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
-      "tintColor": "#007AFF",
-      "version": "5.8.0",
-      "versionDate": "2026-12-19T18:38:55Z",
-      "versionDescription": "**5.8.0 · Build 58000060** · 2026-12-22 · Full\n\n这次更新主要处理一个问题：添加自定义图标时，即使已经选好图片，最后一步仍可能提示「Operation not permitted」。新版调整了图标目录的创建与写入流程，遇到这类错误会自动重试。\n\n> **真机验证尚未完成。** 这个构建已完成编译打包，新增与修复项目仍待真机确认，尚无完整 Swift 测试全部通过的记录。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000060` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000060_unsigned.ipa`\n- SHA-256：`f4b80c0d21d90a4afed76c52a7df19271575ae2d7a6e5cd4e09572924d4e54ee`\n\n## 前两个构建的改动\n\n**58000059**\n\n- 首页先显示设备概况，再显示版本与证书状态。令牌助手更新至 1.0.3，并配有中文说明。\n- 自定义图标恢复后，暂未移除的项目会标记为「待清理」。钱包卡面改为分批处理图片和 PDF，减少大图占用的内存。\n- 网络中心改进了订阅、单节点和二维码内容的格式识别，错误提示改为简体中文。SSR、WireGuard 和 AnyTLS 目前只",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
-      "size": 22451561,
-      "versions": [
-        {
-          "version": "5.8.0",
-          "date": "2026-12-19T18:38:55Z",
-          "localizedDescription": "**5.8.0 · Build 58000060** · 2026-12-22 · Full\n\n这次更新主要处理一个问题：添加自定义图标时，即使已经选好图片，最后一步仍可能提示「Operation not permitted」。新版调整了图标目录的创建与写入流程，遇到这类错误会自动重试。\n\n> **真机验证尚未完成。** 这个构建已完成编译打包，新增与修复项目仍待真机确认，尚无完整 Swift 测试全部通过的记录。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000060` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000060_unsigned.ipa`\n- SHA-256：`f4b80c0d21d90a4afed76c52a7df19271575ae2d7a6e5cd4e09572924d4e54ee`\n\n## 前两个构建的改动\n\n**58000059**\n\n- 首页先显示设备概况，再显示版本与证书状态。令牌助手更新至 1.0.3，并配有中文说明。\n- 自定义图标恢复后，暂未移除的项目会标记为「待清理」。钱包卡面改为分批处理图片和 PDF，减少大图占用的内存。\n- 网络中心改进了订阅、单节点和二维码内容的格式识别，错误提示改为简体中文。SSR、WireGuard 和 AnyTLS 目前只",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
-          "size": 22451561
-        },
-        {
-          "version": "5.7.0",
-          "date": "2026-12-19T10:56:59Z",
-          "localizedDescription": "# 紫序 LilaShift 5.7.0 正式版（Build 57000016）\n\n已通过真机验收。\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- Native 风格界面重构，主页功能重新排序归类，新功能全部放到主页\n- Apple ID 签名、证书导入、自动续签与到期提醒\n- 内置 VPN 连接：订阅、节点、扫码导入；VPN 保活与连接竞态修复\n- Facet：状态栏、自定义图标、角标、钱包卡面、重新整理 SpringBoard\n- 微信液态玻璃、Siri 大模型一键配置（默认 gpt-6-astra）\n- 新增：系统铃声导入、应用容器管理、真清缓存、相机专业开关、Metal 性能 HUD、时钟秒针冻结、应用数据迁移、重复文件查找、Wi-Fi 文件分享\n- 简体中文锁定、hotd0g 令牌导入诊断、导入 IPA 安装等修复\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0/LilaShift_Free_5.7.0_57000016_unsigned.ipa",
-          "size": 21108341
-        },
-        {
-          "version": "5.7.0-beta.57000011",
-          "date": "2026-12-18T22:16:21Z",
-          "localizedDescription": "紫序 LilaShift 5.7.0 测试版 RC（Build 57000011，Full 版）\n\n测试版，未真机验收通过，不替代正式版 5.6.0。\n\n本版：Apple ID 登录、VPN、主页新功能重排（Facet 四项上主页）等修复尝试。\n已知问题：界面繁体未修好；导入 IPA 签名安装可能报未知错误。57000012 修复中。\n\n证书要求：Full 版含 VPN 隧道，需带 packet-tunnel 权限的证书签名；随机包名证书须改包名签名，Facet 须另装助手贴 blobswap 令牌；免费 Apple ID 请用 Free 版（本 RC 仅 Full）。\n\nSHA-256: 883e558c29ce193100a3342ea04e9ef29cc451b036658cabf8f5ec95c6911add",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000011/LilaShift_Full_5.7.0_57000011_unsigned.ipa",
-          "size": 29754767
-        },
-        {
-          "version": "5.7.0-beta.57000008",
-          "date": "2026-12-16T21:45:11Z",
-          "localizedDescription": "iPhone Duo 内屏布局适配（regular 宽度内容拉宽、首页快捷网格增列、支持横屏）+ blobswap 令牌入口。无 VPN 隧道测试包，未标正式。注意：本包仍为 Xcode 26.6/iOS 26.5 SDK 构建，Duo 内屏黑边需 Xcode 27.2 SDK 包才能消除（待 workflow AURORA_BUILD 同步后出 unsigned 包）。SHA-256 aaab6596b067eed73865646a91864c03292d8f35a7ee0a76f6ee1fca14238adf",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000008/LilaShift_Aurora_5.7.0_57000008_resign.ipa",
-          "size": 18628859
-        },
-        {
-          "version": "5.7.0-beta.57000007",
-          "date": "2026-12-16T19:20:53Z",
-          "localizedDescription": "测试版，未真机验收通过。新增：Facet blobswap 沙盒令牌粘贴导入入口——无通配证书、用随机包名证书签名的用户，可装 blobswap 助手生成令牌后，在紫序 Facet 工具的不可用页粘贴导入，令牌保存在本机、重启自动生效。本包无 VPN 隧道扩展，网络代理不可用。SHA-256: 214f63087b94f51e8bb47bed641fa5924ca4c488054fe50d4703e145a0d9cece",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000007/LilaShift_Aurora_5.7.0_57000007_resign.ipa",
-          "size": 18624806
-        },
-        {
-          "version": "5.7.0-beta.57000006",
-          "date": "2026-12-16T10:58:45Z",
-          "localizedDescription": "测试版，未真机验收通过。修复：语言跟随系统（重置旧自动繁体锁定，设置页有语言来源诊断）、Apple ID 登录错误分类（保留错误码与阶段）。本包无 VPN 隧道扩展，网络代理不可用；Facet 需通配描述文件重签，免费 Apple ID 不能用。SHA-256: 27bd0964e7d3a16351e1bd988fb42c38361ca589fd88f60d89a3424d84964d2d",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000006/LilaShift_Aurora_5.7.0_57000006_resign.ipa",
-          "size": 18599720
-        },
-        {
-          "version": "5.7.0-beta.57000005",
-          "date": "2026-12-16T08:01:29Z",
-          "localizedDescription": "紫序 LilaShift 5.7.0 测试版（Build 57000005），未真机验收通过，可能有问题。正式版仍为 v5.6.0。\n\n重要：本包无 VPN 隧道扩展，网络代理功能不可用，其余功能可测。\n\n证书要求：Facet 功能（状态栏、图标、角标、钱包卡面）要求用通配描述文件重签：p12 与 mobileprovision 必须配对、未过期，描述文件的 application-identifier 必须是通配（TeamID.*）能覆盖 com.fafa.lilashift.aurora；或付费开发者账号为 com.fafa.lilashift.aurora 及扩展签发的显式描述文件。绑其他包名的证书不能用，签名标识不匹配时 Facet 辅助服务会拒绝。免费 Apple ID（Personal Team）签发的是显式 App ID 且无 packet-tunnel 权限，用它签 Facet 和 VPN 都用不了，只能签其他应用。企业通配证书可用 Facet，但通常不带应用组和隧道权限，VPN 仍不可用。完整功能（Facet、VPN 隧道、应用组）需要付费开发者团队显式描述文件，并开通 App Groups 与 Network Extensions（packet-tunnel-provider）权限。Ad Hoc 和开发描述文件还须包含本机 UDID，企业内部分发描述文件不查 UDID。\n\n已知问题：部分界面可能仍显示繁体；Apple ID 登录可能验证失败；证书 p12 导入仍在修复中。\n\nSHA-256：2074e1ad44841e1c89f9c79d0a99f334908b326d96a3a804aea66509b7e8fd04\n文件大小：18622537 字节",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000005/LilaShift_Aurora_5.7.0_57000005_resign.ipa",
-          "size": 18625656
-        },
-        {
-          "version": "5.6.0",
-          "date": "2026-12-13T10:44:16Z",
-          "localizedDescription": "Build 56000001 · 正式版\n\n# 紫序 LilaShift 5.6.0（Build 56000001）正式版\n\n紫序 LilaShift 5.6.0 Aurora 正式版，构建号 56000001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。已通过真机验收。\n\n## 本版更新\n\n- **全新浅紫界面**：固定浅紫 #F7F5FF，卡片、字体、图标与间距统一，不跟随系统深浅色。\n- **五入口重构**：首页 / 工具 / 网络 / 创作 / 我的。\n- **网络更稳**：切页与后台恢复不再跳首页，子页保留；订阅失败可重试。\n- **备份增强**：偏好备份、恢复预览、完整性检查与冲突保护。\n- **设备信息**：型号、硬件标识与 CPU 架构分开显示。\n- **创作升级**：图片导入、素材管理、搜索、裁剪副本与原图保护。\n- **本地化补齐**：8 语言文案完善。\n\n## CI 验证结论\n\nGitHub Actions run 49084477955（提交 1249d89）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.6.0_56000001_unsigned.ipa`\n- 大小：23,567,691 字节\n- SHA-256：`20164a1fba9a65f04a67f9f386b23708f3b09e10af2e160166c8cbd7b27d0386`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.6.0/LilaShift_Aurora_5.6.0_56000001_unsigned.ipa",
-          "size": 23567691
-        },
-        {
-          "version": "5.5.2",
-          "date": "2026-12-12T11:48:55Z",
-          "localizedDescription": "Build 55020001 · 正式版\n\n# 紫序 LilaShift 5.5.2（Build 55020001）正式版\n\n紫序 LilaShift 5.5.2 Aurora 正式版，构建号 55020001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版更新\n\n- **备份增强**：恢复前预览改动并再次校验文件；显示备份来源与完整性；可加备注、收藏，多个备份打包 ZIP 导出。\n- **更新更听话**：尊重关闭自动检查/下载，忽略版本按通道分开，已验证下载与安装状态分开。\n- **首页四宫格**：可自定义排序、隐藏、重置，最近使用更准。\n- **虚拟定位**：切回前台重新确认位置，拒绝旧数据。\n- **订阅刷新**：等刷新真正完成再结束下拉刷新。\n- **其他**：新手引导可中断续看；设备页数据更准并可跳实时诊断；节点列表大数量流畅；繁体中文补齐；安装教程链接修复。\n\n## CI 验证结论\n\nGitHub Actions run 48958048836（提交 07af0c9）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.5.2_55020001_unsigned.ipa`\n- 大小：23,059,385 字节\n- SHA-256：`12775fecfa7446ace63b2f34d88b402d862d8360dccd995a5eebd976952de085`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.2/LilaShift_Aurora_5.5.2_55020001_unsigned.ipa",
-          "size": 23059385
-        },
-        {
-          "version": "5.5.1",
-          "date": "2026-12-12T06:20:56Z",
-          "localizedDescription": "Build 55010001 · 正式版\n\n# 紫序 LilaShift 5.5.1（Build 55010001）正式版\n\n紫序 LilaShift 5.5.1 Aurora 正式版，构建号 55010001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版修复与变化\n\n- **虚拟定位端口发现修复**：修复 DVT 虚拟定位端口发现问题，重新检查更容易连上。\n- **装包管线改进**：装包流程与 FFI 管线更新。\n- **OTA 续传校验**：resumeData 校验加强，避免坏包续传。\n- **诊断日志脱敏**：诊断纪律与日志白名单脱敏，敏感信息不乱记。\n- **本地化补齐**：本地化治理与缺失词条补齐，少出现英文残留。\n\n## CI 验证结论\n\nGitHub Actions run 48904139503（提交 df81af5）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.5.1_55010001_unsigned.ipa`\n- 大小：22,891,703 字节\n- SHA-256：`dc62d903f441f506d7dc949130f4c9354e142d07b5dbdcff5a5ff81ab5e191ac`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.1/LilaShift_Aurora_5.5.1_55010001_unsigned.ipa",
-          "size": 22891703
-        }
-      ]
-    },
-    {
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
@@ -1262,12 +1176,19 @@
       "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-gestaltx.png",
       "tintColor": "#007AFF",
-      "version": "1.1.1",
-      "versionDate": "2026-11-13T16:46:05Z",
-      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the ",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-      "size": 6774794,
+      "version": "1.2.0",
+      "versionDate": "2026-12-22T13:32:33Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
+      "size": 7135513,
       "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-22T13:32:33Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
+          "size": 7135513
+        },
         {
           "version": "1.1.1",
           "date": "2026-11-13T16:46:05Z",
@@ -2548,12 +2469,19 @@
       "localizedDescription": "OwO Network IPA release Repository",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/owo-network-repo.png",
       "tintColor": "#007AFF",
-      "version": "JavDB_1.9.44",
-      "versionDate": "2026-12-10T13:34:30Z",
-      "versionDescription": "Automatically synced from https://github.com/bdvajstudio/javdb/releases/tag/v1.9.44",
-      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.44/JavDB_1.9.44_Nothing_%40repo.owo.network.ipa",
-      "size": 14682731,
+      "version": "JavDB_1.9.46",
+      "versionDate": "2026-12-22T13:39:48Z",
+      "versionDescription": "Automatically synced from https://github.com/bdvajstudio/javdb/releases/tag/v1.9.46",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.46/JavDB_1.9.46_Nothing_%40repo.owo.network.ipa",
+      "size": 14724142,
       "versions": [
+        {
+          "version": "JavDB_1.9.46",
+          "date": "2026-12-22T13:39:48Z",
+          "localizedDescription": "Automatically synced from https://github.com/bdvajstudio/javdb/releases/tag/v1.9.46",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.46/JavDB_1.9.46_Nothing_%40repo.owo.network.ipa",
+          "size": 14724142
+        },
         {
           "version": "JavDB_1.9.44",
           "date": "2026-12-10T13:34:30Z",
@@ -2616,13 +2544,6 @@
           "localizedDescription": "Automatically synced from https://github.com/bdvajstudio/javdb/releases/tag/v1.9.40",
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/JavDB_1.9.40/JavDB_1.9.40_Nothing_%40repo.owo.network.ipa",
           "size": 14387781
-        },
-        {
-          "version": "Mori_5.4.0-custom.1",
-          "date": "2026-11-20T08:21:14Z",
-          "localizedDescription": "Automatically synced from https://github.com/uclort/Mori/releases/tag/v5.4.0-custom.1",
-          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/Mori_5.4.0-custom.1/Mori_5.4.0-custom.1_Nothing_%40repo.owo.network.ipa",
-          "size": 1261444
         }
       ]
     },
@@ -4428,18 +4349,18 @@
       "localizedDescription": "使用 SwiftUI 开发的第三方 iOS 客户端实验项目，重点探索更轻量的 BiliBili浏览、动态、视频播放和弹幕体验。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
       "tintColor": "#F06090",
-      "version": "2.2.3",
-      "versionDate": "2026-12-18T13:23:52Z",
-      "versionDescription": "## v2.2.3 更新说明（Build 1040）\n\n本版本在 `v2.2.2`（Build `1023`）基础上聚焦 **点播与直播全链路加载提速**、**合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复**、**个人空间「投稿」分类查看** 以及 **每日必看性能与体验精修**，累计合入 Build `1024`–`1040` 共 17 个迭代构建。\n\n---\n\n### 一、点播与直播全链路加载提速\n\n- **直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）**：\n  - 新增 `LiveHLSLocalPrefetchProxy` 本地回环 fMP4 预取代理与多节点熔断追踪（`LiveHLSNodeHealthTracker`）。\n  - 探活（`LiveStreamCandidateFastProber`）与本地预取代理共享持久化 `URLSession` 连接池（`URLSessionLiveHLSFetcher.shared`），消除重复 DNS + TCP + TLS 冷握手。\n  - 探活胜出后**零丢弃复用 `.m3u8` 播放列表**，并在点击进入直播间的过渡动画期提前并发预取 `EXT-X-MAP`（`init.mp4`）与末尾 3 个 `.m4s` 分片；`AVPlayer` 首帧请求直接从内存 `<1ms` 秒回。\n  - 直播取流 `fetchLiveStreamInfo` 升级为 `web` -> `android` 错峰对冲策略，保留 HEVC 线路并降低弱网并发竞争。\n- **点播代理与多阶段调度升级**：\n  - 新增代理层中途假死断点续传、全周期 Deadline 对冲、三级优先级调度队列与按需多节点分块并行下载，明显改善拖动与弱网起播体验。\n\n---\n\n### 二、选集体验升级与观看记录番剧链路修复\n\n- **合集 / 分P / 番剧选集 Apple HIG 重构**：\n  - 详情页选集入口卡升级为双行卡片：首行展示真实合集名与 WCAG 达标进度徽章，次行支持「上一集 / 下一集」快捷切换。\n  - 选集弹窗新增多章节横向切换胶囊、顶部单行无标题 Liquid Glass 搜索栏（与关闭、`定位当前`、`正/倒序` 同行排布）、单色「定位当前」按钮以及封面底部 3pt 本机已看进度条。\n- **观看记录打开番剧完整修复**：\n  - 通过 `/x/web-interface/view` 返回的 `redirect_url`（`/bangumi/play/ep...`）自动还原 PGC 身份，并避免将普通合集顶层 `season_id` 误判为番剧；详情升级为 PGC 后即时取消无效推荐加载并切换为番剧分集区。\n  - 番剧进度上报升级为 `type=4` 并附带 `epid` / `sid`；同时引入老观看记录标签/官方账号预判与本机 `bvid -> PGC` 持久缓存，实现从观看记录打开已看番剧 **0ms 首帧即展示紧凑「分集」占位卡片**，消除普通投稿相关推荐闪烁与「暂无相关推荐」。\n\n---\n\n### 三、个人空间与每日必看优化\n\n- **个人空间「投稿」分类查看与底栏修复**：\n  - 支持在 UP 主空间「投稿」Tab 下按 **视频 / 充电专属 / 图文 / 合集 / 系列** 分类筛选浏览，支持充电专属角标叠加、独立分页排序与直达原生图文阅读页。\n  - 修复个人空间底部工具栏分段切换器溢出折叠为更多按钮的问题。\n- **每日必看性能根治与双页重构**：\n  - 根治「我的标签画像」与「每周观看周报」因高频同步磁盘 JSON 解码导致的卡顿（引入内存缓存 + 后台防抖落盘 + 异步快照），并完成 Apple HIG 双页布局重构。\n  - 移除每日必看定时提醒功能及历史提醒配置。\n\n---\n\n### 四、播放器交互与设置备份修复\n\n- **长按一键三连同步**：长按点赞触发一键三连后，再点击收藏按钮拉起收藏夹弹窗可正确同步最新收藏状态。\n- **横屏全屏隐藏系统音量条**：将未裁剪的 `MPVolumeView` 锚定到窗口，彻底隐藏横屏全屏上下滑调节音量时弹出的系统音量 HUD。\n- **设置备份导入导出修复**：修复导出 JSON 备份文件在 iOS 系统文件管理器中无法选中的问题，新增 UIKit `asCopy` 选择器、本地备份目录管理与剪贴板恢复支持。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`3c0907b2`（`main` 分支，标签 `v2.2.3`）\n- **应用版本**：`2.2.3`（Build `1040`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（`24.15 MiB` / `25,320,689` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.2.3-source.zip`（`18.11 MiB` / `18,987,194` bytes；基于标签 `v2.2.3` / `3c0907b2` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n\n```text\n482b62ebe6569c1cba7b6ac7633729d641bce306ae8a77e8f9dbd914ea6cff86  bili-release-unsigned.ipa\nd20c619833b5bf7e1200612d7f7d4ef6a39d68167b229757936fe2ed04ea65db  cilicili-v2.2.3-source.zip\n```",
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-      "size": 25320689,
+      "version": "2.2.4",
+      "versionDate": "2026-12-22T12:01:28Z",
+      "versionDescription": "## v2.2.4 更新说明（Build 1127）\n\n本版本在 `v2.2.3`（Build `1040`）基础上，全面聚焦 **蜂窝与弱网视频起播全链路极速优化**、**iPad 与折叠屏（iPhone Duo）大屏交互升级**、**动态页 UP 主动态中心重构** 以及 **iPad 网格列数三档自定义调节**，累计合入 Build `1041`–`1127` 共 87 个迭代构建。\n\n---\n\n### 一、视频与直播起播全链路极速优化\n\n- **预解码池与零 `await` 同步 HLS 建桥**：\n  - 新增 `VideoPlaybackStandbyPool` 单槽预解码池与 `HLSBridgeRoutePlanCache` 同步建桥缓存；支持按压即预解码、滑屏误触 `260ms` 自动回收，以及跨视频残留立即停播回收。\n  - `HLSBridgeRoutePlanCache` 缓存键去序化并支持命中时实时重绑优选 CDN 节点；DASH 流 `standbyIdentity` 改为不可变流身份，免疫 `upos`/`mcdn` 节点重排失配。\n  - 在正常蜂窝网络下放开极轻量 `.routePlanOnly`（仅 ~6–10 KB `init+sidx`，零媒体分片），激活蜂窝零 `await` 同步建桥；低数据/省电/高温模式维持零预热门控。\n  - 真机蜂窝网络实测（`n=24`）：`播放器 Prepare` P50 降至 **`6ms`**，`VideoPlaybackStandbyPool` 启动后 **`15/15` 100% 命中（0 失配、0 驱逐）**，`总首帧` P50 **`408ms`** / P90 **`720ms`**。\n- **路由预热、首片推测预取与智能对冲**：\n  - 路由打开瞬间预热并复用 `VideoDetailViewModel`，消除页面过渡与详情拉取之间的空隙；支持 `seg-0` 流式推测预取、共享单端口本地 HLS 代理自愈、T0–T4 优先级调度、WBI `-352` 自动刷新与正常蜂窝 `220ms` 延迟对冲。\n  - 新增直播 HLS-TS 本地代理、分片快速故障转移与按压预热。\n- **SWR 本地快照与诊断仪表盘**：\n  - 首页、动态、观看记录等页面引入感知零等待 SWR 磁盘快照与预加载准入控制；观看记录新增分类筛选、按日期分组与单条左滑删除。\n  - 新增「起播各阶段耗时（P50/P90）与预解码池/SWR 命中率」诊断汇总报告，按构建号自动隔离统计口径。\n\n---\n\n### 二、iPad 与折叠屏（iPhone Duo）大屏体验升级\n\n- **iPad 网格列数三档自定义调节**（响应 #92）：\n  - 在 **我的 → 设置 → 首页、动态与搜索** 中（紧邻「视频封面比例」，仅 iPad 显示）新增 **iPad 网格列数** 设置，提供 **宽松（竖 2 横 3）**、**标准（竖 3 横 4，默认）**、**紧凑（竖 4 横 5）** 三档；统一生效于首页、每日必看、直播、动态、搜索发现与 UP 主空间，窄分屏仍自动按宽度退化，且自动纳入设置备份与恢复。\n- **大屏顶栏与视频详情页 Apple HIG 精修**：\n  - 首页与动态页在 iPad 和 Duo 内屏统一采用原生居中 Liquid Glass 分段切换器与左上头像/右上隐藏页入口，支持底部 Tab 自由排序（允许将首页移出首位）并修复 `TabBar` 显隐与搜索 Tab 切换同步。\n  - 视频详情页在 iPad / Duo 分栏模式下优化 UP 主信息与圆形互动操作条（默认展示互动数量并支持设置切换）、左下角返回与全宽评论输入条，并放开全屏播控栏最大宽度限制。\n  - 弹幕智能防挡改由 `CAKeyframeAnimation` 驱动并加固字形光栅化；全屏大屏页面默认隐藏状态栏。\n\n---\n\n### 三、动态页「UP 主动态中心」重构\n\n- 在动态页「UP 主」Tab 新增 **UP 主动态中心**（`DynamicUPHubContainer`）：大屏横屏采用左右双栏分栏工作台，竖屏与手机端采用分组卡片工作台，统一横竖屏已选 UP 主顶部卡片样式，滚屏自动隐藏冗余标题并完善可见视频卡片的详情预热。\n\n---\n\n### 四、产物校验信息\n\n- **对应提交**：`7a61f0b3`（`main` 分支，标签 `v2.2.4`）\n- **应用版本**：`2.2.4`（Build `1127`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`25.10 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`b1ec0f44052968781d659041951e242ebdf2eeca7156ee4f241a0b4a6428747e`\n- **源码归档包**（`cilicili-v2.2.4-source.zip`，`19.91 MiB`）\n  - SHA-256：`0c01571cb3bbbf4de80668435f93735739af18bd7bb3477641d1fc0ea9830587`",
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+      "size": 26321235,
       "versions": [
         {
-          "version": "2.2.3",
-          "date": "2026-12-18T13:23:52Z",
-          "localizedDescription": "## v2.2.3 更新说明（Build 1040）\n\n本版本在 `v2.2.2`（Build `1023`）基础上聚焦 **点播与直播全链路加载提速**、**合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复**、**个人空间「投稿」分类查看** 以及 **每日必看性能与体验精修**，累计合入 Build `1024`–`1040` 共 17 个迭代构建。\n\n---\n\n### 一、点播与直播全链路加载提速\n\n- **直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）**：\n  - 新增 `LiveHLSLocalPrefetchProxy` 本地回环 fMP4 预取代理与多节点熔断追踪（`LiveHLSNodeHealthTracker`）。\n  - 探活（`LiveStreamCandidateFastProber`）与本地预取代理共享持久化 `URLSession` 连接池（`URLSessionLiveHLSFetcher.shared`），消除重复 DNS + TCP + TLS 冷握手。\n  - 探活胜出后**零丢弃复用 `.m3u8` 播放列表**，并在点击进入直播间的过渡动画期提前并发预取 `EXT-X-MAP`（`init.mp4`）与末尾 3 个 `.m4s` 分片；`AVPlayer` 首帧请求直接从内存 `<1ms` 秒回。\n  - 直播取流 `fetchLiveStreamInfo` 升级为 `web` -> `android` 错峰对冲策略，保留 HEVC 线路并降低弱网并发竞争。\n- **点播代理与多阶段调度升级**：\n  - 新增代理层中途假死断点续传、全周期 Deadline 对冲、三级优先级调度队列与按需多节点分块并行下载，明显改善拖动与弱网起播体验。\n\n---\n\n### 二、选集体验升级与观看记录番剧链路修复\n\n- **合集 / 分P / 番剧选集 Apple HIG 重构**：\n  - 详情页选集入口卡升级为双行卡片：首行展示真实合集名与 WCAG 达标进度徽章，次行支持「上一集 / 下一集」快捷切换。\n  - 选集弹窗新增多章节横向切换胶囊、顶部单行无标题 Liquid Glass 搜索栏（与关闭、`定位当前`、`正/倒序` 同行排布）、单色「定位当前」按钮以及封面底部 3pt 本机已看进度条。\n- **观看记录打开番剧完整修复**：\n  - 通过 `/x/web-interface/view` 返回的 `redirect_url`（`/bangumi/play/ep...`）自动还原 PGC 身份，并避免将普通合集顶层 `season_id` 误判为番剧；详情升级为 PGC 后即时取消无效推荐加载并切换为番剧分集区。\n  - 番剧进度上报升级为 `type=4` 并附带 `epid` / `sid`；同时引入老观看记录标签/官方账号预判与本机 `bvid -> PGC` 持久缓存，实现从观看记录打开已看番剧 **0ms 首帧即展示紧凑「分集」占位卡片**，消除普通投稿相关推荐闪烁与「暂无相关推荐」。\n\n---\n\n### 三、个人空间与每日必看优化\n\n- **个人空间「投稿」分类查看与底栏修复**：\n  - 支持在 UP 主空间「投稿」Tab 下按 **视频 / 充电专属 / 图文 / 合集 / 系列** 分类筛选浏览，支持充电专属角标叠加、独立分页排序与直达原生图文阅读页。\n  - 修复个人空间底部工具栏分段切换器溢出折叠为更多按钮的问题。\n- **每日必看性能根治与双页重构**：\n  - 根治「我的标签画像」与「每周观看周报」因高频同步磁盘 JSON 解码导致的卡顿（引入内存缓存 + 后台防抖落盘 + 异步快照），并完成 Apple HIG 双页布局重构。\n  - 移除每日必看定时提醒功能及历史提醒配置。\n\n---\n\n### 四、播放器交互与设置备份修复\n\n- **长按一键三连同步**：长按点赞触发一键三连后，再点击收藏按钮拉起收藏夹弹窗可正确同步最新收藏状态。\n- **横屏全屏隐藏系统音量条**：将未裁剪的 `MPVolumeView` 锚定到窗口，彻底隐藏横屏全屏上下滑调节音量时弹出的系统音量 HUD。\n- **设置备份导入导出修复**：修复导出 JSON 备份文件在 iOS 系统文件管理器中无法选中的问题，新增 UIKit `asCopy` 选择器、本地备份目录管理与剪贴板恢复支持。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`3c0907b2`（`main` 分支，标签 `v2.2.3`）\n- **应用版本**：`2.2.3`（Build `1040`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（`24.15 MiB` / `25,320,689` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.2.3-source.zip`（`18.11 MiB` / `18,987,194` bytes；基于标签 `v2.2.3` / `3c0907b2` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n\n```text\n482b62ebe6569c1cba7b6ac7633729d641bce306ae8a77e8f9dbd914ea6cff86  bili-release-unsigned.ipa\nd20c619833b5bf7e1200612d7f7d4ef6a39d68167b229757936fe2ed04ea65db  cilicili-v2.2.3-source.zip\n```",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-          "size": 25320689
+          "version": "2.2.4",
+          "date": "2026-12-22T12:01:28Z",
+          "localizedDescription": "## v2.2.4 更新说明（Build 1127）\n\n本版本在 `v2.2.3`（Build `1040`）基础上，全面聚焦 **蜂窝与弱网视频起播全链路极速优化**、**iPad 与折叠屏（iPhone Duo）大屏交互升级**、**动态页 UP 主动态中心重构** 以及 **iPad 网格列数三档自定义调节**，累计合入 Build `1041`–`1127` 共 87 个迭代构建。\n\n---\n\n### 一、视频与直播起播全链路极速优化\n\n- **预解码池与零 `await` 同步 HLS 建桥**：\n  - 新增 `VideoPlaybackStandbyPool` 单槽预解码池与 `HLSBridgeRoutePlanCache` 同步建桥缓存；支持按压即预解码、滑屏误触 `260ms` 自动回收，以及跨视频残留立即停播回收。\n  - `HLSBridgeRoutePlanCache` 缓存键去序化并支持命中时实时重绑优选 CDN 节点；DASH 流 `standbyIdentity` 改为不可变流身份，免疫 `upos`/`mcdn` 节点重排失配。\n  - 在正常蜂窝网络下放开极轻量 `.routePlanOnly`（仅 ~6–10 KB `init+sidx`，零媒体分片），激活蜂窝零 `await` 同步建桥；低数据/省电/高温模式维持零预热门控。\n  - 真机蜂窝网络实测（`n=24`）：`播放器 Prepare` P50 降至 **`6ms`**，`VideoPlaybackStandbyPool` 启动后 **`15/15` 100% 命中（0 失配、0 驱逐）**，`总首帧` P50 **`408ms`** / P90 **`720ms`**。\n- **路由预热、首片推测预取与智能对冲**：\n  - 路由打开瞬间预热并复用 `VideoDetailViewModel`，消除页面过渡与详情拉取之间的空隙；支持 `seg-0` 流式推测预取、共享单端口本地 HLS 代理自愈、T0–T4 优先级调度、WBI `-352` 自动刷新与正常蜂窝 `220ms` 延迟对冲。\n  - 新增直播 HLS-TS 本地代理、分片快速故障转移与按压预热。\n- **SWR 本地快照与诊断仪表盘**：\n  - 首页、动态、观看记录等页面引入感知零等待 SWR 磁盘快照与预加载准入控制；观看记录新增分类筛选、按日期分组与单条左滑删除。\n  - 新增「起播各阶段耗时（P50/P90）与预解码池/SWR 命中率」诊断汇总报告，按构建号自动隔离统计口径。\n\n---\n\n### 二、iPad 与折叠屏（iPhone Duo）大屏体验升级\n\n- **iPad 网格列数三档自定义调节**（响应 #92）：\n  - 在 **我的 → 设置 → 首页、动态与搜索** 中（紧邻「视频封面比例」，仅 iPad 显示）新增 **iPad 网格列数** 设置，提供 **宽松（竖 2 横 3）**、**标准（竖 3 横 4，默认）**、**紧凑（竖 4 横 5）** 三档；统一生效于首页、每日必看、直播、动态、搜索发现与 UP 主空间，窄分屏仍自动按宽度退化，且自动纳入设置备份与恢复。\n- **大屏顶栏与视频详情页 Apple HIG 精修**：\n  - 首页与动态页在 iPad 和 Duo 内屏统一采用原生居中 Liquid Glass 分段切换器与左上头像/右上隐藏页入口，支持底部 Tab 自由排序（允许将首页移出首位）并修复 `TabBar` 显隐与搜索 Tab 切换同步。\n  - 视频详情页在 iPad / Duo 分栏模式下优化 UP 主信息与圆形互动操作条（默认展示互动数量并支持设置切换）、左下角返回与全宽评论输入条，并放开全屏播控栏最大宽度限制。\n  - 弹幕智能防挡改由 `CAKeyframeAnimation` 驱动并加固字形光栅化；全屏大屏页面默认隐藏状态栏。\n\n---\n\n### 三、动态页「UP 主动态中心」重构\n\n- 在动态页「UP 主」Tab 新增 **UP 主动态中心**（`DynamicUPHubContainer`）：大屏横屏采用左右双栏分栏工作台，竖屏与手机端采用分组卡片工作台，统一横竖屏已选 UP 主顶部卡片样式，滚屏自动隐藏冗余标题并完善可见视频卡片的详情预热。\n\n---\n\n### 四、产物校验信息\n\n- **对应提交**：`7a61f0b3`（`main` 分支，标签 `v2.2.4`）\n- **应用版本**：`2.2.4`（Build `1127`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`25.10 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`b1ec0f44052968781d659041951e242ebdf2eeca7156ee4f241a0b4a6428747e`\n- **源码归档包**（`cilicili-v2.2.4-source.zip`，`19.91 MiB`）\n  - SHA-256：`0c01571cb3bbbf4de80668435f93735739af18bd7bb3477641d1fc0ea9830587`",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+          "size": 26321235
         }
       ]
     },
@@ -4612,18 +4533,18 @@
       "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
       "tintColor": "#FE2C55",
-      "version": "3.1.1",
-      "versionDate": "2026-12-21T13:07:22Z",
-      "versionDescription": "# DouDuo 3.1.1\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 胶囊大小可调：设置 → 胶囊 → 胶囊大小，点进去回到首页，屏幕中间出滑块，拖动时右侧按钮列和导航胶囊实时变大变小；没调过时折叠屏展开会自动放大一些\n- 私信：进聊天马上就能打字，点发送后消息立刻上屏，后台等私信连上再发出，不用再盯着「输入框连接中」干等\n\n## 修复\n- 秒开：打开 App 时偶尔又要转圈加载，现在 Wi-Fi 下会提前留好几条短视频，冷启动直接开播（省流量模式下也保留）\n- 私信：发送一条后键盘不再自动收起，可以连续发\n- 关注：在视频页点关注成功后，头像旁的加号立刻变成对勾\n- 「我的」：从菜单点「我的」不再跳到信息页\n- 转发面板：窄屏上分享按钮不再被截断，放不下时自动缩小\n- 概念模式：从作者主页点开的视频，右侧按钮不再压住时间和电量\n- 评论：在作者主页、搜索等列表里打开的视频，评论里点头像能进作者主页\n- 灵动岛：偶尔出现横跨整屏的空胶囊圈\n\n## 优化\n- 清理了一批用不到的旧代码，安装包更精简\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-      "size": 24542189,
+      "version": "3.1.2",
+      "versionDate": "2026-12-22T10:39:03Z",
+      "versionDescription": "# DouDuo 3.1.2\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 沉浸模式：从作者主页、搜索、分享点进去的视频也能进沉浸，双指手势同样可用\n- 直板机可以在沉浸播放时隐藏时间和电池，暂停后恢复：设置 → 进度与状态栏 → 沉浸时隐藏时间 / 电池，默认关闭\n\n## 修复\n- 播放：长视频划过去播几秒就卡住、长按两倍速容易卡住\n- 播放：偶尔画面停住只有声音，现在会自动恢复\n- 点赞：在推荐里点的赞，第一次打开「我的」后不再丢失同步\n- 概念模式：从作者主页点开的视频，右侧按钮和首页一样让开时间和电量那一列\n- 胶囊靠左时，分享面板不再超出屏幕\n- 评论：面板底部不再露出后面的视频\n\n## 优化\n- 设置里说明了胶囊大小、颜色和图标选项在哪种界面模式下出现\n- 关于页不再显示抖音号\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+      "size": 24562638,
       "versions": [
         {
-          "version": "3.1.1",
-          "date": "2026-12-21T13:07:22Z",
-          "localizedDescription": "# DouDuo 3.1.1\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 胶囊大小可调：设置 → 胶囊 → 胶囊大小，点进去回到首页，屏幕中间出滑块，拖动时右侧按钮列和导航胶囊实时变大变小；没调过时折叠屏展开会自动放大一些\n- 私信：进聊天马上就能打字，点发送后消息立刻上屏，后台等私信连上再发出，不用再盯着「输入框连接中」干等\n\n## 修复\n- 秒开：打开 App 时偶尔又要转圈加载，现在 Wi-Fi 下会提前留好几条短视频，冷启动直接开播（省流量模式下也保留）\n- 私信：发送一条后键盘不再自动收起，可以连续发\n- 关注：在视频页点关注成功后，头像旁的加号立刻变成对勾\n- 「我的」：从菜单点「我的」不再跳到信息页\n- 转发面板：窄屏上分享按钮不再被截断，放不下时自动缩小\n- 概念模式：从作者主页点开的视频，右侧按钮不再压住时间和电量\n- 评论：在作者主页、搜索等列表里打开的视频，评论里点头像能进作者主页\n- 灵动岛：偶尔出现横跨整屏的空胶囊圈\n\n## 优化\n- 清理了一批用不到的旧代码，安装包更精简\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-          "size": 24542189
+          "version": "3.1.2",
+          "date": "2026-12-22T10:39:03Z",
+          "localizedDescription": "# DouDuo 3.1.2\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 沉浸模式：从作者主页、搜索、分享点进去的视频也能进沉浸，双指手势同样可用\n- 直板机可以在沉浸播放时隐藏时间和电池，暂停后恢复：设置 → 进度与状态栏 → 沉浸时隐藏时间 / 电池，默认关闭\n\n## 修复\n- 播放：长视频划过去播几秒就卡住、长按两倍速容易卡住\n- 播放：偶尔画面停住只有声音，现在会自动恢复\n- 点赞：在推荐里点的赞，第一次打开「我的」后不再丢失同步\n- 概念模式：从作者主页点开的视频，右侧按钮和首页一样让开时间和电量那一列\n- 胶囊靠左时，分享面板不再超出屏幕\n- 评论：面板底部不再露出后面的视频\n\n## 优化\n- 设置里说明了胶囊大小、颜色和图标选项在哪种界面模式下出现\n- 关于页不再显示抖音号\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+          "size": 24562638
         }
       ]
     },
@@ -4635,18 +4556,18 @@
       "localizedDescription": "DSMgr 是一款基于 Kotlin Multiplatform 与 Compose Multiplatform 构建的 Synology NAS 管理客户端，支持 Android、iOS、macOS、Windows 和 Linux，并针对 DSM 7.3 / 7.4 适配。它集中管理文件、Synology Photos、Docker 容器、下载任务、存储、套件与虚拟机，并内置 AI 运维助手。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
       "tintColor": "#1264D1",
-      "version": "1.8.4",
-      "versionDate": "2026-12-18T14:13:18Z",
-      "versionDescription": "### 桌面端应用内更新下载与安装\n- **桌面端（macOS / Windows / Linux）全面支持应用内下载并直接唤起系统安装器**：\n  - 统一全平台安装包后缀判定（Android `.apk`、iOS `.ipa`、macOS `.dmg`、Windows `.msi`、Linux `.deb`），桌面端检测新版本后可直接在更新弹窗内流式下载安装包并展示实时进度条，下载完成后自动拉起对应系统安装程序（macOS `open` 挂载打开 `.dmg`、Windows `msiexec /i` 启动 `.msi` 向导、Linux `xdg-open` 唤起软件安装器并在无关联时打开所在目录提示路径）；\n  - 全链路安全与健壮性加固：强制 HTTPS 下载与合法 URL scheme 校验、`socketTimeoutMillis = 300_000L` 防大包超时、`Content-Length` 下载完整性防截断校验、`.part` 原子落盘与 Windows 文件锁退避重命名、所有子进程重定向 stdout/stderr 至 `DISCARD` 防管道阻塞；\n  - 将 `~/.dsmgr/cache/updates` 接入桌面端本地缓存大小统计与一键清理，全程不跟随符号链接安全删除（`LinkOption.NOFOLLOW_LINKS`），并对下载中与刚拉起安装器的安装包提供并发清理保护；\n  - 优化更新弹窗状态机：安装器拉起后（`ReadyToInstall`）确认按钮自动切换为「关闭」，杜绝误触二次重复下载；外部浏览器打开重试成功自动清除历史错误状态；\n  - 为 Windows `nativeDistributions` 补齐固定 `upgradeUuid`，支持后续 `.msi` 安装包原地覆盖升级；同步补齐全平台与桌面端更新单元测试。",
-      "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.4/DSMgr-1.8.4.ipa",
-      "size": 16349084,
+      "version": "1.8.7",
+      "versionDate": "2026-12-22T08:06:43Z",
+      "versionDescription": "### 客户端全屏文本编辑器与 AI 精准局部编辑能力\n- **File Station 全屏文本编辑器（支持最高 2 MB UTF-8 文本文件）**：\n  - 替换原弹窗预览为全屏文本编辑器，内置 1:1 对齐行号栏（支持大字体自适应与关闭/开启自动换行切换）、YAML / JSON / INI & `.env` / Shell / 代码 / Markdown & XML 轻量语法高亮、折叠式查找与局部替换栏（支持大小写切换 `Aa`、匹配高亮与上/下一个自动滚动定位、`Enter / Shift+Enter` 快捷跳转、单处替换推进与全部替换）；\n  - 全链路无损保存：下载与写回均严格保留原文件 `LF / CRLF` 换行符与 `UTF-8 BOM`，并在打开前自动拦截超过 2 MB、二进制（含 NUL 字节）及非 UTF-8 文件防止写坏原文件；\n  - 交互与快捷键完善：支持未保存修改 `*` 脏标记、退出二次确认弹窗（保存并退出 / 放弃更改）、`Cmd/Ctrl + S` 保存 / `Cmd/Ctrl + F` 查找 / `Esc` 关闭、移动端返回键拦截保护，以及扩展常见配置文件（`Dockerfile`、`Makefile`、`.env*`、`.gitignore`、`toml`、`sql` 等）单击直达编辑，同时对图片与文本文件区分「预览」与「编辑文本」菜单项。\n- **AI 运维助手升级 `read_text_file` 并新增 `edit_text_file`（内置 54 项工具）**：\n  - `read_text_file` 升级支持 2 MB 完整读取与可选 1-based `start_line` / `end_line` 按行切片、行号前缀及编码/换行符元信息，防越界与防超长单行死循环，超过 2 MB 的纯文本自动回退头段预览（二进制文件直接拦截防乱码）；\n  - 新增 `edit_text_file`（`MUTATION` 风险确认），支持批量 `edits: [{old_text, new_text, replace_all?}]` 与单处快捷参数 `old_text` / `new_text`，严格唯一匹配校验（非唯一需提供上下文或显式 `replace_all=true`），保留原文件换行符与 BOM 写回并返回精简 Unified Diff（防大行距 32 位整数溢出）；\n  - 补齐 5 种语言编辑器与工具本地化文案、系统提示词以及 `FileStationApiTest` / `TextFileEditEngineTest` / `DsmNewToolsTest` 全量回归单元测试。",
+      "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.7/DSMgr-1.8.7.ipa",
+      "size": 16605854,
       "versions": [
         {
-          "version": "1.8.4",
-          "date": "2026-12-18T14:13:18Z",
-          "localizedDescription": "### 桌面端应用内更新下载与安装\n- **桌面端（macOS / Windows / Linux）全面支持应用内下载并直接唤起系统安装器**：\n  - 统一全平台安装包后缀判定（Android `.apk`、iOS `.ipa`、macOS `.dmg`、Windows `.msi`、Linux `.deb`），桌面端检测新版本后可直接在更新弹窗内流式下载安装包并展示实时进度条，下载完成后自动拉起对应系统安装程序（macOS `open` 挂载打开 `.dmg`、Windows `msiexec /i` 启动 `.msi` 向导、Linux `xdg-open` 唤起软件安装器并在无关联时打开所在目录提示路径）；\n  - 全链路安全与健壮性加固：强制 HTTPS 下载与合法 URL scheme 校验、`socketTimeoutMillis = 300_000L` 防大包超时、`Content-Length` 下载完整性防截断校验、`.part` 原子落盘与 Windows 文件锁退避重命名、所有子进程重定向 stdout/stderr 至 `DISCARD` 防管道阻塞；\n  - 将 `~/.dsmgr/cache/updates` 接入桌面端本地缓存大小统计与一键清理，全程不跟随符号链接安全删除（`LinkOption.NOFOLLOW_LINKS`），并对下载中与刚拉起安装器的安装包提供并发清理保护；\n  - 优化更新弹窗状态机：安装器拉起后（`ReadyToInstall`）确认按钮自动切换为「关闭」，杜绝误触二次重复下载；外部浏览器打开重试成功自动清除历史错误状态；\n  - 为 Windows `nativeDistributions` 补齐固定 `upgradeUuid`，支持后续 `.msi` 安装包原地覆盖升级；同步补齐全平台与桌面端更新单元测试。",
-          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.4/DSMgr-1.8.4.ipa",
-          "size": 16349084
+          "version": "1.8.7",
+          "date": "2026-12-22T08:06:43Z",
+          "localizedDescription": "### 客户端全屏文本编辑器与 AI 精准局部编辑能力\n- **File Station 全屏文本编辑器（支持最高 2 MB UTF-8 文本文件）**：\n  - 替换原弹窗预览为全屏文本编辑器，内置 1:1 对齐行号栏（支持大字体自适应与关闭/开启自动换行切换）、YAML / JSON / INI & `.env` / Shell / 代码 / Markdown & XML 轻量语法高亮、折叠式查找与局部替换栏（支持大小写切换 `Aa`、匹配高亮与上/下一个自动滚动定位、`Enter / Shift+Enter` 快捷跳转、单处替换推进与全部替换）；\n  - 全链路无损保存：下载与写回均严格保留原文件 `LF / CRLF` 换行符与 `UTF-8 BOM`，并在打开前自动拦截超过 2 MB、二进制（含 NUL 字节）及非 UTF-8 文件防止写坏原文件；\n  - 交互与快捷键完善：支持未保存修改 `*` 脏标记、退出二次确认弹窗（保存并退出 / 放弃更改）、`Cmd/Ctrl + S` 保存 / `Cmd/Ctrl + F` 查找 / `Esc` 关闭、移动端返回键拦截保护，以及扩展常见配置文件（`Dockerfile`、`Makefile`、`.env*`、`.gitignore`、`toml`、`sql` 等）单击直达编辑，同时对图片与文本文件区分「预览」与「编辑文本」菜单项。\n- **AI 运维助手升级 `read_text_file` 并新增 `edit_text_file`（内置 54 项工具）**：\n  - `read_text_file` 升级支持 2 MB 完整读取与可选 1-based `start_line` / `end_line` 按行切片、行号前缀及编码/换行符元信息，防越界与防超长单行死循环，超过 2 MB 的纯文本自动回退头段预览（二进制文件直接拦截防乱码）；\n  - 新增 `edit_text_file`（`MUTATION` 风险确认），支持批量 `edits: [{old_text, new_text, replace_all?}]` 与单处快捷参数 `old_text` / `new_text`，严格唯一匹配校验（非唯一需提供上下文或显式 `replace_all=true`），保留原文件换行符与 BOM 写回并返回精简 Unified Diff（防大行距 32 位整数溢出）；\n  - 补齐 5 种语言编辑器与工具本地化文案、系统提示词以及 `FileStationApiTest` / `TextFileEditEngineTest` / `DsmNewToolsTest` 全量回归单元测试。",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.7/DSMgr-1.8.7.ipa",
+          "size": 16605854
         }
       ]
     },
@@ -6567,18 +6488,18 @@
       "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源，支持 Android、iOS、Windows、Linux、macOS 平台。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "tintColor": "#2090E0",
-      "version": "1.20.2",
-      "versionDate": "2026-12-18T04:50:27Z",
-      "versionDescription": "### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2%2B259.ipa",
-      "size": 22168163,
+      "version": "1.21.0",
+      "versionDate": "2026-12-22T12:14:47Z",
+      "versionDescription": "## v1.21.0\n\n### 修复\n\n- 阅读时网络短暂中断，停在原页也能自动重试加载图片（#301）。\n- 浏览大型本地收藏夹时，后台更新封面不再让列表突然跳回顶部（#296）。\n- 修复切换封面或离开页面后，缩略图加载失败仍可能被误报为应用异常的问题。\n\n### 新增\n\n- 图片加载失败时，可点击单张图片重试，也可用阅读器顶栏的刷新按钮批量重试（#301）。\n- 漫画详情页新增「跨源搜索」，可以用书名在其他漫画源查找作品，也能修改关键词后再搜（#295）。\n- 单源搜索支持跨页多选，可把多页选中的漫画一起加入本地收藏夹。搜索结果和本地收藏都支持区间选择（#163、#283）。\n- WebDAV 漫画归档支持按文件名搜索和拖动滚动条快速定位，切换筛选时保留已勾选的文件（#279、#280）。\n- 漫画源可在自己的设置里提供工具页，展示账号、签到日历或线路测速结果（#222）。\n- 支持漫画源在评论中只遮住剧透文字。点击可逐处揭开，复制时未揭开的内容仍会被遮住（#300）。\n- 应用新增韩语，可跟随系统或在「设置 → 应用 → 语言」切换。官网和 README 也提供韩文版。\n\n### 改进\n\n- 优先加载正在阅读的图片，复用同一站点的连接，减少重复连接的等待。预加载默认 4 张、最多 20 张，可按漫画源或单本漫画调整（#301、#309）。\n- 「漫画源」页可直接管理排序，搜索首页、结果页和聚合搜索都沿用所选顺序（#297）。\n- 「上次阅读」按所在分组显示进度，不再把连载和单行本的章数加在一起（#285）。\n- 网络收藏可点击整行添加或移除漫画（#281）。\n- 从应用打开官网鸣谢名单时，页面跟随应用语言。官网可查看隐私政策和 Windows 代码签名政策。\n- Windows 安装程序和主程序显示一致的完整版本号。\n\n### Windows 安装提示\n\n本版 Windows 安装程序和主程序仍未签名。请从项目官网或 GitHub Releases 下载。\n\n## Windows\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+      "size": 22276471,
       "versions": [
         {
-          "version": "1.20.2",
-          "date": "2026-12-18T04:50:27Z",
-          "localizedDescription": "### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2%2B259.ipa",
-          "size": 22168163
+          "version": "1.21.0",
+          "date": "2026-12-22T12:14:47Z",
+          "localizedDescription": "## v1.21.0\n\n### 修复\n\n- 阅读时网络短暂中断，停在原页也能自动重试加载图片（#301）。\n- 浏览大型本地收藏夹时，后台更新封面不再让列表突然跳回顶部（#296）。\n- 修复切换封面或离开页面后，缩略图加载失败仍可能被误报为应用异常的问题。\n\n### 新增\n\n- 图片加载失败时，可点击单张图片重试，也可用阅读器顶栏的刷新按钮批量重试（#301）。\n- 漫画详情页新增「跨源搜索」，可以用书名在其他漫画源查找作品，也能修改关键词后再搜（#295）。\n- 单源搜索支持跨页多选，可把多页选中的漫画一起加入本地收藏夹。搜索结果和本地收藏都支持区间选择（#163、#283）。\n- WebDAV 漫画归档支持按文件名搜索和拖动滚动条快速定位，切换筛选时保留已勾选的文件（#279、#280）。\n- 漫画源可在自己的设置里提供工具页，展示账号、签到日历或线路测速结果（#222）。\n- 支持漫画源在评论中只遮住剧透文字。点击可逐处揭开，复制时未揭开的内容仍会被遮住（#300）。\n- 应用新增韩语，可跟随系统或在「设置 → 应用 → 语言」切换。官网和 README 也提供韩文版。\n\n### 改进\n\n- 优先加载正在阅读的图片，复用同一站点的连接，减少重复连接的等待。预加载默认 4 张、最多 20 张，可按漫画源或单本漫画调整（#301、#309）。\n- 「漫画源」页可直接管理排序，搜索首页、结果页和聚合搜索都沿用所选顺序（#297）。\n- 「上次阅读」按所在分组显示进度，不再把连载和单行本的章数加在一起（#285）。\n- 网络收藏可点击整行添加或移除漫画（#281）。\n- 从应用打开官网鸣谢名单时，页面跟随应用语言。官网可查看隐私政策和 Windows 代码签名政策。\n- Windows 安装程序和主程序显示一致的完整版本号。\n\n### Windows 安装提示\n\n本版 Windows 安装程序和主程序仍未签名。请从项目官网或 GitHub Releases 下载。\n\n## Windows\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+          "size": 22276471
         }
       ]
     },
@@ -6638,16 +6559,16 @@
       "tintColor": "#242529",
       "version": "0.7.2",
       "versionDate": "2026-12-22T04:30:47Z",
-      "versionDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 11），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 13），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\ndf15fd5bbc556e5c44e2f772e489532a4fd4675150a6d1abebdc7d2e273e8eb7  WQManager-0.7.2.ipa\n7ba8e79392afe786cddc45843f6172e45da3f2d1f065f3c15bcf7e7afe0afa81  HDmanager-0.7.2.ipa\n```\n\n**升级提示**\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。HDManager 与 WQManager 共享备份格式，但保留各自的存储与发布记录。",
+      "versionDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境，并修复 iOS 27.3.1 名称解析**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n- iOS 27.3.1 上按最新 LaunchServices 名称库布局读取 App 名称，直接列 App 容器时同样生效；扫描诊断新增名称库信息，工具菜单可复制诊断。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 12），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 14），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\nf4c16c60ef6d396490592632603fa78d377f1b661e6f5f3ac313f627c0ada6af  WQManager-0.7.2.ipa\n48fbf1ef3426a0114d0883d4b492c12cf6441d27c0545258b13ea112b9fae6fb  HDmanager-0.7.2.ipa\n```\n\n**升级提示**\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。HDManager 与 WQManager 共享备份格式，但保留各自的存储与发布记录。",
       "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-      "size": 1852373,
+      "size": 1878423,
       "versions": [
         {
           "version": "0.7.2",
           "date": "2026-12-22T04:30:47Z",
-          "localizedDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 11），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 13），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\ndf15fd5bbc556e5c44e2f772e489532a4fd4675150a6d1abebdc7d2e273e8eb7  WQManager-0.7.2.ipa\n7ba8e79392afe786cddc45843f6172e45da3f2d1f065f3c15bcf7e7afe0afa81  HDmanager-0.7.2.ipa\n```\n\n**升级提示**\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。HDManager 与 WQManager 共享备份格式，但保留各自的存储与发布记录。",
+          "localizedDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境，并修复 iOS 27.3.1 名称解析**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n- iOS 27.3.1 上按最新 LaunchServices 名称库布局读取 App 名称，直接列 App 容器时同样生效；扫描诊断新增名称库信息，工具菜单可复制诊断。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 12），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 14），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\nf4c16c60ef6d396490592632603fa78d377f1b661e6f5f3ac313f627c0ada6af  WQManager-0.7.2.ipa\n48fbf1ef3426a0114d0883d4b492c12cf6441d27c0545258b13ea112b9fae6fb  HDmanager-0.7.2.ipa\n```\n\n**升级提示**\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。HDManager 与 WQManager 共享备份格式，但保留各自的存储与发布记录。",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-          "size": 1852373
+          "size": 1878423
         }
       ]
     },
