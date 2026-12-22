@@ -8651,12 +8651,33 @@
       "localizedDescription": "Cartouche by clabeuhtegrite",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.clabeuhtegrite.cartouche-182a6211f1f4.png",
       "tintColor": "#007AFF",
-      "version": "0.23.0",
-      "versionDate": "2026-12-17T12:41:46Z",
+      "version": "0.24.0",
+      "versionDate": "2026-12-22T13:12:55Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.23.0/Cartouche-0.23.0.ipa",
-      "size": 32238082,
+      "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.24.0/Cartouche-0.24.0.ipa",
+      "size": 32316235,
       "versions": [
+        {
+          "version": "0.24.0",
+          "date": "2026-12-22T13:12:55Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.24.0/Cartouche-0.24.0.ipa",
+          "size": 32316235
+        },
+        {
+          "version": "0.24.0",
+          "date": "2026-12-22T13:12:55Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.24.0/Cartouche-0.24.0-SideStore.ipa",
+          "size": 32276046
+        },
+        {
+          "version": "0.24.0",
+          "date": "2026-12-22T13:12:55Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.24.0/Cartouche-0.24.0-Own-Certificate.ipa",
+          "size": 28572553
+        },
         {
           "version": "0.23.0",
           "date": "2026-12-17T12:41:46Z",
@@ -8705,27 +8726,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.21.1/Cartouche-0.21.1.ipa",
           "size": 32146615
-        },
-        {
-          "version": "0.21.1",
-          "date": "2026-12-10T15:08:43Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.21.1/Cartouche-0.21.1-SideStore.ipa",
-          "size": 32103679
-        },
-        {
-          "version": "0.21.1",
-          "date": "2026-12-10T15:08:43Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.21.1/Cartouche-0.21.1-Own-Certificate.ipa",
-          "size": 28400185
-        },
-        {
-          "version": "0.21.0",
-          "date": "2026-12-09T10:12:08Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.21.0/Cartouche-0.21.0-SideStore.ipa",
-          "size": 32074897
         }
       ]
     },
