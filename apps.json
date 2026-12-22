@@ -1062,16 +1062,16 @@
       "tintColor": "#007AFF",
       "version": "0.7.2",
       "versionDate": "2026-12-22T04:30:47Z",
-      "versionDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 11），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 13），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\ndf15fd5bbc556e5c44e2f772e489532a4fd4675150a6d1abebdc7d2e273e8eb7  WQManager-0.7.2.ipa\n7ba8e79392afe786cddc45843f6172e45da3f2d1f065f3c15bcf7e7afe0afa81  HDmanager-0.7.2.ipa\n```\n\n**升",
+      "versionDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境，并修复 iOS 27.3.1 名称解析**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n- iOS 27.3.1 上按最新 LaunchServices 名称库布局读取 App 名称，直接列 App 容器时同样生效；扫描诊断新增名称库信息，工具菜单可复制诊断。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 12），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 14），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\nf4c16c60ef6d396490592632603fa78d377f1b661e6f5f3ac313f627c0ada6af  WQManag",
       "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-      "size": 1852373,
+      "size": 1878423,
       "versions": [
         {
           "version": "0.7.2",
           "date": "2026-12-22T04:30:47Z",
-          "localizedDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 11），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 13），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\ndf15fd5bbc556e5c44e2f772e489532a4fd4675150a6d1abebdc7d2e273e8eb7  WQManager-0.7.2.ipa\n7ba8e79392afe786cddc45843f6172e45da3f2d1f065f3c15bcf7e7afe0afa81  HDmanager-0.7.2.ipa\n```\n\n**升",
+          "localizedDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境，并修复 iOS 27.3.1 名称解析**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n- iOS 27.3.1 上按最新 LaunchServices 名称库布局读取 App 名称，直接列 App 容器时同样生效；扫描诊断新增名称库信息，工具菜单可复制诊断。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 12），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 14），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\nf4c16c60ef6d396490592632603fa78d377f1b661e6f5f3ac313f627c0ada6af  WQManag",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-          "size": 1852373
+          "size": 1878423
         },
         {
           "version": "0.7.1",
@@ -1598,12 +1598,19 @@
       "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/k007-k-bitchord.png",
       "tintColor": "#007AFF",
-      "version": "1.7.0",
-      "versionDate": "2026-12-21T06:14:36Z",
-      "versionDescription": "## What's new\n\n- Pure Audio Mode plays at normal speed with effects and transitions off. Turn it off to restore your settings.\n- Choose Liquid Glass, lighter frosted controls or progressive blur in Appearance.\n- Schedule playlist downloads and Google Drive backups. iOS decides when background tasks run.\n\n## Playback and library\n\n- Wide video artwork now leaves less empty space between the artist and progress bar.\n- Automix avoids repeated audio filter resets that can cause clicking after a transition.\n- Choose AAC downloads independently of your streaming format.\n- Include non-music files when importing local audio, or keep the filter on.\n- Configure an optional HTTP or SOCKS5 proxy for music traffic.\n\n## Installation\n\nRequires iOS 17 or later. Sign BitChord-v1.7.0.ipa with your usual sideloading app.\n\n## SHA-256\n\n```text\n5b5aa37933b9a481f3af7a82af44c4238db4ead3adc614bce7c1bbdada2c11c1  BitChord-v1.7.0.ipa\n```",
-      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.7.0/BitChord-v1.7.0.ipa",
-      "size": 54487180,
+      "version": "1.7.1",
+      "versionDate": "2026-12-22T10:02:47Z",
+      "versionDescription": "## Highlights\n\n- Spotify Liked Songs and playlists now wait for matching before downloads start.\n- If a Spotify download showed “sp_pending”, retry it or start the playlist download again.\n- BitChord retries once when a temporary YouTube download link stops working.\n\n## Player and library\n\n- Animated artwork now disconnects as the player closes to reduce the risk of a crash.\n- Playlist sync stops if the service keeps returning pages, so an incomplete list won’t replace your library.\n- The add-on editor stays open and explains when a provider requires verification that iOS can’t complete.\n\n## Known issues\n\n- Built-in Last.fm sign-in is still unavailable.\n- Some add-ons still require their provider to support iOS verification.\n\n## Installation\n\nRequires iOS 17 or later. Sign BitChord-v1.7.1.ipa with your usual sideloading app.\n\n## SHA-256\n\n```text\n985ebf3e9fcf59a37e3ce5795fcecb79738eb356f51c9664d009f8d01a316794  BitChord-v1.7.1.ipa\n```",
+      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.7.1/BitChord-v1.7.1.ipa",
+      "size": 54538331,
       "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-22T10:02:47Z",
+          "localizedDescription": "## Highlights\n\n- Spotify Liked Songs and playlists now wait for matching before downloads start.\n- If a Spotify download showed “sp_pending”, retry it or start the playlist download again.\n- BitChord retries once when a temporary YouTube download link stops working.\n\n## Player and library\n\n- Animated artwork now disconnects as the player closes to reduce the risk of a crash.\n- Playlist sync stops if the service keeps returning pages, so an incomplete list won’t replace your library.\n- The add-on editor stays open and explains when a provider requires verification that iOS can’t complete.\n\n## Known issues\n\n- Built-in Last.fm sign-in is still unavailable.\n- Some add-ons still require their provider to support iOS verification.\n\n## Installation\n\nRequires iOS 17 or later. Sign BitChord-v1.7.1.ipa with your usual sideloading app.\n\n## SHA-256\n\n```text\n985ebf3e9fcf59a37e3ce5795fcecb79738eb356f51c9664d009f8d01a316794  BitChord-v1.7.1.ipa\n```",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.7.1/BitChord-v1.7.1.ipa",
+          "size": 54538331
+        },
         {
           "version": "1.7.0",
           "date": "2026-12-21T06:14:36Z",
@@ -1666,13 +1673,6 @@
           "localizedDescription": "## Changes in v1.3.2 (Build 15)\n\n- **Paused Switcher Removal & Idle Widget Gating (`00089a4`):**\n  - Fixed `application(_:didDiscardSceneSessions:)` so `handleWindowSceneRemoved` ignores discarded/disconnected scenes and tears down playback, `AVAudioSession`, `MPRemoteCommandCenter`, `MPNowPlayingInfoCenter`, widgets, and active Live Activities cleanly when BitChord is removed from the App Switcher while paused.\n  - Gated `WidgetSnapshotObserver` behind active playback (`shouldPublish`), cleared snapshots in `playbackDidStop()` and on cold launch, and restricted non-preview `BitChordWidgetBundle.snapshot(for:in:)` entries so Home and Lock Screen widgets stay on **Nothing played yet** until a song actually plays.\n- **Frosted Glass Widget Container (`d9d6749`):**\n  - Rendered the frosted `.ultraThinMaterial` glass container with subtle specular rim consistently across all widget sizes.",
           "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.2/BitChord-v1.3.2.ipa",
           "size": 51043258
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-12-10T17:38:58Z",
-          "localizedDescription": "## Changes in v1.3.1 (Build 14)\n\n### Widgets, Live Activity & Playback Lifecycle\n- **Stop Playback & Reset Widgets on App Removal / 15-Minute Pause (`0acf7ae`, `54ca020`):**\n  - **Scene Lifecycle & Termination:** Set `UIApplicationSupportsMultipleScenes` to `false` so swiping BitChord out of the App Switcher terminates the audio session/process cleanly (instead of leaving a windowless process running), and wired `didDiscardSceneSessions`, `applicationWillTerminate`, and `UIScene.didDisconnectNotification` to stop playback immediately on window discard (unless CarPlay is active).\n  - **Clean Engine & Audio Session Stop:** Added `AudioSessionController.deactivate()`, wired it into `AudioPlayerEngine.stop()`, and added `PlayerController.stopPlaybackForIdle()`.\n  - **Widget & Live Activity Idle Reset:** Added `WidgetSnapshotObserver.clearSnapshot()`, stopped pushing dormant restored queues to widgets on cold launch, and added a 15-minute paused idle timeout (`NowPlayingSnapshot.pausedIdleT",
-          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.1/BitChord-v1.3.1.ipa",
-          "size": 50962521
         }
       ]
     },
