@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.36.0",
-      "versionDate": "2026-12-21T10:24:12Z",
-      "versionDescription": "astral 0.36.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- web: rank addon searches with core's ranking (#1623)\n- lua: notification.push lets plugins rewrite or drop pushes (#1622)\n- web: addon listing search, filters and sort in Rust (#1621)\n\n### Fixed\n\n- core: Arrange rows show a drag handle and actually move (#1624)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.36.0/astral-0.36.0-slim.ipa",
-      "size": 85626640,
+      "version": "0.37.0",
+      "versionDate": "2026-12-22T17:39:25Z",
+      "versionDescription": "astral 0.37.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: paint astral render on the GPU with the studio's shaders (#1650)\n- studio: pick an archived Discord build's palette in Conditions (#1647)\n- studio: edit an addon together with another studio (#1645)\n- studio: astral's language server in the studio editor (#1644)\n- tools: long-press from the terminal with astral dev hold (#1641)\n- lua: pinned profile tab footers, input nodes, and arranging Discord's own menu rows (#1640)\n\n### Fixed\n\n- ios: open settings pages once per press (#1652)\n- ci: clear main's remaining lint and test failures (#1651)\n- ci: clear main's remaining rust lint findings and let the rust build wait for the homelab (#1649)\n- ci: format the files main's rust lint flagged and rename ReviewDB's shadowed locals (#1648)\n- lua: read and prepare plugins on one thread on wasm (#1646)\n- lua: allow app asset lookups and spread Valid User's history work (#1639)\n- tools: clear web lint and work",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.37.0/astral-0.37.0-slim.ipa",
+      "size": 85655578,
       "versions": [
+        {
+          "version": "0.37.0",
+          "date": "2026-12-22T17:39:25Z",
+          "localizedDescription": "astral 0.37.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: paint astral render on the GPU with the studio's shaders (#1650)\n- studio: pick an archived Discord build's palette in Conditions (#1647)\n- studio: edit an addon together with another studio (#1645)\n- studio: astral's language server in the studio editor (#1644)\n- tools: long-press from the terminal with astral dev hold (#1641)\n- lua: pinned profile tab footers, input nodes, and arranging Discord's own menu rows (#1640)\n\n### Fixed\n\n- ios: open settings pages once per press (#1652)\n- ci: clear main's remaining lint and test failures (#1651)\n- ci: clear main's remaining rust lint findings and let the rust build wait for the homelab (#1649)\n- ci: format the files main's rust lint flagged and rename ReviewDB's shadowed locals (#1648)\n- lua: read and prepare plugins on one thread on wasm (#1646)\n- lua: allow app asset lookups and spread Valid User's history work (#1639)\n- tools: clear web lint and work",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.37.0/astral-0.37.0-slim.ipa",
+          "size": 85655578
+        },
         {
           "version": "0.36.0",
           "date": "2026-12-21T10:24:12Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.28.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: answer 19 more of Discord's controls (#1357)\n\n### Fixed\n\n- service: check that Discord keeps the linked roles (#1356)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.28.0/astral-0.28.0-slim.ipa",
           "size": 84079001
-        },
-        {
-          "version": "0.27.1",
-          "date": "2026-12-17T21:47:13Z",
-          "localizedDescription": "astral 0.27.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: keep healthy gateway sessions after reopening Discord (#1354)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.27.1/astral-0.27.1-slim.ipa",
-          "size": 84077900
         }
       ]
     },
@@ -1262,12 +1262,19 @@
       "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-gestaltx.png",
       "tintColor": "#007AFF",
-      "version": "1.2.3",
-      "versionDate": "2026-12-22T16:22:43Z",
-      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.3/CHANGELOG_ZH-CN.md)\n\nBuild `12230022`.\n\n### Fixed\n\n- Fixed several LiveContainer issues.",
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.3/GestaltX_1.2.3.ipa",
-      "size": 7141221,
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403,
       "versions": [
+        {
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403
+        },
         {
           "version": "1.2.3",
           "date": "2026-12-22T16:22:43Z",
@@ -1323,13 +1330,6 @@
           "localizedDescription": "GestaltX 1.0.2\r\n\r\n• 修复预设停用逻辑：原本不存在的字段会被删除，原本存在的字段恢复原值和类型，不再统一写入 0。\r\n• 首次没有备份时自动创建备份，并保留修改前的字段状态，重新打开 App 后仍可还原。\r\n• 每个预设新增“还原”按钮，支持单独还原该项，保留其他尚未应用的修改。\r\n• 新增“移除新增字段”，用于清理确认是后来添加的字段。\r\n• 调整 NeoSpring 的加载与触发时机，修正回到前台时提前关闭注销页面的问题。\r\n\r\nGestaltX 1.0.2\r\n\r\n• Fixed preset disabling: originally absent fields are removed; existing fields regain their original values and types instead of being set to 0.\r\n• Added automatic initial backups and persistent original-value records.\r\n• Added a Revert button to each preset, preserving unrelated pending changes.\r\n• Added Remove Added Fields for fields you know were added later.\r\n• Adjusted NeoSpring loading and startup timing, and fixed premature dismissal when returning to the app.\r\n\r\nSupports iOS / iPadOS 27.x. Signing requires at least one usable App Group.",
           "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.2/GestaltX_1.0.2.ipa",
           "size": 2489231
-        },
-        {
-          "version": "1.0.1",
-          "date": "2026-11-09T05:28:40Z",
-          "localizedDescription": "GestaltX 1.0.1\r\n\r\n• 新增独立的“地区代码”选项，支持美国、中国大陆、香港、台湾、日本和英国。\r\n• 单独修改地区代码时，保留原有销售地区后缀。\r\n• 修复地区代码与销售地区的组合设置，现在可以同时应用。\r\n• 通常只需修改地区代码即可尝试启用 AI，无需更改销售地区。\r\n\r\n* 之前修改过销售地区的用户，可以先恢复设备原本的销售地区。例如原本为国行 CH/A，可将销售地区选回“中国大陆”并应用，再按需修改地区代码。应用后请重启设备。\r\n\r\n支持 iOS / iPadOS 27.x；iOS / iPadOS 26.x 不支持本机 MobileGestalt 访问。AI 可用性及验机结果因设备与系统而异。\r\n\r\n———\r\n\r\nGestaltX 1.0.1\r\n\r\n• Added a separate Region Code option with presets for the United States, mainland China, Hong Kong, Taiwan, Japan and the United Kingdom.\r\n• Changing Region Code alone preserves the existing sales-region suffix.\r\n• Fixed combined settings: Region Code and Sales Region can now be applied together.\r\n• Usually, changing Region Code is enough to try enabling AI; changing Sales Region is unnecessary.\r\n\r\n* If you previously changed Sales Region, restore your device’s original sales region first. For example, if your device originally had the CH/A suffix, select China (Mainland) under Sales Region and apply it, then adjust Region Code as needed. Restart y",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.1/GestaltX_1.0.1.ipa",
-          "size": 2459454
         }
       ]
     },
