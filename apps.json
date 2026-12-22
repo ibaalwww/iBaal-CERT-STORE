@@ -6889,12 +6889,19 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "bc01020913357f7ae858fb3db6d4c73acefd3923",
-      "versionDate": "2026-12-22T09:42:25Z",
+      "version": "96dcafc80c14b84092bfd780d79236df0946bc7c",
+      "versionDate": "2026-12-22T10:26:42Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-bc01020913357f7ae858fb3db6d4c73acefd3923-41e8b5f36ea3.ipa",
-      "size": 6033415,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96dcafc80c14b84092bfd780d79236df0946bc7c-938e1431dab7.ipa",
+      "size": 6033922,
       "versions": [
+        {
+          "version": "96dcafc80c14b84092bfd780d79236df0946bc7c",
+          "date": "2026-12-22T10:26:42Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96dcafc80c14b84092bfd780d79236df0946bc7c-938e1431dab7.ipa",
+          "size": 6033922
+        },
         {
           "version": "bc01020913357f7ae858fb3db6d4c73acefd3923",
           "date": "2026-12-22T09:42:25Z",
