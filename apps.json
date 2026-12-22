@@ -8178,12 +8178,26 @@
       "localizedDescription": "GitHub project request: frs0n/GestaltEdit.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/me.ssus.gestaltedit-e87e73c9383c.png",
       "tintColor": "#007AFF",
-      "version": "3.0",
-      "versionDate": "2026-12-22T14:17:18Z",
+      "version": "3.0.2",
+      "versionDate": "2026-12-22T14:42:21Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0/GestaltEdit-v3.0-unsigned.ipa",
-      "size": 7271122,
+      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.2/GestaltEdit-v3.0.2-adhoc.ipa",
+      "size": 7280455,
       "versions": [
+        {
+          "version": "3.0.2",
+          "date": "2026-12-22T14:42:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.2/GestaltEdit-v3.0.2-adhoc.ipa",
+          "size": 7280455
+        },
+        {
+          "version": "3.0.1",
+          "date": "2026-12-22T14:33:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.1/GestaltEdit-v3.0.1-unsigned.ipa",
+          "size": 7271964
+        },
         {
           "version": "3.0",
           "date": "2026-12-22T14:17:18Z",
