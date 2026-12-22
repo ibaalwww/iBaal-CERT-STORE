@@ -626,20 +626,20 @@
       "name": "LilaShift-3.0",
       "bundleIdentifier": "com.fafa.lilashift.aurora",
       "developerName": "fafa888uk",
-      "subtitle": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network an",
-      "localizedDescription": "LilaShift · 紫序 — Open-source iOS toolkit for device diagnostics, customization, network analysis, IPA auditing and developer utilities.",
+      "subtitle": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
+      "localizedDescription": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
       "version": "5.8.0",
       "versionDate": "2026-12-19T18:38:55Z",
-      "versionDescription": "# 紫序 LilaShift 5.8.0 正式版（Build 58000060）\n\n> **发布说明（2026-12-22）**：本版按发布指令推送为正式版。**本包尚未完成真机验收**，重点验收项见下方「未验收项」，请按需决定是否安装。上一正式版 58000059 与 58000050 双包保留在本 Release 作回滚。\n\n## 下载选择\n- **Full 版（主推，本版只出 Full）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：本版未出 Free 包；免费签名用户可继续使用下方 58000050 Free 包。\n- 58000050 / 58000047 双包保留在本 Release 作回滚；58000054 双包已撤下不推荐。\n\n## 本版更新（58000060，相对 58000059）\n- 自定义图标新增修复：WebClips 目录创建前强制 grant + 失败重试 3 次，解决新增图标 mkdir Operation not permitted；写入文件同样补强制授权兜底\n- 以下为 58000059 内容（相对 58000058）\n- 首页置顶：设备卡第一、版本/令牌证书卡第二\n- 令牌助手下载切换为自有「紫序令牌助手 1.0.3」，文案改中文新流程\n- 节点导入全格式：Clash YAML 锚点/别名/合并键容错，Shadowrocket、Surge、Loon、Egern、Quantumult X、Stash、sing-box JSON、V2Ray/Xray JSON、Base64、单节点链接与二维码内容自动识别，报错改简体中文（SSR、WireGuard、anytls 可导入列表，隧道内核暂不支持连接会明确报错）\n- 自定义图标恢复二修：WebClips 授权与删除改走强制 grant + unlinkat，删不掉标「待清理」引导长按删除\n- 钱包卡面闪退修复：图片降采样、PDF 渲染封顶、扫描串行防重入\n- 自查修复：目录去重、CarPlay 渲染契约、教程入口与文案清理\n- 含 58000058 全部内容：ESign 应用源地址修复、CarPlay 壁纸 CPBitmap 编解码、系统调整假开",
+      "versionDescription": "**5.8.0 · Build 58000060** · 2026-12-22 · Full\n\n这次更新主要处理一个问题：添加自定义图标时，即使已经选好图片，最后一步仍可能提示「Operation not permitted」。新版调整了图标目录的创建与写入流程，遇到这类错误会自动重试。\n\n> **真机验证尚未完成。** 这个构建已完成编译打包，新增与修复项目仍待真机确认，尚无完整 Swift 测试全部通过的记录。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000060` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000060_unsigned.ipa`\n- SHA-256：`f4b80c0d21d90a4afed76c52a7df19271575ae2d7a6e5cd4e09572924d4e54ee`\n\n## 前两个构建的改动\n\n**58000059**\n\n- 首页先显示设备概况，再显示版本与证书状态。令牌助手更新至 1.0.3，并配有中文说明。\n- 自定义图标恢复后，暂未移除的项目会标记为「待清理」。钱包卡面改为分批处理图片和 PDF，减少大图占用的内存。\n- 网络中心改进了订阅、单节点和二维码内容的格式识别，错误提示改为简体中文。SSR、WireGuard 和 AnyTLS 目前只",
       "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
       "size": 22451561,
       "versions": [
         {
           "version": "5.8.0",
           "date": "2026-12-19T18:38:55Z",
-          "localizedDescription": "# 紫序 LilaShift 5.8.0 正式版（Build 58000060）\n\n> **发布说明（2026-12-22）**：本版按发布指令推送为正式版。**本包尚未完成真机验收**，重点验收项见下方「未验收项」，请按需决定是否安装。上一正式版 58000059 与 58000050 双包保留在本 Release 作回滚。\n\n## 下载选择\n- **Full 版（主推，本版只出 Full）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：本版未出 Free 包；免费签名用户可继续使用下方 58000050 Free 包。\n- 58000050 / 58000047 双包保留在本 Release 作回滚；58000054 双包已撤下不推荐。\n\n## 本版更新（58000060，相对 58000059）\n- 自定义图标新增修复：WebClips 目录创建前强制 grant + 失败重试 3 次，解决新增图标 mkdir Operation not permitted；写入文件同样补强制授权兜底\n- 以下为 58000059 内容（相对 58000058）\n- 首页置顶：设备卡第一、版本/令牌证书卡第二\n- 令牌助手下载切换为自有「紫序令牌助手 1.0.3」，文案改中文新流程\n- 节点导入全格式：Clash YAML 锚点/别名/合并键容错，Shadowrocket、Surge、Loon、Egern、Quantumult X、Stash、sing-box JSON、V2Ray/Xray JSON、Base64、单节点链接与二维码内容自动识别，报错改简体中文（SSR、WireGuard、anytls 可导入列表，隧道内核暂不支持连接会明确报错）\n- 自定义图标恢复二修：WebClips 授权与删除改走强制 grant + unlinkat，删不掉标「待清理」引导长按删除\n- 钱包卡面闪退修复：图片降采样、PDF 渲染封顶、扫描串行防重入\n- 自查修复：目录去重、CarPlay 渲染契约、教程入口与文案清理\n- 含 58000058 全部内容：ESign 应用源地址修复、CarPlay 壁纸 CPBitmap 编解码、系统调整假开",
+          "localizedDescription": "**5.8.0 · Build 58000060** · 2026-12-22 · Full\n\n这次更新主要处理一个问题：添加自定义图标时，即使已经选好图片，最后一步仍可能提示「Operation not permitted」。新版调整了图标目录的创建与写入流程，遇到这类错误会自动重试。\n\n> **真机验证尚未完成。** 这个构建已完成编译打包，新增与修复项目仍待真机确认，尚无完整 Swift 测试全部通过的记录。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000060` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000060_unsigned.ipa`\n- SHA-256：`f4b80c0d21d90a4afed76c52a7df19271575ae2d7a6e5cd4e09572924d4e54ee`\n\n## 前两个构建的改动\n\n**58000059**\n\n- 首页先显示设备概况，再显示版本与证书状态。令牌助手更新至 1.0.3，并配有中文说明。\n- 自定义图标恢复后，暂未移除的项目会标记为「待清理」。钱包卡面改为分批处理图片和 PDF，减少大图占用的内存。\n- 网络中心改进了订阅、单节点和二维码内容的格式识别，错误提示改为简体中文。SSR、WireGuard 和 AnyTLS 目前只",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
           "size": 22451561
         },
@@ -6889,12 +6889,19 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "3aec71f5d67ad436af03bc45b3f534fa4dedebc5",
-      "versionDate": "2026-12-22T11:17:42Z",
+      "version": "29d210bd577fbfa14573e571ff1fa8a9236ead68",
+      "versionDate": "2026-12-22T11:31:31Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-3aec71f5d67ad436af03bc45b3f534fa4dedebc5-0a800825dfcb.ipa",
-      "size": 6033899,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-29d210bd577fbfa14573e571ff1fa8a9236ead68-cfdca7d016cb.ipa",
+      "size": 6034256,
       "versions": [
+        {
+          "version": "29d210bd577fbfa14573e571ff1fa8a9236ead68",
+          "date": "2026-12-22T11:31:31Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-29d210bd577fbfa14573e571ff1fa8a9236ead68-cfdca7d016cb.ipa",
+          "size": 6034256
+        },
         {
           "version": "3aec71f5d67ad436af03bc45b3f534fa4dedebc5",
           "date": "2026-12-22T11:17:42Z",
