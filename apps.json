@@ -1784,12 +1784,19 @@
       "localizedDescription": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具 | 100% Read-Only iOS Sandbox Escape Scanner, IPA Auditor & Firmware CVE Guard",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kianuni-wqguard.png",
       "tintColor": "#007AFF",
-      "version": "1.4.0",
-      "versionDate": "2026-12-22T18:52:31Z",
-      "versionDescription": "## WQGuard v1.4.0 (Build 29)\n\n### 🇨🇳 核心更新与新增检测能力\n\n1. **SQLite B-Tree / WAL 漏洞载荷与 `MobileBackup` 备份逃逸深度扫描（`CVE-2026-145459` / `BookRestore:WeaponizedSQLiteSeed`）**\n   - 内置纯 Swift 零外部依赖的 **SQLite 3 B-Tree 叶子页、索引页、多页溢出链（Overflow Chain）与 `-wal` / `-journal` 叠加页重组器**（支持 UTF-8、UTF-16LE、UTF-16BE 全编码与最高 `1 GB` 分页对齐流式扫描，全程严守 `O_RDONLY | O_NOFOLLOW` 物理只读不变量）。\n   - 精准检出二进制双参数 `fts3_tokenizer(...)` 指针劫持、`load_extension(...)` 动态扩展加载、跨沙盒 `ATTACH DATABASE` 越界挂载、篡改 `MobileGestalt` 或 `CloudConfigurationDetails.plist` 的恶意 SQL 触发器、包内/容器内伪装 `Manifest.db` 越界域与路径穿越载荷，以及 `<BackupDir>/<2-hex>/<40-hex>` SHA-1 哈希备份目录中的 `BookRestore`（`ZBLDOWNLOADINFO` / `ZBKLIBRARYASSET`）越界覆写种子，对正常 Finder / iTunes 整机备份保持零误报。\n   - 新增私有 `MobileBackup.framework`、`MBManager`、`com.apple.backupd` / `com.apple.mobilebackupd` XPC 服务及 `com.apple.private.mobilebackup*` / `com.apple.private.backupd*` 越权权限静态与注册表审计。\n2. **私有 `TCC.framework` 篡改接口与 `tccd` 竞态绕过检测（`CVE-2026-132413`）**\n   - 覆盖 `PrivateFrameworks/TCC.framework` 静态链接与 `dlopen` / `NS",
-      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
-      "size": 2952060,
+      "version": "1.4.1",
+      "versionDate": "2026-12-23T08:51:39Z",
+      "versionDescription": "## 🇨🇳 更新说明 (v1.4.1 / Build 30)\n\n- 新增 `0day:hotd0g`（`siriactionsd` / `VoiceShortcuts` 与 `PhotosFileProvider` 跨沙盒任意读写 0day，截至 iOS 27.3.1+ 仍未修复）免 App Group 前置检测，覆盖 `VoiceShortcuts.framework`、`com.apple.siri.VoiceShortcuts.xpc`、`resolveBookmarkData:completion:`、Swift/ObjC 修饰协议符号与剥离符号表 `__objc_classname`、伪造 `fp:/` `PhotosFileProvider` / `FileProvider.LocalStorage` 书签记录、私有权限及跨二进制 `XPC + Bookmark/syscall + sandbox_extension_consume` 行为元组，并对 Apple 原生快捷指令、TestFlight 空数组占位符及合规 `AppIntents` / `FileProvider` / `PhotosUI` 应用保持零误报。\n- 调整固件雷达规则库至 20 项 2026 iOS 漏洞，补齐 `0day:hotd0g` 跨分支未修复状态评估（覆盖 iOS 15.0 至 27.3.1+ 及 26.x / 18.x）。\n- 调整 `CVE-2026-114015`（BoringSSL 与 `Security.framework` 首位畸形叶子证书解析差异）威胁说明与首要处置项，明确提示未升级至 iOS 27.3.1 / 26.7.5 / 18.7.13 的设备将隔空投送（AirDrop）设为「接收关闭」，防止近场攻击者伪造本人 Apple ID 绕过「仅限联系人」免弹窗接收并自动打开 PDF。\n- 修复侧载环境下点击 `App-Prefs:` 系统设置跳转被沙盒拦截时无响应的问题，自动回退打开系统设置，并补齐 Surge 护盾一键导入 URL 参数。\n- 修复 iOS 端导出审计报告时未附带当前固件雷达评估结果的问题，并在 CLI 与 Markdown / 纯文本报告中补充各漏洞已修复版本字段与固件暴露提示。\n- 同步五端防 Brotli 护盾规则版本号至 `1.4",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.1/WQGuard_v1.4.1.ipa",
+      "size": 2983702,
       "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-23T08:51:39Z",
+          "localizedDescription": "## 🇨🇳 更新说明 (v1.4.1 / Build 30)\n\n- 新增 `0day:hotd0g`（`siriactionsd` / `VoiceShortcuts` 与 `PhotosFileProvider` 跨沙盒任意读写 0day，截至 iOS 27.3.1+ 仍未修复）免 App Group 前置检测，覆盖 `VoiceShortcuts.framework`、`com.apple.siri.VoiceShortcuts.xpc`、`resolveBookmarkData:completion:`、Swift/ObjC 修饰协议符号与剥离符号表 `__objc_classname`、伪造 `fp:/` `PhotosFileProvider` / `FileProvider.LocalStorage` 书签记录、私有权限及跨二进制 `XPC + Bookmark/syscall + sandbox_extension_consume` 行为元组，并对 Apple 原生快捷指令、TestFlight 空数组占位符及合规 `AppIntents` / `FileProvider` / `PhotosUI` 应用保持零误报。\n- 调整固件雷达规则库至 20 项 2026 iOS 漏洞，补齐 `0day:hotd0g` 跨分支未修复状态评估（覆盖 iOS 15.0 至 27.3.1+ 及 26.x / 18.x）。\n- 调整 `CVE-2026-114015`（BoringSSL 与 `Security.framework` 首位畸形叶子证书解析差异）威胁说明与首要处置项，明确提示未升级至 iOS 27.3.1 / 26.7.5 / 18.7.13 的设备将隔空投送（AirDrop）设为「接收关闭」，防止近场攻击者伪造本人 Apple ID 绕过「仅限联系人」免弹窗接收并自动打开 PDF。\n- 修复侧载环境下点击 `App-Prefs:` 系统设置跳转被沙盒拦截时无响应的问题，自动回退打开系统设置，并补齐 Surge 护盾一键导入 URL 参数。\n- 修复 iOS 端导出审计报告时未附带当前固件雷达评估结果的问题，并在 CLI 与 Markdown / 纯文本报告中补充各漏洞已修复版本字段与固件暴露提示。\n- 同步五端防 Brotli 护盾规则版本号至 `1.4",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.1/WQGuard_v1.4.1.ipa",
+          "size": 2983702
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-22T18:52:31Z",
