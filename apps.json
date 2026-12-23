@@ -265,14 +265,14 @@
       "tintColor": "#007AFF",
       "version": "11.0",
       "versionDate": "2026-12-23T01:55:01Z",
-      "versionDescription": "Introducing WorkTweaks v11.0\n\nSupport\n- Tweaks menu now works on iOS 27.3 beta 2, beta 3, RC, official stable, and 27.4 beta 1\n- Tested working on iOS 27.3 official stable\n- iOS 27.0 up to 27.4 status is Full supported\n- Support information is now ordered from iOS 15 upward\n- iOS 15 to 18 have potential support, with the Tweaks menu locked\n- iOS 26 has experimental support\n- The unsupported iOS screen is updated to v11.0 with the current support information\n\nLocal AI\n- New Local AI menu, fully offline with no internet needed\n- 1,488 contexts about the features, what they do, how to use them, and troubleshooting\n- A table of suggested questions you can tap, or type your own question\n\nIcons\n- iOS 18 Icon Dark is fixed, Dark icons now appear\n- Light and Dark icon artwork is higher quality, with no border\n- Custom Icon Color now matches your chosen center and edge colors on the Home Screen\n- The Icon Color preview matches the result you get\n\nUI\n- Tweaks New UI is revamped to be roomier and",
+      "versionDescription": "Introducing WorkTweaks v11.0\r\n\r\nSupport ios 15 up to 27.4!\r\n- Tweaks menu now works on iOS 27.3 beta 2, beta 3, RC, official stable, and 27.4 beta 1\r\n- Tested working on iOS 27.3 official stable\r\n- iOS 27.0 up to 27.4 status is Full supported\r\n- Support information is now ordered from iOS 15 upward\r\n- iOS 15 to 18 have potential support, with the Tweaks menu locked\r\n- iOS 26 has experimental support\r\n- The unsupported iOS screen is updated to v11.0 with the current support information\r\n\r\nLocal AI\r\n- New Local AI menu, fully offline with no internet needed\r\n- 1,488 contexts about the features, what they do, how to use them, and troubleshooting\r\n- A table of suggested questions you can tap, or type your own question\r\n\r\nIcons\r\n- iOS 18 Icon Dark is fixed, Dark icons now appear\r\n- Light and Dark icon artwork is higher quality, with no border\r\n- Custom Icon Color now matches your chosen center and edge colors on the Home Screen\r\n- The Icon Color preview matches the result you get\r\n\r\nUI\r\n- T",
       "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v11.0/WorkTweaks-1293bc8c.ipa",
       "size": 51412194,
       "versions": [
         {
           "version": "11.0",
           "date": "2026-12-23T01:55:01Z",
-          "localizedDescription": "Introducing WorkTweaks v11.0\n\nSupport\n- Tweaks menu now works on iOS 27.3 beta 2, beta 3, RC, official stable, and 27.4 beta 1\n- Tested working on iOS 27.3 official stable\n- iOS 27.0 up to 27.4 status is Full supported\n- Support information is now ordered from iOS 15 upward\n- iOS 15 to 18 have potential support, with the Tweaks menu locked\n- iOS 26 has experimental support\n- The unsupported iOS screen is updated to v11.0 with the current support information\n\nLocal AI\n- New Local AI menu, fully offline with no internet needed\n- 1,488 contexts about the features, what they do, how to use them, and troubleshooting\n- A table of suggested questions you can tap, or type your own question\n\nIcons\n- iOS 18 Icon Dark is fixed, Dark icons now appear\n- Light and Dark icon artwork is higher quality, with no border\n- Custom Icon Color now matches your chosen center and edge colors on the Home Screen\n- The Icon Color preview matches the result you get\n\nUI\n- Tweaks New UI is revamped to be roomier and",
+          "localizedDescription": "Introducing WorkTweaks v11.0\r\n\r\nSupport ios 15 up to 27.4!\r\n- Tweaks menu now works on iOS 27.3 beta 2, beta 3, RC, official stable, and 27.4 beta 1\r\n- Tested working on iOS 27.3 official stable\r\n- iOS 27.0 up to 27.4 status is Full supported\r\n- Support information is now ordered from iOS 15 upward\r\n- iOS 15 to 18 have potential support, with the Tweaks menu locked\r\n- iOS 26 has experimental support\r\n- The unsupported iOS screen is updated to v11.0 with the current support information\r\n\r\nLocal AI\r\n- New Local AI menu, fully offline with no internet needed\r\n- 1,488 contexts about the features, what they do, how to use them, and troubleshooting\r\n- A table of suggested questions you can tap, or type your own question\r\n\r\nIcons\r\n- iOS 18 Icon Dark is fixed, Dark icons now appear\r\n- Light and Dark icon artwork is higher quality, with no border\r\n- Custom Icon Color now matches your chosen center and edge colors on the Home Screen\r\n- The Icon Color preview matches the result you get\r\n\r\nUI\r\n- T",
           "downloadURL": "https://github.com/adnan120hz/WorkTweaks/releases/download/v11.0/WorkTweaks-1293bc8c.ipa",
           "size": 51412194
         },
@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.38.0",
-      "versionDate": "2026-12-23T00:44:01Z",
-      "versionDescription": "astral 0.38.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: suggest the name a plugin meant (#1664)\n- tools: name the plugins an API change breaks (#1663)\n- hooks: let plugins relabel message timestamps (#1660)\n- studio: show the phone with a colour-vision difference (#1662)\n\n### Fixed\n\n- studio: send a request once when a plugin holds another (#1661)\n- android: turn off the predictive back preview (#1658)\n\n4 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.38.0/astral-0.38.0-slim.ipa",
-      "size": 85661625,
+      "version": "0.39.0",
+      "versionDate": "2026-12-23T02:18:43Z",
+      "versionDescription": "astral 0.39.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: patch nodes and style text with a table that runs no Lua (#1677)\n- tools: let AI agents use the simulated phone over MCP (#1675)\n- studio: fill the simulated server with members who talk (#1674)\n- lua: suggest the name a failing call meant (#1673)\n- studio: build a plugin step by step in lessons (#1672)\n\n### Fixed\n\n- tools: start the lesson phone with no extra arguments (#1676)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.39.0/astral-0.39.0-slim.ipa",
+      "size": 85670442,
       "versions": [
+        {
+          "version": "0.39.0",
+          "date": "2026-12-23T02:18:43Z",
+          "localizedDescription": "astral 0.39.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: patch nodes and style text with a table that runs no Lua (#1677)\n- tools: let AI agents use the simulated phone over MCP (#1675)\n- studio: fill the simulated server with members who talk (#1674)\n- lua: suggest the name a failing call meant (#1673)\n- studio: build a plugin step by step in lessons (#1672)\n\n### Fixed\n\n- tools: start the lesson phone with no extra arguments (#1676)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.39.0/astral-0.39.0-slim.ipa",
+          "size": 85670442
+        },
         {
           "version": "0.38.0",
           "date": "2026-12-23T00:44:01Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.32.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mirror the paired phone's screen beside the sim (#1506)\n- studio: pair astral.llc with a phone directly over WebRTC (#1505)\n- studio: record half a million lines for time-travel debugging and step back over calls (#1504)\n- lua: astral.ui.animate springs views on Phoenix's animation thread (#1502)\n\n### Fixed\n\n- core: build the token tables on wasm32 again (#1503)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.32.0/astral-0.32.0-slim.ipa",
           "size": 86138938
-        },
-        {
-          "version": "0.31.0",
-          "date": "2026-12-20T01:42:31Z",
-          "localizedDescription": "astral 0.31.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: theme Phoenix tokens through its colour pointer table (#1501)\n\n### Faster\n\n- pluto-vm: fetch the next instruction before handler stores (#1500)\n- pluto-vm: match C Pluto with packed arrays and leaner calls (#1499)\n- pluto-vm: cheap quick returns (#1498)\n- pluto-vm: quick string natives and gmatch (#1497)\n- pluto-vm: cheaper copies, a fast SELF and quick natives (#1496)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.31.0/astral-0.31.0-slim.ipa",
-          "size": 85067625
         }
       ]
     },
@@ -630,12 +630,19 @@
       "localizedDescription": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.0.0",
-      "versionDate": "2026-12-23T01:13:35Z",
-      "versionDescription": "# 紫序 6.0.0 正式版（60000002）\n\n- 核心读写已在 iOS 27.3（Duo）、27.3.1（18 Pro Max）真机修改成功，27.2 读取已验证；\n- 令牌助手请用 1.0.4（补齐 Library 令牌）；Facet 随机包名证书需导入三条令牌；\n- 已知问题：iOS 27.4 写入目前仍可能失败（原因已定位、正在修复）；个别设备首页检测可能长时间停在未检测（下一版修复）；钱包点卡闪退个案定位中；\n- 同一功能在不同设备/签名下可用性可能不同，写入失败请把机型、iOS 版本、证书类型与截图发官方群；\n- 上一正式版 5.8.0（58000063）保留可回滚。\n\n---\n\n# LilaShift 6.0.0 Stable (Build 60000002)\n\n- Core read/write verified working on real devices: iOS 27.3 (Duo) and 27.3.1 (18 Pro Max); read verified on 27.2.\n- Use Token Helper 1.0.4 (adds the Library token); Facet with a random-bundle-ID certificate needs all three tokens imported.\n- Known issues: writing may still fail on iOS 27.4 (cause identified, fix in progress); on some devices the home-page check may stay on \"not checked\" for a long time (fixed in the next build); isolated wallet-card crash reports are being investigated.\n- Availability of the same feature can differ by device and signing setup; if a write fails, please send your model, iOS version, certificate type and a screensho",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0/LilaShift_Full_6.0.0_60000002_resign.ipa",
-      "size": 34086828,
+      "version": "6.0.0-60000004",
+      "versionDate": "2026-12-23T02:10:59Z",
+      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000004）正式版\n\n本版修复（针对 60000002 群测反馈）：\n- 首页检测卡死已修复：检测改为限时异步，不再长时间停在「未检测」。\n- 写入报 errno=1 已修复：写入全程单一租约、先验真可写、失败自动重试，并给出定性原因提示，不再只剩一句英文错误。\n- 新增地区两档：一键解锁与 eSIM 地区可选「仅改区域 LL」（默认，保留国行双卡兼容）或「完整美版 LL + LL/A」（含对应美版 A 型号，带醒目风险提示；本机机型不在型号表内则不写型号并注明）。\n- 失败提示定性：签名缺父授权等情况会直接说明原因与改签办法。\n\n已知问题（如实标注）：\n- iOS 27.4 写入请重点复测，本版改善情况以真机结果为准，不保证全部可用。\n- 钱包点卡闪退个案仍在定位中，请把 .ips 崩溃日志发官方群。\n- Duo 写入后在紫序内读回显示问题，修复已完成、将在下一包（60000005）发布。\n- 同一功能在不同设备/签名下可用性可能不同；写入失败请把机型、iOS 版本、证书类型与截图发官方群。\n\n上一正式版 6.0.0（Build 60000002，Release v6.0.0）保留作回滚。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000004/LilaShift_Full_6.0.0_60000004_resign.ipa",
+      "size": 34126910,
       "versions": [
+        {
+          "version": "6.0.0-60000004",
+          "date": "2026-12-23T02:10:59Z",
+          "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000004）正式版\n\n本版修复（针对 60000002 群测反馈）：\n- 首页检测卡死已修复：检测改为限时异步，不再长时间停在「未检测」。\n- 写入报 errno=1 已修复：写入全程单一租约、先验真可写、失败自动重试，并给出定性原因提示，不再只剩一句英文错误。\n- 新增地区两档：一键解锁与 eSIM 地区可选「仅改区域 LL」（默认，保留国行双卡兼容）或「完整美版 LL + LL/A」（含对应美版 A 型号，带醒目风险提示；本机机型不在型号表内则不写型号并注明）。\n- 失败提示定性：签名缺父授权等情况会直接说明原因与改签办法。\n\n已知问题（如实标注）：\n- iOS 27.4 写入请重点复测，本版改善情况以真机结果为准，不保证全部可用。\n- 钱包点卡闪退个案仍在定位中，请把 .ips 崩溃日志发官方群。\n- Duo 写入后在紫序内读回显示问题，修复已完成、将在下一包（60000005）发布。\n- 同一功能在不同设备/签名下可用性可能不同；写入失败请把机型、iOS 版本、证书类型与截图发官方群。\n\n上一正式版 6.0.0（Build 60000002，Release v6.0.0）保留作回滚。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000004/LilaShift_Full_6.0.0_60000004_resign.ipa",
+          "size": 34126910
+        },
         {
           "version": "6.0.0",
           "date": "2026-12-23T01:13:35Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "Build 56000001 · 正式版\n\n# 紫序 LilaShift 5.6.0（Build 56000001）正式版\n\n紫序 LilaShift 5.6.0 Aurora 正式版，构建号 56000001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。已通过真机验收。\n\n## 本版更新\n\n- **全新浅紫界面**：固定浅紫 #F7F5FF，卡片、字体、图标与间距统一，不跟随系统深浅色。\n- **五入口重构**：首页 / 工具 / 网络 / 创作 / 我的。\n- **网络更稳**：切页与后台恢复不再跳首页，子页保留；订阅失败可重试。\n- **备份增强**：偏好备份、恢复预览、完整性检查与冲突保护。\n- **设备信息**：型号、硬件标识与 CPU 架构分开显示。\n- **创作升级**：图片导入、素材管理、搜索、裁剪副本与原图保护。\n- **本地化补齐**：8 语言文案完善。\n\n## CI 验证结论\n\nGitHub Actions run 49084477955（提交 1249d89）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.6.0_56000001_unsigned.ipa`\n- 大小：23,567,691 字节\n- SHA-256：`20164a1fba9a65f04a67f9f386b23708f3b09e10af2e160166c8cbd7b27d0386`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.6.0/LilaShift_Aurora_5.6.0_56000001_unsigned.ipa",
           "size": 23567691
-        },
-        {
-          "version": "5.5.2",
-          "date": "2026-12-12T11:48:55Z",
-          "localizedDescription": "Build 55020001 · 正式版\n\n# 紫序 LilaShift 5.5.2（Build 55020001）正式版\n\n紫序 LilaShift 5.5.2 Aurora 正式版，构建号 55020001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版更新\n\n- **备份增强**：恢复前预览改动并再次校验文件；显示备份来源与完整性；可加备注、收藏，多个备份打包 ZIP 导出。\n- **更新更听话**：尊重关闭自动检查/下载，忽略版本按通道分开，已验证下载与安装状态分开。\n- **首页四宫格**：可自定义排序、隐藏、重置，最近使用更准。\n- **虚拟定位**：切回前台重新确认位置，拒绝旧数据。\n- **订阅刷新**：等刷新真正完成再结束下拉刷新。\n- **其他**：新手引导可中断续看；设备页数据更准并可跳实时诊断；节点列表大数量流畅；繁体中文补齐；安装教程链接修复。\n\n## CI 验证结论\n\nGitHub Actions run 48958048836（提交 07af0c9）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.5.2_55020001_unsigned.ipa`\n- 大小：23,059,385 字节\n- SHA-256：`12775fecfa7446ace63b2f34d88b402d862d8360dccd995a5eebd976952de085`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.2/LilaShift_Aurora_5.5.2_55020001_unsigned.ipa",
-          "size": 23059385
         }
       ]
     },
@@ -3255,17 +3255,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-22T16:45:17Z",
-      "versionDescription": "* Add debug IPA build as the default make target\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly inste",
+      "versionDate": "2026-12-23T02:13:50Z",
+      "versionDescription": "* Use the macOS base system bundled with SwiptermKit\n* Add debug IPA build as the default make target\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running hos",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 30959631,
+      "size": 52128890,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-22T16:45:17Z",
-          "localizedDescription": "* Add debug IPA build as the default make target\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly inste",
+          "date": "2026-12-23T02:13:50Z",
+          "localizedDescription": "* Use the macOS base system bundled with SwiptermKit\n* Add debug IPA build as the default make target\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running hos",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 30959631
+          "size": 52128890
         },
         {
           "version": "0.1.1",
