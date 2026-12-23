@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.47.0",
-      "versionDate": "2026-12-23T14:05:02Z",
-      "versionDescription": "astral 0.47.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: pull the phone's screen apart in 3D (#1712)\n- addons: plugins list the hosts they reach (#1711)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.47.0/astral-0.47.0-slim.ipa",
-      "size": 86245301,
+      "version": "0.48.0",
+      "versionDate": "2026-12-23T14:58:10Z",
+      "versionDescription": "astral 0.48.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- sdk: read motion, take photos and record audio (#1719)\n- pluto: check table shapes with record declarations (#1716)\n- studio: find plugin bugs automatically (#1714)\n- tools: screenshot the simulated phone without a browser (#1713)\n\n9 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.48.0/astral-0.48.0-slim.ipa",
+      "size": 86270831,
       "versions": [
+        {
+          "version": "0.48.0",
+          "date": "2026-12-23T14:58:10Z",
+          "localizedDescription": "astral 0.48.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- sdk: read motion, take photos and record audio (#1719)\n- pluto: check table shapes with record declarations (#1716)\n- studio: find plugin bugs automatically (#1714)\n- tools: screenshot the simulated phone without a browser (#1713)\n\n9 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.48.0/astral-0.48.0-slim.ipa",
+          "size": 86270831
+        },
         {
           "version": "0.47.0",
           "date": "2026-12-23T14:05:02Z",
@@ -489,13 +496,6 @@
           "localizedDescription": "astral 0.41.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: let plugins handle a tap or double tap on a message (#1682)\n- core: ask before a plugin first uses a sensitive permission (#1681)\n- studio: move and resize inserted elements by dragging them (#1680)\n\n### Fixed\n\n- sdk: give the message press events API 0.13.0 (#1683)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.41.0/astral-0.41.0-slim.ipa",
           "size": 86143723
-        },
-        {
-          "version": "0.40.0",
-          "date": "2026-12-23T03:14:26Z",
-          "localizedDescription": "astral 0.40.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- settings: search addons, settings, pages and commands from one place (#1679)\n\n### Fixed\n\n- tools: restart a vphone that stops while booting and type into the focused field (#1678)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.40.0/astral-0.40.0-slim.ipa",
-          "size": 85697981
         }
       ]
     },
@@ -1691,12 +1691,19 @@
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kianuni-erosion-cn.png",
       "tintColor": "#007AFF",
-      "version": "1.0.12",
-      "versionDate": "2026-12-23T05:14:41Z",
-      "versionDescription": "## Erosion-CN v1.0.12 (Build 37)\n\n> [!IMPORTANT]\n> **系统兼容与签名提示 / Compatibility & Signing Notes**\n> - 支持系统范围扩展至 `iOS / iPadOS 26.0 - 27.4 beta`（`27.0 - 27.2.1` 与 `27.3 beta 1` 保持 `worse_query` 通道，`27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 自动切换至 `Splork (hotd0g)` 兼容通道）。\n> - 侧载签名仅需保留至少一个有效 `App Group` 权限（SideStore / AltStore / Feather 默认支持；在 `27.3+` 的 `LiveContainer` 内运行需额外配置一个空备用 `App Group`）。\n> - 国行 `CH/A` 设备在 `27.3+` 仍受本地 `eligibilityd` 策略限制，看重海外 Apple 智能体验仍建议停留在 `27.2.1`。\n> - Supported on `iOS / iPadOS 26.0 - 27.4 beta`. Keep at least one valid `App Group` entitlement when signing (`LiveContainer` on `27.3+` requires one extra empty fallback `App Group`).\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增 `iOS / iPadOS 27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 沙盒兼容通道，支持 `MobileGestalt` 读写及 `/var/mobile` 应用数据、共享组（`AppGroup`）与媒体目录管理。\n- 新增 `iOS 27.3` 的 `CSStore2` 应用与插件记录解析布局，保持第三方应用容器与中英文名称快速映射。\n- 新增同名文件夹导入「合并（覆盖同名文件，保留其余）」选项，支持 SQLite 伴随文件（`-wal` / `-shm` / `-journal`）联动校验与异常自动回滚。\n- 新增文本查看器系统",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-      "size": 7186804,
+      "version": "1.0.13",
+      "versionDate": "2026-12-23T14:54:03Z",
+      "versionDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（确保 Bundle ID 与证书描述文件内的 `App Group` 匹配），安装后卸载旧图标；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n> - Certificate signers on `iOS 27.3+` (such as ESign / GBox / 全能签) must enable **Use Certificate Bundle ID** so the Bundle ID matches the certificate profile's `App Group`.\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了在 `iOS 27.3 / 27.3.1 / 27.4 beta` 下未勾选「使用证书 Bundle ID」（缺少可用 `App Group` 容器）时点击 `MobileGestalt` 触发 `-[__NSArray0 addObject:]` 导致的闪退，改为前置拦截并弹出重签指引。\n- 调整 `MobileGestalt` 页面首次沙盒授权为后台异步执行并显示加载进度提示，避免阻塞主线程界面（#121）；顶部「原厂安全备份」栏新增显示已备份的系统构建号（如 `24C101`）。\n- 新增菜鸟（`com.cainiao.cnwireless`）视频开屏广告缓存目录锁死规则（#120）。\n- 同步内置 `AppleFlow v1.0.5` 分流规则，兼容 `< 27.3` 与 `27.3+`。\n\n#### English\n- Fixed a `-[__NSArray0 addObject:]` crash when opening `MobileGestalt` on `iOS 27.3 / 27.3.1 / 27.4 beta` without a usable `App Group` ",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+      "size": 7195573,
       "versions": [
+        {
+          "version": "1.0.13",
+          "date": "2026-12-23T14:54:03Z",
+          "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（确保 Bundle ID 与证书描述文件内的 `App Group` 匹配），安装后卸载旧图标；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n> - Certificate signers on `iOS 27.3+` (such as ESign / GBox / 全能签) must enable **Use Certificate Bundle ID** so the Bundle ID matches the certificate profile's `App Group`.\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了在 `iOS 27.3 / 27.3.1 / 27.4 beta` 下未勾选「使用证书 Bundle ID」（缺少可用 `App Group` 容器）时点击 `MobileGestalt` 触发 `-[__NSArray0 addObject:]` 导致的闪退，改为前置拦截并弹出重签指引。\n- 调整 `MobileGestalt` 页面首次沙盒授权为后台异步执行并显示加载进度提示，避免阻塞主线程界面（#121）；顶部「原厂安全备份」栏新增显示已备份的系统构建号（如 `24C101`）。\n- 新增菜鸟（`com.cainiao.cnwireless`）视频开屏广告缓存目录锁死规则（#120）。\n- 同步内置 `AppleFlow v1.0.5` 分流规则，兼容 `< 27.3` 与 `27.3+`。\n\n#### English\n- Fixed a `-[__NSArray0 addObject:]` crash when opening `MobileGestalt` on `iOS 27.3 / 27.3.1 / 27.4 beta` without a usable `App Group` ",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+          "size": 7195573
+        },
         {
           "version": "1.0.12",
           "date": "2026-12-23T05:14:41Z",
@@ -1759,13 +1766,6 @@
           "localizedDescription": "## Erosion-CN v1.0.4 (Build 29)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Non-Blocking Cold Start in Custom Lock Screen Wallpapers + `Camlo · 开幕` Guide (`PosterBoardView`) / 「自定义锁屏壁纸」零阻塞秒开与 Camlo 动态壁纸引导** *(Special thanks to [@iiichika](https://github.com/iiichika) for the thorough root-cause report in [#51](https://github.com/Kianuni/Erosion-CN/issues/51) / 特别感谢 [@iiichika](https://github.com/iiichika) 在 [#51](https://github.com/Kianuni/Erosion-CN/issues/51) 的详细根因排查)*\n   - **Instant UI & Import Ready**：Removed the full-screen `isReady` gate so the `.tendies` list, bottom import button, and top-right menu load immediately without blocking on cold `PosterBoard` container discovery (fixing the ~3",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.4/Erosion_v1.0.4_Bilingual.ipa",
           "size": 6857330
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-11-17T12:58:20Z",
-          "localizedDescription": "## Erosion-CN v1.0.3 (Build 28)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**: `iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**: Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Anti-Recreate Sentinel Lock (`0555` + `0444` `.erosion_adlock`) / 防重建占位锁加固**\n   - Locking an ad directory now wipes existing ad files, places a 0-byte `0444` read-only sentinel file (`.erosion_adlock`) inside, and sets `0555` on the directory so ad SDKs cannot remove an empty `0555` folder and recreate a fresh `0755` folder under writable parent directories.\n   - Unlocking (`0755`) removes `.erosion_adlock` automatically, and legacy weak `0555` locks show a one-tap **Harden** (`加固防重建`) action.\n\n2. **`AppGroup` Shared Container Scan & Standalone Ad Config File Lock + Preview / 共享组扫描与单文件配置锁死预览**\n   - Extends scanning to `",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.3/Erosion_v1.0.3_Bilingual.ipa",
-          "size": 6832062
         }
       ]
     },
@@ -1777,12 +1777,19 @@
       "localizedDescription": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具 | 100% Read-Only iOS Sandbox Escape Scanner, IPA Auditor & Firmware CVE Guard",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kianuni-wqguard.png",
       "tintColor": "#007AFF",
-      "version": "1.4.1",
-      "versionDate": "2026-12-23T08:51:39Z",
-      "versionDescription": "## 🇨🇳 更新说明 (v1.4.1 / Build 30)\n\n- 新增 `0day:hotd0g`（`siriactionsd` / `VoiceShortcuts` 与 `PhotosFileProvider` 跨沙盒任意读写 0day，截至 iOS 27.3.1+ 仍未修复）免 App Group 前置检测，覆盖 `VoiceShortcuts.framework`、`com.apple.siri.VoiceShortcuts.xpc`、`resolveBookmarkData:completion:`、Swift/ObjC 修饰协议符号与剥离符号表 `__objc_classname`、伪造 `fp:/` `PhotosFileProvider` / `FileProvider.LocalStorage` 书签记录、私有权限及跨二进制 `XPC + Bookmark/syscall + sandbox_extension_consume` 行为元组，并对 Apple 原生快捷指令、TestFlight 空数组占位符及合规 `AppIntents` / `FileProvider` / `PhotosUI` 应用保持零误报。\n- 调整固件雷达规则库至 20 项 2026 iOS 漏洞，补齐 `0day:hotd0g` 跨分支未修复状态评估（覆盖 iOS 15.0 至 27.3.1+ 及 26.x / 18.x）。\n- 调整 `CVE-2026-114015`（BoringSSL 与 `Security.framework` 首位畸形叶子证书解析差异）威胁说明与首要处置项，明确提示未升级至 iOS 27.3.1 / 26.7.5 / 18.7.13 的设备将隔空投送（AirDrop）设为「接收关闭」，防止近场攻击者伪造本人 Apple ID 绕过「仅限联系人」免弹窗接收并自动打开 PDF。\n- 修复侧载环境下点击 `App-Prefs:` 系统设置跳转被沙盒拦截时无响应的问题，自动回退打开系统设置，并补齐 Surge 护盾一键导入 URL 参数。\n- 修复 iOS 端导出审计报告时未附带当前固件雷达评估结果的问题，并在 CLI 与 Markdown / 纯文本报告中补充各漏洞已修复版本字段与固件暴露提示。\n- 同步五端防 Brotli 护盾规则版本号至 `1.4",
-      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.1/WQGuard_v1.4.1.ipa",
-      "size": 2983702,
+      "version": "1.4.2",
+      "versionDate": "2026-12-23T14:39:25Z",
+      "versionDescription": "### 更新内容\n\n- 新增 `CVE-2026-114015` 本机隧道 TLS 劫持高危检测，覆盖畸形叶子证书剥离特征、`wloc-mitm` 与 `boringfail` 载荷、`com.apple.private.necp*` / `neagent*` 私有网络拦截权限，以及侧载 `NetworkExtension` 隧道配合 `/clls/wloc` 的本机回环劫持元组（支持 Go `__rodata`、Rust `__const` 非 NUL 字符串表及跨组件拆分包）。\n- 新增侧载全机流量隧道前置提醒（`NetworkExtension:SideloadedTunnel`，留意级），无需声明 App Groups 即可识别含 `packet-tunnel-provider`、`allow-vpn`、`com.apple.networkextension.*` 或 `NEPacketTunnelProvider` 的非商店侧载包与未签名扩展；正版 App Store 与 TestFlight 代理客户端、自编译常规 VPN（仅报留意、不误报高危）及 IoT `NEHotspot*` 配网应用均保持零误报。\n- 新增 `installation_proxy`（`PluginKitPlugins`）与 `xcrun devicectl`（`appExtensions` / `ExtensionKit`）已安装隧道扩展权限盘点，同时补齐 Apple 原生网络与共享系统服务、自封签 `.systemextension` 嵌套包兼容。\n- 调整多端防 Brotli 溢出护盾规则与测试套件版本至 `v1.4.2`（`Build 31`，53 个 XCTest 套件共 1,040 项自动化测试全部通过）。\n\n### Release Notes (English)\n\n- Added high-risk static and registry detection for `CVE-2026-114015` on-device TLS MITM payloads, covering malformed X.509 leaf `TBSCertificate` stripping routines, `wloc-mitm` and `boringfail` indicators",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+      "size": 3027285,
       "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-23T14:39:25Z",
+          "localizedDescription": "### 更新内容\n\n- 新增 `CVE-2026-114015` 本机隧道 TLS 劫持高危检测，覆盖畸形叶子证书剥离特征、`wloc-mitm` 与 `boringfail` 载荷、`com.apple.private.necp*` / `neagent*` 私有网络拦截权限，以及侧载 `NetworkExtension` 隧道配合 `/clls/wloc` 的本机回环劫持元组（支持 Go `__rodata`、Rust `__const` 非 NUL 字符串表及跨组件拆分包）。\n- 新增侧载全机流量隧道前置提醒（`NetworkExtension:SideloadedTunnel`，留意级），无需声明 App Groups 即可识别含 `packet-tunnel-provider`、`allow-vpn`、`com.apple.networkextension.*` 或 `NEPacketTunnelProvider` 的非商店侧载包与未签名扩展；正版 App Store 与 TestFlight 代理客户端、自编译常规 VPN（仅报留意、不误报高危）及 IoT `NEHotspot*` 配网应用均保持零误报。\n- 新增 `installation_proxy`（`PluginKitPlugins`）与 `xcrun devicectl`（`appExtensions` / `ExtensionKit`）已安装隧道扩展权限盘点，同时补齐 Apple 原生网络与共享系统服务、自封签 `.systemextension` 嵌套包兼容。\n- 调整多端防 Brotli 溢出护盾规则与测试套件版本至 `v1.4.2`（`Build 31`，53 个 XCTest 套件共 1,040 项自动化测试全部通过）。\n\n### Release Notes (English)\n\n- Added high-risk static and registry detection for `CVE-2026-114015` on-device TLS MITM payloads, covering malformed X.509 leaf `TBSCertificate` stripping routines, `wloc-mitm` and `boringfail` indicators",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+          "size": 3027285
+        },
         {
           "version": "1.4.1",
           "date": "2026-12-23T08:51:39Z",
@@ -1921,12 +1928,19 @@
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kolbicz-wqfiles.png",
       "tintColor": "#007AFF",
-      "version": "0.9.90",
-      "versionDate": "2026-12-22T12:24:13Z",
-      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of ",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
-      "size": 4304521,
+      "version": "0.9.91",
+      "versionDate": "2026-12-23T14:59:39Z",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.91\n\nZIPs and shared backups can be larger than 4 GB. Moving a folder can merge it into one with the same name. You can lock a file so nothing changes it, delete files without keeping a copy, search in plist files, and give backups and Favorites your own names.\n\n## New\n\n- **Merge folders when moving (#134):** when a folder with the same name is already there, **Move Here** now asks. Before",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+      "size": 4370774,
       "versions": [
+        {
+          "version": "0.9.91",
+          "date": "2026-12-23T14:59:39Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.91\n\nZIPs and shared backups can be larger than 4 GB. Moving a folder can merge it into one with the same name. You can lock a file so nothing changes it, delete files without keeping a copy, search in plist files, and give backups and Favorites your own names.\n\n## New\n\n- **Merge folders when moving (#134):** when a folder with the same name is already there, **Move Here** now asks. Before",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "size": 4370774
+        },
         {
           "version": "0.9.90",
           "date": "2026-12-22T12:24:13Z",
@@ -1989,13 +2003,6 @@
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\nhotd0g no longer wears out the Siri Shortcuts service, a build for TrollStore and TrollStore Lite, app names on more iOS versions, a new theme and Home layouts, and hints that name the real cause when the service cuts WQ Files off.\n\n> **Coming from 0.9.63 or older on iOS 15 to 18:** if folders stopped opening after a while (the startup check said the Siri Shortcuts service isn't answering), restart the device on",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
           "size": 3890990
-        },
-        {
-          "version": "0.9.63",
-          "date": "2026-12-12T20:11:37Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, and a long list of fixes from a code review: restores, moves, cache cleaning, the editors and Wi-Fi Sharing.\n\n## New\n\n- **Favorites at the top:** in the new design, the Favorites heading has a menu with **Show at the Top**, which moves Favorites above Containers.\n- **Wi-Fi Sharing lockout:** wrong passwords in a row lock the browser out for longer each time, and each address can hold at most 8 conn",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
-          "size": 3775340
         }
       ]
     },
@@ -10452,17 +10459,17 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
       "version": "3.0.0",
-      "versionDate": "2026-12-22T17:13:29Z",
+      "versionDate": "2026-12-23T14:36:41Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-      "size": 17076506,
+      "size": 17084938,
       "versions": [
         {
           "version": "3.0.0",
-          "date": "2026-12-22T17:13:29Z",
+          "date": "2026-12-23T14:36:41Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-          "size": 17076506
+          "size": 17084938
         },
         {
           "version": "2.9.0",
