@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.37.2",
-      "versionDate": "2026-12-22T20:48:10Z",
-      "versionDescription": "astral 0.37.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- ci: let apt install its cached packages in dependency order (#1657)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.37.2/astral-0.37.2-slim.ipa",
-      "size": 85659189,
+      "version": "0.38.0",
+      "versionDate": "2026-12-23T00:44:01Z",
+      "versionDescription": "astral 0.38.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: suggest the name a plugin meant (#1664)\n- tools: name the plugins an API change breaks (#1663)\n- hooks: let plugins relabel message timestamps (#1660)\n- studio: show the phone with a colour-vision difference (#1662)\n\n### Fixed\n\n- studio: send a request once when a plugin holds another (#1661)\n- android: turn off the predictive back preview (#1658)\n\n4 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.38.0/astral-0.38.0-slim.ipa",
+      "size": 85661625,
       "versions": [
+        {
+          "version": "0.38.0",
+          "date": "2026-12-23T00:44:01Z",
+          "localizedDescription": "astral 0.38.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: suggest the name a plugin meant (#1664)\n- tools: name the plugins an API change breaks (#1663)\n- hooks: let plugins relabel message timestamps (#1660)\n- studio: show the phone with a colour-vision difference (#1662)\n\n### Fixed\n\n- studio: send a request once when a plugin holds another (#1661)\n- android: turn off the predictive back preview (#1658)\n\n4 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.38.0/astral-0.38.0-slim.ipa",
+          "size": 85661625
+        },
         {
           "version": "0.37.2",
           "date": "2026-12-22T20:48:10Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.31.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: theme Phoenix tokens through its colour pointer table (#1501)\n\n### Faster\n\n- pluto-vm: fetch the next instruction before handler stores (#1500)\n- pluto-vm: match C Pluto with packed arrays and leaner calls (#1499)\n- pluto-vm: cheap quick returns (#1498)\n- pluto-vm: quick string natives and gmatch (#1497)\n- pluto-vm: cheaper copies, a fast SELF and quick natives (#1496)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.31.0/astral-0.31.0-slim.ipa",
           "size": 85067625
-        },
-        {
-          "version": "0.30.0",
-          "date": "2026-12-19T21:59:51Z",
-          "localizedDescription": "astral 0.30.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: open the phone from a wasm memory snapshot in OPFS (#1495)\n- studio: offline PWA with a service worker that precaches the studio (#1494)\n- studio: cross-origin isolation and shared-memory frames between the phone worker and the painter (#1493)\n- studio: run Lua on pluto-vm through a Rust Lua C API (#1486)\n\n### Faster\n\n- pluto-vm: prologue-free hot handlers (#1492)\n- pluto-vm: more opcodes on the fast path, inline drops (#1491)\n- pluto-vm: 16-byte values and fused branches (#1490)\n- pluto-vm: threaded dispatch toward C parity (#1489)\n- pluto-vm: cut pluto-vm from 6.3x to 2.8x C Pluto's time (#1487)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.30.0/astral-0.30.0-slim.ipa",
-          "size": 85035661
         }
       ]
     },
