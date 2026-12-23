@@ -1698,12 +1698,19 @@
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kianuni-erosion-cn.png",
       "tintColor": "#007AFF",
-      "version": "1.0.13",
-      "versionDate": "2026-12-23T14:54:03Z",
-      "versionDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（确保 Bundle ID 与证书描述文件内的 `App Group` 匹配），安装后卸载旧图标；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n> - Certificate signers on `iOS 27.3+` (such as ESign / GBox / 全能签) must enable **Use Certificate Bundle ID** so the Bundle ID matches the certificate profile's `App Group`.\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了在 `iOS 27.3 / 27.3.1 / 27.4 beta` 下未勾选「使用证书 Bundle ID」（缺少可用 `App Group` 容器）时点击 `MobileGestalt` 触发 `-[__NSArray0 addObject:]` 导致的闪退，改为前置拦截并弹出重签指引。\n- 调整 `MobileGestalt` 页面首次沙盒授权为后台异步执行并显示加载进度提示，避免阻塞主线程界面（#121）；顶部「原厂安全备份」栏新增显示已备份的系统构建号（如 `24C101`）。\n- 新增菜鸟（`com.cainiao.cnwireless`）视频开屏广告缓存目录锁死规则（#120）。\n- 同步内置 `AppleFlow v1.0.5` 分流规则，兼容 `< 27.3` 与 `27.3+`。\n\n#### English\n- Fixed a `-[__NSArray0 addObject:]` crash when opening `MobileGestalt` on `iOS 27.3 / 27.3.1 / 27.4 beta` without a usable `App Group` ",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
-      "size": 7195573,
+      "version": "1.0.14",
+      "versionDate": "2026-12-23T23:26:23Z",
+      "versionDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（使 Bundle ID 与证书描述文件内的 `App Group` 匹配）；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增「原生铃声与桌面布局快照」：支持导入音视频文件在端侧裁剪转码为 `.m4r` 并免电脑直写注册至系统铃声库（`/var/mobile/Media/iTunes_Control`），支持保存与切换多套带 `SHA-256` 校验的主屏幕图标排版快照（`IconState.plist`）；文件浏览新增 `/var/mobile/Media` 与 `/var/mobile/Library` 直达入口。\n- 新增「开屏广告 SDK 自动嗅探器」：扫描第三方应用与共享组中尚未收录的广告 SDK 目录与无扩展名图片/视频素材魔数，支持预览样本图后一键加入监控并锁死，支持导出/导入跨设备通用的规则 JSON。\n- 新增「深水区专清」模式（位于容器缓存清理内）：定向清理微信小程序离线包与视频号流缓存、Telegram 缓存流媒体、抖音/小红书/B 站/QQ 在线视频缓冲与 H5 离线热更包，硬编码跳过全部 SQLite/WCDB 聊天数据库、登录态与本地草稿箱。\n- 新增「Apple 智能准入联检与报告解读」：在手机端实测苹果 `gspe1-ssl/pep/gcc` 准入国家码、全局代理泄漏、ChatGPT 出口落点与 PCC 握手延迟，并支持纯离线解析 `Apple_Intelligence_Report.json` 区分 Apple PCC 云端与端侧推理记录。\n\n#### English\n- Added Direct Custom Ringtone Maker & Home-Screen Layout Snapshots: trims and encodes au",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.14/Erosion_v1.0.14_Bilingual.ipa",
+      "size": 7446197,
       "versions": [
+        {
+          "version": "1.0.14",
+          "date": "2026-12-23T23:26:23Z",
+          "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（使 Bundle ID 与证书描述文件内的 `App Group` 匹配）；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增「原生铃声与桌面布局快照」：支持导入音视频文件在端侧裁剪转码为 `.m4r` 并免电脑直写注册至系统铃声库（`/var/mobile/Media/iTunes_Control`），支持保存与切换多套带 `SHA-256` 校验的主屏幕图标排版快照（`IconState.plist`）；文件浏览新增 `/var/mobile/Media` 与 `/var/mobile/Library` 直达入口。\n- 新增「开屏广告 SDK 自动嗅探器」：扫描第三方应用与共享组中尚未收录的广告 SDK 目录与无扩展名图片/视频素材魔数，支持预览样本图后一键加入监控并锁死，支持导出/导入跨设备通用的规则 JSON。\n- 新增「深水区专清」模式（位于容器缓存清理内）：定向清理微信小程序离线包与视频号流缓存、Telegram 缓存流媒体、抖音/小红书/B 站/QQ 在线视频缓冲与 H5 离线热更包，硬编码跳过全部 SQLite/WCDB 聊天数据库、登录态与本地草稿箱。\n- 新增「Apple 智能准入联检与报告解读」：在手机端实测苹果 `gspe1-ssl/pep/gcc` 准入国家码、全局代理泄漏、ChatGPT 出口落点与 PCC 握手延迟，并支持纯离线解析 `Apple_Intelligence_Report.json` 区分 Apple PCC 云端与端侧推理记录。\n\n#### English\n- Added Direct Custom Ringtone Maker & Home-Screen Layout Snapshots: trims and encodes au",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.14/Erosion_v1.0.14_Bilingual.ipa",
+          "size": 7446197
+        },
         {
           "version": "1.0.13",
           "date": "2026-12-23T14:54:03Z",
@@ -1766,13 +1773,6 @@
           "localizedDescription": "## Erosion-CN v1.0.5 (Build 30)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Unresponsive \"Clean Selected\" in Container Cache Cleaner (`CacheCleanerView`) / 修复容器缓存「一键清理已选」不生效** *(Thanks to [@KindLin99](https://github.com/KindLin99) for reporting [#53](https://github.com/Kianuni/Erosion-CN/issues/53) / 感谢 [@KindLin99](https://github.com/KindLin99) 反馈 [#53](https://github.com/Kianuni/Erosion-CN/issues/53))*\n   - **Separated Button Styles in Overview Card**：Assigned `.borderless` to **Rescan** (`重新扫描`) and promoted **Clean Selected** (`一键清理已选`) to a full-width `.borderedProminent` button snapshotting targets prior to confirmation, eliminating SwiftUI `List` multi-button tap hijacking.\n   - **Pr",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.5/Erosion_v1.0.5_Bilingual.ipa",
           "size": 6875541
-        },
-        {
-          "version": "1.0.4",
-          "date": "2026-11-17T14:37:22Z",
-          "localizedDescription": "## Erosion-CN v1.0.4 (Build 29)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Non-Blocking Cold Start in Custom Lock Screen Wallpapers + `Camlo · 开幕` Guide (`PosterBoardView`) / 「自定义锁屏壁纸」零阻塞秒开与 Camlo 动态壁纸引导** *(Special thanks to [@iiichika](https://github.com/iiichika) for the thorough root-cause report in [#51](https://github.com/Kianuni/Erosion-CN/issues/51) / 特别感谢 [@iiichika](https://github.com/iiichika) 在 [#51](https://github.com/Kianuni/Erosion-CN/issues/51) 的详细根因排查)*\n   - **Instant UI & Import Ready**：Removed the full-screen `isReady` gate so the `.tendies` list, bottom import button, and top-right menu load immediately without blocking on cold `PosterBoard` container discovery (fixing the ~3",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.4/Erosion_v1.0.4_Bilingual.ipa",
-          "size": 6857330
         }
       ]
     },
@@ -7909,12 +7909,19 @@
       "localizedDescription": "Horizon ios port made with much better controls and care.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.horizon.pocketedition-082f097ed6bc.png",
       "tintColor": "#007AFF",
-      "version": "1.1.5",
-      "versionDate": "2026-12-20T05:16:53Z",
+      "version": "1.1.6",
+      "versionDate": "2026-12-23T23:10:22Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.5/HorizonPE-1.1.5.ipa",
-      "size": 55808647,
+      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.6/HorizonPE-1.1.6.ipa",
+      "size": 55936918,
       "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-23T23:10:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.6/HorizonPE-1.1.6.ipa",
+          "size": 55936918
+        },
         {
           "version": "1.1.5",
           "date": "2026-12-20T05:16:53Z",
