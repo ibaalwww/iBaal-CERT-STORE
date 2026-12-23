@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.39.0",
-      "versionDate": "2026-12-23T02:18:43Z",
-      "versionDescription": "astral 0.39.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: patch nodes and style text with a table that runs no Lua (#1677)\n- tools: let AI agents use the simulated phone over MCP (#1675)\n- studio: fill the simulated server with members who talk (#1674)\n- lua: suggest the name a failing call meant (#1673)\n- studio: build a plugin step by step in lessons (#1672)\n\n### Fixed\n\n- tools: start the lesson phone with no extra arguments (#1676)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.39.0/astral-0.39.0-slim.ipa",
-      "size": 85670442,
+      "version": "0.40.0",
+      "versionDate": "2026-12-23T03:14:26Z",
+      "versionDescription": "astral 0.40.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- settings: search addons, settings, pages and commands from one place (#1679)\n\n### Fixed\n\n- tools: restart a vphone that stops while booting and type into the focused field (#1678)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.40.0/astral-0.40.0-slim.ipa",
+      "size": 85697981,
       "versions": [
+        {
+          "version": "0.40.0",
+          "date": "2026-12-23T03:14:26Z",
+          "localizedDescription": "astral 0.40.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- settings: search addons, settings, pages and commands from one place (#1679)\n\n### Fixed\n\n- tools: restart a vphone that stops while booting and type into the focused field (#1678)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.40.0/astral-0.40.0-slim.ipa",
+          "size": 85697981
+        },
         {
           "version": "0.39.0",
           "date": "2026-12-23T02:18:43Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.33.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: click the mirrored phone to pick the real view and jump to the code that names it (#1578)\n- better-you-bar: port Favorites and Settings shortcuts to the You bar (#1575)\n- studio: pick colours in our own popover with the hex field always open (#1572)\n- studio: reload the preview for every addon type (#1568)\n- studio: type a hex value beside every colour picker (#1564)\n- studio: right-click the phone to find the colour token under it (#1562)\n- studio: push and hot reload over the bridge's WebTransport session (#1559)\n- studio: play Discord's own sounds in the sound pack builder (#1557)\n- studio: reset buttons beside builder controls (#1553)\n- lua: background holds keep the refresh slot open for plugin work (#1549)\n- studio: Android fling physics on the simulated Android phone (#1548)\n- studio: offline assistant on the browser's on-device model (#1547)\n- studio: compare the simulated screen with the",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.33.0/astral-0.33.0-slim.ipa",
           "size": 86235098
-        },
-        {
-          "version": "0.32.0",
-          "date": "2026-12-20T07:55:22Z",
-          "localizedDescription": "astral 0.32.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: mirror the paired phone's screen beside the sim (#1506)\n- studio: pair astral.llc with a phone directly over WebRTC (#1505)\n- studio: record half a million lines for time-travel debugging and step back over calls (#1504)\n- lua: astral.ui.animate springs views on Phoenix's animation thread (#1502)\n\n### Fixed\n\n- core: build the token tables on wasm32 again (#1503)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.32.0/astral-0.32.0-slim.ipa",
-          "size": 86138938
         }
       ]
     },
@@ -3250,8 +3250,8 @@
       "name": "Swipterm",
       "bundleIdentifier": "io.nekohasekai.swipterm",
       "developerName": "swipt-automation",
-      "subtitle": "A Linux environment and Ghostty-based terminal for iOS.",
-      "localizedDescription": "A Linux environment and Ghostty-based terminal for iOS.",
+      "subtitle": "A container environment and Ghostty-based terminal for iOS.",
+      "localizedDescription": "A container environment and Ghostty-based terminal for iOS.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
