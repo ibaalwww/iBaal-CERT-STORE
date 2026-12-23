@@ -630,12 +630,19 @@
       "localizedDescription": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.0.0-60000004",
-      "versionDate": "2026-12-23T02:10:59Z",
-      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000004）正式版\n\n本版修复（针对 60000002 群测反馈）：\n- 首页检测卡死已修复：检测改为限时异步，不再长时间停在「未检测」。\n- 写入报 errno=1 已修复：写入全程单一租约、先验真可写、失败自动重试，并给出定性原因提示，不再只剩一句英文错误。\n- 新增地区两档：一键解锁与 eSIM 地区可选「仅改区域 LL」（默认，保留国行双卡兼容）或「完整美版 LL + LL/A」（含对应美版 A 型号，带醒目风险提示；本机机型不在型号表内则不写型号并注明）。\n- 失败提示定性：签名缺父授权等情况会直接说明原因与改签办法。\n\n已知问题（如实标注）：\n- iOS 27.4 写入请重点复测，本版改善情况以真机结果为准，不保证全部可用。\n- 钱包点卡闪退个案仍在定位中，请把 .ips 崩溃日志发官方群。\n- Duo 写入后在紫序内读回显示问题，修复已完成、将在下一包（60000005）发布。\n- 同一功能在不同设备/签名下可用性可能不同；写入失败请把机型、iOS 版本、证书类型与截图发官方群。\n\n上一正式版 6.0.0（Build 60000002，Release v6.0.0）保留作回滚。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000004/LilaShift_Full_6.0.0_60000004_resign.ipa",
-      "size": 34126910,
+      "version": "6.0.0-60000005",
+      "versionDate": "2026-12-23T02:39:41Z",
+      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000005）正式版。\n\n本次更新（获取层路线修复）：\n- iOS 27.3 及以上：获取设备访问改为直达 mgcache 路线，不再先走 legacy 老路线\n- iOS 27.2 及以下：新增实测覆盖校验，授权句柄当场验真，杜绝「假成功」句柄\n- 解决多台 iPhone Duo 与 iOS 27.3 设备读取失败、写入被 cachesWritable=false 拦截的问题（已在 iPhone Duo / iOS 27.3 真机实测读写通过）\n- 包含 60000004 全部修复：首页检测卡死、写入单一租约与验真可写、地区两档（仅改区域 LL 默认 / 完整美版 LL + LL/A）\n\n已知问题：\n- 钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群\n- 其余机型持续收集反馈中\n\n上一正式版 6.0.0（60000004）与 6.0.0（60000002）保留可回滚。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000005/LilaShift_Full_6.0.0_60000005_resign.ipa",
+      "size": 34124181,
       "versions": [
+        {
+          "version": "6.0.0-60000005",
+          "date": "2026-12-23T02:39:41Z",
+          "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000005）正式版。\n\n本次更新（获取层路线修复）：\n- iOS 27.3 及以上：获取设备访问改为直达 mgcache 路线，不再先走 legacy 老路线\n- iOS 27.2 及以下：新增实测覆盖校验，授权句柄当场验真，杜绝「假成功」句柄\n- 解决多台 iPhone Duo 与 iOS 27.3 设备读取失败、写入被 cachesWritable=false 拦截的问题（已在 iPhone Duo / iOS 27.3 真机实测读写通过）\n- 包含 60000004 全部修复：首页检测卡死、写入单一租约与验真可写、地区两档（仅改区域 LL 默认 / 完整美版 LL + LL/A）\n\n已知问题：\n- 钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群\n- 其余机型持续收集反馈中\n\n上一正式版 6.0.0（60000004）与 6.0.0（60000002）保留可回滚。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000005/LilaShift_Full_6.0.0_60000005_resign.ipa",
+          "size": 34124181
+        },
         {
           "version": "6.0.0-60000004",
           "date": "2026-12-23T02:10:59Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "紫序 LilaShift 5.7.0 测试版（Build 57000005），未真机验收通过，可能有问题。正式版仍为 v5.6.0。\n\n重要：本包无 VPN 隧道扩展，网络代理功能不可用，其余功能可测。\n\n证书要求：Facet 功能（状态栏、图标、角标、钱包卡面）要求用通配描述文件重签：p12 与 mobileprovision 必须配对、未过期，描述文件的 application-identifier 必须是通配（TeamID.*）能覆盖 com.fafa.lilashift.aurora；或付费开发者账号为 com.fafa.lilashift.aurora 及扩展签发的显式描述文件。绑其他包名的证书不能用，签名标识不匹配时 Facet 辅助服务会拒绝。免费 Apple ID（Personal Team）签发的是显式 App ID 且无 packet-tunnel 权限，用它签 Facet 和 VPN 都用不了，只能签其他应用。企业通配证书可用 Facet，但通常不带应用组和隧道权限，VPN 仍不可用。完整功能（Facet、VPN 隧道、应用组）需要付费开发者团队显式描述文件，并开通 App Groups 与 Network Extensions（packet-tunnel-provider）权限。Ad Hoc 和开发描述文件还须包含本机 UDID，企业内部分发描述文件不查 UDID。\n\n已知问题：部分界面可能仍显示繁体；Apple ID 登录可能验证失败；证书 p12 导入仍在修复中。\n\nSHA-256：2074e1ad44841e1c89f9c79d0a99f334908b326d96a3a804aea66509b7e8fd04\n文件大小：18622537 字节",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000005/LilaShift_Aurora_5.7.0_57000005_resign.ipa",
           "size": 18625656
-        },
-        {
-          "version": "5.6.0",
-          "date": "2026-12-13T10:44:16Z",
-          "localizedDescription": "Build 56000001 · 正式版\n\n# 紫序 LilaShift 5.6.0（Build 56000001）正式版\n\n紫序 LilaShift 5.6.0 Aurora 正式版，构建号 56000001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。已通过真机验收。\n\n## 本版更新\n\n- **全新浅紫界面**：固定浅紫 #F7F5FF，卡片、字体、图标与间距统一，不跟随系统深浅色。\n- **五入口重构**：首页 / 工具 / 网络 / 创作 / 我的。\n- **网络更稳**：切页与后台恢复不再跳首页，子页保留；订阅失败可重试。\n- **备份增强**：偏好备份、恢复预览、完整性检查与冲突保护。\n- **设备信息**：型号、硬件标识与 CPU 架构分开显示。\n- **创作升级**：图片导入、素材管理、搜索、裁剪副本与原图保护。\n- **本地化补齐**：8 语言文案完善。\n\n## CI 验证结论\n\nGitHub Actions run 49084477955（提交 1249d89）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.6.0_56000001_unsigned.ipa`\n- 大小：23,567,691 字节\n- SHA-256：`20164a1fba9a65f04a67f9f386b23708f3b09e10af2e160166c8cbd7b27d0386`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.6.0/LilaShift_Aurora_5.6.0_56000001_unsigned.ipa",
-          "size": 23567691
         }
       ]
     },
@@ -3255,17 +3255,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-23T02:13:50Z",
-      "versionDescription": "* Use the macOS base system bundled with SwiptermKit\n* Add debug IPA build as the default make target\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running hos",
+      "versionDate": "2026-12-23T02:59:08Z",
+      "versionDescription": "* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount butt",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 52128890,
+      "size": 30597990,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-23T02:13:50Z",
-          "localizedDescription": "* Use the macOS base system bundled with SwiptermKit\n* Add debug IPA build as the default make target\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running hos",
+          "date": "2026-12-23T02:59:08Z",
+          "localizedDescription": "* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount butt",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 52128890
+          "size": 30597990
         },
         {
           "version": "0.1.1",
