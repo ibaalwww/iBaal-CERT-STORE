@@ -6795,6 +6795,52 @@
       ]
     },
     {
+      "name": "DRIV3R-for-iOS",
+      "bundleIdentifier": "com.bc.driv3rios",
+      "developerName": "b4ttycre4se",
+      "subtitle": "GitHub project request: b4ttycre4se/DRIV3R-for-iOS.",
+      "localizedDescription": "GitHub project request: b4ttycre4se/DRIV3R-for-iOS.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bc.driv3rios-32dac09cbf72.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.1",
+      "versionDate": "2026-12-23T00:15:02Z",
+      "versionDescription": "A small update to the unofficial iPhone and iPad port of **DRIV3R** (PC), improving the touch controls in story mode. No game files are included.",
+      "downloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+      "size": 227307424,
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-23T00:15:02Z",
+          "localizedDescription": "A small update to the unofficial iPhone and iPad port of **DRIV3R** (PC), improving the touch controls in story mode. No game files are included.",
+          "downloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+          "size": 227307424
+        }
+      ]
+    },
+    {
+      "name": "OSS Weather",
+      "bundleIdentifier": "com.akylas.weather",
+      "developerName": "ossappscollective",
+      "subtitle": "This is in the App Store, but it is available in a IPA format on their GitHub and I’m under the opinion that the less control a giant company has over my device the better.",
+      "localizedDescription": "This is in the App Store, but it is available in a IPA format on their GitHub and I’m under the opinion that the less control a giant company has over my device the better.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.weather-643e3e54c4c8.png",
+      "tintColor": "#007AFF",
+      "version": "3.03.1",
+      "versionDate": "2026-12-14T21:40:33Z",
+      "versionDescription": "### Bug fixes",
+      "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+      "size": 27575878,
+      "versions": [
+        {
+          "version": "3.03.1",
+          "date": "2026-12-14T21:40:33Z",
+          "localizedDescription": "### Bug fixes",
+          "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+          "size": 27575878
+        }
+      ]
+    },
+    {
       "name": "OSS Document Scanner and OSS Wallet",
       "bundleIdentifier": "com.akylas.cardwallet",
       "developerName": "ossappscollective",
