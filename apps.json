@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.41.0",
-      "versionDate": "2026-12-23T04:11:43Z",
-      "versionDescription": "astral 0.41.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: let plugins handle a tap or double tap on a message (#1682)\n- core: ask before a plugin first uses a sensitive permission (#1681)\n- studio: move and resize inserted elements by dragging them (#1680)\n\n### Fixed\n\n- sdk: give the message press events API 0.13.0 (#1683)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.41.0/astral-0.41.0-slim.ipa",
-      "size": 86143723,
+      "version": "0.41.1",
+      "versionDate": "2026-12-23T04:44:13Z",
+      "versionDescription": "astral 0.41.1 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto-vm: keep budgeted plugins in the fast interpreter (#1685)\n- discord: find a message's channel without a key per channel (#1684)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.41.1/astral-0.41.1-slim.ipa",
+      "size": 86143807,
       "versions": [
+        {
+          "version": "0.41.1",
+          "date": "2026-12-23T04:44:13Z",
+          "localizedDescription": "astral 0.41.1 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto-vm: keep budgeted plugins in the fast interpreter (#1685)\n- discord: find a message's channel without a key per channel (#1684)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.41.1/astral-0.41.1-slim.ipa",
+          "size": 86143807
+        },
         {
           "version": "0.41.0",
           "date": "2026-12-23T04:11:43Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.35.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: one menu_action for every long-press menu (#1620)\n\n### Fixed\n\n- core: open Discord settings links by walking to Settings (#1615)\n- better-you-bar: open Settings through the You screen again (#1614)\n- studio: give pluto-capi the coroutine entry points the sandbox calls (#1609)\n\n### Faster\n\n- pluto-vm: inline math intrinsics and global function calls in JIT code (#1619)\n- pluto-vm: inline small Lua functions into JIT code (#1613)\n- pluto-vm: compile whole functions and enter at hot while and repeat loops (#1612)\n- lua: reuse message background styles until decorations refresh (#1606)\n- lua: prepare signed plugins' sandboxes in parallel at startup (#1605)\n\n5 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.35.0/astral-0.35.0-slim.ipa",
           "size": 103615486
-        },
-        {
-          "version": "0.34.0",
-          "date": "2026-12-20T23:59:28Z",
-          "localizedDescription": "astral 0.34.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: slice long astral.async tasks across ticks (#1603)\n- service: usage ranks from Iron to Transcendent (#1601)\n- lua: astral.ui.open_settings; Better You Bar opens Settings directly (#1596)\n- lua: menu actions on a profile's three-dot menu; View Raw moves there (#1594)\n- reviewdb: reviews in their own scrolling profile tab (#1593)\n- lua: astral.gateway.dispatch_many for batched local gateway events (#1592)\n- core: one Rust driver plays recordings on the simulator and the phone (#1583)\n- studio: record a real phone session and replay it in the simulator (#1582)\n- studio: tap and type on the paired phone from its mirror (#1580)\n\n### Fixed\n\n- service: name usage ranks Iron Rank to Transcendent Rank (#1604)\n- ios: follow-system theme schedules apply on launch (#1598)\n- catalog: match Better You Bar and View Raw entries to their manifests (#1597)\n- arrange: drag handles and pick-and-place reordering (#1595)",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.34.0/astral-0.34.0-slim.ipa",
-          "size": 104353301
         }
       ]
     },
@@ -630,12 +630,19 @@
       "localizedDescription": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.0.0-60000005",
-      "versionDate": "2026-12-23T02:39:41Z",
-      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000005）正式版。\n\n本次更新（获取层路线修复）：\n- iOS 27.3 及以上：获取设备访问改为直达 mgcache 路线，不再先走 legacy 老路线\n- iOS 27.2 及以下：新增实测覆盖校验，授权句柄当场验真，杜绝「假成功」句柄\n- 解决多台 iPhone Duo 与 iOS 27.3 设备读取失败、写入被 cachesWritable=false 拦截的问题（已在 iPhone Duo / iOS 27.3 真机实测读写通过）\n- 包含 60000004 全部修复：首页检测卡死、写入单一租约与验真可写、地区两档（仅改区域 LL 默认 / 完整美版 LL + LL/A）\n\n已知问题：\n- 钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群\n- 其余机型持续收集反馈中\n\n上一正式版 6.0.0（60000004）与 6.0.0（60000002）保留可回滚。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000005/LilaShift_Full_6.0.0_60000005_resign.ipa",
-      "size": 34124181,
+      "version": "6.0.0-60000006",
+      "versionDate": "2026-12-23T04:33:56Z",
+      "versionDescription": "# 紫序 LilaShift 6.0.0（Build 60000006）正式版\n\n## 本版变更\n- **令牌分档**：绑定包名证书、通配证书、免费签本来就不需要令牌，首页令牌行改为灰字「当前签名无需令牌」，不再红点误报；只有随机包名证书才需要令牌助手。\n- **令牌失败不落锁**：令牌验证失败不再毒化本进程会话，回到首页自动重试，不用杀 App 重开。\n- **随机包名一键重生成引导**：令牌失效时首页直接给出去向——打开令牌助手 1.0.5 自动生成，点「复制令牌并回到紫序」即可自动导入（重启后令牌失效属系统机制，照此一分钟恢复）。\n- **Facet 写入加固**：多处写入增加写前校验、逐字节回读与失败回滚，降低写坏风险。\n- **上游访问层补齐**：补齐 iOS 26 legacy 查询标志回退等上游最新修复，访问层与上游保持一致。\n- **文案清理**：App 内用户可见文案已移除第三方开源项目名称与作者署名，许可证全文保留。\n- **助手下载换官网链**：App 内令牌助手下载指向官网自托管地址（1.0.4）；助手 1.0.5 已同步上架官网下载页。\n\n## 验收状态（如实标注）\n- **本版未经真机实测**：按发布决定直接转正式，核心读写、令牌新流程与各机型表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群；iOS 27.4 写入待复测。\n- 上一正式版 6.0.0（60000005）保留可回滚。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000006/LilaShift_Full_6.0.0_60000006_resign.ipa",
+      "size": 34139539,
       "versions": [
+        {
+          "version": "6.0.0-60000006",
+          "date": "2026-12-23T04:33:56Z",
+          "localizedDescription": "# 紫序 LilaShift 6.0.0（Build 60000006）正式版\n\n## 本版变更\n- **令牌分档**：绑定包名证书、通配证书、免费签本来就不需要令牌，首页令牌行改为灰字「当前签名无需令牌」，不再红点误报；只有随机包名证书才需要令牌助手。\n- **令牌失败不落锁**：令牌验证失败不再毒化本进程会话，回到首页自动重试，不用杀 App 重开。\n- **随机包名一键重生成引导**：令牌失效时首页直接给出去向——打开令牌助手 1.0.5 自动生成，点「复制令牌并回到紫序」即可自动导入（重启后令牌失效属系统机制，照此一分钟恢复）。\n- **Facet 写入加固**：多处写入增加写前校验、逐字节回读与失败回滚，降低写坏风险。\n- **上游访问层补齐**：补齐 iOS 26 legacy 查询标志回退等上游最新修复，访问层与上游保持一致。\n- **文案清理**：App 内用户可见文案已移除第三方开源项目名称与作者署名，许可证全文保留。\n- **助手下载换官网链**：App 内令牌助手下载指向官网自托管地址（1.0.4）；助手 1.0.5 已同步上架官网下载页。\n\n## 验收状态（如实标注）\n- **本版未经真机实测**：按发布决定直接转正式，核心读写、令牌新流程与各机型表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群；iOS 27.4 写入待复测。\n- 上一正式版 6.0.0（60000005）保留可回滚。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000006/LilaShift_Full_6.0.0_60000006_resign.ipa",
+          "size": 34139539
+        },
         {
           "version": "6.0.0-60000005",
           "date": "2026-12-23T02:39:41Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "测试版，未真机验收通过。修复：语言跟随系统（重置旧自动繁体锁定，设置页有语言来源诊断）、Apple ID 登录错误分类（保留错误码与阶段）。本包无 VPN 隧道扩展，网络代理不可用；Facet 需通配描述文件重签，免费 Apple ID 不能用。SHA-256: 27bd0964e7d3a16351e1bd988fb42c38361ca589fd88f60d89a3424d84964d2d",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000006/LilaShift_Aurora_5.7.0_57000006_resign.ipa",
           "size": 18599720
-        },
-        {
-          "version": "5.7.0-beta.57000005",
-          "date": "2026-12-16T08:01:29Z",
-          "localizedDescription": "紫序 LilaShift 5.7.0 测试版（Build 57000005），未真机验收通过，可能有问题。正式版仍为 v5.6.0。\n\n重要：本包无 VPN 隧道扩展，网络代理功能不可用，其余功能可测。\n\n证书要求：Facet 功能（状态栏、图标、角标、钱包卡面）要求用通配描述文件重签：p12 与 mobileprovision 必须配对、未过期，描述文件的 application-identifier 必须是通配（TeamID.*）能覆盖 com.fafa.lilashift.aurora；或付费开发者账号为 com.fafa.lilashift.aurora 及扩展签发的显式描述文件。绑其他包名的证书不能用，签名标识不匹配时 Facet 辅助服务会拒绝。免费 Apple ID（Personal Team）签发的是显式 App ID 且无 packet-tunnel 权限，用它签 Facet 和 VPN 都用不了，只能签其他应用。企业通配证书可用 Facet，但通常不带应用组和隧道权限，VPN 仍不可用。完整功能（Facet、VPN 隧道、应用组）需要付费开发者团队显式描述文件，并开通 App Groups 与 Network Extensions（packet-tunnel-provider）权限。Ad Hoc 和开发描述文件还须包含本机 UDID，企业内部分发描述文件不查 UDID。\n\n已知问题：部分界面可能仍显示繁体；Apple ID 登录可能验证失败；证书 p12 导入仍在修复中。\n\nSHA-256：2074e1ad44841e1c89f9c79d0a99f334908b326d96a3a804aea66509b7e8fd04\n文件大小：18622537 字节",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000005/LilaShift_Aurora_5.7.0_57000005_resign.ipa",
-          "size": 18625656
         }
       ]
     },
@@ -3255,17 +3255,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-23T03:31:31Z",
-      "versionDescription": "* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount butt",
+      "versionDate": "2026-12-23T04:44:31Z",
+      "versionDescription": "* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Laun",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 29987247,
+      "size": 29992050,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-23T03:31:31Z",
-          "localizedDescription": "* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Launch terminal shortcuts directly instead of typing startup input\n* Add a new mount butt",
+          "date": "2026-12-23T04:44:31Z",
+          "localizedDescription": "* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linux distributions and OCI image container sources\n* Fix dropped lines when copying console output\n* Update SwiptermKit to 0.2.2026120501\n* Add swipterm host command for running host programs\n* Laun",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 29987247
+          "size": 29992050
         },
         {
           "version": "0.1.1",
