@@ -496,13 +496,6 @@
           "localizedDescription": "astral 0.37.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- ci: let apt install its cached packages in dependency order (#1657)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.37.2/astral-0.37.2-slim.ipa",
           "size": 85659189
-        },
-        {
-          "version": "0.37.1",
-          "date": "2026-12-22T19:14:20Z",
-          "localizedDescription": "astral 0.37.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- ui: keep reordered message menu groups square inside (#1656)\n- ui: show plugin profile tabs on your own profile (#1655)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.37.1/astral-0.37.1-slim.ipa",
-          "size": 85661756
         }
       ]
     },
@@ -7700,17 +7693,24 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iosdm.downloader-5bcdcf3b2ac3.png",
       "tintColor": "#007AFF",
       "version": "1.0",
-      "versionDate": "2026-11-23T12:39:02Z",
+      "versionDate": "2026-12-23T10:39:29Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
-      "size": 1462076,
+      "size": 1671864,
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-11-23T12:39:02Z",
+          "date": "2026-12-23T10:39:29Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
-          "size": 1462076
+          "size": 1671864
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-23T10:39:28Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa",
+          "size": 1271014
         },
         {
           "version": "1.0",
