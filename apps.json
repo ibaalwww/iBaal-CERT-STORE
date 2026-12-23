@@ -1605,12 +1605,19 @@
       "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/k007-k-bitchord.png",
       "tintColor": "#007AFF",
-      "version": "1.7.1",
-      "versionDate": "2026-12-22T10:02:47Z",
-      "versionDescription": "## Highlights\n\n- Spotify Liked Songs and playlists now wait for matching before downloads start.\n- If a Spotify download showed “sp_pending”, retry it or start the playlist download again.\n- BitChord retries once when a temporary YouTube download link stops working.\n\n## Player and library\n\n- Animated artwork now disconnects as the player closes to reduce the risk of a crash.\n- Playlist sync stops if the service keeps returning pages, so an incomplete list won’t replace your library.\n- The add-on editor stays open and explains when a provider requires verification that iOS can’t complete.\n\n## Known issues\n\n- Built-in Last.fm sign-in is still unavailable.\n- Some add-ons still require their provider to support iOS verification.\n\n## Installation\n\nRequires iOS 17 or later. Sign BitChord-v1.7.1.ipa with your usual sideloading app.\n\n## SHA-256\n\n```text\n985ebf3e9fcf59a37e3ce5795fcecb79738eb356f51c9664d009f8d01a316794  BitChord-v1.7.1.ipa\n```",
-      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.7.1/BitChord-v1.7.1.ipa",
-      "size": 54538331,
+      "version": "1.8.0",
+      "versionDate": "2026-12-23T15:15:19Z",
+      "versionDescription": "## What's new\n\n- **Karaoke (Beta)** lets you adjust vocals, drums, bass and other instruments separately. Turn it on in Settings → Playback, then tap the microphone in Lyrics to download the optional model. It runs on your device and can increase battery use.\n- Lyrics now support background vocals, syllable timing and embedded lyrics in local MP3 files. The active line stays in place more reliably after scrolling.\n- Choose a portrait crop for full-screen artwork and use a hardware keyboard for playback, lyrics and search.\n- Replay fills in missing genres and keeps podcasts out of music charts.\n- Add-ons can renew expired URLs when you opt in and supply a private renewal link from your provider.\n\n## Playback and library\n\n- Slow YouTube requests can try another client, and copied logs include more detail when playback is refused.\n- Improved Automix transitions, audio processing and Google Drive restore cancellation.\n- Fixed reversed skip arrows and artwork overlap in right-to-left layout",
+      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.8.0/BitChord-v1.8.0.ipa",
+      "size": 63364583,
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-23T15:15:19Z",
+          "localizedDescription": "## What's new\n\n- **Karaoke (Beta)** lets you adjust vocals, drums, bass and other instruments separately. Turn it on in Settings → Playback, then tap the microphone in Lyrics to download the optional model. It runs on your device and can increase battery use.\n- Lyrics now support background vocals, syllable timing and embedded lyrics in local MP3 files. The active line stays in place more reliably after scrolling.\n- Choose a portrait crop for full-screen artwork and use a hardware keyboard for playback, lyrics and search.\n- Replay fills in missing genres and keeps podcasts out of music charts.\n- Add-ons can renew expired URLs when you opt in and supply a private renewal link from your provider.\n\n## Playback and library\n\n- Slow YouTube requests can try another client, and copied logs include more detail when playback is refused.\n- Improved Automix transitions, audio processing and Google Drive restore cancellation.\n- Fixed reversed skip arrows and artwork overlap in right-to-left layout",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.8.0/BitChord-v1.8.0.ipa",
+          "size": 63364583
+        },
         {
           "version": "1.7.1",
           "date": "2026-12-22T10:02:47Z",
@@ -1673,13 +1680,6 @@
           "localizedDescription": "## Changes in v1.3.3 (Build 16)\n\n- **Widget Rendering, Previews & Extension Memory Fix (`1fcfe94`):**\n  - Fixed Light Mode `Glass` widget whiteout so the frosted smoked-obsidian container remains crisp across both Light and Dark Mode Home Screens.\n  - Unified **Settings → Widgets** previews with the live WidgetKit layouts, cleaned up studio sample artwork, and fixed `4×4` play button contrast.\n  - Reduced WidgetKit extension memory footprint to prevent widgets getting stuck on grey redacted placeholders (Issue #1): downsampled artwork via `ImageIO` (`540px` max / `144px` blur canvas), shared `NSCache`, zero-I/O `placeholder(in:)`, compact `12`-entry timelines, and replaced `ProgressView(timerInterval:)` with `WidgetProgressBar` inside `LockProgressTrack`.\n- **Launch Update Toast Notification (`71cb8a2`):**\n  - Extracted shared `AppUpdateService` and added a floating Liquid Glass update pill toast above the MiniPlayer (`New update vX.Y.Z · Update`) on launch when a newer GitHub release ",
           "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.3/BitChord-v1.3.3.ipa",
           "size": 51096838
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-12-10T18:36:05Z",
-          "localizedDescription": "## Changes in v1.3.2 (Build 15)\n\n- **Paused Switcher Removal & Idle Widget Gating (`00089a4`):**\n  - Fixed `application(_:didDiscardSceneSessions:)` so `handleWindowSceneRemoved` ignores discarded/disconnected scenes and tears down playback, `AVAudioSession`, `MPRemoteCommandCenter`, `MPNowPlayingInfoCenter`, widgets, and active Live Activities cleanly when BitChord is removed from the App Switcher while paused.\n  - Gated `WidgetSnapshotObserver` behind active playback (`shouldPublish`), cleared snapshots in `playbackDidStop()` and on cold launch, and restricted non-preview `BitChordWidgetBundle.snapshot(for:in:)` entries so Home and Lock Screen widgets stay on **Nothing played yet** until a song actually plays.\n- **Frosted Glass Widget Container (`d9d6749`):**\n  - Rendered the frosted `.ultraThinMaterial` glass container with subtle specular rim consistently across all widget sizes.",
-          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.2/BitChord-v1.3.2.ipa",
-          "size": 51043258
         }
       ]
     },
@@ -7290,12 +7290,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "2ffd17bf57e91ae73160298ea8f666f4b5d1b339",
-      "versionDate": "2026-12-22T00:11:38Z",
+      "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
+      "versionDate": "2026-12-23T14:32:00Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
-      "size": 20670750,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-2137bb4d2c85.tipa",
+      "size": 25619947,
       "versions": [
+        {
+          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
+          "date": "2026-12-23T14:32:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-2137bb4d2c85.tipa",
+          "size": 25619947
+        },
+        {
+          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
+          "date": "2026-12-23T14:32:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-290797b9249b.ipa",
+          "size": 25531743
+        },
         {
           "version": "2ffd17bf57e91ae73160298ea8f666f4b5d1b339",
           "date": "2026-12-22T00:11:38Z",
@@ -7351,20 +7365,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-d9de822a30cde168d534fd50b9a02c7c5e57e37f-80c4415f75b9.ipa",
           "size": 25190669
-        },
-        {
-          "version": "1.7.4",
-          "date": "2026-12-18T18:25:09Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.ipa",
-          "size": 20670490
-        },
-        {
-          "version": "1.7.4",
-          "date": "2026-12-18T18:25:09Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.4/iLoaderX.tipa",
-          "size": 20755732
         }
       ]
     },
