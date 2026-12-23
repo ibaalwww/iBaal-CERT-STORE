@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.44.0",
-      "versionDate": "2026-12-23T10:04:01Z",
-      "versionDescription": "astral 0.44.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: run plugins on the Rust VM on both phones (#1693)\n\n### Fixed\n\n- pluto: give math.random a fresh seed on every launch (#1694)\n\n### Faster\n\n- lua: stop holding the plugin lock through launch (#1692)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.44.0/astral-0.44.0-slim.ipa",
-      "size": 86232131,
+      "version": "0.45.0",
+      "versionDate": "2026-12-23T11:57:53Z",
+      "versionDescription": "astral 0.45.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: defer blocks and try calls (#1705)\n\n### Fixed\n\n- custom-rpc: ignore application IDs that are not numbers (#1704)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.45.0/astral-0.45.0-slim.ipa",
+      "size": 86243015,
       "versions": [
+        {
+          "version": "0.45.0",
+          "date": "2026-12-23T11:57:53Z",
+          "localizedDescription": "astral 0.45.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: defer blocks and try calls (#1705)\n\n### Fixed\n\n- custom-rpc: ignore application IDs that are not numbers (#1704)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.45.0/astral-0.45.0-slim.ipa",
+          "size": 86243015
+        },
         {
           "version": "0.44.0",
           "date": "2026-12-23T10:04:01Z",
@@ -489,13 +496,6 @@
           "localizedDescription": "astral 0.38.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: suggest the name a plugin meant (#1664)\n- tools: name the plugins an API change breaks (#1663)\n- hooks: let plugins relabel message timestamps (#1660)\n- studio: show the phone with a colour-vision difference (#1662)\n\n### Fixed\n\n- studio: send a request once when a plugin holds another (#1661)\n- android: turn off the predictive back preview (#1658)\n\n4 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.38.0/astral-0.38.0-slim.ipa",
           "size": 85661625
-        },
-        {
-          "version": "0.37.2",
-          "date": "2026-12-22T20:48:10Z",
-          "localizedDescription": "astral 0.37.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- ci: let apt install its cached packages in dependency order (#1657)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.37.2/astral-0.37.2-slim.ipa",
-          "size": 85659189
         }
       ]
     },
