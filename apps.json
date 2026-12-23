@@ -1942,6 +1942,13 @@
           "size": 4370774
         },
         {
+          "version": "0.9.91-preview-128",
+          "date": "2026-12-23T16:16:26Z",
+          "localizedDescription": "Test build for [#128](https://github.com/kolbicz/WQFiles/issues/128), based on 0.9.91. Settings › About shows `93bdf81`. For everyday use, please stay on [0.9.91](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91).\n\n**New since 0.9.91**\n\n- **Missing bottom bar (#128):** if a start screen (Home, Apps, Clean or Backups) loses its bottom bar, WQ Files brings it back after about a second and writes the last steps to the Log. The cause isn't known yet. Not tested on a real device.\n\n`WQFiles.ipa` needs to be signed with your sideloading tool, like the normal release. With TrollStore or TrollStore Lite, install `WQFiles-trollstore.tipa`.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91-preview-128/WQFiles.ipa",
+          "size": 4372892
+        },
+        {
           "version": "0.9.90",
           "date": "2026-12-22T12:24:13Z",
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of ",
@@ -1996,13 +2003,6 @@
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
           "size": 3893984
-        },
-        {
-          "version": "0.9.70",
-          "date": "2026-12-13T15:33:27Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\nhotd0g no longer wears out the Siri Shortcuts service, a build for TrollStore and TrollStore Lite, app names on more iOS versions, a new theme and Home layouts, and hints that name the real cause when the service cuts WQ Files off.\n\n> **Coming from 0.9.63 or older on iOS 15 to 18:** if folders stopped opening after a while (the startup check said the Siri Shortcuts service isn't answering), restart the device on",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
-          "size": 3890990
         }
       ]
     },
@@ -6791,6 +6791,29 @@
           "localizedDescription": "### 新增\n- 首页新增「真人剧」频道，发现页可左右滑动切换短剧、漫剧和 AI 剧。\n- 片单新增「概览」和「追更」，可查看连载更新、批量取消追更，并自定义四个频道的顺序。\n- 「我的」新增观看统计，可查看每日观看时长、连续观看天数和近 16 周热力图。\n- 播放器支持 0.5× 至 3× 无级调速，可按 0.01× 微调，并提供三种倍速面板。\n- 播放时可切换「原始比例」和「等比铺满」，下次播放沿用上次选择。\n- 支持境外手机号验证码登录，可直接粘贴带国际区号的号码。\n\n### 优化\n- 沉浸暗场首页可按观看进度续播，开启自动连播后可接着看下一集。推荐预加载可单独关闭。\n- 优化首页竖屏试看画幅。横屏时评论从右侧展开，按住亮度或音量按钮上下滑动即可调节。\n- 改进云端收藏和取消收藏，支持在预约榜直接预约或取消预约真人剧，也可从新剧日历、剧集详情和「我的预约」取消预约。\n- 提升深色模式下搜索框、上新日历和热门榜单的文字辨识度。\n\n### 修复\n- 修复部分分集因播放信息为空而无法开始播放的问题。\n- 修复部分剧集在首页试看和正片播放时声音偏小的问题。\n- 修复返回首页后试看进度丢失、顶部频道偶尔无法点击的问题。",
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
           "size": 4545893
+        }
+      ]
+    },
+    {
+      "name": "OSS Document Scanner and OSS Wallet",
+      "bundleIdentifier": "com.akylas.cardwallet",
+      "developerName": "ossappscollective",
+      "subtitle": "Similar to the last request I made, this is made by the same group and includes both their document scanner and wallet apps in the same repo. While available in the App Store, they provide prebuilt IPAs that can be easily sideloaded.",
+      "localizedDescription": "Similar to the last request I made, this is made by the same group and includes both their document scanner and wallet apps in the same repo. While available in the App Store, they provide prebuilt IPAs that can be easily sideloaded.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.cardwallet-d4b6fda9a180.png",
+      "tintColor": "#007AFF",
+      "version": "2.00.3",
+      "versionDate": "2026-12-09T13:04:22Z",
+      "versionDescription": "### Features",
+      "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa",
+      "size": 30877464,
+      "versions": [
+        {
+          "version": "2.00.3",
+          "date": "2026-12-09T13:04:22Z",
+          "localizedDescription": "### Features",
+          "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa",
+          "size": 30877464
         }
       ]
     },
