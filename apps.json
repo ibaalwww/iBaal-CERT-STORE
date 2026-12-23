@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.48.0",
-      "versionDate": "2026-12-23T14:58:10Z",
-      "versionDescription": "astral 0.48.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- sdk: read motion, take photos and record audio (#1719)\n- pluto: check table shapes with record declarations (#1716)\n- studio: find plugin bugs automatically (#1714)\n- tools: screenshot the simulated phone without a browser (#1713)\n\n9 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.48.0/astral-0.48.0-slim.ipa",
-      "size": 86270831,
+      "version": "0.49.0",
+      "versionDate": "2026-12-23T22:14:18Z",
+      "versionDescription": "astral 0.49.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ui: let plugins listen to any view event and drag views (#1774)\n- tools: check Objective-C calls against Apple's API (#1772)\n- ios: build updates on the phone when Discord did not change (#1766)\n- lua: match Discord's labels in every language from plugin selectors (#1745)\n- studio: let the browser's AI agent use the studio (#1767)\n- tools: work out the types of unhinted locals in the editor (#1764)\n- tools: show what a function can do on hover (#1763)\n- studio: let a plugin hold several files (#1758)\n- core: sync what plugins save where the plugin allows it (#1761)\n- core: mark new marketplace addons and follow their authors (#1759)\n- lua: show the calls that led to an error in plugin reports (#1757)\n- core: start without plugins from the app icon menu (#1760)\n- studio: show live values beside every line (#1755)\n- ios: offer updates through LiveContainer and say what cannot work there (#1754)\n- ios: offe",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.49.0/astral-0.49.0-slim.ipa",
+      "size": 80066768,
       "versions": [
+        {
+          "version": "0.49.0",
+          "date": "2026-12-23T22:14:18Z",
+          "localizedDescription": "astral 0.49.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ui: let plugins listen to any view event and drag views (#1774)\n- tools: check Objective-C calls against Apple's API (#1772)\n- ios: build updates on the phone when Discord did not change (#1766)\n- lua: match Discord's labels in every language from plugin selectors (#1745)\n- studio: let the browser's AI agent use the studio (#1767)\n- tools: work out the types of unhinted locals in the editor (#1764)\n- tools: show what a function can do on hover (#1763)\n- studio: let a plugin hold several files (#1758)\n- core: sync what plugins save where the plugin allows it (#1761)\n- core: mark new marketplace addons and follow their authors (#1759)\n- lua: show the calls that led to an error in plugin reports (#1757)\n- core: start without plugins from the app icon menu (#1760)\n- studio: show live values beside every line (#1755)\n- ios: offer updates through LiveContainer and say what cannot work there (#1754)\n- ios: offe",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.49.0/astral-0.49.0-slim.ipa",
+          "size": 80066768
+        },
         {
           "version": "0.48.0",
           "date": "2026-12-23T14:58:10Z",
@@ -489,13 +496,6 @@
           "localizedDescription": "astral 0.41.1 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto-vm: keep budgeted plugins in the fast interpreter (#1685)\n- discord: find a message's channel without a key per channel (#1684)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.41.1/astral-0.41.1-slim.ipa",
           "size": 86143807
-        },
-        {
-          "version": "0.41.0",
-          "date": "2026-12-23T04:11:43Z",
-          "localizedDescription": "astral 0.41.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: let plugins handle a tap or double tap on a message (#1682)\n- core: ask before a plugin first uses a sensitive permission (#1681)\n- studio: move and resize inserted elements by dragging them (#1680)\n\n### Fixed\n\n- sdk: give the message press events API 0.13.0 (#1683)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.41.0/astral-0.41.0-slim.ipa",
-          "size": 86143723
         }
       ]
     },
