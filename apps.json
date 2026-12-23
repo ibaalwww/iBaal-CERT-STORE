@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.46.0",
-      "versionDate": "2026-12-23T12:59:35Z",
-      "versionDescription": "astral 0.46.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: paint the phone in Rust (#1710)\n\n### Fixed\n\n- web: answer the deploy script's health check (#1709)\n- vscode: keep the defer and try grammar in its TOML source (#1708)\n- web: let the server's start command find migrate.js (#1706)\n\n### Faster\n\n- lua: take the plugin lock once per plugin in every event (#1707)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.46.0/astral-0.46.0-slim.ipa",
-      "size": 86243818,
+      "version": "0.47.0",
+      "versionDate": "2026-12-23T14:05:02Z",
+      "versionDescription": "astral 0.47.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: pull the phone's screen apart in 3D (#1712)\n- addons: plugins list the hosts they reach (#1711)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.47.0/astral-0.47.0-slim.ipa",
+      "size": 86245301,
       "versions": [
+        {
+          "version": "0.47.0",
+          "date": "2026-12-23T14:05:02Z",
+          "localizedDescription": "astral 0.47.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: pull the phone's screen apart in 3D (#1712)\n- addons: plugins list the hosts they reach (#1711)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.47.0/astral-0.47.0-slim.ipa",
+          "size": 86245301
+        },
         {
           "version": "0.46.0",
           "date": "2026-12-23T12:59:35Z",
@@ -489,13 +496,6 @@
           "localizedDescription": "astral 0.40.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- settings: search addons, settings, pages and commands from one place (#1679)\n\n### Fixed\n\n- tools: restart a vphone that stops while booting and type into the focused field (#1678)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.40.0/astral-0.40.0-slim.ipa",
           "size": 85697981
-        },
-        {
-          "version": "0.39.0",
-          "date": "2026-12-23T02:18:43Z",
-          "localizedDescription": "astral 0.39.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: patch nodes and style text with a table that runs no Lua (#1677)\n- tools: let AI agents use the simulated phone over MCP (#1675)\n- studio: fill the simulated server with members who talk (#1674)\n- lua: suggest the name a failing call meant (#1673)\n- studio: build a plugin step by step in lessons (#1672)\n\n### Fixed\n\n- tools: start the lesson phone with no extra arguments (#1676)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.39.0/astral-0.39.0-slim.ipa",
-          "size": 85670442
         }
       ]
     },
