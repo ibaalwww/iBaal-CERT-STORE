@@ -630,12 +630,19 @@
       "localizedDescription": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "5.8.0",
-      "versionDate": "2026-12-19T18:38:55Z",
-      "versionDescription": "**5.8.0 · Build 58000063** · 2026-12-23 · Full\n\n这一版先把 58000062 的稳定版内容完整带上：钱包点卡、应用源、缓存页、节点导入四项回归修复，缓存真清理，签名体检精简，教程移入「我的」，影像与健康功能三态自动识别。在此基础上，钱包卡片直接对回 Facet 开源原版实现（此前自改的缩略图管线整套移除），首页去掉问号与说明小字，并合入性能优化第一批。另新增 GestaltX 父授权移植（splork 路线，位于实验入口），为 iOS 27.3 及以上提供一条新的令牌获取通道：父授权走直书签、Photos 遍历与 fid 三通道，令牌按系统版本分流，27.3+ 走竞态路线、失败回退旧路。\n\n> **真机验证尚未完成。** 钱包点卡与 GestaltX 父授权未经真机验证，尚无完整 Swift 测试全部通过的记录。Duo 抖音布局、温控状态回读不在本版修复范围。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000063` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000063_unsigned.ipa`\n- SHA-256：`0254d090f4ff9c2204917c254d6f75a74ce3787046d64749dfd3ed2426e97",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
-      "size": 22451561,
+      "version": "6.0.0",
+      "versionDate": "2026-12-23T01:13:35Z",
+      "versionDescription": "# 紫序 6.0.0 正式版（60000002）\n\n- 核心读写已在 iOS 27.3（Duo）、27.3.1（18 Pro Max）真机修改成功，27.2 读取已验证；\n- 令牌助手请用 1.0.4（补齐 Library 令牌）；Facet 随机包名证书需导入三条令牌；\n- 已知问题：iOS 27.4 写入目前仍可能失败（原因已定位、正在修复）；个别设备首页检测可能长时间停在未检测（下一版修复）；钱包点卡闪退个案定位中；\n- 同一功能在不同设备/签名下可用性可能不同，写入失败请把机型、iOS 版本、证书类型与截图发官方群；\n- 上一正式版 5.8.0（58000063）保留可回滚。\n\n---\n\n# LilaShift 6.0.0 Stable (Build 60000002)\n\n- Core read/write verified working on real devices: iOS 27.3 (Duo) and 27.3.1 (18 Pro Max); read verified on 27.2.\n- Use Token Helper 1.0.4 (adds the Library token); Facet with a random-bundle-ID certificate needs all three tokens imported.\n- Known issues: writing may still fail on iOS 27.4 (cause identified, fix in progress); on some devices the home-page check may stay on \"not checked\" for a long time (fixed in the next build); isolated wallet-card crash reports are being investigated.\n- Availability of the same feature can differ by device and signing setup; if a write fails, please send your model, iOS version, certificate type and a screensho",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0/LilaShift_Full_6.0.0_60000002_resign.ipa",
+      "size": 34086828,
       "versions": [
+        {
+          "version": "6.0.0",
+          "date": "2026-12-23T01:13:35Z",
+          "localizedDescription": "# 紫序 6.0.0 正式版（60000002）\n\n- 核心读写已在 iOS 27.3（Duo）、27.3.1（18 Pro Max）真机修改成功，27.2 读取已验证；\n- 令牌助手请用 1.0.4（补齐 Library 令牌）；Facet 随机包名证书需导入三条令牌；\n- 已知问题：iOS 27.4 写入目前仍可能失败（原因已定位、正在修复）；个别设备首页检测可能长时间停在未检测（下一版修复）；钱包点卡闪退个案定位中；\n- 同一功能在不同设备/签名下可用性可能不同，写入失败请把机型、iOS 版本、证书类型与截图发官方群；\n- 上一正式版 5.8.0（58000063）保留可回滚。\n\n---\n\n# LilaShift 6.0.0 Stable (Build 60000002)\n\n- Core read/write verified working on real devices: iOS 27.3 (Duo) and 27.3.1 (18 Pro Max); read verified on 27.2.\n- Use Token Helper 1.0.4 (adds the Library token); Facet with a random-bundle-ID certificate needs all three tokens imported.\n- Known issues: writing may still fail on iOS 27.4 (cause identified, fix in progress); on some devices the home-page check may stay on \"not checked\" for a long time (fixed in the next build); isolated wallet-card crash reports are being investigated.\n- Availability of the same feature can differ by device and signing setup; if a write fails, please send your model, iOS version, certificate type and a screensho",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0/LilaShift_Full_6.0.0_60000002_resign.ipa",
+          "size": 34086828
+        },
         {
           "version": "5.8.0",
           "date": "2026-12-19T18:38:55Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "Build 55020001 · 正式版\n\n# 紫序 LilaShift 5.5.2（Build 55020001）正式版\n\n紫序 LilaShift 5.5.2 Aurora 正式版，构建号 55020001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版更新\n\n- **备份增强**：恢复前预览改动并再次校验文件；显示备份来源与完整性；可加备注、收藏，多个备份打包 ZIP 导出。\n- **更新更听话**：尊重关闭自动检查/下载，忽略版本按通道分开，已验证下载与安装状态分开。\n- **首页四宫格**：可自定义排序、隐藏、重置，最近使用更准。\n- **虚拟定位**：切回前台重新确认位置，拒绝旧数据。\n- **订阅刷新**：等刷新真正完成再结束下拉刷新。\n- **其他**：新手引导可中断续看；设备页数据更准并可跳实时诊断；节点列表大数量流畅；繁体中文补齐；安装教程链接修复。\n\n## CI 验证结论\n\nGitHub Actions run 48958048836（提交 07af0c9）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.5.2_55020001_unsigned.ipa`\n- 大小：23,059,385 字节\n- SHA-256：`12775fecfa7446ace63b2f34d88b402d862d8360dccd995a5eebd976952de085`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.2/LilaShift_Aurora_5.5.2_55020001_unsigned.ipa",
           "size": 23059385
-        },
-        {
-          "version": "5.5.1",
-          "date": "2026-12-12T06:20:56Z",
-          "localizedDescription": "Build 55010001 · 正式版\n\n# 紫序 LilaShift 5.5.1（Build 55010001）正式版\n\n紫序 LilaShift 5.5.1 Aurora 正式版，构建号 55010001，Bundle ID `com.fafa.lilashift.aurora`，最低系统 iOS 26.0。\n\n## 本版修复与变化\n\n- **虚拟定位端口发现修复**：修复 DVT 虚拟定位端口发现问题，重新检查更容易连上。\n- **装包管线改进**：装包流程与 FFI 管线更新。\n- **OTA 续传校验**：resumeData 校验加强，避免坏包续传。\n- **诊断日志脱敏**：诊断纪律与日志白名单脱敏，敏感信息不乱记。\n- **本地化补齐**：本地化治理与缺失词条补齐，少出现英文残留。\n\n## CI 验证结论\n\nGitHub Actions run 48904139503（提交 df81af5）：validate、portable（含 iOS 26 兼容套件）、unsigned-ipa 全部通过。\n\n## 安装包\n\n- 文件：`LilaShift_Aurora_5.5.1_55010001_unsigned.ipa`\n- 大小：22,891,703 字节\n- SHA-256：`dc62d903f441f506d7dc949130f4c9354e142d07b5dbdcff5a5ff81ab5e191ac`\n\n## 安装说明\n\n本包为未签名包，安装时需使用你自己的证书重签后侧载安装。OTA 用户可通过应用内更新中心切换到 Stable 通道获取本版。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.5.1/LilaShift_Aurora_5.5.1_55010001_unsigned.ipa",
-          "size": 22891703
         }
       ]
     },
