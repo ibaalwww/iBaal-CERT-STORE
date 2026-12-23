@@ -9896,12 +9896,33 @@
       "localizedDescription": "GitHub project request: minh-ton/reynard-browser.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.minh-ton.Reynard-2d9e11a843b9.png",
       "tintColor": "#007AFF",
-      "version": "0.26.0",
-      "versionDate": "2026-12-23T00:21:01Z",
+      "version": "0.26.1",
+      "versionDate": "2026-12-23T20:09:29Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard-Jailbroken.ipa",
-      "size": 111399222,
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
+      "size": 111471940,
       "versions": [
+        {
+          "version": "0.26.1",
+          "date": "2026-12-23T20:09:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
+          "size": 111471940
+        },
+        {
+          "version": "0.26.1",
+          "date": "2026-12-23T20:09:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-TrollStore.tipa",
+          "size": 111520956
+        },
+        {
+          "version": "0.26.1",
+          "date": "2026-12-23T20:09:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
+          "size": 111415080
+        },
         {
           "version": "0.26.0",
           "date": "2026-12-23T00:21:01Z",
@@ -9950,27 +9971,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
           "size": 111195074
-        },
-        {
-          "version": "0.25.0",
-          "date": "2026-12-13T09:56:25Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-TrollStore.tipa",
-          "size": 111241903
-        },
-        {
-          "version": "0.25.0",
-          "date": "2026-12-13T09:56:25Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
-          "size": 111142431
-        },
-        {
-          "version": "0.24.3",
-          "date": "2026-12-06T23:57:57Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard-Jailbroken.ipa",
-          "size": 115490665
         }
       ]
     },
