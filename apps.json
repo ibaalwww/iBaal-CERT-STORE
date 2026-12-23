@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.42.0",
-      "versionDate": "2026-12-23T05:57:12Z",
-      "versionDescription": "astral 0.42.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- pluto-vm: pause long tasks and dump nested functions (#1688)\n- pluto-vm: add the missing Pluto library functions (#1687)\n- lua: port the url, xml, bigint, buffer and canvas libraries to Rust (#1686)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.42.0/astral-0.42.0-slim.ipa",
-      "size": 86207379,
+      "version": "0.43.0",
+      "versionDate": "2026-12-23T07:41:13Z",
+      "versionDescription": "astral 0.43.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- pluto: show the source line in syntax errors (#1690)\n- pluto-vm: limit memory and finalize userdata (#1689)\n\n### Faster\n\n- pluto: speed up the Rust VM's collector, strings and host fields (#1691)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.43.0/astral-0.43.0-slim.ipa",
+      "size": 86209822,
       "versions": [
+        {
+          "version": "0.43.0",
+          "date": "2026-12-23T07:41:13Z",
+          "localizedDescription": "astral 0.43.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- pluto: show the source line in syntax errors (#1690)\n- pluto-vm: limit memory and finalize userdata (#1689)\n\n### Faster\n\n- pluto: speed up the Rust VM's collector, strings and host fields (#1691)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.43.0/astral-0.43.0-slim.ipa",
+          "size": 86209822
+        },
         {
           "version": "0.42.0",
           "date": "2026-12-23T05:57:12Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.37.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: paint astral render on the GPU with the studio's shaders (#1650)\n- studio: pick an archived Discord build's palette in Conditions (#1647)\n- studio: edit an addon together with another studio (#1645)\n- studio: astral's language server in the studio editor (#1644)\n- tools: long-press from the terminal with astral dev hold (#1641)\n- lua: pinned profile tab footers, input nodes, and arranging Discord's own menu rows (#1640)\n\n### Fixed\n\n- ios: open settings pages once per press (#1652)\n- ci: clear main's remaining lint and test failures (#1651)\n- ci: clear main's remaining rust lint findings and let the rust build wait for the homelab (#1649)\n- ci: format the files main's rust lint flagged and rename ReviewDB's shadowed locals (#1648)\n- lua: read and prepare plugins on one thread on wasm (#1646)\n- lua: allow app asset lookups and spread Valid User's history work (#1639)\n- tools: clear web lint and work",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.37.0/astral-0.37.0-slim.ipa",
           "size": 85655578
-        },
-        {
-          "version": "0.36.0",
-          "date": "2026-12-21T10:24:12Z",
-          "localizedDescription": "astral 0.36.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- web: rank addon searches with core's ranking (#1623)\n- lua: notification.push lets plugins rewrite or drop pushes (#1622)\n- web: addon listing search, filters and sort in Rust (#1621)\n\n### Fixed\n\n- core: Arrange rows show a drag handle and actually move (#1624)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.36.0/astral-0.36.0-slim.ipa",
-          "size": 85626640
         }
       ]
     },
@@ -630,12 +630,19 @@
       "localizedDescription": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.0.0-60000007",
-      "versionDate": "2026-12-23T06:04:10Z",
-      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000007）正式版\n\n## 本版变更\n\n- **节点导入全覆盖与转换修复**：Reality 节点常见的 spx、tfo、mptcp 等参数现已正确处理——此前部分机场节点能导入却连不上、只报一句英文错，现在可以正常连接；导入时若有参数不支持，会直接用中文写明哪个参数不支持、应该怎么办，不再等到连接时才报错。\n- **新增 anytls 与 WireGuard 节点全链路支持**：导入、转换、隧道核心均已打通；sing-box JSON 导入直通已核实可用。\n- **仍不支持**（导入时会中文说明原因）：SSR、Hysteria v1、XHTTP 传输、VLESS 的 mlkem 加密——这几项是隧道核心本身没有实现。\n- **新增「一键还原」**：位于工具页「备份与还原」分组，把紫序改过的 16 类内容（设备参数整表、系统偏好、状态栏、角标、钱包卡面、自定义图标、应用液态玻璃、微信实验室、温控、禁止系统升级、Duo 适配、自定义分辨率等）一键恢复到紫序首次记录的原始状态。不是恢复出厂设置；设备参数还原前会自动再备一份当前状态，可从备份页反悔；还原后需冷重启生效。请把一键还原放到最后测试——地区等设备参数会一并还原，靠紫序解锁的国行 AI / eSIM 标记会随之回到原样。\n\n## 如实说明\n\n- 本版**未经真机实测**，导入转换与一键还原的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000006）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000007)\n\n- Import coverage and conversion fixes: Reality node parameters such as spx, tfo and mptcp are now handled correctly (some airport nodes previously imported but could not connect, showing only an English error). Unsupported parameters are now reported in Chinese at ",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000007/LilaShift_Full_6.0.0_60000007_resign.ipa",
-      "size": 34524289,
+      "version": "6.0.0-60000008",
+      "versionDate": "2026-12-23T07:59:19Z",
+      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000008）正式版\n\n## 本版变更\n\n- **梯子导入修复**：sub:// 订阅链接现可直接导入（此前类型里写着支持、实际在校验环节就被拒）；小火箭 / v2rayN 的老式 vless、vmess 链接（地址整段 Base64 包裹、参数名是 peer/pbk/sid 那一套）现已识别；从系统分享进来的导入路径一并修复；一份内容里混有坏节点时逐条跳过并汇总说明，不再整单失败；不支持的节点改为具名中文提示，写明是哪种情况、怎么办。\n- **节点与订阅可复制链接导出**：节点可一键复制为标准链接、订阅可复制为 https 或 sub:// 链接，粘贴到小火箭等客户端即可导入。\n- **真清缓存与应用容器名单修复**：应用名单改走系统应用清单——此前名单判据借错了功能、又依赖 iOS 27.3 起已被封的旧通道，名单会塌到只剩紫序自己；现在列不出的应用会计数说明，失败原因（授权被拒、目录读不到等）具名显示，不再用一句泛化提示带过。\n- **开屏广告名单同修**：与容器名单同源的问题一并修复，页面提示按实际情况分开写明。\n- **应用液态玻璃按签名分档**：绑定包名证书、通配证书、免费签走自授权，不再被弹窗要求粘贴 blobswap 令牌；失败时按签名档位写清真实原因。\n- **左滑返回卡顿修复一处**：进页面时在转场动画期间同步写「最近使用」记录会触发全树重渲染，已改为转场后再落盘；其余结构性嫌疑待对比后再定。\n- **一键还原入口进「我的」页**：在「我的」页第一屏显眼位置新增入口，与工具页原入口指向同一页面。\n- **App 内令牌助手下载换官网 1.0.5**（60000007 的遗留项，本版补上）。\n- 附带修正：iOS 27.3 正式版曾被版本哨兵误判为可用通道，相关提示与拦截未生效，本版已修正。\n\n## 如实说明\n\n- 本版**未经真机实测**，导入、容器名单与液态玻璃分档的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000007）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000008)\n\n- Node import fixes: sub:// subscription",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000008/LilaShift_Full_6.0.0_60000008_resign.ipa",
+      "size": 34619504,
       "versions": [
+        {
+          "version": "6.0.0-60000008",
+          "date": "2026-12-23T07:59:19Z",
+          "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000008）正式版\n\n## 本版变更\n\n- **梯子导入修复**：sub:// 订阅链接现可直接导入（此前类型里写着支持、实际在校验环节就被拒）；小火箭 / v2rayN 的老式 vless、vmess 链接（地址整段 Base64 包裹、参数名是 peer/pbk/sid 那一套）现已识别；从系统分享进来的导入路径一并修复；一份内容里混有坏节点时逐条跳过并汇总说明，不再整单失败；不支持的节点改为具名中文提示，写明是哪种情况、怎么办。\n- **节点与订阅可复制链接导出**：节点可一键复制为标准链接、订阅可复制为 https 或 sub:// 链接，粘贴到小火箭等客户端即可导入。\n- **真清缓存与应用容器名单修复**：应用名单改走系统应用清单——此前名单判据借错了功能、又依赖 iOS 27.3 起已被封的旧通道，名单会塌到只剩紫序自己；现在列不出的应用会计数说明，失败原因（授权被拒、目录读不到等）具名显示，不再用一句泛化提示带过。\n- **开屏广告名单同修**：与容器名单同源的问题一并修复，页面提示按实际情况分开写明。\n- **应用液态玻璃按签名分档**：绑定包名证书、通配证书、免费签走自授权，不再被弹窗要求粘贴 blobswap 令牌；失败时按签名档位写清真实原因。\n- **左滑返回卡顿修复一处**：进页面时在转场动画期间同步写「最近使用」记录会触发全树重渲染，已改为转场后再落盘；其余结构性嫌疑待对比后再定。\n- **一键还原入口进「我的」页**：在「我的」页第一屏显眼位置新增入口，与工具页原入口指向同一页面。\n- **App 内令牌助手下载换官网 1.0.5**（60000007 的遗留项，本版补上）。\n- 附带修正：iOS 27.3 正式版曾被版本哨兵误判为可用通道，相关提示与拦截未生效，本版已修正。\n\n## 如实说明\n\n- 本版**未经真机实测**，导入、容器名单与液态玻璃分档的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000007）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000008)\n\n- Node import fixes: sub:// subscription",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000008/LilaShift_Full_6.0.0_60000008_resign.ipa",
+          "size": 34619504
+        },
         {
           "version": "6.0.0-60000007",
           "date": "2026-12-23T06:04:10Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "iPhone Duo 内屏布局适配（regular 宽度内容拉宽、首页快捷网格增列、支持横屏）+ blobswap 令牌入口。无 VPN 隧道测试包，未标正式。注意：本包仍为 Xcode 26.6/iOS 26.5 SDK 构建，Duo 内屏黑边需 Xcode 27.2 SDK 包才能消除（待 workflow AURORA_BUILD 同步后出 unsigned 包）。SHA-256 aaab6596b067eed73865646a91864c03292d8f35a7ee0a76f6ee1fca14238adf",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000008/LilaShift_Aurora_5.7.0_57000008_resign.ipa",
           "size": 18628859
-        },
-        {
-          "version": "5.7.0-beta.57000007",
-          "date": "2026-12-16T19:20:53Z",
-          "localizedDescription": "测试版，未真机验收通过。新增：Facet blobswap 沙盒令牌粘贴导入入口——无通配证书、用随机包名证书签名的用户，可装 blobswap 助手生成令牌后，在紫序 Facet 工具的不可用页粘贴导入，令牌保存在本机、重启自动生效。本包无 VPN 隧道扩展，网络代理不可用。SHA-256: 214f63087b94f51e8bb47bed641fa5924ca4c488054fe50d4703e145a0d9cece",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000007/LilaShift_Aurora_5.7.0_57000007_resign.ipa",
-          "size": 18624806
         }
       ]
     },
@@ -11261,12 +11261,19 @@
       "localizedDescription": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
       "iconURL": "https://repo.getzeus.app/assets/apps/zeus/icon.png",
       "tintColor": "#007AFF",
-      "version": "3.7.3",
-      "versionDate": "2026-12-22T00:00:00Z",
+      "version": "3.7.4",
+      "versionDate": "2026-12-23T00:00:00Z",
       "versionDescription": "",
-      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.3-32.ipa",
-      "size": 35566091,
+      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.4-33.ipa",
+      "size": 35828559,
       "versions": [
+        {
+          "version": "3.7.4",
+          "date": "2026-12-23T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.4-33.ipa",
+          "size": 35828559
+        },
         {
           "version": "3.7.3",
           "date": "2026-12-22T00:00:00Z",
@@ -11329,13 +11336,6 @@
           "localizedDescription": "",
           "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.5-24.ipa",
           "size": 31641009
-        },
-        {
-          "version": "3.4",
-          "date": "2026-11-27T00:00:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.4-23.ipa",
-          "size": 33862878
         }
       ]
     },
