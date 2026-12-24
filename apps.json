@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.56.0",
-      "versionDate": "2026-12-24T15:46:09Z",
-      "versionDescription": "astral 0.56.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: show, download and delete everything stored for an account (#1895)\n- settings: search from a field at the top of the astral page (#1889)\n- studio: let it snow over the studio in winter (#1872)\n\n### Fixed\n\n- core: refuse endless code and includes from outside the addon (#1891)\n- core: read a zero byte in a text template (#1883)\n- core: keep synced themes out of the day and night schedule (#1890)\n- core: refuse pictures without pixels and leave out XML comments (#1885)\n- core: give back the memory of finished tasks and dropped programs (#1884)\n- core: hold back undone updates and wait for the catalog (#1877)\n- core: recognise repeated iPhone crashes and hide Discord IDs in reports (#1878)\n- core: never treat a failed synced install as a removal (#1876)\n- core: read web addresses in one strict place (#1887)\n- release: offer the last beta of each day in the daily source (#1888)\n- updates: always offer ",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.56.0/astral-0.56.0-slim.ipa",
-      "size": 80569647,
+      "version": "0.57.0",
+      "versionDate": "2026-12-24T17:10:06Z",
+      "versionDescription": "astral 0.57.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- updates: build updates on the phone when Discord changed too (#1914)\n- addons: rely on astral's own sign-in question and history pages (#1911)\n- ios: leave the push extension out of the sideloaded app (#1909)\n- core: fill the page when an addon hides loaded messages (#1906)\n- core: ask before addons sign in as you and check picture addresses (#1900)\n- offer addons sent from the website on your phone (#1899)\n- studio: real snowflakes, quiet music and fixes for reported bugs (#1901)\n\n### Fixed\n\n- tools: keep Discord's Android startup profile valid (#1910)\n- ios: send passkey sign-in to Safari in every re-signed app (#1908)\n- core: ask for permissions at launch and match answers to their requests (#1896)\n- release: start a cancelled test run again instead of dropping its beta (#1882)\n\n### Faster\n\n- service: keep install counts and ratings in Cloudflare's cache (#1904)\n- release: make the jailbreak download ",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.57.0/astral-0.57.0-slim.ipa",
+      "size": 80571510,
       "versions": [
+        {
+          "version": "0.57.0",
+          "date": "2026-12-24T17:10:06Z",
+          "localizedDescription": "astral 0.57.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- updates: build updates on the phone when Discord changed too (#1914)\n- addons: rely on astral's own sign-in question and history pages (#1911)\n- ios: leave the push extension out of the sideloaded app (#1909)\n- core: fill the page when an addon hides loaded messages (#1906)\n- core: ask before addons sign in as you and check picture addresses (#1900)\n- offer addons sent from the website on your phone (#1899)\n- studio: real snowflakes, quiet music and fixes for reported bugs (#1901)\n\n### Fixed\n\n- tools: keep Discord's Android startup profile valid (#1910)\n- ios: send passkey sign-in to Safari in every re-signed app (#1908)\n- core: ask for permissions at launch and match answers to their requests (#1896)\n- release: start a cancelled test run again instead of dropping its beta (#1882)\n\n### Faster\n\n- service: keep install counts and ratings in Cloudflare's cache (#1904)\n- release: make the jailbreak download ",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.57.0/astral-0.57.0-slim.ipa",
+          "size": 80571510
+        },
         {
           "version": "0.56.0",
           "date": "2026-12-24T15:46:09Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.49.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- ci: allow the VM's wasm exports and wait for a broken plugin to stop (#1787)\n- pluto: export the VM's wasm functions again (#1784)\n- lua: never stop a plugin in the middle of a draw (#1782)\n\n### Faster\n\n- core: run one shared copy of the prelude in every plugin (#1783)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.49.1/astral-0.49.1-slim.ipa",
           "size": 80074882
-        },
-        {
-          "version": "0.49.0",
-          "date": "2026-12-23T22:14:18Z",
-          "localizedDescription": "astral 0.49.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ui: let plugins listen to any view event and drag views (#1774)\n- tools: check Objective-C calls against Apple's API (#1772)\n- ios: build updates on the phone when Discord did not change (#1766)\n- lua: match Discord's labels in every language from plugin selectors (#1745)\n- studio: let the browser's AI agent use the studio (#1767)\n- tools: work out the types of unhinted locals in the editor (#1764)\n- tools: show what a function can do on hover (#1763)\n- studio: let a plugin hold several files (#1758)\n- core: sync what plugins save where the plugin allows it (#1761)\n- core: mark new marketplace addons and follow their authors (#1759)\n- lua: show the calls that led to an error in plugin reports (#1757)\n- core: start without plugins from the app icon menu (#1760)\n- studio: show live values beside every line (#1755)\n- ios: offer updates through LiveContainer and say what cannot work there (#1754)\n- ios: offe",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.49.0/astral-0.49.0-slim.ipa",
-          "size": 80066768
         }
       ]
     },
@@ -3276,17 +3276,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-24T03:01:28Z",
-      "versionDescription": "* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n*",
+      "versionDate": "2026-12-24T17:02:34Z",
+      "versionDescription": "* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS containers for non-jailbroken devices\n* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 30842724,
+      "size": 50070619,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-24T03:01:28Z",
-          "localizedDescription": "* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n*",
+          "date": "2026-12-24T17:02:34Z",
+          "localizedDescription": "* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS containers for non-jailbroken devices\n* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 30842724
+          "size": 50070619
         },
         {
           "version": "0.1.1",
@@ -9133,12 +9133,19 @@
       "localizedDescription": "Hinoki by oledz-i",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.vita3k.ios-6be86eefe5ad.png",
       "tintColor": "#007AFF",
-      "version": "2.0.1",
-      "versionDate": "2026-12-07T13:22:30Z",
+      "version": "3.0.0",
+      "versionDate": "2026-12-24T17:07:27Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v2.0.1/Hinoki-2.0.1.ipa",
-      "size": 28253477,
+      "downloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v3.0.0/Hinoki-3.0.0.ipa",
+      "size": 39575262,
       "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-24T17:07:27Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v3.0.0/Hinoki-3.0.0.ipa",
+          "size": 39575262
+        },
         {
           "version": "2.0.1",
           "date": "2026-12-07T13:22:30Z",
@@ -9201,13 +9208,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v1.5.0/Hinoki-1.5.0.ipa",
           "size": 17632289
-        },
-        {
-          "version": "1.4.0.1",
-          "date": "2026-11-12T05:11:14Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v1.4.0.1/Hinoki-1.4.0.1.ipa",
-          "size": 15414753
         }
       ]
     },
@@ -10576,12 +10576,19 @@
       "localizedDescription": "AltLoad by mirazbakis",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
-      "version": "8eeaa7809e073fd596580ce3e254f396ae535dc7",
-      "versionDate": "2026-12-24T15:44:01Z",
+      "version": "9d50137c945890f293527cae6dd9a7b58cfc26e5",
+      "versionDate": "2026-12-24T17:02:25Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-8eeaa7809e073fd596580ce3e254f396ae535dc7-5e54f747a4cc.ipa",
-      "size": 18116749,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-9d50137c945890f293527cae6dd9a7b58cfc26e5-6dba89c0cda0.ipa",
+      "size": 19460742,
       "versions": [
+        {
+          "version": "9d50137c945890f293527cae6dd9a7b58cfc26e5",
+          "date": "2026-12-24T17:02:25Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-9d50137c945890f293527cae6dd9a7b58cfc26e5-6dba89c0cda0.ipa",
+          "size": 19460742
+        },
         {
           "version": "8eeaa7809e073fd596580ce3e254f396ae535dc7",
           "date": "2026-12-24T15:44:01Z",
@@ -10644,13 +10651,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
           "size": 12985681
-        },
-        {
-          "version": "2.3.1",
-          "date": "2026-12-13T16:20:55Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
-          "size": 12843834
         }
       ]
     },
