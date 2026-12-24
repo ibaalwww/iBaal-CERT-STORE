@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.57.0",
-      "versionDate": "2026-12-24T17:10:06Z",
-      "versionDescription": "astral 0.57.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- updates: build updates on the phone when Discord changed too (#1914)\n- addons: rely on astral's own sign-in question and history pages (#1911)\n- ios: leave the push extension out of the sideloaded app (#1909)\n- core: fill the page when an addon hides loaded messages (#1906)\n- core: ask before addons sign in as you and check picture addresses (#1900)\n- offer addons sent from the website on your phone (#1899)\n- studio: real snowflakes, quiet music and fixes for reported bugs (#1901)\n\n### Fixed\n\n- tools: keep Discord's Android startup profile valid (#1910)\n- ios: send passkey sign-in to Safari in every re-signed app (#1908)\n- core: ask for permissions at launch and match answers to their requests (#1896)\n- release: start a cancelled test run again instead of dropping its beta (#1882)\n\n### Faster\n\n- service: keep install counts and ratings in Cloudflare's cache (#1904)\n- release: make the jailbreak download ",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.57.0/astral-0.57.0-slim.ipa",
-      "size": 80571510,
+      "version": "0.58.0",
+      "versionDate": "2026-12-24T18:32:29Z",
+      "versionDescription": "astral 0.58.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: bundles, a theme and packs installed as one addon (#1912)\n- studio: let people send pictures, videos, voice messages, polls and notices (#1922)\n- ios: refresh in the background on AltStore installs (#1913)\n\n### Fixed\n\n- studio: keep polls, bot embeds, voice messages and edited mentions whole (#1919)\n- updates: use patches while they save a quarter of the download (#1921)\n- wire: read Discord 361's screen updates and pass unknown ones on (#1925)\n- studio: open no connection from an offline or hidden phone (#1915)\n\n### Faster\n\n- studio: send returning browsers only what changed in the engine (#1916)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.58.0/astral-0.58.0-slim.ipa",
+      "size": 80612643,
       "versions": [
+        {
+          "version": "0.58.0",
+          "date": "2026-12-24T18:32:29Z",
+          "localizedDescription": "astral 0.58.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: bundles, a theme and packs installed as one addon (#1912)\n- studio: let people send pictures, videos, voice messages, polls and notices (#1922)\n- ios: refresh in the background on AltStore installs (#1913)\n\n### Fixed\n\n- studio: keep polls, bot embeds, voice messages and edited mentions whole (#1919)\n- updates: use patches while they save a quarter of the download (#1921)\n- wire: read Discord 361's screen updates and pass unknown ones on (#1925)\n- studio: open no connection from an offline or hidden phone (#1915)\n\n### Faster\n\n- studio: send returning browsers only what changed in the engine (#1916)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.58.0/astral-0.58.0-slim.ipa",
+          "size": 80612643
+        },
         {
           "version": "0.57.0",
           "date": "2026-12-24T17:10:06Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.50.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: keep work the user started running in the background (#1788)\n- core: let slow draw callbacks finish after the frame (#1786)\n\n### Fixed\n\n- studio: start the simulated phone again (#1790)\n\n### Faster\n\n- lua: free dead objects at once (#1791)\n\n4 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.50.0/astral-0.50.0-slim.ipa",
           "size": 80064559
-        },
-        {
-          "version": "0.49.1",
-          "date": "2026-12-23T23:53:13Z",
-          "localizedDescription": "astral 0.49.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- ci: allow the VM's wasm exports and wait for a broken plugin to stop (#1787)\n- pluto: export the VM's wasm functions again (#1784)\n- lua: never stop a plugin in the middle of a draw (#1782)\n\n### Faster\n\n- core: run one shared copy of the prelude in every plugin (#1783)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.49.1/astral-0.49.1-slim.ipa",
-          "size": 80074882
         }
       ]
     },
