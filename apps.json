@@ -630,12 +630,19 @@
       "localizedDescription": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.0.0-60000011",
-      "versionDate": "2026-12-24T08:36:18Z",
-      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000011）正式版\n\n## 本版变更\n\n- **修复美化目录误报「系统封堵」**：目录页的探针测了一条没有任何功能实际会走的路径，它在 iOS 27.3.1 上失败，就把微信液态玻璃、液态玻璃定制、Duo 全屏适配、状态栏、自定义图标、应用角标、桌面预设、在线图标主题一并标成已封堵——实际上点进去能正常修改。本版改为各功能按自己的通道分别实测（玻璃与 Facet 类走授权实测、容器类走容器实测），测到可用就放行；首页检测卡的「容器」标记也改读容器通道的实测结果。\n- **修复应用声音库入口被假门禁用**：入口原先只看系统构建号就置灰并显示封堵指引，但声音库实际走核心通道分发、与构建号无关，页面自身会逐个应用测可用性；假门已拆除。\n- **修复系统设置页（锁屏文字）永远不可用**：该页的访问层原先没有接通真实通道，任何系统上都读不到、写不了；本版接回核心通道的真实获取路径。\n- **修复 VPN 约 20 分钟自动断开**：隧道核心的内存预算贴得太近扩展的系统上限，活跃使用一段时间后进程被系统杀掉、VPN 开关随之关闭且不自恢复；本版把堆上限由 42MB 收紧到 32MB、回收更积极，给运行时与缓冲留足余量。\n- **测试**：全量自动化测试通过（单元 1884 项、界面 16 项，0 失败），本地守护套件全绿；打包产物经拆包复验（版本、包名、系统组与 mach-lookup 声明、隧道扩展、HealthKit 均在包内）。\n\n## 如实说明\n\n- 本版**未经真机实测**，美化各功能、VPN 长时连接、锁屏文字与核心读写的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000009）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000011)\n\n- Fixed false \"system blocked\" verdicts in the beautify catalog: the catalog probed a path no feature actually opens, and its failure on iOS 27.3.1 stamped WeChat liquid glass",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000011/LilaShift_Full_6.0.0_60000011_resign.ipa",
-      "size": 34966280,
+      "version": "6.0.0-60000014",
+      "versionDate": "2026-12-24T19:39:52Z",
+      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000014）正式版\n\n本版主修系统 VPN、钱包点卡与 Siri 规则三组真机反馈问题：\n- 修复系统设置里 VPN 开关打不开：连接时把配置一并存进系统档案，系统设置里拨开关可用上次配置直接重连\n- 修复 App 与系统显示状态不一致，并清理换签安装攒出的重复档案\n- 连接时不再出现「配置未能写入共享容器」的误报提示\n- 修复钱包点开卡片闪退（用户已确认修好）\n- 补回 Siri 与 Apple Intelligence 共存规则 14 条，内置默认规则共 1,665 条\n- 全量自动化测试通过（单元 1900 项、界面 16 项，0 失败）\n\n系统 VPN 三项已经过用户设备确认；Siri 共存规则的实际效果待更多机型反馈确认。上一正式版 6.0.0（60000011）保留可回滚。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000014/LilaShift_Full_6.0.0_60000014_resign.ipa",
+      "size": 34937763,
       "versions": [
+        {
+          "version": "6.0.0-60000014",
+          "date": "2026-12-24T19:39:52Z",
+          "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000014）正式版\n\n本版主修系统 VPN、钱包点卡与 Siri 规则三组真机反馈问题：\n- 修复系统设置里 VPN 开关打不开：连接时把配置一并存进系统档案，系统设置里拨开关可用上次配置直接重连\n- 修复 App 与系统显示状态不一致，并清理换签安装攒出的重复档案\n- 连接时不再出现「配置未能写入共享容器」的误报提示\n- 修复钱包点开卡片闪退（用户已确认修好）\n- 补回 Siri 与 Apple Intelligence 共存规则 14 条，内置默认规则共 1,665 条\n- 全量自动化测试通过（单元 1900 项、界面 16 项，0 失败）\n\n系统 VPN 三项已经过用户设备确认；Siri 共存规则的实际效果待更多机型反馈确认。上一正式版 6.0.0（60000011）保留可回滚。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000014/LilaShift_Full_6.0.0_60000014_resign.ipa",
+          "size": 34937763
+        },
         {
           "version": "6.0.0-60000011",
           "date": "2026-12-24T08:36:18Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "**5.8.0 · Build 58000063** · 2026-12-23 · Full\n\n这一版先把 58000062 的稳定版内容完整带上：钱包点卡、应用源、缓存页、节点导入四项回归修复，缓存真清理，签名体检精简，教程移入「我的」，影像与健康功能三态自动识别。在此基础上，钱包卡片直接对回 Facet 开源原版实现（此前自改的缩略图管线整套移除），首页去掉问号与说明小字，并合入性能优化第一批。另新增 GestaltX 父授权移植（splork 路线，位于实验入口），为 iOS 27.3 及以上提供一条新的令牌获取通道：父授权走直书签、Photos 遍历与 fid 三通道，令牌按系统版本分流，27.3+ 走竞态路线、失败回退旧路。\n\n> **真机验证尚未完成。** 钱包点卡与 GestaltX 父授权未经真机验证，尚无完整 Swift 测试全部通过的记录。Duo 抖音布局、温控状态回读不在本版修复范围。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000063` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000063_unsigned.ipa`\n- SHA-256：`0254d090f4ff9c2204917c254d6f75a74ce3787046d64749dfd3ed2426e97",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
           "size": 22451561
-        },
-        {
-          "version": "5.7.0",
-          "date": "2026-12-19T10:56:59Z",
-          "localizedDescription": "# 紫序 LilaShift 5.7.0 正式版（Build 57000016）\n\n已通过真机验收。\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- Native 风格界面重构，主页功能重新排序归类，新功能全部放到主页\n- Apple ID 签名、证书导入、自动续签与到期提醒\n- 内置 VPN 连接：订阅、节点、扫码导入；VPN 保活与连接竞态修复\n- Facet：状态栏、自定义图标、角标、钱包卡面、重新整理 SpringBoard\n- 微信液态玻璃、Siri 大模型一键配置（默认 gpt-6-astra）\n- 新增：系统铃声导入、应用容器管理、真清缓存、相机专业开关、Metal 性能 HUD、时钟秒针冻结、应用数据迁移、重复文件查找、Wi-Fi 文件分享\n- 简体中文锁定、hotd0g 令牌导入诊断、导入 IPA 安装等修复\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0/LilaShift_Free_5.7.0_57000016_unsigned.ipa",
-          "size": 21108341
         }
       ]
     },
@@ -15502,12 +15502,19 @@
       "localizedDescription": "JESSI by Baconium",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/JESSI-icon.png",
       "tintColor": "#4A90E2",
-      "version": "1.1.2",
-      "versionDate": "2026-10-06T07:25:26Z",
+      "version": "1.2",
+      "versionDate": "2026-12-24T19:53:41Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.1.2/JESSI.ipa",
-      "size": 12168815,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/jessi-1.2-d8ac45e35ad9.ipa",
+      "size": 25403222,
       "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-24T19:53:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/jessi-1.2-d8ac45e35ad9.ipa",
+          "size": 25403222
+        },
         {
           "version": "1.1.2",
           "date": "2026-10-06T07:25:26Z",
@@ -15570,13 +15577,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Baconium/JESSI/releases/download/super-beta/JESSI-1.ipa",
           "size": 7931849
-        },
-        {
-          "version": "b4",
-          "date": "2026-02-10T06:21:33Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Baconium/JESSI/releases/download/b4/JESSI.ipa",
-          "size": 7823073
         }
       ]
     },
