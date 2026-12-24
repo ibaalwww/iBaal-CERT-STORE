@@ -7366,12 +7366,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "2010a6c3d6eed3947aabd18b08486d84bf7b70e9",
-      "versionDate": "2026-12-24T01:10:38Z",
+      "version": "a0d5bd5139e37e743b9176586a706e9d221d9111",
+      "versionDate": "2026-12-24T01:46:50Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2010a6c3d6eed3947aabd18b08486d84bf7b70e9-92423909fba1.tipa",
-      "size": 26053562,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a0d5bd5139e37e743b9176586a706e9d221d9111-d7def6614c7d.tipa",
+      "size": 26027570,
       "versions": [
+        {
+          "version": "a0d5bd5139e37e743b9176586a706e9d221d9111",
+          "date": "2026-12-24T01:46:50Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a0d5bd5139e37e743b9176586a706e9d221d9111-d7def6614c7d.tipa",
+          "size": 26027570
+        },
+        {
+          "version": "a0d5bd5139e37e743b9176586a706e9d221d9111",
+          "date": "2026-12-24T01:46:50Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a0d5bd5139e37e743b9176586a706e9d221d9111-696a2ae48da9.ipa",
+          "size": 25938028
+        },
         {
           "version": "2010a6c3d6eed3947aabd18b08486d84bf7b70e9",
           "date": "2026-12-24T01:10:38Z",
@@ -7427,20 +7441,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a6a53916f32fea031d94b2b6d1aa78ef6c68fb9a-7833d304a449.ipa",
           "size": 25905327
-        },
-        {
-          "version": "5b4ea00708d7822fee7d194bc00382ea56121ecb",
-          "date": "2026-12-23T23:12:34Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5b4ea00708d7822fee7d194bc00382ea56121ecb-26b0d847fe41.tipa",
-          "size": 25856410
-        },
-        {
-          "version": "5b4ea00708d7822fee7d194bc00382ea56121ecb",
-          "date": "2026-12-23T23:12:34Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5b4ea00708d7822fee7d194bc00382ea56121ecb-f9e922a7d9a7.ipa",
-          "size": 25766425
         }
       ]
     },
@@ -8486,12 +8486,19 @@
       "localizedDescription": "ZYX music which change your way listening and using music app",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.henrywizzrd.zyx-9262ab63c42b.png",
       "tintColor": "#007AFF",
-      "version": "ios-native-latest",
-      "versionDate": "2026-12-18T14:00:55Z",
+      "version": "1.5.0",
+      "versionDate": "2026-12-24T02:21:21Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
-      "size": 3617019,
+      "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
+      "size": 46669852,
       "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-24T02:21:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
+          "size": 46669852
+        },
         {
           "version": "ios-native-latest",
           "date": "2026-12-18T14:00:55Z",
@@ -8554,13 +8561,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.1.0/Zyx-unsigned.ipa",
           "size": 24693094
-        },
-        {
-          "version": "test-build-149",
-          "date": "2026-11-21T08:43:29Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-149/Zyx-unsigned.ipa",
-          "size": 24691230
         }
       ]
     },
