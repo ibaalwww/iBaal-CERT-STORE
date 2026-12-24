@@ -1698,12 +1698,19 @@
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kianuni-erosion-cn.png",
       "tintColor": "#007AFF",
-      "version": "1.0.14",
-      "versionDate": "2026-12-23T23:26:23Z",
-      "versionDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（使 Bundle ID 与证书描述文件内的 `App Group` 匹配）；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增「原生铃声与桌面布局快照」：支持导入音视频文件在端侧裁剪转码为 `.m4r` 并免电脑直写注册至系统铃声库（`/var/mobile/Media/iTunes_Control`），支持保存与切换多套带 `SHA-256` 校验的主屏幕图标排版快照（`IconState.plist`）；文件浏览新增 `/var/mobile/Media` 与 `/var/mobile/Library` 直达入口。\n- 新增「开屏广告 SDK 自动嗅探器」：扫描第三方应用与共享组中尚未收录的广告 SDK 目录与无扩展名图片/视频素材魔数，支持预览样本图后一键加入监控并锁死，支持导出/导入跨设备通用的规则 JSON。\n- 新增「深水区专清」模式（位于容器缓存清理内）：定向清理微信小程序离线包与视频号流缓存、Telegram 缓存流媒体、抖音/小红书/B 站/QQ 在线视频缓冲与 H5 离线热更包，硬编码跳过全部 SQLite/WCDB 聊天数据库、登录态与本地草稿箱。\n- 新增「Apple 智能准入联检与报告解读」：在手机端实测苹果 `gspe1-ssl/pep/gcc` 准入国家码、全局代理泄漏、ChatGPT 出口落点与 PCC 握手延迟，并支持纯离线解析 `Apple_Intelligence_Report.json` 区分 Apple PCC 云端与端侧推理记录。\n\n#### English\n- Added Direct Custom Ringtone Maker & Home-Screen Layout Snapshots: trims and encodes au",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.14/Erosion_v1.0.14_Bilingual.ipa",
-      "size": 7446197,
+      "version": "1.0.15",
+      "versionDate": "2026-12-24T00:21:18Z",
+      "versionDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（使 Bundle ID 与证书描述文件内的 `App Group` 匹配）；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增「液态玻璃与帧率浮窗」（位于外观与桌面定制）：支持免电脑开启全局原生 Metal 实时帧率与 GPU 显存监控浮窗（`MetalForceHudEnabled`），支持细粒度调节液态玻璃高光随动、外缘折射、玻璃 HDR 高亮、底部玻璃 Dock、锁屏时钟/按钮玻璃材质，以及关闭解锁飞入动画、桌面时钟秒针、状态栏返回角标与低电量打断弹窗（保留二进制 Plist 格式、首次 `SHA-256` 备份与原位刷盘校验）。\n- 调整容器标识符读取逻辑，支持解析 `iOS 27.2+` 的 `com.apple.containermanager.identity` 扩展属性，加速共享组与扩展容器扫描。\n\n#### English\n- Added Liquid Glass & Metal HUD Preferences Editor: enables Apple's native live Metal FPS & GPU memory overlay (`MetalForceHudEnabled`) on device, alongside curated toggles for Liquid Glass specular motion, outer refraction, HDR highlights, glass Dock, Lock-Screen glass clock/buttons, unlock fly-in animation, Clock icon second hand, status-bar back breadcrumbs, and low-ba",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
+      "size": 7478267,
       "versions": [
+        {
+          "version": "1.0.15",
+          "date": "2026-12-24T00:21:18Z",
+          "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（使 Bundle ID 与证书描述文件内的 `App Group` 匹配）；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增「液态玻璃与帧率浮窗」（位于外观与桌面定制）：支持免电脑开启全局原生 Metal 实时帧率与 GPU 显存监控浮窗（`MetalForceHudEnabled`），支持细粒度调节液态玻璃高光随动、外缘折射、玻璃 HDR 高亮、底部玻璃 Dock、锁屏时钟/按钮玻璃材质，以及关闭解锁飞入动画、桌面时钟秒针、状态栏返回角标与低电量打断弹窗（保留二进制 Plist 格式、首次 `SHA-256` 备份与原位刷盘校验）。\n- 调整容器标识符读取逻辑，支持解析 `iOS 27.2+` 的 `com.apple.containermanager.identity` 扩展属性，加速共享组与扩展容器扫描。\n\n#### English\n- Added Liquid Glass & Metal HUD Preferences Editor: enables Apple's native live Metal FPS & GPU memory overlay (`MetalForceHudEnabled`) on device, alongside curated toggles for Liquid Glass specular motion, outer refraction, HDR highlights, glass Dock, Lock-Screen glass clock/buttons, unlock fly-in animation, Clock icon second hand, status-bar back breadcrumbs, and low-ba",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
+          "size": 7478267
+        },
         {
           "version": "1.0.14",
           "date": "2026-12-23T23:26:23Z",
@@ -1766,13 +1773,6 @@
           "localizedDescription": "## Erosion-CN v1.0.6 (Build 31)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **General Splash Ad Blocker Whitelist & Manual Manager (`AdWhitelistStore` / `AdWhitelistManagerSheet`) / 去广告应用与路径通用白名单及手动管理面板** *(Thanks to [@appleoner](https://github.com/appleoner) for suggesting [#56](https://github.com/Kianuni/Erosion-CN/issues/56) / 感谢 [@appleoner](https://github.com/appleoner) 在 [#56](https://github.com/Kianuni/Erosion-CN/issues/56) 提出建议)*\n   - **Dedicated Whitelist Manager (`白名单`)**：Added top-bar & Overview card entry points supporting **manual `Bundle ID` / `AppGroup ID` entry**, **quick-picking from installed third-party containers**, **manual container subpath entry**, and one-tap deletion of rul",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa",
           "size": 6948787
-        },
-        {
-          "version": "1.0.5",
-          "date": "2026-11-17T23:33:43Z",
-          "localizedDescription": "## Erosion-CN v1.0.5 (Build 30)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Unresponsive \"Clean Selected\" in Container Cache Cleaner (`CacheCleanerView`) / 修复容器缓存「一键清理已选」不生效** *(Thanks to [@KindLin99](https://github.com/KindLin99) for reporting [#53](https://github.com/Kianuni/Erosion-CN/issues/53) / 感谢 [@KindLin99](https://github.com/KindLin99) 反馈 [#53](https://github.com/Kianuni/Erosion-CN/issues/53))*\n   - **Separated Button Styles in Overview Card**：Assigned `.borderless` to **Rescan** (`重新扫描`) and promoted **Clean Selected** (`一键清理已选`) to a full-width `.borderedProminent` button snapshotting targets prior to confirmation, eliminating SwiftUI `List` multi-button tap hijacking.\n   - **Pr",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.5/Erosion_v1.0.5_Bilingual.ipa",
-          "size": 6875541
         }
       ]
     },
@@ -7366,12 +7366,40 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "5b4ea00708d7822fee7d194bc00382ea56121ecb",
-      "versionDate": "2026-12-23T23:12:34Z",
+      "version": "7b4a8b403ec246c79b66767d5c8c9dcb03849f6b",
+      "versionDate": "2026-12-24T00:02:39Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5b4ea00708d7822fee7d194bc00382ea56121ecb-26b0d847fe41.tipa",
-      "size": 25856410,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-7b4a8b403ec246c79b66767d5c8c9dcb03849f6b-72d007850b8d.tipa",
+      "size": 26018979,
       "versions": [
+        {
+          "version": "7b4a8b403ec246c79b66767d5c8c9dcb03849f6b",
+          "date": "2026-12-24T00:02:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-7b4a8b403ec246c79b66767d5c8c9dcb03849f6b-72d007850b8d.tipa",
+          "size": 26018979
+        },
+        {
+          "version": "7b4a8b403ec246c79b66767d5c8c9dcb03849f6b",
+          "date": "2026-12-24T00:02:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-7b4a8b403ec246c79b66767d5c8c9dcb03849f6b-ade5ee189f9c.ipa",
+          "size": 25928089
+        },
+        {
+          "version": "a6a53916f32fea031d94b2b6d1aa78ef6c68fb9a",
+          "date": "2026-12-23T23:44:08Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a6a53916f32fea031d94b2b6d1aa78ef6c68fb9a-26261a19bbdc.tipa",
+          "size": 25995686
+        },
+        {
+          "version": "a6a53916f32fea031d94b2b6d1aa78ef6c68fb9a",
+          "date": "2026-12-23T23:44:08Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a6a53916f32fea031d94b2b6d1aa78ef6c68fb9a-7833d304a449.ipa",
+          "size": 25905327
+        },
         {
           "version": "5b4ea00708d7822fee7d194bc00382ea56121ecb",
           "date": "2026-12-23T23:12:34Z",
@@ -7413,34 +7441,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-290797b9249b.ipa",
           "size": 25531743
-        },
-        {
-          "version": "2ffd17bf57e91ae73160298ea8f666f4b5d1b339",
-          "date": "2026-12-22T00:11:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
-          "size": 20670750
-        },
-        {
-          "version": "2ffd17bf57e91ae73160298ea8f666f4b5d1b339",
-          "date": "2026-12-22T00:11:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-5474f6ca347b.tipa",
-          "size": 20756548
-        },
-        {
-          "version": "1.7.5",
-          "date": "2026-12-21T22:31:42Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.ipa",
-          "size": 25197182
-        },
-        {
-          "version": "1.7.5",
-          "date": "2026-12-21T22:31:41Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.5/iLoaderX.tipa",
-          "size": 25283297
         }
       ]
     },
