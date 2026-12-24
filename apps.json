@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.59.0",
-      "versionDate": "2026-12-24T20:05:42Z",
-      "versionDescription": "astral 0.59.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: warn about tables that all objects share and blocks a call takes (#1936)\n- addons: search, pins, real previews and longer split messages (#1932)\n- studio: bots that answer commands, buttons, menus and forms (#1920)\n- studio: let the simulated Discord feel a bad connection (#1924)\n- always-animate: pause while the phone is warm (#1935)\n- tools: run addon tests on the simulated phone (#1918)\n- addons: Campfire, the first bundle (#1928)\n- core: addon rules reach edits, posts, search, pins and previews (#1917)\n- web: send an addon to your phone from its page (#1902)\n- service: show the astral bot online in Discord (#1929)\n- tools: refuse Discord builds whose screen updates astral can't read (#1927)\n\n### Fixed\n\n- core: show addons the first message of very large accounts (#1934)\n- wire: show all addon tabs on two lines (#1931)\n- studio: start every try of the bug finder from the same Discord (#1923)\n- ",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.59.0/astral-0.59.0-slim.ipa",
-      "size": 80651660,
+      "version": "0.60.0",
+      "versionDate": "2026-12-24T21:40:38Z",
+      "versionDescription": "astral 0.60.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- web: browse bundles and build them in the studio (#1945)\n- tools: find symbols, calls, uses and folds in the editors (#1938)\n- tools: check the examples in the docs and above functions (#1937)\n- core: number formats in text templates, match as a value and clearer errors (#1933)\n- studio: undo and history for code and flow, remix any marketplace addon (#1940)\n- addons: chuck Fair Dinkum on the barbie, the full Aussie bundle (#1939)\n\n### Fixed\n\n- core: keep bundle themes through restore and sync, and stop false bundle parts (#1951)\n- tools: typing a parameter for the first time is not a break (#1950)\n- tools: size packs by their LFS pointers (#1949)\n- catalog: offer Fair Dinkum without its outline and find every signed state (#1944)\n- core: count the new template and match syntax to addon API 0.23.0 (#1943)\n- ci: publish main's newest signed catalog and re-sign addons after a compiler change (#1942)\n- addo",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.60.0/astral-0.60.0-slim.ipa",
+      "size": 80656465,
       "versions": [
+        {
+          "version": "0.60.0",
+          "date": "2026-12-24T21:40:38Z",
+          "localizedDescription": "astral 0.60.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- web: browse bundles and build them in the studio (#1945)\n- tools: find symbols, calls, uses and folds in the editors (#1938)\n- tools: check the examples in the docs and above functions (#1937)\n- core: number formats in text templates, match as a value and clearer errors (#1933)\n- studio: undo and history for code and flow, remix any marketplace addon (#1940)\n- addons: chuck Fair Dinkum on the barbie, the full Aussie bundle (#1939)\n\n### Fixed\n\n- core: keep bundle themes through restore and sync, and stop false bundle parts (#1951)\n- tools: typing a parameter for the first time is not a break (#1950)\n- tools: size packs by their LFS pointers (#1949)\n- catalog: offer Fair Dinkum without its outline and find every signed state (#1944)\n- core: count the new template and match syntax to addon API 0.23.0 (#1943)\n- ci: publish main's newest signed catalog and re-sign addons after a compiler change (#1942)\n- addo",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.60.0/astral-0.60.0-slim.ipa",
+          "size": 80656465
+        },
         {
           "version": "0.59.0",
           "date": "2026-12-24T20:05:42Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.52.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- updates: build an update only from a recipe the release signed (#1821)\n- android: offer to open Discord links in the patched app again (#1810)\n- web: show how to install astral on Android (#1808)\n\n### Fixed\n\n- ci: share only CLI builds the CI images can run (#1826)\n- docs: link to the troubleshooting page's real address (#1822)\n- themes: keep the dark and light colours of an imported css theme apart (#1814)\n- core: update sound packs and share setups with more than 64 addons (#1813)\n- core: tie installed plugins to their signer and warn before a takeover (#1809)\n- core: keep list methods, gaps and names in the Lua engine (#1806)\n- core: never read a missing addon list as addons you removed (#1805)\n- core: keep a held request's answer when another addon stops (#1801)\n- android: sign the module with a fixed key, so uninstall the old module once to update (#1803)\n- ios: list the extensions' permissions in t",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.52.0/astral-0.52.0-slim.ipa",
           "size": 80215858
-        },
-        {
-          "version": "0.51.0",
-          "date": "2026-12-24T03:22:34Z",
-          "localizedDescription": "astral 0.51.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: generate the service's TypeScript types from Rust (#1797)\n- studio: generate the engine's TypeScript types from Rust (#1789)\n\n### Fixed\n\n- site: publish the new app sources where the proxy forwards them (#1799)\n- web: keep Cloudflare from serving an old studio service worker (#1796)\n- service: let the studio read install counts and ratings (#1793)\n- ios: let Discord reopen a menu that a plugin closed (#1792)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.51.0/astral-0.51.0-slim.ipa",
-          "size": 80064876
         }
       ]
     },
@@ -718,16 +718,16 @@
       "tintColor": "#007AFF",
       "version": "2.7.0",
       "versionDate": "2026-12-24T11:56:48Z",
-      "versionDescription": "## v2.7.0: Sign-in works again and no VPN mode\n\n### Fixed\n- **Error -29004 at sign-in**, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n- **HTTP 503 through jkcoxson's anisette servers.**\n- **A wrong pairing code** no longer stops the install: tap \"Pair with SideInstaller\" again for a new one, up to five tries. A right code is no longer refused now and then either.\n- **Re-signing SideInstaller with your own certificate could delete your IPAs** (2.6.0).\n- **An IPA can no longer reach files outside its own app.** A link hidden in one could overwrite SideInstaller's own files, such as the pairing file, or send along others.\n- **A pairing file the iPhone refuses** is now reported right away, instead of starting a new pairing by itself.\n- Pairing works on a Wi-Fi that gives no IPv4 a",
+      "versionDescription": "## v2.7.0: Sign-in works again and no VPN mode\n\n### Fixed\n- **Error -29004 at sign-in**, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n- **HTTP 503 through jkcoxson's anisette servers.**\n- **A wrong pairing code** no longer stops the install: tap \"Pair with SideInstaller\" again for a new one, up to five tries. A right code is no longer refused now and then either.\n- **Re-signing SideInstaller with your own certificate could delete your IPAs** (2.6.0).\n- **An IPA can no longer reach files outside its own app.** A link hidden in one could overwrite SideInstaller's own files, such as the pairing file, or send along others.\n- **An IPA or tweak with a malformed executable no longer crashes SideInstaller.** Neither does a malformed answer while it connects to the iPhone.\n- **A pairin",
       "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
-      "size": 13490200,
+      "size": 13499342,
       "versions": [
         {
           "version": "2.7.0",
           "date": "2026-12-24T11:56:48Z",
-          "localizedDescription": "## v2.7.0: Sign-in works again and no VPN mode\n\n### Fixed\n- **Error -29004 at sign-in**, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n- **HTTP 503 through jkcoxson's anisette servers.**\n- **A wrong pairing code** no longer stops the install: tap \"Pair with SideInstaller\" again for a new one, up to five tries. A right code is no longer refused now and then either.\n- **Re-signing SideInstaller with your own certificate could delete your IPAs** (2.6.0).\n- **An IPA can no longer reach files outside its own app.** A link hidden in one could overwrite SideInstaller's own files, such as the pairing file, or send along others.\n- **A pairing file the iPhone refuses** is now reported right away, instead of starting a new pairing by itself.\n- Pairing works on a Wi-Fi that gives no IPv4 a",
+          "localizedDescription": "## v2.7.0: Sign-in works again and no VPN mode\n\n### Fixed\n- **Error -29004 at sign-in**, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n- **HTTP 503 through jkcoxson's anisette servers.**\n- **A wrong pairing code** no longer stops the install: tap \"Pair with SideInstaller\" again for a new one, up to five tries. A right code is no longer refused now and then either.\n- **Re-signing SideInstaller with your own certificate could delete your IPAs** (2.6.0).\n- **An IPA can no longer reach files outside its own app.** A link hidden in one could overwrite SideInstaller's own files, such as the pairing file, or send along others.\n- **An IPA or tweak with a malformed executable no longer crashes SideInstaller.** Neither does a malformed answer while it connects to the iPhone.\n- **A pairin",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
-          "size": 13490200
+          "size": 13499342
         },
         {
           "version": "2.6.0",
