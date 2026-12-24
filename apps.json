@@ -8486,12 +8486,19 @@
       "localizedDescription": "ZYX music which change your way listening and using music app",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.henrywizzrd.zyx-9262ab63c42b.png",
       "tintColor": "#007AFF",
-      "version": "1.5.0",
-      "versionDate": "2026-12-24T02:21:21Z",
+      "version": "test-build-695",
+      "versionDate": "2026-12-24T02:47:28Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
-      "size": 46669852,
+      "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-695/Zyx-unsigned.ipa",
+      "size": 46669849,
       "versions": [
+        {
+          "version": "test-build-695",
+          "date": "2026-12-24T02:47:28Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-695/Zyx-unsigned.ipa",
+          "size": 46669849
+        },
         {
           "version": "1.5.0",
           "date": "2026-12-24T02:21:21Z",
@@ -8554,13 +8561,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.1.1/Zyx-unsigned.ipa",
           "size": 24691302
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-11-21T16:03:01Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.1.0/Zyx-unsigned.ipa",
-          "size": 24693094
         }
       ]
     },
