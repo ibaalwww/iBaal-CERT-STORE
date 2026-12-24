@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.50.0",
-      "versionDate": "2026-12-24T01:36:42Z",
-      "versionDescription": "astral 0.50.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: keep work the user started running in the background (#1788)\n- core: let slow draw callbacks finish after the frame (#1786)\n\n### Fixed\n\n- studio: start the simulated phone again (#1790)\n\n### Faster\n\n- lua: free dead objects at once (#1791)\n\n4 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.50.0/astral-0.50.0-slim.ipa",
-      "size": 80064559,
+      "version": "0.51.0",
+      "versionDate": "2026-12-24T03:22:34Z",
+      "versionDescription": "astral 0.51.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: generate the service's TypeScript types from Rust (#1797)\n- studio: generate the engine's TypeScript types from Rust (#1789)\n\n### Fixed\n\n- site: publish the new app sources where the proxy forwards them (#1799)\n- web: keep Cloudflare from serving an old studio service worker (#1796)\n- service: let the studio read install counts and ratings (#1793)\n- ios: let Discord reopen a menu that a plugin closed (#1792)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.51.0/astral-0.51.0-slim.ipa",
+      "size": 80064876,
       "versions": [
+        {
+          "version": "0.51.0",
+          "date": "2026-12-24T03:22:34Z",
+          "localizedDescription": "astral 0.51.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: generate the service's TypeScript types from Rust (#1797)\n- studio: generate the engine's TypeScript types from Rust (#1789)\n\n### Fixed\n\n- site: publish the new app sources where the proxy forwards them (#1799)\n- web: keep Cloudflare from serving an old studio service worker (#1796)\n- service: let the studio read install counts and ratings (#1793)\n- ios: let Discord reopen a menu that a plugin closed (#1792)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.51.0/astral-0.51.0-slim.ipa",
+          "size": 80064876
+        },
         {
           "version": "0.50.0",
           "date": "2026-12-24T01:36:42Z",
@@ -489,13 +496,6 @@
           "localizedDescription": "astral 0.44.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: run plugins on the Rust VM on both phones (#1693)\n\n### Fixed\n\n- pluto: give math.random a fresh seed on every launch (#1694)\n\n### Faster\n\n- lua: stop holding the plugin lock through launch (#1692)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.44.0/astral-0.44.0-slim.ipa",
           "size": 86232131
-        },
-        {
-          "version": "0.43.0",
-          "date": "2026-12-23T07:41:13Z",
-          "localizedDescription": "astral 0.43.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- pluto: show the source line in syntax errors (#1690)\n- pluto-vm: limit memory and finalize userdata (#1689)\n\n### Faster\n\n- pluto: speed up the Rust VM's collector, strings and host fields (#1691)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.43.0/astral-0.43.0-slim.ipa",
-          "size": 86209822
         }
       ]
     },
@@ -1251,8 +1251,8 @@
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
-      "subtitle": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device p",
-      "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "subtitle": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device pre",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-gestaltx.png",
       "tintColor": "#007AFF",
       "version": "1.2.4",
@@ -3269,17 +3269,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-23T05:45:01Z",
-      "versionDescription": "* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linu",
+      "versionDate": "2026-12-24T03:01:28Z",
+      "versionDescription": "* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n*",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 30779998,
+      "size": 30842724,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-23T05:45:01Z",
-          "localizedDescription": "* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n* Fix crash on Linux system shutdown\n* Add 15 Linu",
+          "date": "2026-12-24T03:01:28Z",
+          "localizedDescription": "* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O build\n* Adopt direct virtio-net networking from SwiptermKit\n* Adopt native Mach-O kernel builds from SwiptermKit\n* Fix missing toolbar during container installation\n* Document Swipterm’s removal from the App Store\n* Add USB/IP device management and sharing\n* Disable App Store and TestFlight uploads in CI\n* Add spaces between Chinese and Latin text in Chinese localizations\n* Block connections to lockdownd and remotepairingd in App Store builds\n* Restore location features in App Store builds\n* We are now on the App Store 🥰\n*",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 30779998
+          "size": 30842724
         },
         {
           "version": "0.1.1",
