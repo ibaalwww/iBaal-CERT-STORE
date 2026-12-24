@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.53.0",
-      "versionDate": "2026-12-24T07:28:43Z",
-      "versionDescription": "astral 0.53.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: report, hide and answer addon reviews (#1838)\n- addons: retry failed lookups, keep unchecked messages unsent and use the message hook (#1832)\n- sdk: give addons one hook for sent, received and older messages (#1819)\n- sdk: add a shared lookup that groups, retries and remembers requests (#1816)\n- core: let addons keep a message unsent when their hook fails (#1804)\n\n### Fixed\n\n- core: read and write addresses, bitmaps and XML text correctly (#1820)\n- tools: tell plugins when the simulated phone is turned or folded (#1831)\n- tools: make the simulated Discord refuse what the real one refuses (#1830)\n- core: build again and limit patterns matched outside a plugin (#1828)\n- core: charge work inside built-in functions to the plugin's budget (#1818)\n- core: name the background task a crash happened in (#1823)\n- core: keep device secrets out of backups and ask before trusting their sources (#1807)\n\n### Fast",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.53.0/astral-0.53.0-slim.ipa",
-      "size": 80270608,
+      "version": "0.54.0",
+      "versionDate": "2026-12-24T08:50:52Z",
+      "versionDescription": "astral 0.54.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: nested match shapes, blocks after calls, record copies and editor completion (#1842)\n- core: keep, sync and share several themes of your own (#1834)\n- tools: connect an Android phone to the studio over USB (#1840)\n- core: list the devices signed in to astral sync and sign them out (#1835)\n- tools: use the studio's phone with the keyboard and screen readers (#1839)\n- core: show which version fixes a crash (#1836)\n\n### Fixed\n\n- web: build the studio engine for every deploy (#1851)\n- core: hide the links row once Android opens Discord links here (#1852)\n- tools: find every screen element name in a Discord build and hold one that lost a used name (#1841)\n\n### Faster\n\n- core: open settings links as soon as each screen is there (#1837)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.54.0/astral-0.54.0-slim.ipa",
+      "size": 80314397,
       "versions": [
+        {
+          "version": "0.54.0",
+          "date": "2026-12-24T08:50:52Z",
+          "localizedDescription": "astral 0.54.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: nested match shapes, blocks after calls, record copies and editor completion (#1842)\n- core: keep, sync and share several themes of your own (#1834)\n- tools: connect an Android phone to the studio over USB (#1840)\n- core: list the devices signed in to astral sync and sign them out (#1835)\n- tools: use the studio's phone with the keyboard and screen readers (#1839)\n- core: show which version fixes a crash (#1836)\n\n### Fixed\n\n- web: build the studio engine for every deploy (#1851)\n- core: hide the links row once Android opens Discord links here (#1852)\n- tools: find every screen element name in a Discord build and hold one that lost a used name (#1841)\n\n### Faster\n\n- core: open settings links as soon as each screen is there (#1837)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.54.0/astral-0.54.0-slim.ipa",
+          "size": 80314397
+        },
         {
           "version": "0.53.0",
           "date": "2026-12-24T07:28:43Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.46.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: paint the phone in Rust (#1710)\n\n### Fixed\n\n- web: answer the deploy script's health check (#1709)\n- vscode: keep the defer and try grammar in its TOML source (#1708)\n- web: let the server's start command find migrate.js (#1706)\n\n### Faster\n\n- lua: take the plugin lock once per plugin in every event (#1707)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.46.0/astral-0.46.0-slim.ipa",
           "size": 86243818
-        },
-        {
-          "version": "0.45.0",
-          "date": "2026-12-23T11:57:53Z",
-          "localizedDescription": "astral 0.45.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: defer blocks and try calls (#1705)\n\n### Fixed\n\n- custom-rpc: ignore application IDs that are not numbers (#1704)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.45.0/astral-0.45.0-slim.ipa",
-          "size": 86243015
         }
       ]
     },
@@ -630,12 +630,19 @@
       "localizedDescription": "紫序 LilaShift · iPhone 和 iPad 的开源工具箱。制作壁纸和启动图、检查 IPA 签名、诊断网络、备份与恢复配置。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.0.0-60000009",
-      "versionDate": "2026-12-23T10:07:28Z",
-      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000009）正式版\n\n## 本版变更\n\n- **全源码严格审计一轮**：逐模块与上游原版对照，共修复 60 多项差异；新增守护测试与本地全量检查均已通过，审计报告随项目档案留存。\n- **应用容器管理改走正确路线**：此前容器根目录能列出 368 个条目、却进不去每个容器读元数据，名单最终只剩紫序自己——根因是令牌只覆盖根目录这一层。本版名单以系统应用清单为准，再用核心通道逐个容器授权访问、逐个回读验证，失败原因具名显示；真清缓存与开屏广告名单同源受益。\n- **核心读写与上游对齐 8 项**：获取路径恢复上游分发、沙盒令牌改走上游消费方式、写租约拆分并同租约提交、可写判定改文件级试开仲裁等，逐项与 GestaltX 原版比对后修正。\n- **Facet 修复 22 项**：删除两处假授权、钱包不再写坏文件、角标回读校验后才删快照、提示音回滚名单修正、符号链接只解除链接本体、逐工具独立探针等。\n- **网络修复 11 项**：EMP 校验和与重放窗口、VMess 参数消费、Clash 转换补齐、Hysteria v1 具名提示、订阅校验修正、配额提醒计数持久化等。\n- **美化恢复**：玻璃材质与透明度、背景三层恢复到此前实测通过版本的数值，并去掉逐卡合成开销（同为卡顿嫌疑之一）。\n- **接线修复**：健康后台同步的假开关改为失败回滚开关与界面状态、壁纸目录开关改为即时落盘；纯说明小字按口径清理，风险警告与功能性披露保留。\n\n## 如实说明\n\n- 本版**未经真机实测**，容器枚举、核心读写、冷重启持久性与 Facet 各工具的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000008）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000009)\n\n- Full-source strict audit: every module compared line by line against its upstream original, with 60+ discrepancies fixed; new guard tests and the local full check suite ",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000009/LilaShift_Full_6.0.0_60000009_resign.ipa",
-      "size": 34642343,
+      "version": "6.0.0-60000011",
+      "versionDate": "2026-12-24T08:36:18Z",
+      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000011）正式版\n\n## 本版变更\n\n- **修复美化目录误报「系统封堵」**：目录页的探针测了一条没有任何功能实际会走的路径，它在 iOS 27.3.1 上失败，就把微信液态玻璃、液态玻璃定制、Duo 全屏适配、状态栏、自定义图标、应用角标、桌面预设、在线图标主题一并标成已封堵——实际上点进去能正常修改。本版改为各功能按自己的通道分别实测（玻璃与 Facet 类走授权实测、容器类走容器实测），测到可用就放行；首页检测卡的「容器」标记也改读容器通道的实测结果。\n- **修复应用声音库入口被假门禁用**：入口原先只看系统构建号就置灰并显示封堵指引，但声音库实际走核心通道分发、与构建号无关，页面自身会逐个应用测可用性；假门已拆除。\n- **修复系统设置页（锁屏文字）永远不可用**：该页的访问层原先没有接通真实通道，任何系统上都读不到、写不了；本版接回核心通道的真实获取路径。\n- **修复 VPN 约 20 分钟自动断开**：隧道核心的内存预算贴得太近扩展的系统上限，活跃使用一段时间后进程被系统杀掉、VPN 开关随之关闭且不自恢复；本版把堆上限由 42MB 收紧到 32MB、回收更积极，给运行时与缓冲留足余量。\n- **测试**：全量自动化测试通过（单元 1884 项、界面 16 项，0 失败），本地守护套件全绿；打包产物经拆包复验（版本、包名、系统组与 mach-lookup 声明、隧道扩展、HealthKit 均在包内）。\n\n## 如实说明\n\n- 本版**未经真机实测**，美化各功能、VPN 长时连接、锁屏文字与核心读写的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000009）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000011)\n\n- Fixed false \"system blocked\" verdicts in the beautify catalog: the catalog probed a path no feature actually opens, and its failure on iOS 27.3.1 stamped WeChat liquid glass",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000011/LilaShift_Full_6.0.0_60000011_resign.ipa",
+      "size": 34966280,
       "versions": [
+        {
+          "version": "6.0.0-60000011",
+          "date": "2026-12-24T08:36:18Z",
+          "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000011）正式版\n\n## 本版变更\n\n- **修复美化目录误报「系统封堵」**：目录页的探针测了一条没有任何功能实际会走的路径，它在 iOS 27.3.1 上失败，就把微信液态玻璃、液态玻璃定制、Duo 全屏适配、状态栏、自定义图标、应用角标、桌面预设、在线图标主题一并标成已封堵——实际上点进去能正常修改。本版改为各功能按自己的通道分别实测（玻璃与 Facet 类走授权实测、容器类走容器实测），测到可用就放行；首页检测卡的「容器」标记也改读容器通道的实测结果。\n- **修复应用声音库入口被假门禁用**：入口原先只看系统构建号就置灰并显示封堵指引，但声音库实际走核心通道分发、与构建号无关，页面自身会逐个应用测可用性；假门已拆除。\n- **修复系统设置页（锁屏文字）永远不可用**：该页的访问层原先没有接通真实通道，任何系统上都读不到、写不了；本版接回核心通道的真实获取路径。\n- **修复 VPN 约 20 分钟自动断开**：隧道核心的内存预算贴得太近扩展的系统上限，活跃使用一段时间后进程被系统杀掉、VPN 开关随之关闭且不自恢复；本版把堆上限由 42MB 收紧到 32MB、回收更积极，给运行时与缓冲留足余量。\n- **测试**：全量自动化测试通过（单元 1884 项、界面 16 项，0 失败），本地守护套件全绿；打包产物经拆包复验（版本、包名、系统组与 mach-lookup 声明、隧道扩展、HealthKit 均在包内）。\n\n## 如实说明\n\n- 本版**未经真机实测**，美化各功能、VPN 长时连接、锁屏文字与核心读写的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000009）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000011)\n\n- Fixed false \"system blocked\" verdicts in the beautify catalog: the catalog probed a path no feature actually opens, and its failure on iOS 27.3.1 stamped WeChat liquid glass",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000011/LilaShift_Full_6.0.0_60000011_resign.ipa",
+          "size": 34966280
+        },
         {
           "version": "6.0.0-60000009",
           "date": "2026-12-23T10:07:28Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "# 紫序 LilaShift 5.7.0 正式版（Build 57000016）\n\n已通过真机验收。\n\n## 下载选择\n- **Full 版（主推）**：含 VPN 隧道，功能完整；需带 packet-tunnel 权限的证书签名。随机包名证书使用 Facet 时，按说明装助手生成 blobswap 令牌后贴入。\n- **Free 版**：无 VPN 隧道，适合免费 Apple ID 签名；可给其他 App 签名续签，紫序自身续签受免费账号权限限制。\n\n## 本版更新\n- Native 风格界面重构，主页功能重新排序归类，新功能全部放到主页\n- Apple ID 签名、证书导入、自动续签与到期提醒\n- 内置 VPN 连接：订阅、节点、扫码导入；VPN 保活与连接竞态修复\n- Facet：状态栏、自定义图标、角标、钱包卡面、重新整理 SpringBoard\n- 微信液态玻璃、Siri 大模型一键配置（默认 gpt-6-astra）\n- 新增：系统铃声导入、应用容器管理、真清缓存、相机专业开关、Metal 性能 HUD、时钟秒针冻结、应用数据迁移、重复文件查找、Wi-Fi 文件分享\n- 简体中文锁定、hotd0g 令牌导入诊断、导入 IPA 安装等修复\n\n## 兼容与签名\n- 最低 iOS 26.0；核心功能最佳范围 iOS 27.0–27.2.1。\n- IPA 未签名，需自行签名安装。\n- SHA-256 见附件 SHA256SUMS。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0/LilaShift_Free_5.7.0_57000016_unsigned.ipa",
           "size": 21108341
-        },
-        {
-          "version": "5.7.0-beta.57000011",
-          "date": "2026-12-18T22:16:21Z",
-          "localizedDescription": "紫序 LilaShift 5.7.0 测试版 RC（Build 57000011，Full 版）\n\n测试版，未真机验收通过，不替代正式版 5.6.0。\n\n本版：Apple ID 登录、VPN、主页新功能重排（Facet 四项上主页）等修复尝试。\n已知问题：界面繁体未修好；导入 IPA 签名安装可能报未知错误。57000012 修复中。\n\n证书要求：Full 版含 VPN 隧道，需带 packet-tunnel 权限的证书签名；随机包名证书须改包名签名，Facet 须另装助手贴 blobswap 令牌；免费 Apple ID 请用 Free 版（本 RC 仅 Full）。\n\nSHA-256: 883e558c29ce193100a3342ea04e9ef29cc451b036658cabf8f5ec95c6911add",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.7.0-beta.57000011/LilaShift_Full_5.7.0_57000011_unsigned.ipa",
-          "size": 29754767
         }
       ]
     },
@@ -1705,12 +1705,19 @@
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kianuni-erosion-cn.png",
       "tintColor": "#007AFF",
-      "version": "1.0.18",
-      "versionDate": "2026-12-24T07:12:16Z",
-      "versionDescription": "## Erosion-CN v1.0.18 (Build 43)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）因相册扩展沙盒限制报 `无法与帮助程序通信` 的问题：参照上游 `jailbreakdotparty/Erosion` 改为使用应用本地载体目录书签置换授权（兼容独立侧载与 `LiveContainer`），并将相册通道收回到仅处理 `Media` 与 `Containers`（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)，感谢 [@yangsijianjian](https://github.com/yangsijianjian)、[@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen)、[@haylnClEL](https://github.com/haylnClEL) 与 [@986138497](https://github.com/986138497) 反馈）。\n- 修了 `iOS 27.3+` 在未勾选「使用证书 Bundle ID」（缺少 `Siri` 权限）时进入修改页，C/ObjC 初始化异常分支对字符串误调 `localizedDescription` 引发的闪退问题（[#126](https://github.com/Kianuni/Erosion-CN/issues/126)，感谢 [@maple1314who](https://github.com/maple1314who) 提供崩溃日志）。\n- 调整 `VoiceShortcuts` 连接中断（`NSCocoaErrorDomain 4097`）为即时唤醒失败并熔断批量容器扫描（退出页面同步自动停扫，不再阻塞 `Mobil",
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.18/Erosion_v1.0.18_Bilingual.ipa",
-      "size": 7494644,
+      "version": "1.0.19",
+      "versionDate": "2026-12-24T08:36:10Z",
+      "versionDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Updated `/var/mobile/Library` fallback handling to skip redundant 10-second full-disk scans on failure.\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.19_Bilingual",
+      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+      "size": 7494917,
       "versions": [
+        {
+          "version": "1.0.19",
+          "date": "2026-12-24T08:36:10Z",
+          "localizedDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Updated `/var/mobile/Library` fallback handling to skip redundant 10-second full-disk scans on failure.\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.19_Bilingual",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917
+        },
         {
           "version": "1.0.18",
           "date": "2026-12-24T07:12:16Z",
@@ -1773,13 +1780,6 @@
           "localizedDescription": "## Erosion-CN v1.0.10 (Build 35)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Major File Manager Performance Optimization for Large (10,000+ File) Directories / 大幅优化文件管理器在万级海量文件目录下的加载、滚动与多选流畅度** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75))*\n   - **Cancellable Fast Enumeration & Instant Back Navigation / 单次 `lstat` 极速扫描与中途秒退**：Replaced per-file `DateFormatter` allocations and main-thread sorting with cancellable POSIX `opendir`/`readdir` + `lstat` scanning and off-main-thread sorting/filtering — tapping **Back** mid-load cancels immediately without freezing UI navigation.\n   - **Zero File-Body Disk I/O During Scrolling / 消除滚动期",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
           "size": 7106333
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-12-12T13:21:44Z",
-          "localizedDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-          "size": 7088180
         }
       ]
     },
@@ -2676,12 +2676,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.3.0",
-      "versionDate": "2026-12-22T09:21:21Z",
-      "versionDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-      "size": 70074513,
+      "version": "3.3.1",
+      "versionDate": "2026-12-24T08:52:22Z",
+      "versionDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+      "size": 70117452,
       "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-24T08:52:22Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "size": 70117452
+        },
         {
           "version": "3.3.0",
           "date": "2026-12-22T09:21:21Z",
@@ -2744,13 +2751,6 @@
           "localizedDescription": "```js\r\n\r\n1.新增：新增一些交互动画\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23a449da-3b7e-44e6-8611-aad485cc757d\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b8224b9c-e8ae-45c5-9c3a-128f7355f0b6\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
           "size": 75436904
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-12-17T12:59:40Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1f67080f-f0ad-4303-af68-0e32430a76eb\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
-          "size": 75207197
         }
       ]
     },
