@@ -7366,12 +7366,40 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "7b4a8b403ec246c79b66767d5c8c9dcb03849f6b",
-      "versionDate": "2026-12-24T00:02:39Z",
+      "version": "2010a6c3d6eed3947aabd18b08486d84bf7b70e9",
+      "versionDate": "2026-12-24T01:10:38Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-7b4a8b403ec246c79b66767d5c8c9dcb03849f6b-72d007850b8d.tipa",
-      "size": 26018979,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2010a6c3d6eed3947aabd18b08486d84bf7b70e9-92423909fba1.tipa",
+      "size": 26053562,
       "versions": [
+        {
+          "version": "2010a6c3d6eed3947aabd18b08486d84bf7b70e9",
+          "date": "2026-12-24T01:10:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2010a6c3d6eed3947aabd18b08486d84bf7b70e9-92423909fba1.tipa",
+          "size": 26053562
+        },
+        {
+          "version": "2010a6c3d6eed3947aabd18b08486d84bf7b70e9",
+          "date": "2026-12-24T01:10:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2010a6c3d6eed3947aabd18b08486d84bf7b70e9-1d547ce6936e.ipa",
+          "size": 25962782
+        },
+        {
+          "version": "a9e7823c610e3f98c395e34998467f24d6aaa81f",
+          "date": "2026-12-24T00:25:52Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a9e7823c610e3f98c395e34998467f24d6aaa81f-b0ef2301e800.tipa",
+          "size": 26062877
+        },
+        {
+          "version": "a9e7823c610e3f98c395e34998467f24d6aaa81f",
+          "date": "2026-12-24T00:25:52Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a9e7823c610e3f98c395e34998467f24d6aaa81f-705f316ed54a.ipa",
+          "size": 25971851
+        },
         {
           "version": "7b4a8b403ec246c79b66767d5c8c9dcb03849f6b",
           "date": "2026-12-24T00:02:39Z",
@@ -7413,34 +7441,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5b4ea00708d7822fee7d194bc00382ea56121ecb-f9e922a7d9a7.ipa",
           "size": 25766425
-        },
-        {
-          "version": "1.7.6",
-          "date": "2026-12-23T17:33:53Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
-          "size": 25531745
-        },
-        {
-          "version": "1.7.6",
-          "date": "2026-12-23T17:33:53Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.tipa",
-          "size": 25619950
-        },
-        {
-          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
-          "date": "2026-12-23T14:32:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-2137bb4d2c85.tipa",
-          "size": 25619947
-        },
-        {
-          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
-          "date": "2026-12-23T14:32:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-290797b9249b.ipa",
-          "size": 25531743
         }
       ]
     },
