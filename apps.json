@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.55.0",
-      "versionDate": "2026-12-24T10:29:27Z",
-      "versionDescription": "astral 0.55.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- addons: find places by what is near, redraw less and keep originals (#1861)\n- sdk: let addons lay changes over a message and keep the original (#1855)\n- sdk: let addons describe where an element is instead of counting steps (#1854)\n- lua: wait inside metamethods, pcall and closing handlers (#1849)\n- lua: tell addons why Discord ignores a dispatched event (#1843)\n\n### Fixed\n\n- lua: open no second permission sheet while an answer is being saved (#1862)\n- core: keep a sent message's time inside its bubble (#1857)\n- core: use singular words and name this device in settings (#1856)\n\n### Faster\n\n- core: let addons redraw only one message, user or channel (#1850)\n\n5 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.55.0/astral-0.55.0-slim.ipa",
-      "size": 80360250,
+      "version": "0.55.1",
+      "versionDate": "2026-12-24T11:55:21Z",
+      "versionDescription": "astral 0.55.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- ci: run the tagged-pointer tests one process each (#1864)\n\n6 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.55.1/astral-0.55.1-slim.ipa",
+      "size": 80360307,
       "versions": [
+        {
+          "version": "0.55.1",
+          "date": "2026-12-24T11:55:21Z",
+          "localizedDescription": "astral 0.55.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- ci: run the tagged-pointer tests one process each (#1864)\n\n6 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.55.1/astral-0.55.1-slim.ipa",
+          "size": 80360307
+        },
         {
           "version": "0.55.0",
           "date": "2026-12-24T10:29:27Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.48.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- sdk: read motion, take photos and record audio (#1719)\n- pluto: check table shapes with record declarations (#1716)\n- studio: find plugin bugs automatically (#1714)\n- tools: screenshot the simulated phone without a browser (#1713)\n\n9 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.48.0/astral-0.48.0-slim.ipa",
           "size": 86270831
-        },
-        {
-          "version": "0.47.0",
-          "date": "2026-12-23T14:05:02Z",
-          "localizedDescription": "astral 0.47.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: pull the phone's screen apart in 3D (#1712)\n- addons: plugins list the hosts they reach (#1711)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.47.0/astral-0.47.0-slim.ipa",
-          "size": 86245301
         }
       ]
     },
@@ -716,12 +716,19 @@
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/frizzlem-sideinstaller.png",
       "tintColor": "#007AFF",
-      "version": "2.6.0",
-      "versionDate": "2026-12-20T18:52:22Z",
-      "versionDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
-      "size": 13030842,
+      "version": "2.7.0",
+      "versionDate": "2026-12-24T11:56:48Z",
+      "versionDescription": "## v2.7.0: Sign-in works again and no VPN mode\r\n\r\n### Fixed\r\n- **Error -29004 at sign-in**, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\r\n- **HTTP 503 through jkcoxson's anisette servers.**\r\n- **A wrong pairing code** no longer stops the install: tap \"Pair with SideInstaller\" again for a new one, up to five tries. A right code is no longer refused now and then either.\r\n- **Re-signing SideInstaller with your own certificate could delete your IPAs** (2.6.0).\r\n- Pairing works on a Wi-Fi that gives no IPv4 address.\r\n- SideStore isn't installed with a certificate that can't run it (\"App Group Container Inaccessible\").\r\n- An app that needs a newer iOS stops before it's signed, and installs leave no unpacked copies behind.\r\n\r\n### Added\r\n- **No VPN with a pairing file made on a comput",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+      "size": 13479664,
       "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-24T11:56:48Z",
+          "localizedDescription": "## v2.7.0: Sign-in works again and no VPN mode\r\n\r\n### Fixed\r\n- **Error -29004 at sign-in**, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\r\n- **HTTP 503 through jkcoxson's anisette servers.**\r\n- **A wrong pairing code** no longer stops the install: tap \"Pair with SideInstaller\" again for a new one, up to five tries. A right code is no longer refused now and then either.\r\n- **Re-signing SideInstaller with your own certificate could delete your IPAs** (2.6.0).\r\n- Pairing works on a Wi-Fi that gives no IPv4 address.\r\n- SideStore isn't installed with a certificate that can't run it (\"App Group Container Inaccessible\").\r\n- An app that needs a newer iOS stops before it's signed, and installs leave no unpacked copies behind.\r\n\r\n### Added\r\n- **No VPN with a pairing file made on a comput",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
+          "size": 13479664
+        },
         {
           "version": "2.6.0",
           "date": "2026-12-20T18:52:22Z",
@@ -784,13 +791,6 @@
           "localizedDescription": "### Added\n- **Pick the developer team that signs.** An Apple Account on more than one developer team (a paid Apple Developer Program membership or a company's team, besides the free one every account has) is asked once which team signs, each marked Free or Paid. The question starts on the team that signed SideInstaller itself, so a copy siboot installed with another team now refreshes itself in place. The pick is remembered for the Apple ID and used for installs, refreshes, Certificates and Entitlements; swipe the Apple ID in Settings › Account and tap Team to pick again.",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.1.0/SideInstaller.ipa",
           "size": 10860622
-        },
-        {
-          "version": "2.0.1",
-          "date": "2026-11-12T20:00:38Z",
-          "localizedDescription": "### Changed\n- **Blue is back.** The greys from 2.0.0 are blues again: night-blue pages, cards and popups under a still navy wash at the top, a solid blue main button, and a lighter blue for progress, links, selections and switches. The app icon and the logo tiles have their colour back, in a brighter blue than before 2.0.0. The Live Activities and sideinstaller.net match.",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.0.1/SideInstaller.ipa",
-          "size": 10770716
         }
       ]
     },
@@ -7923,12 +7923,19 @@
       "localizedDescription": "Horizon ios port made with much better controls and care.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.horizon.pocketedition-082f097ed6bc.png",
       "tintColor": "#007AFF",
-      "version": "1.1.6",
-      "versionDate": "2026-12-23T23:10:22Z",
+      "version": "1.1.7",
+      "versionDate": "2026-12-24T11:56:39Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.6/HorizonPE-1.1.6.ipa",
-      "size": 55936918,
+      "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.7/HorizonPE-1.1.7.ipa",
+      "size": 55971900,
       "versions": [
+        {
+          "version": "1.1.7",
+          "date": "2026-12-24T11:56:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.7/HorizonPE-1.1.7.ipa",
+          "size": 55971900
+        },
         {
           "version": "1.1.6",
           "date": "2026-12-23T23:10:22Z",
