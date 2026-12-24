@@ -151,15 +151,22 @@
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
       "subtitle": "By 81199000",
-      "localizedDescription": "# 果多 2.0 · 专辑架成为首页 · 看到哪接着放\n\n## 首页\n- 首页默认换成「专辑」：一排影碟盒左右翻，停下就在盒面上放片段；底部胶囊切换继续观看 / 我的追剧 / 各榜单。想换回来在「我的 → 设置 → 首页主题」。\n- 盒面放到哪，点进去就从那一集那一秒接着播；退出播放页，盒面从刚才停下的地方接着放，不跳回开头。\n- 在「继续观看」里看完退回来，还停在原来那部，不会跳到别的剧；下次进来再按最近观看重新排。\n\n## 离线\n- 详情页可批量下载（全集 / 没看的 / 自选），封面一起存本机。\n- 「我的」切到离线模式，首页换成离线影片专辑架；新增离线管理页，可一键清理看过的或按剧删除。\n\n## 播放页\n- 菜单改成底部胶囊 + 气泡「更多」面板，点赞 / 评论 / 收藏移到底排；胶囊里点「首页」可直接退出视频。\n- 新增手势说明卡（首次进入弹出，设置里可重看）；双指下滑沉浸、上滑打开更多。\n- 环境光改为封面模糊铺底，更省电。\n\n## 适配\n- Duo 外屏竖屏视频靠左完整显示；直板机支持横屏（左专辑右信息）；半折叠时上专辑下信息。\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+      "localizedDescription": "# 果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n## 电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n## 播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n## 首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n## 使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/81199000-guoduo.png",
       "tintColor": "#007AFF",
-      "version": "2.0",
-      "versionDate": "2026-12-21T16:10:10Z",
-      "versionDescription": "# 果多 2.0 · 专辑架成为首页 · 看到哪接着放\n\n## 首页\n- 首页默认换成「专辑」：一排影碟盒左右翻，停下就在盒面上放片段；底部胶囊切换继续观看 / 我的追剧 / 各榜单。想换回来在「我的 → 设置 → 首页主题」。\n- 盒面放到哪，点进去就从那一集那一秒接着播；退出播放页，盒面从刚才停下的地方接着放，不跳回开头。\n- 在「继续观看」里看完退回来，还停在原来那部，不会跳到别的剧；下次进来再按最近观看重新排。\n\n## 离线\n- 详情页可批量下载（全集 / 没看的 / 自选），封面一起存本机。\n- 「我的」切到离线模式，首页换成离线影片专辑架；新增离线管理页，可一键清理看过的或按剧删除。\n\n## 播放页\n- 菜单改成底部胶囊 + 气泡「更多」面板，点赞 / 评论 / 收藏移到底排；胶囊里点「首页」可直接退出视频。\n- 新增手势说明卡（首次进入弹出，设置里可重看）；双指下滑沉浸、上滑打开更多。\n- 环境光改为封面模糊铺底，更省电。\n\n## 适配\n- Duo 外屏竖屏视频靠左完整显示；直板机支持横屏（左专辑右信息）；半折叠时上专辑下信息。\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
-      "size": 15618057,
+      "version": "2.1",
+      "versionDate": "2026-12-24T15:38:25Z",
+      "versionDescription": "# 果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n## 电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n## 播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n## 首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n## 使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
+      "size": 16441690,
       "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-24T15:38:25Z",
+          "localizedDescription": "# 果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n## 电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n## 播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n## 首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n## 使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
+          "size": 16441690
+        },
         {
           "version": "2.0",
           "date": "2026-12-21T16:10:10Z",
@@ -222,13 +229,6 @@
           "localizedDescription": "# GuoDuo 1.1.5 · 跟进红果播放接口 + 同步官方账号\n\n## 播放\n- **修复又播不了**：红果再次收紧播放接口，跟进绿果 1.1.8 的新取片路线（video_tab 优先，旧路线兜底），各集恢复 1080p。\n- 备用取源核心同步跟进；以后红果再改接口，修复会在后台自动下发，不用等新版本。\n\n## 官方账号同步（登录红果账号后生效）\n- **收藏**：在 GuoDuo 里收藏 / 取消，会同步到红果官方「追剧」书架。\n- **点赞**：单集点赞 / 取消同步到官方账号。\n- **观看进度**：边看边上报，官方 App 的「继续看 / 观看历史」能接着看。\n- 没登录时照旧只存本机；同步失败不影响本机记录。",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.5/GuoDuo-1.1.5-unsigned.ipa",
           "size": 8141152
-        },
-        {
-          "version": "1.1.4",
-          "date": "2026-12-02T07:16:46Z",
-          "localizedDescription": "# GuoDuo 1.1.4 · 修复播放 + 取源核心自动更新\n\n## 播放\n- **修复视频播放不了**：红果改了播放校验，换上新的取片源方式，各集恢复 1080p。\n- **取源核心自动更新**：以后红果再改接口，修复会在后台自动下发到 App，不用等新版本、不用重装。下发内容带签名校验，校验不过就继续用 App 自带的。\n- **沉浸式**：右侧栏加了沉浸式按钮，可开自动沉浸式。\n- **手势**：双指左滑进剧集详情，详情里双指左滑回视频；全集收进「更多」。\n- **画中画连播**：小窗里切集不换播放器，播完自动接下一集。\n- 横竖屏 / 内外屏菜单栏高度对齐，图标更紧凑。\n\n## 外观\n- 新增白天 / 夜晚模式，首页配色跟随外观。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.4/GuoDuo-1.1.4-unsigned.ipa",
-          "size": 8129073
         }
       ]
     },
@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.55.1",
-      "versionDate": "2026-12-24T11:55:21Z",
-      "versionDescription": "astral 0.55.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- ci: run the tagged-pointer tests one process each (#1864)\n\n6 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.55.1/astral-0.55.1-slim.ipa",
-      "size": 80360307,
+      "version": "0.56.0",
+      "versionDate": "2026-12-24T15:46:09Z",
+      "versionDescription": "astral 0.56.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: show, download and delete everything stored for an account (#1895)\n- settings: search from a field at the top of the astral page (#1889)\n- studio: let it snow over the studio in winter (#1872)\n\n### Fixed\n\n- core: refuse endless code and includes from outside the addon (#1891)\n- core: read a zero byte in a text template (#1883)\n- core: keep synced themes out of the day and night schedule (#1890)\n- core: refuse pictures without pixels and leave out XML comments (#1885)\n- core: give back the memory of finished tasks and dropped programs (#1884)\n- core: hold back undone updates and wait for the catalog (#1877)\n- core: recognise repeated iPhone crashes and hide Discord IDs in reports (#1878)\n- core: never treat a failed synced install as a removal (#1876)\n- core: read web addresses in one strict place (#1887)\n- release: offer the last beta of each day in the daily source (#1888)\n- updates: always offer ",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.56.0/astral-0.56.0-slim.ipa",
+      "size": 80569647,
       "versions": [
+        {
+          "version": "0.56.0",
+          "date": "2026-12-24T15:46:09Z",
+          "localizedDescription": "astral 0.56.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: show, download and delete everything stored for an account (#1895)\n- settings: search from a field at the top of the astral page (#1889)\n- studio: let it snow over the studio in winter (#1872)\n\n### Fixed\n\n- core: refuse endless code and includes from outside the addon (#1891)\n- core: read a zero byte in a text template (#1883)\n- core: keep synced themes out of the day and night schedule (#1890)\n- core: refuse pictures without pixels and leave out XML comments (#1885)\n- core: give back the memory of finished tasks and dropped programs (#1884)\n- core: hold back undone updates and wait for the catalog (#1877)\n- core: recognise repeated iPhone crashes and hide Discord IDs in reports (#1878)\n- core: never treat a failed synced install as a removal (#1876)\n- core: read web addresses in one strict place (#1887)\n- release: offer the last beta of each day in the daily source (#1888)\n- updates: always offer ",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.56.0/astral-0.56.0-slim.ipa",
+          "size": 80569647
+        },
         {
           "version": "0.55.1",
           "date": "2026-12-24T11:55:21Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.49.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ui: let plugins listen to any view event and drag views (#1774)\n- tools: check Objective-C calls against Apple's API (#1772)\n- ios: build updates on the phone when Discord did not change (#1766)\n- lua: match Discord's labels in every language from plugin selectors (#1745)\n- studio: let the browser's AI agent use the studio (#1767)\n- tools: work out the types of unhinted locals in the editor (#1764)\n- tools: show what a function can do on hover (#1763)\n- studio: let a plugin hold several files (#1758)\n- core: sync what plugins save where the plugin allows it (#1761)\n- core: mark new marketplace addons and follow their authors (#1759)\n- lua: show the calls that led to an error in plugin reports (#1757)\n- core: start without plugins from the app icon menu (#1760)\n- studio: show live values beside every line (#1755)\n- ios: offer updates through LiveContainer and say what cannot work there (#1754)\n- ios: offe",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.49.0/astral-0.49.0-slim.ipa",
           "size": 80066768
-        },
-        {
-          "version": "0.48.0",
-          "date": "2026-12-23T14:58:10Z",
-          "localizedDescription": "astral 0.48.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- sdk: read motion, take photos and record audio (#1719)\n- pluto: check table shapes with record declarations (#1716)\n- studio: find plugin bugs automatically (#1714)\n- tools: screenshot the simulated phone without a browser (#1713)\n\n9 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.48.0/astral-0.48.0-slim.ipa",
-          "size": 86270831
         }
       ]
     },
@@ -10576,12 +10576,19 @@
       "localizedDescription": "AltLoad by mirazbakis",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
-      "version": "3.0.0",
-      "versionDate": "2026-12-23T14:36:41Z",
+      "version": "8eeaa7809e073fd596580ce3e254f396ae535dc7",
+      "versionDate": "2026-12-24T15:44:01Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-      "size": 17084938,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-8eeaa7809e073fd596580ce3e254f396ae535dc7-5e54f747a4cc.ipa",
+      "size": 18116749,
       "versions": [
+        {
+          "version": "8eeaa7809e073fd596580ce3e254f396ae535dc7",
+          "date": "2026-12-24T15:44:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-8eeaa7809e073fd596580ce3e254f396ae535dc7-5e54f747a4cc.ipa",
+          "size": 18116749
+        },
         {
           "version": "3.0.0",
           "date": "2026-12-23T14:36:41Z",
@@ -10644,13 +10651,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
           "size": 12843834
-        },
-        {
-          "version": "2.3.0",
-          "date": "2026-12-13T15:44:55Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
-          "size": 12843797
         }
       ]
     },
