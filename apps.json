@@ -6853,12 +6853,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "a3c9e6713d525455d17b42246f0e791af4ff7bf0",
-      "versionDate": "2026-12-25T19:38:56Z",
+      "version": "21aa6b197a6c62c1b2354b67621f63c8f487e197",
+      "versionDate": "2026-12-25T20:03:54Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a3c9e6713d525455d17b42246f0e791af4ff7bf0-eb19ff8a26c1.ipa",
-      "size": 5389894,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-21aa6b197a6c62c1b2354b67621f63c8f487e197-a8369af4e69d.ipa",
+      "size": 5389905,
       "versions": [
+        {
+          "version": "21aa6b197a6c62c1b2354b67621f63c8f487e197",
+          "date": "2026-12-25T20:03:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-21aa6b197a6c62c1b2354b67621f63c8f487e197-a8369af4e69d.ipa",
+          "size": 5389905
+        },
         {
           "version": "a3c9e6713d525455d17b42246f0e791af4ff7bf0",
           "date": "2026-12-25T19:38:56Z",
