@@ -716,12 +716,19 @@
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/frizzlem-sideinstaller.png",
       "tintColor": "#007AFF",
-      "version": "2.7.0",
-      "versionDate": "2026-12-24T11:56:48Z",
-      "versionDescription": "## v2.7.0: Sign-in works again and no VPN mode\n\n### Fixed\n- **Error -29004 at sign-in**, \"possible environment mismatch\". Since about 20 December Apple turns down roughly half of all new anisette identities, and SideInstaller kept using a refused one. It now makes another and tries again. Apple asks for a verification code once more after that.\n- **HTTP 503 through jkcoxson's anisette servers.**\n- **A wrong pairing code** no longer stops the install: tap \"Pair with SideInstaller\" again for a new one, up to five tries. A right code is no longer refused now and then either.\n- **Re-signing SideInstaller with your own certificate could delete your IPAs** (2.6.0).\n- **An IPA can no longer reach files outside its own app.** A link hidden in one could overwrite SideInstaller's own files, such as the pairing file, or send along others.\n- **An IPA or tweak with a malformed executable no longer crashes SideInstaller.** Neither does a malformed answer while it connects to the iPhone.\n- **A pairin",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
-      "size": 13499342,
+      "version": "2.7.1",
+      "versionDate": "2026-12-25T19:20:21Z",
+      "versionDescription": "## v2.7.1: Sign-in works again (error -20970)\n\n### Fixed\n- **Error -20970 at sign-in**, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n- **Error -29004 at sign-in** comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six.\n- **The message for -20970** no longer says the password is wrong. It asks you to check the address for a typo, and warns that too many attempts can lock the account.\n\n### Good to know\n- **The first sign-in can take a while**: about 40 seconds on average, up to two and a half minutes. The identity Apple accepts is kept for the next ones. Cancel can take over a minute to stop it.\n- **An older version that can't sign in can't update itself.** The [README](https://github.com/FrizzleM/SideI",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+      "size": 13495981,
       "versions": [
+        {
+          "version": "2.7.1",
+          "date": "2026-12-25T19:20:21Z",
+          "localizedDescription": "## v2.7.1: Sign-in works again (error -20970)\n\n### Fixed\n- **Error -20970 at sign-in**, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n- **Error -29004 at sign-in** comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six.\n- **The message for -20970** no longer says the password is wrong. It asks you to check the address for a typo, and warns that too many attempts can lock the account.\n\n### Good to know\n- **The first sign-in can take a while**: about 40 seconds on average, up to two and a half minutes. The identity Apple accepts is kept for the next ones. Cancel can take over a minute to stop it.\n- **An older version that can't sign in can't update itself.** The [README](https://github.com/FrizzleM/SideI",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+          "size": 13495981
+        },
         {
           "version": "2.7.0",
           "date": "2026-12-24T11:56:48Z",
@@ -784,13 +791,6 @@
           "localizedDescription": "### Changed\n- **lillq is the first anisette server.** anisette.lillq.me, a pool of anisette servers that checks every hour which clients Apple lets through, is now on the list in Settings › Anisette Server, and a first sign-in starts there. With Auto on, it comes right after the server that signed in last and the others that share its anisette identity, which keep the saved sign-in.\n\n### Fixed\n- **Signing in to Apple works again.** Since 20 November Apple has answered sign-ins through every Mac anisette server with HTTP 503 (#146–#161), turning away any client that calls its system “macOS”. SideInstaller now signs in as a Mac on macOS 10.15.7, the newest that still calls itself “Mac OS X”, which Apple lets through and which is new enough for the accounts that need macOS 10.13 or later.\n- **The device link finds the pairing port when it isn't 49152.** When 49152 refuses and the port the iPhone advertises doesn't answer either, SideInstaller knocks on the iPhone's other ports, 32 at a ti",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.1.1/SideInstaller.ipa",
           "size": 10958767
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-11-16T18:27:35Z",
-          "localizedDescription": "### Added\n- **Pick the developer team that signs.** An Apple Account on more than one developer team (a paid Apple Developer Program membership or a company's team, besides the free one every account has) is asked once which team signs, each marked Free or Paid. The question starts on the team that signed SideInstaller itself, so a copy siboot installed with another team now refreshes itself in place. The pick is remembered for the Apple ID and used for installs, refreshes, Certificates and Entitlements; swipe the Apple ID in Settings › Account and tap Team to pick again.",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.1.0/SideInstaller.ipa",
-          "size": 10860622
         }
       ]
     },
