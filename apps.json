@@ -10671,12 +10671,19 @@
       "localizedDescription": "AltLoad by mirazbakis",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
-      "version": "9d50137c945890f293527cae6dd9a7b58cfc26e5",
-      "versionDate": "2026-12-24T17:02:25Z",
+      "version": "3.1.0",
+      "versionDate": "2026-12-25T15:45:08Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-9d50137c945890f293527cae6dd9a7b58cfc26e5-6dba89c0cda0.ipa",
-      "size": 19460742,
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.1.0/AltLoad.ipa",
+      "size": 19886744,
       "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-25T15:45:08Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.1.0/AltLoad.ipa",
+          "size": 19886744
+        },
         {
           "version": "9d50137c945890f293527cae6dd9a7b58cfc26e5",
           "date": "2026-12-24T17:02:25Z",
@@ -10739,13 +10746,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0-beta.1/AltLoad.ipa",
           "size": 13199004
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-12-14T17:18:48Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.4.0/AltLoad.ipa",
-          "size": 12985681
         }
       ]
     },
