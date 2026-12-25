@@ -2388,12 +2388,19 @@
       "localizedDescription": "Bond Wi-Fi and Cellular into one download stream on iOS & Android — native libtorrent, USB-C export, and SHA-256 verification.",
       "iconURL": "https://avatars.githubusercontent.com/u/60593463?v=4",
       "tintColor": "#007AFF",
-      "version": "2.0.0",
-      "versionDate": "2026-12-01T12:10:47Z",
-      "versionDescription": "FlowDownload v2.0.0 for iOS 17.0+ (SDK 27.1 / full-screen iPhone Duo):\n\n- Hybrid Boost transport: URLSession (HTTP/2+3) on Wi-Fi + NWConnection on Cellular with live chunk grid UI\n- Dual speed readout in MB/s and Mbps\n- 1 to 5 simultaneous normal downloads setting\n- Non-IPv4 / IPv6-only cellular Boost support\n- Queue new magnet links and torrents without pausing active transfers\n- Fast-resume boundary spot-check on cleanly paused Boost checkpoints (skips full multi-GB re-hash)\n- Update Expired Link action on paused/failed downloads while preserving saved progress\n- Background-capable torrent runtime via BGContinuedProcessingTask on iOS 27+ (foreground-only with checkpoint save on iOS 17-26)\n- Backward-compatible DownloadRecord legacy JSON decoding",
-      "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v2.0.0/FlowDownload-v2.0.0.ipa",
-      "size": 13268626,
+      "version": "3.0.0",
+      "versionDate": "2026-12-25T11:46:08Z",
+      "versionDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or sign it with your preferred sideloading tool. The full app includes the Safari and Share extensions.\n\n[Android v2.0.0](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/tag/v2.0.0) remains available separately.",
+      "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
+      "size": 13401084,
       "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-25T11:46:08Z",
+          "localizedDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or sign it with your preferred sideloading tool. The full app includes the Safari and Share extensions.\n\n[Android v2.0.0](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/tag/v2.0.0) remains available separately.",
+          "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
+          "size": 13401084
+        },
         {
           "version": "2.0.0",
           "date": "2026-12-01T12:10:47Z",
@@ -7454,12 +7461,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "5037cac7bc00ae06290f5ddaf4da725356ab1b30",
-      "versionDate": "2026-12-25T10:45:58Z",
+      "version": "44dfa53c04da807d4e9c5254c44745290ebdffee",
+      "versionDate": "2026-12-25T11:14:39Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5037cac7bc00ae06290f5ddaf4da725356ab1b30-d9a762ea5baf.tipa",
-      "size": 26249336,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-44dfa53c04da807d4e9c5254c44745290ebdffee-6c9ca52b39da.tipa",
+      "size": 26249335,
       "versions": [
+        {
+          "version": "44dfa53c04da807d4e9c5254c44745290ebdffee",
+          "date": "2026-12-25T11:14:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-44dfa53c04da807d4e9c5254c44745290ebdffee-6c9ca52b39da.tipa",
+          "size": 26249335
+        },
+        {
+          "version": "44dfa53c04da807d4e9c5254c44745290ebdffee",
+          "date": "2026-12-25T11:14:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-44dfa53c04da807d4e9c5254c44745290ebdffee-fbd18740557a.ipa",
+          "size": 26157060
+        },
         {
           "version": "5037cac7bc00ae06290f5ddaf4da725356ab1b30",
           "date": "2026-12-25T10:45:58Z",
@@ -7515,20 +7536,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2010a6c3d6eed3947aabd18b08486d84bf7b70e9-1d547ce6936e.ipa",
           "size": 25962782
-        },
-        {
-          "version": "a9e7823c610e3f98c395e34998467f24d6aaa81f",
-          "date": "2026-12-24T00:25:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a9e7823c610e3f98c395e34998467f24d6aaa81f-b0ef2301e800.tipa",
-          "size": 26062877
-        },
-        {
-          "version": "a9e7823c610e3f98c395e34998467f24d6aaa81f",
-          "date": "2026-12-24T00:25:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a9e7823c610e3f98c395e34998467f24d6aaa81f-705f316ed54a.ipa",
-          "size": 25971851
         }
       ]
     },
