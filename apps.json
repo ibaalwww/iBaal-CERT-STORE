@@ -6918,12 +6918,33 @@
       "localizedDescription": "Xenith by ibuhs",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.xenith.app-35d4e4087aad.png",
       "tintColor": "#007AFF",
-      "version": "emulators-v0.3.1",
-      "versionDate": "2026-12-25T04:34:41Z",
+      "version": "emulators-v0.3.2",
+      "versionDate": "2026-12-25T20:28:42Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-WiiU-Emulators-Only.ipa",
-      "size": 122659284,
+      "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.2/Xenith-Emulators-Only.ipa",
+      "size": 402549818,
       "versions": [
+        {
+          "version": "emulators-v0.3.2",
+          "date": "2026-12-25T20:28:42Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.2/Xenith-Emulators-Only.ipa",
+          "size": 402549818
+        },
+        {
+          "version": "emulators-v0.3.2",
+          "date": "2026-12-25T20:28:42Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.2/Xenith-WiiU-Emulators-Only.ipa",
+          "size": 122879035
+        },
+        {
+          "version": "emulators-v0.3.2",
+          "date": "2026-12-25T20:28:42Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.2/Xenith-Xbox-Emulators-Only.ipa",
+          "size": 81259917
+        },
         {
           "version": "emulators-v0.3.1",
           "date": "2026-12-25T04:34:41Z",
