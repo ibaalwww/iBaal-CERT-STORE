@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.60.1",
-      "versionDate": "2026-12-25T00:17:57Z",
-      "versionDescription": "astral 0.60.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: harden drawing, databases, sockets and messages of addons (#1952)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.60.1/astral-0.60.1-slim.ipa",
-      "size": 80664165,
+      "version": "0.61.0",
+      "versionDate": "2026-12-25T01:47:40Z",
+      "versionDescription": "astral 0.61.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: update astral through the right source, signer or package manager (#1965)\n\n### Fixed\n\n- core: repair packs, themes, links and plural texts (#1958)\n- release: ship only signed addons and scanned Discord builds, on time (#1960)\n- core: keep shares, pushes and reminders when Discord starts cold (#1962)\n- core: keep logins out of what addons hear (#1959)\n- studio: keep whole themes, whole plugins from VS Code and lighter pages (#1964)\n- studio: keep all work when syncing, using several tabs or several computers (#1957)\n- core: repair cold-start links, speech, haptics, notifications and signing dates (#1955)\n- studio: keep your own work when editing together, packing fonts and importing zips (#1954)\n\n7 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.61.0/astral-0.61.0-slim.ipa",
+      "size": 80707796,
       "versions": [
+        {
+          "version": "0.61.0",
+          "date": "2026-12-25T01:47:40Z",
+          "localizedDescription": "astral 0.61.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: update astral through the right source, signer or package manager (#1965)\n\n### Fixed\n\n- core: repair packs, themes, links and plural texts (#1958)\n- release: ship only signed addons and scanned Discord builds, on time (#1960)\n- core: keep shares, pushes and reminders when Discord starts cold (#1962)\n- core: keep logins out of what addons hear (#1959)\n- studio: keep whole themes, whole plugins from VS Code and lighter pages (#1964)\n- studio: keep all work when syncing, using several tabs or several computers (#1957)\n- core: repair cold-start links, speech, haptics, notifications and signing dates (#1955)\n- studio: keep your own work when editing together, packing fonts and importing zips (#1954)\n\n7 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.61.0/astral-0.61.0-slim.ipa",
+          "size": 80707796
+        },
         {
           "version": "0.60.1",
           "date": "2026-12-25T00:17:57Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.54.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lua: nested match shapes, blocks after calls, record copies and editor completion (#1842)\n- core: keep, sync and share several themes of your own (#1834)\n- tools: connect an Android phone to the studio over USB (#1840)\n- core: list the devices signed in to astral sync and sign them out (#1835)\n- tools: use the studio's phone with the keyboard and screen readers (#1839)\n- core: show which version fixes a crash (#1836)\n\n### Fixed\n\n- web: build the studio engine for every deploy (#1851)\n- core: hide the links row once Android opens Discord links here (#1852)\n- tools: find every screen element name in a Discord build and hold one that lost a used name (#1841)\n\n### Faster\n\n- core: open settings links as soon as each screen is there (#1837)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.54.0/astral-0.54.0-slim.ipa",
           "size": 80314397
-        },
-        {
-          "version": "0.53.0",
-          "date": "2026-12-24T07:28:43Z",
-          "localizedDescription": "astral 0.53.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: report, hide and answer addon reviews (#1838)\n- addons: retry failed lookups, keep unchecked messages unsent and use the message hook (#1832)\n- sdk: give addons one hook for sent, received and older messages (#1819)\n- sdk: add a shared lookup that groups, retries and remembers requests (#1816)\n- core: let addons keep a message unsent when their hook fails (#1804)\n\n### Fixed\n\n- core: read and write addresses, bitmaps and XML text correctly (#1820)\n- tools: tell plugins when the simulated phone is turned or folded (#1831)\n- tools: make the simulated Discord refuse what the real one refuses (#1830)\n- core: build again and limit patterns matched outside a plugin (#1828)\n- core: charge work inside built-in functions to the plugin's budget (#1818)\n- core: name the background task a crash happened in (#1823)\n- core: keep device secrets out of backups and ask before trusting their sources (#1807)\n\n### Fast",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.53.0/astral-0.53.0-slim.ipa",
-          "size": 80270608
         }
       ]
     },
