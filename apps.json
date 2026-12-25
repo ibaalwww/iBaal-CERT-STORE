@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.67.0",
-      "versionDate": "2026-12-25T14:37:48Z",
-      "versionDescription": "astral 0.67.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: draw and use every part a bot can build a message from (#2030)\n- plugins: translate seven tool addons (#2037)\n- studio: drag examples into projects and put projects in order (#2041)\n- plugins: translate twelve notification and people addons (#2031)\n- sdk: describe Pluto's built-in functions in editors and docs (#2027)\n- plugins: translate the internal addons (#2034)\n- studio: show Discord's own notifications while the phone is locked (#2033)\n- ui: send Discord's elements the events they listen to (#2018)\n- plugins: translate ten writing and file addons (#2032)\n- sdk: let addons read files while they upload and send exact voice message lengths (#2022)\n- ios: show the Discord app's notifications through a shortcut (#2009)\n- tools: show the values that made an addon test fail (#2029)\n- plugins: translate eighteen look and media addons (#2028)\n\n### Fixed\n\n- core: stop redrawing endless animations 60 ",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.67.0/astral-0.67.0-slim.ipa",
-      "size": 81013394,
+      "version": "0.68.0",
+      "versionDate": "2026-12-25T16:16:10Z",
+      "versionDescription": "astral 0.68.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: space, wrap and indent Lua code on its tree (#2084)\n- core: open an installed addon from its marketplace page (#2082)\n- lsp: reshape code from VS Code and the studio (#2079)\n- lsp: know the type of most variables (#2074)\n- core: living backgrounds that drift behind the chat (#2073)\n- lsp: follow types into the other files of an addon (#2068)\n- pluto: describe lists, fixed choices and named types (#2061)\n- sdk: live rooms between phones that run the same addon (#2062)\n- core: change single parts of Discord, in your own words on iPhones (#2060)\n- sdk: compare and sort text in every language (#2045)\n- core: use your own photos as chat background and home screen icon (#2042)\n- debugger: pause where an addon fails and change variables (#2059)\n- pluto: build lists from loops and add to the end of a list (#2048)\n- core: open a page for every marketplace addon (#2055)\n- ios: draw bars and sheets with Apple",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.68.0/astral-0.68.0-slim.ipa",
+      "size": 81935008,
       "versions": [
+        {
+          "version": "0.68.0",
+          "date": "2026-12-25T16:16:10Z",
+          "localizedDescription": "astral 0.68.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: space, wrap and indent Lua code on its tree (#2084)\n- core: open an installed addon from its marketplace page (#2082)\n- lsp: reshape code from VS Code and the studio (#2079)\n- lsp: know the type of most variables (#2074)\n- core: living backgrounds that drift behind the chat (#2073)\n- lsp: follow types into the other files of an addon (#2068)\n- pluto: describe lists, fixed choices and named types (#2061)\n- sdk: live rooms between phones that run the same addon (#2062)\n- core: change single parts of Discord, in your own words on iPhones (#2060)\n- sdk: compare and sort text in every language (#2045)\n- core: use your own photos as chat background and home screen icon (#2042)\n- debugger: pause where an addon fails and change variables (#2059)\n- pluto: build lists from loops and add to the end of a list (#2048)\n- core: open a page for every marketplace addon (#2055)\n- ios: draw bars and sheets with Apple",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.68.0/astral-0.68.0-slim.ipa",
+          "size": 81935008
+        },
         {
           "version": "0.67.0",
           "date": "2026-12-25T14:37:48Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.60.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- web: browse bundles and build them in the studio (#1945)\n- tools: find symbols, calls, uses and folds in the editors (#1938)\n- tools: check the examples in the docs and above functions (#1937)\n- core: number formats in text templates, match as a value and clearer errors (#1933)\n- studio: undo and history for code and flow, remix any marketplace addon (#1940)\n- addons: chuck Fair Dinkum on the barbie, the full Aussie bundle (#1939)\n\n### Fixed\n\n- core: keep bundle themes through restore and sync, and stop false bundle parts (#1951)\n- tools: typing a parameter for the first time is not a break (#1950)\n- tools: size packs by their LFS pointers (#1949)\n- catalog: offer Fair Dinkum without its outline and find every signed state (#1944)\n- core: count the new template and match syntax to addon API 0.23.0 (#1943)\n- ci: publish main's newest signed catalog and re-sign addons after a compiler change (#1942)\n- addo",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.60.0/astral-0.60.0-slim.ipa",
           "size": 80656465
-        },
-        {
-          "version": "0.59.0",
-          "date": "2026-12-24T20:05:42Z",
-          "localizedDescription": "astral 0.59.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: warn about tables that all objects share and blocks a call takes (#1936)\n- addons: search, pins, real previews and longer split messages (#1932)\n- studio: bots that answer commands, buttons, menus and forms (#1920)\n- studio: let the simulated Discord feel a bad connection (#1924)\n- always-animate: pause while the phone is warm (#1935)\n- tools: run addon tests on the simulated phone (#1918)\n- addons: Campfire, the first bundle (#1928)\n- core: addon rules reach edits, posts, search, pins and previews (#1917)\n- web: send an addon to your phone from its page (#1902)\n- service: show the astral bot online in Discord (#1929)\n- tools: refuse Discord builds whose screen updates astral can't read (#1927)\n\n### Fixed\n\n- core: show addons the first message of very large accounts (#1934)\n- wire: show all addon tabs on two lines (#1931)\n- studio: start every try of the bug finder from the same Discord (#1923)\n- ",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.59.0/astral-0.59.0-slim.ipa",
-          "size": 80651660
         }
       ]
     },
@@ -7294,12 +7294,19 @@
       "localizedDescription": "Please add KeyReach, my free Arabic–English keyboard for iPhone with 20 Kuwaiti stickers, clipboard history, favorites, and customizable themes. Please link to the official GitHub Releases so users can follow future updates.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.keyreach.beta-81b12113dbc5.png",
       "tintColor": "#007AFF",
-      "version": "1.0.5",
-      "versionDate": "2026-12-15T05:20:45Z",
+      "version": "1.0.6",
+      "versionDate": "2026-12-25T16:12:18Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.5/KeyReach-1.0.5-unsigned.ipa",
-      "size": 2795381,
+      "downloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.6/KeyReach-1.0.6-unsigned.ipa",
+      "size": 2834445,
       "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-25T16:12:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.6/KeyReach-1.0.6-unsigned.ipa",
+          "size": 2834445
+        },
         {
           "version": "1.0.5",
           "date": "2026-12-15T05:20:45Z",
