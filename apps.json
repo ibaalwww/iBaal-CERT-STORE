@@ -6853,12 +6853,26 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "69d6aea369371fb8fe21ef272ca224ce4d151329",
-      "versionDate": "2026-12-25T17:23:06Z",
+      "version": "0.3.12",
+      "versionDate": "2026-12-25T18:17:17Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.droiddeck.ios-f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c.ipa",
-      "size": 5388633,
+      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.12/DroidDeck.ipa",
+      "size": 5389414,
       "versions": [
+        {
+          "version": "0.3.12",
+          "date": "2026-12-25T18:17:17Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.12/DroidDeck.ipa",
+          "size": 5389414
+        },
+        {
+          "version": "0.3.11",
+          "date": "2026-12-25T18:02:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
+          "size": 5388638
+        },
         {
           "version": "69d6aea369371fb8fe21ef272ca224ce4d151329",
           "date": "2026-12-25T17:23:06Z",
