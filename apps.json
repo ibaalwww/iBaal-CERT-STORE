@@ -151,15 +151,22 @@
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
       "subtitle": "By 81199000",
-      "localizedDescription": "# 果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n## 电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n## 播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n## 首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n## 使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+      "localizedDescription": "# 果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n## 壁纸广场\n- 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n- 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 播放和设置\n- 设置里新增默认清晰度、默认倍速、铺满全屏\n- 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n## 修复\n- 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n- 删掉的观看记录不再回来\n- 片源放不出来时自动换一路重试\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/81199000-guoduo.png",
       "tintColor": "#007AFF",
-      "version": "2.1",
-      "versionDate": "2026-12-24T15:38:25Z",
-      "versionDescription": "# 果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n## 电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n## 播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n## 首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n## 使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
-      "size": 16441690,
+      "version": "2.2",
+      "versionDate": "2026-12-25T12:05:24Z",
+      "versionDescription": "# 果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n## 壁纸广场\n- 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n- 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 播放和设置\n- 设置里新增默认清晰度、默认倍速、铺满全屏\n- 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n## 修复\n- 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n- 删掉的观看记录不再回来\n- 片源放不出来时自动换一路重试\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+      "size": 16519079,
       "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-25T12:05:24Z",
+          "localizedDescription": "# 果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n## 壁纸广场\n- 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n- 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 播放和设置\n- 设置里新增默认清晰度、默认倍速、铺满全屏\n- 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n## 修复\n- 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n- 删掉的观看记录不再回来\n- 片源放不出来时自动换一路重试\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+          "size": 16519079
+        },
         {
           "version": "2.1",
           "date": "2026-12-24T15:38:25Z",
@@ -222,13 +229,6 @@
           "localizedDescription": "# GuoDuo 1.1.6 · 半折叠触控板 + 双指手势\n\n## 半折叠（iPhone Duo / 折叠屏桌面模式）\n- **下半屏改成触控板**：双指上下滑切集，双指左滑进剧集详情，双指右滑返回；单指左右滑快进快退，左半边上下调亮度、右半边调音量。\n- 常用按钮常驻在触控板上，不用再点「更多」。播放时按钮几秒后自动淡出，暂停时回来。\n\n## 手势\n- **双指右滑 = 返回上一层**：推荐页回首页，从别处进的播放页回原处，详情页里回视频。\n- **沉浸式默认打开**，只留一个开关按钮；沉浸式下也显示弹幕。\n- 每次打开 App 第一次看视频时，会弹一张手势提示卡，几秒后自动消失。\n\n## 修复\n- 白天模式下「更多」面板不再是浅字浅底，看得清了。\n- 静音保活只在连着蓝牙耳机时启用，用扬声器 / 有线耳机时不再多耗电。",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
           "size": 8225246
-        },
-        {
-          "version": "1.1.5",
-          "date": "2026-12-02T08:33:40Z",
-          "localizedDescription": "# GuoDuo 1.1.5 · 跟进红果播放接口 + 同步官方账号\n\n## 播放\n- **修复又播不了**：红果再次收紧播放接口，跟进绿果 1.1.8 的新取片路线（video_tab 优先，旧路线兜底），各集恢复 1080p。\n- 备用取源核心同步跟进；以后红果再改接口，修复会在后台自动下发，不用等新版本。\n\n## 官方账号同步（登录红果账号后生效）\n- **收藏**：在 GuoDuo 里收藏 / 取消，会同步到红果官方「追剧」书架。\n- **点赞**：单集点赞 / 取消同步到官方账号。\n- **观看进度**：边看边上报，官方 App 的「继续看 / 观看历史」能接着看。\n- 没登录时照旧只存本机；同步失败不影响本机记录。",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.5/GuoDuo-1.1.5-unsigned.ipa",
-          "size": 8141152
         }
       ]
     },
@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.65.0",
-      "versionDate": "2026-12-25T09:59:52Z",
-      "versionDescription": "astral 0.65.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: skip whole chains, short table fields and else after a local (#2012)\n- tools: breakpoints with a condition, a hit count or a message (#2013)\n- commands: choices, limits, subcommands and more option types (#2016)\n- core: stack, picture and withdraw notifications (#2006)\n- updates: keep building in the background and resume downloads (#2008)\n- web: voice messages, picture grids, spoilers and new messages in the simulated phone (#2019)\n- sdk: let addons take back what they added (#2010)\n- studio: mark misspelled names while typing and fix two compiler errors (#2004)\n\n### Fixed\n\n- service: keep settings that are too large and remember deleted cloud data (#2002)\n- web: simulated phone reacts when popped out, pings and draws like Discord (#2003)\n- addons: shared links, long texts and dates that follow the phone's clock (#2000)\n- core: keep notification replies until they can be sent (#2005)\n- core: hold ",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.65.0/astral-0.65.0-slim.ipa",
-      "size": 80920761,
+      "version": "0.66.0",
+      "versionDate": "2026-12-25T12:22:06Z",
+      "versionDescription": "astral 0.66.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ui: patch any property by its Phoenix name (#2017)\n- plugins: keep the text of deleted messages in Message Logger (#2023)\n- studio: open pictures, videos and avatars full screen (#2026)\n\n### Fixed\n\n- sdk: the new addon syntax needs API 0.26.0 (#2025)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.66.0/astral-0.66.0-slim.ipa",
+      "size": 80930866,
       "versions": [
+        {
+          "version": "0.66.0",
+          "date": "2026-12-25T12:22:06Z",
+          "localizedDescription": "astral 0.66.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ui: patch any property by its Phoenix name (#2017)\n- plugins: keep the text of deleted messages in Message Logger (#2023)\n- studio: open pictures, videos and avatars full screen (#2026)\n\n### Fixed\n\n- sdk: the new addon syntax needs API 0.26.0 (#2025)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.66.0/astral-0.66.0-slim.ipa",
+          "size": 80930866
+        },
         {
           "version": "0.65.0",
           "date": "2026-12-25T09:59:52Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.58.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: bundles, a theme and packs installed as one addon (#1912)\n- studio: let people send pictures, videos, voice messages, polls and notices (#1922)\n- ios: refresh in the background on AltStore installs (#1913)\n\n### Fixed\n\n- studio: keep polls, bot embeds, voice messages and edited mentions whole (#1919)\n- updates: use patches while they save a quarter of the download (#1921)\n- wire: read Discord 361's screen updates and pass unknown ones on (#1925)\n- studio: open no connection from an offline or hidden phone (#1915)\n\n### Faster\n\n- studio: send returning browsers only what changed in the engine (#1916)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.58.0/astral-0.58.0-slim.ipa",
           "size": 80612643
-        },
-        {
-          "version": "0.57.0",
-          "date": "2026-12-24T17:10:06Z",
-          "localizedDescription": "astral 0.57.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- updates: build updates on the phone when Discord changed too (#1914)\n- addons: rely on astral's own sign-in question and history pages (#1911)\n- ios: leave the push extension out of the sideloaded app (#1909)\n- core: fill the page when an addon hides loaded messages (#1906)\n- core: ask before addons sign in as you and check picture addresses (#1900)\n- offer addons sent from the website on your phone (#1899)\n- studio: real snowflakes, quiet music and fixes for reported bugs (#1901)\n\n### Fixed\n\n- tools: keep Discord's Android startup profile valid (#1910)\n- ios: send passkey sign-in to Safari in every re-signed app (#1908)\n- core: ask for permissions at launch and match answers to their requests (#1896)\n- release: start a cancelled test run again instead of dropping its beta (#1882)\n\n### Faster\n\n- service: keep install counts and ratings in Cloudflare's cache (#1904)\n- release: make the jailbreak download ",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.57.0/astral-0.57.0-slim.ipa",
-          "size": 80571510
         }
       ]
     },
