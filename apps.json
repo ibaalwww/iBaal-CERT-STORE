@@ -2871,12 +2871,19 @@
       "localizedDescription": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/resistanceto-miniwatts.png",
       "tintColor": "#007AFF",
-      "version": "1.7.1",
-      "versionDate": "2026-12-06T05:02:49Z",
-      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 修复\n\n- **电池能量可以直接输入。** 设置 → 电池能量 改成了数字输入框，保留两位小数（比如 36.59 Wh），输入后点键盘上方的\"完成\"即生效；旁边的 +/− 仍可微调。可输入范围放宽到 1–100 Wh，iPad 的电池也能填进去。以前只能按 0.1 Wh 一下地点，从 15 Wh 点到 36.6 Wh 要点 216 次。(#34)\n\n---\n\n## Fixes\n\n- **The battery energy can be typed.** Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It used to move 0.1 Wh a tap — 216 taps from 15 Wh to 36.6 Wh. (#34)\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.7.0...v1.7.1",
-      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-      "size": 3381818,
+      "version": "1.8.0",
+      "versionDate": "2026-12-25T03:29:55Z",
+      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **电池档案。** 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（`Analytics-…`），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。\n- **识别 AVS 可调电压。** 适配器页能认出 SPR AVS 档位，显示为范围（如 9–20 V × 3.00 A）并标明是推断；正在使用时，还会显示当前实际协商的电压和电流。iOS 没有给出电压的档位（多半是 PPS）现在也会列出来，不再隐藏。感谢 @JieHou3 提供 iPhone 18 Pro 的数据和实现。(#35, #36, #38)\n- **适配 iPhone Duo。** 内屏分成两栏，热力图画的是折叠屏的轮廓，灵动岛里的数值不再被截断。感谢 @rogercheng3 实现并在真机上测试。(#39)\n\n## 改进\n\n- 适配器页新增\"协议\"一行；\"协商档位\"改为显示实际协商的电压和电流，而不是菜单上限。\n- 设置 → 电池能量 可以采用根据最新日志满充容量估算的数值，不会自动修改。\n\n## 注意\n\n- 电池档案目前只用一台 iPhone Air（iOS 27）的真实日志验证过。其他机型如果导入失败，或者数值、日期看起来不对，请反馈。\n- 档案按日志覆盖的那一天记录，通常比文件名里的日期早一天。系统分享菜单每次只会传来一份日志，多份请用页面里的“导入日志”。\n- AVS 的界面在合并时做过调整，调整后只在模拟器里看过。如果你有支持 AVS 的手机和充电器，欢迎确认显示是否正确。\n- iPhone Duo 有两块电池。有用户实测，传感器只覆盖其中一块，所以显示的充电功率会明显低于实际值，这一版还没有处理。\n\n---\n\n## New\n\n- **Battery arc",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+      "size": 3533319,
       "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-25T03:29:55Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **电池档案。** 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（`Analytics-…`），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。\n- **识别 AVS 可调电压。** 适配器页能认出 SPR AVS 档位，显示为范围（如 9–20 V × 3.00 A）并标明是推断；正在使用时，还会显示当前实际协商的电压和电流。iOS 没有给出电压的档位（多半是 PPS）现在也会列出来，不再隐藏。感谢 @JieHou3 提供 iPhone 18 Pro 的数据和实现。(#35, #36, #38)\n- **适配 iPhone Duo。** 内屏分成两栏，热力图画的是折叠屏的轮廓，灵动岛里的数值不再被截断。感谢 @rogercheng3 实现并在真机上测试。(#39)\n\n## 改进\n\n- 适配器页新增\"协议\"一行；\"协商档位\"改为显示实际协商的电压和电流，而不是菜单上限。\n- 设置 → 电池能量 可以采用根据最新日志满充容量估算的数值，不会自动修改。\n\n## 注意\n\n- 电池档案目前只用一台 iPhone Air（iOS 27）的真实日志验证过。其他机型如果导入失败，或者数值、日期看起来不对，请反馈。\n- 档案按日志覆盖的那一天记录，通常比文件名里的日期早一天。系统分享菜单每次只会传来一份日志，多份请用页面里的“导入日志”。\n- AVS 的界面在合并时做过调整，调整后只在模拟器里看过。如果你有支持 AVS 的手机和充电器，欢迎确认显示是否正确。\n- iPhone Duo 有两块电池。有用户实测，传感器只覆盖其中一块，所以显示的充电功率会明显低于实际值，这一版还没有处理。\n\n---\n\n## New\n\n- **Battery arc",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "size": 3533319
+        },
         {
           "version": "1.7.1",
           "date": "2026-12-06T05:02:49Z",
@@ -2939,13 +2946,6 @@
           "localizedDescription": "## 新功能\r\n\r\n- **悬浮读数可以自定义内容**：可以只显示充电功率、只显示部件温度，或两者都显示；温度可以四项一起显示（SoC、电池、充电器、最高温度），也可以只显示其中一项。两者都显示时，可以同屏排列，或每 4 秒轮流切换。画面底部会显示 iOS 系统发热状态。设置页里有实时预览。感谢 @EASU555（#5）。\r\n- **实时活动可以选择主读数**：灵动岛紧凑状态可以显示充电功率、SoC 温度、电池温度或最高部件温度，在设置里选择。锁屏和展开的灵动岛会同时显示这四项读数。感谢 @EASU555（#6）。\r\n- **实时活动加入\"结束\"按钮**：锁屏和展开的灵动岛上都有。MiniWatts 被挂起或被划掉时，也能直接把实时活动关掉。\r\n\r\n## 修复\r\n\r\n- 锁屏上的实时活动重新排版，不再因为内容过高被系统裁掉上下边距。\r\n- 悬浮读数在没有充电时，不再把放电功率标成\"充电功率\"。\r\n- 更正设置页的说明：只有在 MiniWatts 运行时拔下充电器，实时活动才会在两分钟后自动结束。\r\n\r\n## 说明\r\n\r\n- 实时活动只能由运行中的 MiniWatts 更新和结束。App 被挂起时拔下充电器，灵动岛会变灰、锁屏显示\"已暂停\"，直到下次打开 MiniWatts，或者点实时活动上的\"结束\"。\r\n- 这个版本在 iPhone Air 上开发和验证。传感器的名称和换算因机型而异，其他机型可能有读数不准，欢迎带上机型标识反馈。\r\n\r\n---\r\n\r\n## New\r\n\r\n- **Configurable floating meter**: show charging power, component temperatures, or both. Temperatures can be all four at once (SoC, battery, charger, hottest) or a single one. With both selected, lay them out side by side or alternate every four seconds. The bottom of the window shows iOS's system thermal state, and Settings has a live preview. Thanks ",
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.2.0/MiniWatts-unsigned.ipa",
           "size": 3168189
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-09-14T08:16:25Z",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **主屏幕与锁屏小组件**：显示充电功率和电量。刷新时间由 iOS 决定，通常 15–60 分钟一次，每个小组件都会标明数据的读取时间。\n- **充电实时活动**：在锁屏和灵动岛显示充电功率。只在 MiniWatts 运行时更新，App 被挂起后会显示为已暂停。可以在设置里关闭。\n- **悬浮读数**：在设置里手动打开的画中画小窗，浮在其他 App 上方，每秒更新一次；开着的时候锁屏也能继续记录充电。会更耗电，用完请关掉。不会播放任何声音。\n\n## 修复\n\n- 部分机型温度读数离谱（比如充电芯片 −9199.4 °C）：物理上不可能的温度现在会被隐藏，不再显示。\n\n## 说明\n\n- 关于页加入了开源说明和 GitHub 地址。\n- 这个版本在 iPhone Air 上开发和验证。传感器的名称和换算因机型而异，其他机型可能有读数不准，欢迎带上机型标识反馈。\n- 小组件会多占用一个 App ID（免费 Apple ID 每周 10 个）。签名工具如果提示移除扩展，移除后就没有小组件了。\n\n---\n\n## New\n\n- **Home Screen and Lock Screen widget** showing charge power and level. iOS decides when it refreshes — usually every 15 to 60 minutes — and each widget shows when its numbers were taken.\n- **Charging Live Activity** on the Lock Screen and in the Dynamic Island. It updates only while MiniWatts is running and shows as paused once the app is suspended. Can be turned off in Settings.\n- **Floating meter**: a P",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.1.0/MiniWatts-unsigned.ipa",
-          "size": 3093949
         }
       ]
     },
@@ -15741,2352 +15741,6 @@
       ]
     },
     {
-      "name": "Aidoku",
-      "bundleIdentifier": "xyz.skitty.Aidoku",
-      "developerName": "Aidoku",
-      "subtitle": "Webtoon/manga browser\nLast updated: 08-18-2024\nStatus: ✅",
-      "localizedDescription": "Webtoon/manga browser\nLast updated: 08-18-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/xyz.skitty.Aidoku.png",
-      "tintColor": "#007AFF",
-      "version": "0.6.4-10b1121",
-      "versionDate": "2023-07-18",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-17-2023/Aidoku-0.6.4-10b1121.ipa",
-      "size": 5568713,
-      "versions": [
-        {
-          "version": "0.6.4-10b1121",
-          "date": "2023-07-18",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-17-2023/Aidoku-0.6.4-10b1121.ipa",
-          "size": 5568713
-        }
-      ]
-    },
-    {
-      "name": "LokLok",
-      "bundleIdentifier": "com.xoumb.mp3.video.player",
-      "developerName": "N/A",
-      "subtitle": "HDO Box clone. see original app description for more info\nLast updated: 07-17-2023\nStatus:",
-      "localizedDescription": "HDO Box clone. see original app description for more info\nLast updated: 07-17-2023\nStatus: ⚠️ ❔",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.xoumb.mp3.video.player.png",
-      "tintColor": "#007AFF",
-      "version": "5.0",
-      "versionDate": "2023-07-18",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-17-2023/LokLok-5.0.ipa",
-      "size": 22035388,
-      "versions": [
-        {
-          "version": "5.0",
-          "date": "2023-07-18",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-17-2023/LokLok-5.0.ipa",
-          "size": 22035388
-        }
-      ]
-    },
-    {
-      "name": "BeRealBea",
-      "bundleIdentifier": "AlexisBarreyat.BeReal",
-      "developerName": "yandevelop / zxcvbn's tweaked IPAs / Ed0.ipa",
-      "subtitle": "Trollfools version HERE. BeReal, injected with the tweak Bea. Same as Unblur with more fea",
-      "localizedDescription": "Trollfools version HERE. BeReal, injected with the tweak Bea. Same as Unblur with more features, full tweak description here.\nLast updated: 09-14-2024\nStatus: ✅ 🔵 👍 ⭐",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/AlexisBarreyat.BeReal.png",
-      "tintColor": "#007AFF",
-      "version": "1.3-1.7.1",
-      "versionDate": "2023-07-16",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-16-2023/BeRealBea-1.3-1.7.1.ipa",
-      "size": 38098024,
-      "versions": [
-        {
-          "version": "1.3-1.7.1",
-          "date": "2023-07-16",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-16-2023/BeRealBea-1.3-1.7.1.ipa",
-          "size": 38098024
-        }
-      ]
-    },
-    {
-      "name": "TwitchPlus",
-      "bundleIdentifier": "tv.twitch",
-      "developerName": "AppDB / DPixel / zxcvbn's tweaked IPAs / level3tjg / Ed0.ipa / ArianaMinajj",
-      "subtitle": "Alternative to Twitch Toolbox, Twitch with no ads.\nLast updated: 09-04-2024\nStatus: ✅ ⭐",
-      "localizedDescription": "Alternative to Twitch Toolbox, Twitch with no ads.\nLast updated: 09-04-2024\nStatus: ✅ ⭐",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/tv.twitch.png",
-      "tintColor": "#007AFF",
-      "version": "15.6",
-      "versionDate": "2023-07-16",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-16-2023/TwitchPlus-15.6.ipa",
-      "size": 62426621,
-      "versions": [
-        {
-          "version": "15.6",
-          "date": "2023-07-16",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-16-2023/TwitchPlus-15.6.ipa",
-          "size": 62426621
-        }
-      ]
-    },
-    {
-      "name": "BHTikTokLRD",
-      "bundleIdentifier": "com.zhiliaoapp.musically",
-      "developerName": "m7",
-      "subtitle": "This is arguably the most complete mod for TikTok, bundling both BHTikTok and TikTokLRD v3",
-      "localizedDescription": "This is arguably the most complete mod for TikTok, bundling both BHTikTok and TikTokLRD v3.0 in the same app. See the descriptions of these separate apps for more info\nLast updated: 07-14-2023\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.zhiliaoapp.musically.png",
-      "tintColor": "#007AFF",
-      "version": "30.3.0",
-      "versionDate": "2023-07-14",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-14-2023/BHTikTokLRD-30.3.0.ipa",
-      "size": 239475937,
-      "versions": [
-        {
-          "version": "30.3.0",
-          "date": "2023-07-14",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-14-2023/BHTikTokLRD-30.3.0.ipa",
-          "size": 239475937
-        }
-      ]
-    },
-    {
-      "name": "Paperback",
-      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
-      "developerName": "N/A",
-      "subtitle": "Paperback is one of the two best manga readers on iOS (for anyone wondering, Aidoku is the",
-      "localizedDescription": "Paperback is one of the two best manga readers on iOS (for anyone wondering, Aidoku is the other). Only needed if you live in an area where your App Store doesn't have Paperback\nLast updated: 01-14-2024\nStatus: ✅ 👍",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/dev.faizandurrani.moe.paperback.app.png",
-      "tintColor": "#007AFF",
-      "version": "0.8.2",
-      "versionDate": "2023-07-14",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-14-2023/Paperback-0.8.2.ipa",
-      "size": 29341961,
-      "versions": [
-        {
-          "version": "0.8.2",
-          "date": "2023-07-14",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-14-2023/Paperback-0.8.2.ipa",
-          "size": 29341961
-        }
-      ]
-    },
-    {
-      "name": "InfusePro",
-      "bundleIdentifier": "com.firecore.infuse",
-      "developerName": "Suffuse-Team / InfusePlus",
-      "subtitle": "Injected with InfusePlus by dayanch96. Fancy media/video player, cracked for premium. Full",
-      "localizedDescription": "Injected with InfusePlus by dayanch96. Fancy media/video player, cracked for premium. Full app description here\nLast updated: 09-07-2024\nStatus: ✅ 🔵 👍",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.firecore.infuse.png",
-      "tintColor": "#007AFF",
-      "version": "7.5.8",
-      "versionDate": "2023-07-11",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-11-2023/InfusePro-7.5.8.ipa",
-      "size": 41628224,
-      "versions": [
-        {
-          "version": "7.5.8",
-          "date": "2023-07-11",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-11-2023/InfusePro-7.5.8.ipa",
-          "size": 41628224
-        }
-      ]
-    },
-    {
-      "name": "Otraku",
-      "bundleIdentifier": "com.otraku.app",
-      "developerName": "lotusprey",
-      "subtitle": "Unofficial AniList viewer, much better UI and stats than MyAniList or others on the App St",
-      "localizedDescription": "Unofficial AniList viewer, much better UI and stats than MyAniList or others on the App Store\nLast updated: 07-01-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.otraku.app.png",
-      "tintColor": "#007AFF",
-      "version": "1.2.4+1",
-      "versionDate": "2023-07-11",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-11-2023/Otraku-1.2.4%2B1.ipa",
-      "size": 10120299,
-      "versions": [
-        {
-          "version": "1.2.4+1",
-          "date": "2023-07-11",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-11-2023/Otraku-1.2.4%2B1.ipa",
-          "size": 10120299
-        }
-      ]
-    },
-    {
-      "name": "Violet",
-      "bundleIdentifier": "xyz.project.violet",
-      "developerName": "project-violet",
-      "subtitle": "Another strictly 18+ NSFW manga reader. App is a bit buggy - let it download the database,",
-      "localizedDescription": "Another strictly 18+ NSFW manga reader. App is a bit buggy - let it download the database, then close and reopen if it freezes. You will have to reopen the app after going into some sub-menus bc there's no way out of them (UI bugs). Supports iOS 14+\nLast updated: 05-26-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/xyz.project.violet.png",
-      "tintColor": "#007AFF",
-      "version": "1.28.5",
-      "versionDate": "2023-07-11",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-11-2023/Violet-1.28.5.ipa",
-      "size": 94054828,
-      "versions": [
-        {
-          "version": "1.28.5",
-          "date": "2023-07-11",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-11-2023/Violet-1.28.5.ipa",
-          "size": 94054828
-        }
-      ]
-    },
-    {
-      "name": "FacebookWolf",
-      "bundleIdentifier": "com.facebook.Facebook",
-      "developerName": "CyPwn IPA Library / Manpreet Singh @thisismanpreets / FayezUpdates / DPixel / CydiaAbdullah / iApps / Clement  / binnichtaktiv's iPA Library",
-      "subtitle": "Facebook, injected with Wolf for Facebook by Michael Lema.\nLast updated: 09-06-2024\nStatus",
-      "localizedDescription": "Facebook, injected with Wolf for Facebook by Michael Lema.\nLast updated: 09-06-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.facebook.Facebook.png",
-      "tintColor": "#007AFF",
-      "version": "422.0",
-      "versionDate": "2023-07-09",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-09-2023/FacebookWolf-422.0.ipa",
-      "size": 148850803,
-      "versions": [
-        {
-          "version": "422.0",
-          "date": "2023-07-09",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-09-2023/FacebookWolf-422.0.ipa",
-          "size": 148850803
-        }
-      ]
-    },
-    {
-      "name": "InShotPro",
-      "bundleIdentifier": "com.camerasideas.InstaShot",
-      "developerName": "AppDB / DPixel / iApps / FayezUpdates / Manpreet Singh @thisismanpreets / zxcvbn’s tweaked IPAs",
-      "subtitle": "Popular video/image editor with pro features unlocked.\nLast updated: 09-05-2024\nStatus: ✅",
-      "localizedDescription": "Popular video/image editor with pro features unlocked.\nLast updated: 09-05-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.camerasideas.InstaShot.png",
-      "tintColor": "#007AFF",
-      "version": "1.70.0",
-      "versionDate": "2023-07-09",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-09-2023/InShotPro-1.70.0.ipa",
-      "size": 104584718,
-      "versions": [
-        {
-          "version": "1.70.0",
-          "date": "2023-07-09",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-09-2023/InShotPro-1.70.0.ipa",
-          "size": 104584718
-        }
-      ]
-    },
-    {
-      "name": "SnapchatFalcon",
-      "bundleIdentifier": "com.toyopagroup.picaboo",
-      "developerName": "iCrackIPA / zxcvbn's tweaked IPAs / AppDB / m7 / RobsMods / riadipa",
-      "subtitle": "SNAPCHAT HAS NOW IMPLEMENTED NEW SIDELOADING DETECTION MEASURES, MAKING ALL MODIFIED VERSI",
-      "localizedDescription": "SNAPCHAT HAS NOW IMPLEMENTED NEW SIDELOADING DETECTION MEASURES, MAKING ALL MODIFIED VERSIONS OF SNAPCHAT DETECTABLE. AS A RESULT, NO SNAPCHAT TWEAK IS SAFE. IT IS ADVISED TO DISCONTINUE USING ANY SNAPCHAT TWEAKS TO AVOID THE RISK OF HAVING YOUR ACCOUNT/DEVICE BANNED.\nLast updated: 03-19-2024\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.toyopagroup.picaboo.png",
-      "tintColor": "#007AFF",
-      "version": "12.41",
-      "versionDate": "2023-07-04",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-04-2023/SnapchatFalcon-12.41.ipa",
-      "size": 107631104,
-      "versions": [
-        {
-          "version": "12.41",
-          "date": "2023-07-04",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-04-2023/SnapchatFalcon-12.41.ipa",
-          "size": 107631104
-        }
-      ]
-    },
-    {
-      "name": "PhotomathPlus",
-      "bundleIdentifier": "com.microblink.PhotoMath",
-      "developerName": "DPixel / IPA Fire / zxcvbn’s tweaked IPAs",
-      "subtitle": "Photomath, with pro features unlocked.\nLast updated: 08-21-2024\nStatus: ✅",
-      "localizedDescription": "Photomath, with pro features unlocked.\nLast updated: 08-21-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.microblink.PhotoMath.png",
-      "tintColor": "#007AFF",
-      "version": "8.26.0",
-      "versionDate": "2023-07-02",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-02-2023/PhotomathPlus-8.26.0.ipa",
-      "size": 16295410,
-      "versions": [
-        {
-          "version": "8.26.0",
-          "date": "2023-07-02",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-02-2023/PhotomathPlus-8.26.0.ipa",
-          "size": 16295410
-        }
-      ]
-    },
-    {
-      "name": "PicsArtPlusPlus",
-      "bundleIdentifier": "com.picsart.studio",
-      "developerName": "zxcvbn’s tweaked IPAs / AppDB / CyPwn IPA Library / DPixel / Manpreet Singh @thisismanpreets / Qamislo - Apps / binnichtaktiv's iPA Library",
-      "subtitle": "PicsArt with premium features enbled.\nLast updated: 08-25-2024\nStatus: ✅ 👍 ⭐",
-      "localizedDescription": "PicsArt with premium features enbled.\nLast updated: 08-25-2024\nStatus: ✅ 👍 ⭐",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.picsart.studio.png",
-      "tintColor": "#007AFF",
-      "version": "22.6.2",
-      "versionDate": "2023-06-30",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-30-2023/PicsArtPlusPlus-22.6.2.ipa",
-      "size": 97907313,
-      "versions": [
-        {
-          "version": "22.6.2",
-          "date": "2023-06-30",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-30-2023/PicsArtPlusPlus-22.6.2.ipa",
-          "size": 97907313
-        }
-      ]
-    },
-    {
-      "name": "Spotilife",
-      "bundleIdentifier": "com.spotify.client",
-      "developerName": "Manpreet Singh @thisismanpreets / Spotilife IPAs / Spotify iOS",
-      "subtitle": "This version has support for CarPlay when installed via TrollStore.\nLast updated: 04-20-20",
-      "localizedDescription": "This version has support for CarPlay when installed via TrollStore.\nLast updated: 04-20-2024\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.spotify.client.png",
-      "tintColor": "#007AFF",
-      "version": "8.8.48",
-      "versionDate": "2023-06-29",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-28-2023/Spotilife-8.8.48.ipa",
-      "size": 62089458,
-      "versions": [
-        {
-          "version": "8.8.48",
-          "date": "2023-06-29",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-28-2023/Spotilife-8.8.48.ipa",
-          "size": 62089458
-        }
-      ]
-    },
-    {
-      "name": "Nicegram",
-      "bundleIdentifier": "app.nicegram",
-      "developerName": "CyPwn IPA Library / AppDB / IPA Library / MeemNon / DPixel / zxcvbn’s tweaked IPAs / iOS Tutorials + App Cracks",
-      "subtitle": "Nicegram, cracked for premium features (including having the translate button next to mess",
-      "localizedDescription": "Nicegram, cracked for premium features (including having the translate button next to messages in chats). In order to unlock Premium, click on \"Assistant\" at the bottom, then on \"Unleash your Nicegram perks\" and finally click on \"start\" at the bottom. Note: I highly recommend switching to Swiftgram.\nLast updated: 09-05-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/app.nicegram.png",
-      "tintColor": "#007AFF",
-      "version": "1.3.5",
-      "versionDate": "2023-06-27",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-27-2023/Nicegram-1.3.5.ipa",
-      "size": 88621142,
-      "versions": [
-        {
-          "version": "1.3.5",
-          "date": "2023-06-27",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-27-2023/Nicegram-1.3.5.ipa",
-          "size": 88621142
-        }
-      ]
-    },
-    {
-      "name": "CyPwnStore",
-      "bundleIdentifier": "Ed0ardo.CyPwn-Store",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "App to browse the CyPwn IPA Library, regular and TrollStore\nLast updated: 06-25-2023\nStatu",
-      "localizedDescription": "App to browse the CyPwn IPA Library, regular and TrollStore\nLast updated: 06-25-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/Ed0ardo.CyPwn-Store.png",
-      "tintColor": "#007AFF",
-      "version": "7.0",
-      "versionDate": "2023-06-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-25-2023/CyPwnStore-7.0.ipa",
-      "size": 914692,
-      "versions": [
-        {
-          "version": "7.0",
-          "date": "2023-06-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-25-2023/CyPwnStore-7.0.ipa",
-          "size": 914692
-        }
-      ]
-    },
-    {
-      "name": "ESign",
-      "bundleIdentifier": "p3.xyz.yyyue.esign",
-      "developerName": "CyPwn IPA Library / AppDB",
-      "subtitle": "An app source browser that I personally use alongside TrollStore, that also occasionally g",
-      "localizedDescription": "An app source browser that I personally use alongside TrollStore, that also occasionally gives you free certificates to sign apps with if you wish to traditionally sideload your apps. Can also inject debs into the IPA of your choice.\nLast updated: 01-28-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/p3.xyz.yyyue.esign.png",
-      "tintColor": "#007AFF",
-      "version": "4.8.2",
-      "versionDate": "2023-06-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-25-2023/ESign-4.8.2.ipa",
-      "size": 7120626,
-      "versions": [
-        {
-          "version": "4.8.2",
-          "date": "2023-06-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-25-2023/ESign-4.8.2.ipa",
-          "size": 7120626
-        }
-      ]
-    },
-    {
-      "name": "ShowMania",
-      "bundleIdentifier": "com.showmania.co",
-      "developerName": "DPixel / Manpreet Singh @thisismanpreets",
-      "subtitle": "Yet another HDO Play under a different name, modded for no ads\nLast updated: 06-25-2023\nSt",
-      "localizedDescription": "Yet another HDO Play under a different name, modded for no ads\nLast updated: 06-25-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.showmania.co.png",
-      "tintColor": "#007AFF",
-      "version": "2.0",
-      "versionDate": "2023-06-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-25-2023/ShowMania-2.0.ipa",
-      "size": 9764447,
-      "versions": [
-        {
-          "version": "2.0",
-          "date": "2023-06-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-25-2023/ShowMania-2.0.ipa",
-          "size": 9764447
-        }
-      ]
-    },
-    {
-      "name": "SharkForMessenger",
-      "bundleIdentifier": "com.facebook.Messenger",
-      "developerName": "ipahost / CyPwn IPA Library / CydiaAbdullah / FayezUpdates",
-      "subtitle": "Messenger, injected with Shark by Michael Lema\nLast updated: 06-24-2023\nStatus: ⚠️",
-      "localizedDescription": "Messenger, injected with Shark by Michael Lema\nLast updated: 06-24-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.facebook.Messenger.png",
-      "tintColor": "#007AFF",
-      "version": "411.0",
-      "versionDate": "2023-06-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-24-2023/SharkForMessenger-411.0.ipa",
-      "size": 57632555,
-      "versions": [
-        {
-          "version": "411.0",
-          "date": "2023-06-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-24-2023/SharkForMessenger-411.0.ipa",
-          "size": 57632555
-        }
-      ]
-    },
-    {
-      "name": "SpeedTestPremium",
-      "bundleIdentifier": "com.ookla.speedtest",
-      "developerName": "CyPwn IPA Library / Manpreet Singh @thisismanpreets",
-      "subtitle": "By Ookla, with premium features.\nLast updated: 09-01-2024\nStatus: ✅",
-      "localizedDescription": "By Ookla, with premium features.\nLast updated: 09-01-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.ookla.speedtest.png",
-      "tintColor": "#007AFF",
-      "version": "5.0.1",
-      "versionDate": "2023-06-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-24-2023/SpeedTestPremium-5.0.1.ipa",
-      "size": 49491953,
-      "versions": [
-        {
-          "version": "5.0.1",
-          "date": "2023-06-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-24-2023/SpeedTestPremium-5.0.1.ipa",
-          "size": 49491953
-        }
-      ]
-    },
-    {
-      "name": "BlackHole",
-      "bundleIdentifier": "com.shadow.blackhole1160.ios",
-      "developerName": "Sangwan5688",
-      "subtitle": "Music player with a very nice UI that streams from YouTube Music. Supports downloading, pl",
-      "localizedDescription": "Music player with a very nice UI that streams from YouTube Music. Supports downloading, playlist creation, playlist imports, app backups, etc.\nLast updated: 03-06-2024\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.shadow.blackhole1160.ios.png",
-      "tintColor": "#007AFF",
-      "version": "1.15.8",
-      "versionDate": "2023-06-04",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-04-2023/BlackHole-1.15.8.ipa",
-      "size": 28702109,
-      "versions": [
-        {
-          "version": "1.15.8",
-          "date": "2023-06-04",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-04-2023/BlackHole-1.15.8.ipa",
-          "size": 28702109
-        }
-      ]
-    },
-    {
-      "name": "Cowabunga",
-      "bundleIdentifier": "com.leemin.Cowabunga",
-      "developerName": "leminlimez",
-      "subtitle": "If you're using a device with a home button, please read this. A Jailed toolbox applicatio",
-      "localizedDescription": "If you're using a device with a home button, please read this. A Jailed toolbox application for iOS 14.0-16.1.2 using CVE-2022-46689. Changes are permanent on iOS 14-14.8.1, use at your own risk\nLast updated: 06-04-2023\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.leemin.Cowabunga.png",
-      "tintColor": "#007AFF",
-      "version": "10.3.2",
-      "versionDate": "2023-06-04",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-04-2023/Cowabunga-10.3.2.ipa",
-      "size": 16288960,
-      "versions": [
-        {
-          "version": "10.3.2",
-          "date": "2023-06-04",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-04-2023/Cowabunga-10.3.2.ipa",
-          "size": 16288960
-        }
-      ]
-    },
-    {
-      "name": "StarVPNPlus",
-      "bundleIdentifier": "com.peach.app",
-      "developerName": "CyPwn IPA Library / AppDB",
-      "subtitle": "Star VPN with pro features unlocked\nLast updated: 06-04-2023\nStatus: ⚠️",
-      "localizedDescription": "Star VPN with pro features unlocked\nLast updated: 06-04-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.peach.app.png",
-      "tintColor": "#007AFF",
-      "version": "3.7.0",
-      "versionDate": "2023-06-04",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-04-2023/StarVPNPlus-3.7.0.ipa",
-      "size": 8519310,
-      "versions": [
-        {
-          "version": "3.7.0",
-          "date": "2023-06-04",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-04-2023/StarVPNPlus-3.7.0.ipa",
-          "size": 8519310
-        }
-      ]
-    },
-    {
-      "name": "MovieBoxPro",
-      "bundleIdentifier": "com.xd.mbp31",
-      "developerName": "AppDB / DPixel / IPA Fire",
-      "subtitle": "MovieBoxPro, without ads\nLast updated: 01-20-2024\nStatus: ✅",
-      "localizedDescription": "MovieBoxPro, without ads\nLast updated: 01-20-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.xd.mbp31.png",
-      "tintColor": "#007AFF",
-      "version": "12.5",
-      "versionDate": "2023-05-24",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/05-24-2023/MovieBoxPro-12.5.ipa",
-      "size": 139758301,
-      "versions": [
-        {
-          "version": "12.5",
-          "date": "2023-05-24",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/05-24-2023/MovieBoxPro-12.5.ipa",
-          "size": 139758301
-        }
-      ]
-    },
-    {
-      "name": "PhotoshopExpress",
-      "bundleIdentifier": "com.adobe.PSMobile",
-      "developerName": "AppDB / FayezUpdates / iPAWiND / ipalibrary.me / Sultan Mods",
-      "subtitle": "Adobe's Photoshop Express, cracked for all premium features. except cloud storage\nLast upd",
-      "localizedDescription": "Adobe's Photoshop Express, cracked for all premium features. except cloud storage\nLast updated: 08-29-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.adobe.PSMobile.png",
-      "tintColor": "#007AFF",
-      "version": "23.19.0",
-      "versionDate": "2023-05-24",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/05-24-2023/PhotoshopExpress-23.19.0.ipa",
-      "size": 123085415,
-      "versions": [
-        {
-          "version": "23.19.0",
-          "date": "2023-05-24",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/05-24-2023/PhotoshopExpress-23.19.0.ipa",
-          "size": 123085415
-        }
-      ]
-    },
-    {
-      "name": "RedditPlus",
-      "bundleIdentifier": "com.reddit.Reddit",
-      "developerName": "AppDB / Ed0.ipa / Jacks_Apps / level3tjg / Manpreet Singh @thisismanpreeets / Sultan Mods",
-      "subtitle": "Reddit, injected with RedditFilter & RedditSideloadFix (level3tjg), and Riskkit. (AppleCra",
-      "localizedDescription": "Reddit, injected with RedditFilter & RedditSideloadFix (level3tjg), and Riskkit. (AppleCraxkhead)\nLast updated: 09-07-2024\nStatus: ✅ ❔",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.reddit.Reddit.png",
-      "tintColor": "#007AFF",
-      "version": "2023.14.0",
-      "versionDate": "2023-04-21",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-21-2023/RedditPlus-2023.14.0.ipa",
-      "size": 117680154,
-      "versions": [
-        {
-          "version": "2023.14.0",
-          "date": "2023-04-21",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-21-2023/RedditPlus-2023.14.0.ipa",
-          "size": 117680154
-        }
-      ]
-    },
-    {
-      "name": "AIChatSmithPremium",
-      "bundleIdentifier": "co.vulcanlabs.moodtracker",
-      "developerName": "تطبيقات IPA 🌙 / DPixel",
-      "subtitle": "A UI for ChatGPT/GPT-4, has a some different AI assistants, including email writer, comedi",
-      "localizedDescription": "A UI for ChatGPT/GPT-4, has a some different AI assistants, including email writer, comedian, plagiarism checker, etc. Full app description here\nLast updated: 09-14-2024\nStatus: ✅ 🔵",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/co.vulcanlabs.moodtracker.png",
-      "tintColor": "#007AFF",
-      "version": "5.2.2",
-      "versionDate": "2023-04-20",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-19-2023/AIChatSmithPremium-5.2.2.ipa",
-      "size": 57656818,
-      "versions": [
-        {
-          "version": "5.2.2",
-          "date": "2023-04-20",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-19-2023/AIChatSmithPremium-5.2.2.ipa",
-          "size": 57656818
-        }
-      ]
-    },
-    {
-      "name": "Egg3DS",
-      "bundleIdentifier": "com.xiaoji.wuziqi",
-      "developerName": "EGG-3DS",
-      "subtitle": "3DS emulator for iOS, apparently needs a special controller to work, test at your own disc",
-      "localizedDescription": "3DS emulator for iOS, apparently needs a special controller to work, test at your own discretion\nLast updated: 09-23-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.xiaoji.wuziqi.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2023-04-19",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-19-2023/Egg3DS-1.0.ipa",
-      "size": 102336206,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2023-04-19",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-19-2023/Egg3DS-1.0.ipa",
-          "size": 102336206
-        }
-      ]
-    },
-    {
-      "name": "CinmanaBox",
-      "bundleIdentifier": "com.acomazs.fovih.box",
-      "developerName": "DPixel",
-      "subtitle": "Yet another movies streamer, hacked for no ads. This one is very hit-and-miss, some shows/",
-      "localizedDescription": "Yet another movies streamer, hacked for no ads. This one is very hit-and-miss, some shows/movies may not play at all. Full app description here\nLast updated: 04-17-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.acomazs.fovih.box.png",
-      "tintColor": "#007AFF",
-      "version": "2.0",
-      "versionDate": "2023-04-17",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-17-2023/CinmanaBox-2.0.ipa",
-      "size": 28705018,
-      "versions": [
-        {
-          "version": "2.0",
-          "date": "2023-04-17",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-17-2023/CinmanaBox-2.0.ipa",
-          "size": 28705018
-        }
-      ]
-    },
-    {
-      "name": "DoorDash",
-      "bundleIdentifier": "doordash.DoorDashConsumer",
-      "developerName": "N/A",
-      "subtitle": "DoorDash app (ordering one, not Dasher), decrypted for iOS 14 users who can't get it from",
-      "localizedDescription": "DoorDash app (ordering one, not Dasher), decrypted for iOS 14 users who can't get it from the App Store (thanks for the loopholes we gotta put ourselves through, Apple)\nLast updated: 04-13-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/doordash.DoorDashConsumer.png",
-      "tintColor": "#007AFF",
-      "version": "4.112.2",
-      "versionDate": "2023-04-13",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-13-2023/DoorDash-4.112.2.ipa",
-      "size": 92798761,
-      "versions": [
-        {
-          "version": "4.112.2",
-          "date": "2023-04-13",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-13-2023/DoorDash-4.112.2.ipa",
-          "size": 92798761
-        }
-      ]
-    },
-    {
-      "name": "DoorDashDasher",
-      "bundleIdentifier": "com.doordash.dasher",
-      "developerName": "N/A",
-      "subtitle": "Dasher app (the delivery one), decrypted for iOS 14 users who can't get it from the App St",
-      "localizedDescription": "Dasher app (the delivery one), decrypted for iOS 14 users who can't get it from the App Store\nLast updated: 04-13-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.doordash.dasher.png",
-      "tintColor": "#007AFF",
-      "version": "2.263.0",
-      "versionDate": "2023-04-13",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-13-2023/DoorDashDasher-2.263.0.ipa",
-      "size": 82444706,
-      "versions": [
-        {
-          "version": "2.263.0",
-          "date": "2023-04-13",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-13-2023/DoorDashDasher-2.263.0.ipa",
-          "size": 82444706
-        }
-      ]
-    },
-    {
-      "name": "TumblrBear",
-      "bundleIdentifier": "com.lema.TumblrApp",
-      "developerName": "DPixel",
-      "subtitle": "Tumblr, injected with Bear for Tumblr by Michael Lema\nLast updated: 04-13-2023\nStatus: ⚠️",
-      "localizedDescription": "Tumblr, injected with Bear for Tumblr by Michael Lema\nLast updated: 04-13-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.lema.TumblrApp.png",
-      "tintColor": "#007AFF",
-      "version": "1.3-19.1",
-      "versionDate": "2023-04-13",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-13-2023/TumblrBear-1.3-19.1.ipa",
-      "size": 40587822,
-      "versions": [
-        {
-          "version": "1.3-19.1",
-          "date": "2023-04-13",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-13-2023/TumblrBear-1.3-19.1.ipa",
-          "size": 40587822
-        }
-      ]
-    },
-    {
-      "name": "AppIndex",
-      "bundleIdentifier": "com.serena.AppIndex",
-      "developerName": "SerenaKit",
-      "subtitle": "This app is TrollStore-only. An applications manager for iPhones! Allows viewing and copyi",
-      "localizedDescription": "This app is TrollStore-only. An applications manager for iPhones! Allows viewing and copying a variety of app details, including entitlements, entitlements, bundleID, etc. Also allows creating backups and exporting apps as .ipa files, good if you're trying to share apps with others\nLast updated: 04-04-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.serena.AppIndex.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2023-12-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-04-2023/AppIndex-1.0.ipa",
-      "size": 871661,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2023-12-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-04-2023/AppIndex-1.0.ipa",
-          "size": 871661
-        }
-      ]
-    },
-    {
-      "name": "Tailor",
-      "bundleIdentifier": "com.foundry63.tailor",
-      "developerName": "DPixel",
-      "subtitle": "Full app description here. App that stitches long screenshots together, cracked for premiu",
-      "localizedDescription": "Full app description here. App that stitches long screenshots together, cracked for premium features. Just click buy and everything automatically activates\nLast updated: 03-27-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.foundry63.tailor.png",
-      "tintColor": "#007AFF",
-      "version": "2.1.1",
-      "versionDate": "2023-03-27",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-27-2023/Tailor-2.1.1.ipa",
-      "size": 16438394,
-      "versions": [
-        {
-          "version": "2.1.1",
-          "date": "2023-03-27",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-27-2023/Tailor-2.1.1.ipa",
-          "size": 16438394
-        }
-      ]
-    },
-    {
-      "name": "WDBFontOverwrite",
-      "bundleIdentifier": "com.ginsu.WDBFontOverwrite",
-      "developerName": "zhouwei / ginsudev",
-      "subtitle": "Font changer app. Supports iOS 14-16.1.2. Dev released the app as a POC, use at your own r",
-      "localizedDescription": "Font changer app. Supports iOS 14-16.1.2. Dev released the app as a POC, use at your own risk\nLast updated: 03-27-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.ginsu.WDBFontOverwrite.png",
-      "tintColor": "#007AFF",
-      "version": "1.10.8",
-      "versionDate": "2023-03-28",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-27-2023/WDBFontOverwrite-1.10.8.ipa",
-      "size": 5348316,
-      "versions": [
-        {
-          "version": "1.10.8",
-          "date": "2023-03-28",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-27-2023/WDBFontOverwrite-1.10.8.ipa",
-          "size": 5348316
-        }
-      ]
-    },
-    {
-      "name": "ReFacePro",
-      "bundleIdentifier": "com.neocortext.doublicatapp",
-      "developerName": "binnichtaktiv's iPA Library",
-      "subtitle": "App to swap faces in videos and GIFs with just one selfie, animate photos and turn photos",
-      "localizedDescription": "App to swap faces in videos and GIFs with just one selfie, animate photos and turn photos into cartoons.\nLast updated: 09-07-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.neocortext.doublicatapp.png",
-      "tintColor": "#007AFF",
-      "version": "3.33.0",
-      "versionDate": "2023-03-21",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-21-2023/ReFacePro-3.33.0.ipa",
-      "size": 54560924,
-      "versions": [
-        {
-          "version": "3.33.0",
-          "date": "2023-03-21",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-21-2023/ReFacePro-3.33.0.ipa",
-          "size": 54560924
-        }
-      ]
-    },
-    {
-      "name": "GasBuddy",
-      "bundleIdentifier": "com.gasbuddymobile.gasbuddy",
-      "developerName": "AppDB",
-      "subtitle": "Full app description here. App that helps you find gas stations near you with the cheapest",
-      "localizedDescription": "Full app description here. App that helps you find gas stations near you with the cheapest prices, including some cash-back deals, etc, modded to block all ads\nLast updated: 03-11-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.gasbuddymobile.gasbuddy.png",
-      "tintColor": "#007AFF",
-      "version": "700.75.22775",
-      "versionDate": "2023-03-12",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-11-2023/GasBuddy-700.75.22775.ipa",
-      "size": 49671837,
-      "versions": [
-        {
-          "version": "700.75.22775",
-          "date": "2023-03-12",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-11-2023/GasBuddy-700.75.22775.ipa",
-          "size": 49671837
-        }
-      ]
-    },
-    {
-      "name": "SecondHand",
-      "bundleIdentifier": "com.leemin.SecondHand",
-      "developerName": "leminlimez",
-      "subtitle": "Add seconds and date to status bar clock on TrollStore devices Compatible with iOS 14.0-15",
-      "localizedDescription": "Add seconds and date to status bar clock on TrollStore devices Compatible with iOS 14.0-15.4.1\nLast updated: 11-28-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.leemin.SecondHand.png",
-      "tintColor": "#007AFF",
-      "version": "1.2",
-      "versionDate": "2023-12-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-10-2023/SecondHand-1.2.ipa",
-      "size": 2935463,
-      "versions": [
-        {
-          "version": "1.2",
-          "date": "2023-12-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-10-2023/SecondHand-1.2.ipa",
-          "size": 2935463
-        }
-      ]
-    },
-    {
-      "name": "Soor",
-      "bundleIdentifier": "me.tanmay.Music",
-      "developerName": "Starfiles / AppDB",
-      "subtitle": "Best way for scrobbling apple music streams to last.fm.\nLast updated: 03-07-2024\nStatus: ✅",
-      "localizedDescription": "Best way for scrobbling apple music streams to last.fm.\nLast updated: 03-07-2024\nStatus: ✅ ⭐",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/me.tanmay.Music.png",
-      "tintColor": "#007AFF",
-      "version": "3.0.2",
-      "versionDate": "2023-03-03",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-03-2023/Soor-3.0.2.ipa",
-      "size": 39246200,
-      "versions": [
-        {
-          "version": "3.0.2",
-          "date": "2023-03-03",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/03-03-2023/Soor-3.0.2.ipa",
-          "size": 39246200
-        }
-      ]
-    },
-    {
-      "name": "ObjectRemoval",
-      "bundleIdentifier": "com.skysoft.removalfree",
-      "developerName": "FayezUpdates",
-      "subtitle": "Injected with Premium. App description here. App lets you remove objects from images using",
-      "localizedDescription": "Injected with Premium. App description here. App lets you remove objects from images using AI (more or less working). All features should be working, just ignore the premium sections.\nLast updated: 08-23-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.skysoft.removalfree.png",
-      "tintColor": "#007AFF",
-      "version": "3.9.0",
-      "versionDate": "2023-02-26",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-25-2023/ObjectRemoval-3.9.0.ipa",
-      "size": 54832010,
-      "versions": [
-        {
-          "version": "3.9.0",
-          "date": "2023-02-26",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-25-2023/ObjectRemoval-3.9.0.ipa",
-          "size": 54832010
-        }
-      ]
-    },
-    {
-      "name": "PolishPro",
-      "bundleIdentifier": "com.photoeditor.polish",
-      "developerName": "DPixel",
-      "subtitle": "Photo/video editor with a variety of different features as well as a clean interface, crac",
-      "localizedDescription": "Photo/video editor with a variety of different features as well as a clean interface, cracked for premium features. Full app description here\nLast updated: 07-06-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.photoeditor.polish.png",
-      "tintColor": "#007AFF",
-      "version": "1.5.3",
-      "versionDate": "2023-02-26",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-25-2023/PolishPro-1.5.3.ipa",
-      "size": 76533227,
-      "versions": [
-        {
-          "version": "1.5.3",
-          "date": "2023-02-26",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-25-2023/PolishPro-1.5.3.ipa",
-          "size": 76533227
-        }
-      ]
-    },
-    {
-      "name": "CineMate",
-      "bundleIdentifier": "com.cinemtt.apt",
-      "developerName": "DPixel",
-      "subtitle": "Yet another remake of HDO Play, with ads removed. Full app description here\nLast updated:",
-      "localizedDescription": "Yet another remake of HDO Play, with ads removed. Full app description here\nLast updated: 02-24-2023\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.cinemtt.apt.png",
-      "tintColor": "#007AFF",
-      "version": "1.1",
-      "versionDate": "2023-02-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-24-2023/CineMate-1.1.ipa",
-      "size": 10848574,
-      "versions": [
-        {
-          "version": "1.1",
-          "date": "2023-02-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-24-2023/CineMate-1.1.ipa",
-          "size": 10848574
-        }
-      ]
-    },
-    {
-      "name": "TempoPro",
-      "bundleIdentifier": "com.quvideo.VISO",
-      "developerName": "DPixel / Manpreet Singh @thisismanpreets",
-      "subtitle": "Tempo, with pro features unlocked, not confirmed working on iOS 14.x.\nLast updated: 02-25-",
-      "localizedDescription": "Tempo, with pro features unlocked, not confirmed working on iOS 14.x.\nLast updated: 02-25-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.quvideo.VISO.png",
-      "tintColor": "#007AFF",
-      "version": "4.34.0",
-      "versionDate": "2023-02-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-24-2023/TempoPro-4.34.0.ipa",
-      "size": 94700497,
-      "versions": [
-        {
-          "version": "4.34.0",
-          "date": "2023-02-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-24-2023/TempoPro-4.34.0.ipa",
-          "size": 94700497
-        }
-      ]
-    },
-    {
-      "name": "Antoine",
-      "bundleIdentifier": "com.serena.Antoine",
-      "developerName": "SerenaKit",
-      "subtitle": "This app is TrollStore-only. An OSLog UI for iOS & iPadOS devices, Antoine allows you to v",
-      "localizedDescription": "This app is TrollStore-only. An OSLog UI for iOS & iPadOS devices, Antoine allows you to view System Logs in real time, with the ability to filter logs by process, message, type, etc, as well additional stream options\nLast updated: 09-19-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.serena.Antoine.png",
-      "tintColor": "#007AFF",
-      "version": "1.0.0",
-      "versionDate": "2023-12-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-15-2023/Antoine-1.0.0.ipa",
-      "size": 4135806,
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2023-12-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-15-2023/Antoine-1.0.0.ipa",
-          "size": 4135806
-        }
-      ]
-    },
-    {
-      "name": "GoogleNews",
-      "bundleIdentifier": "com.google.GoogleDigitalEditions",
-      "developerName": "AppDB",
-      "subtitle": "Full app description here. This IPA is tweaked to bypass most paywalls, etc..\nLast updated",
-      "localizedDescription": "Full app description here. This IPA is tweaked to bypass most paywalls, etc..\nLast updated: 07-03-2024\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.google.GoogleDigitalEditions.png",
-      "tintColor": "#007AFF",
-      "version": "5.38",
-      "versionDate": "2023-02-09",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-09-2023/GoogleNews-5.38.ipa",
-      "size": 52542995,
-      "versions": [
-        {
-          "version": "5.38",
-          "date": "2023-02-09",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-09-2023/GoogleNews-5.38.ipa",
-          "size": 52542995
-        }
-      ]
-    },
-    {
-      "name": "LikeeLRD",
-      "bundleIdentifier": "video.like",
-      "developerName": "AppDB",
-      "subtitle": "Full app description here. Basically a TikTok clone injected with the equivalent of TikTok",
-      "localizedDescription": "Full app description here. Basically a TikTok clone injected with the equivalent of TikTokLRD\nLast updated: 02-09-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/video.like.png",
-      "tintColor": "#007AFF",
-      "version": "1.4-3.85.3",
-      "versionDate": "2023-02-09",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-09-2023/LikeeLRD-1.4-3.85.3.ipa",
-      "size": 82647067,
-      "versions": [
-        {
-          "version": "1.4-3.85.3",
-          "date": "2023-02-09",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-09-2023/LikeeLRD-1.4-3.85.3.ipa",
-          "size": 82647067
-        }
-      ]
-    },
-    {
-      "name": "ZiniTeviPlusPlus",
-      "bundleIdentifier": "jb.zini.tevi",
-      "developerName": "AppDB",
-      "subtitle": "Another movie app, modded to remove ads and tracking. No need to toggle the disable tracki",
-      "localizedDescription": "Another movie app, modded to remove ads and tracking. No need to toggle the disable tracking options\nLast updated: 02-09-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/jb.zini.tevi.png",
-      "tintColor": "#007AFF",
-      "version": "1.5.0",
-      "versionDate": "2023-02-09",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-09-2023/ZiniTeviPlusPlus-1.5.0.ipa",
-      "size": 7948926,
-      "versions": [
-        {
-          "version": "1.5.0",
-          "date": "2023-02-09",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-09-2023/ZiniTeviPlusPlus-1.5.0.ipa",
-          "size": 7948926
-        }
-      ]
-    },
-    {
-      "name": "StatusMagic",
-      "bundleIdentifier": "com.avangelista.StatusMagic",
-      "developerName": "Avangelista",
-      "subtitle": "Status bar customizations - change carrier text, breadcrumb text, or clock text, or hide i",
-      "localizedDescription": "Status bar customizations - change carrier text, breadcrumb text, or clock text, or hide icons. Persistent through reboots\nLast updated: 02-08-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.avangelista.StatusMagic.png",
-      "tintColor": "#007AFF",
-      "version": "1.0.2",
-      "versionDate": "2023-02-08",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-08-2023/StatusMagic-1.0.2.ipa",
-      "size": 1218528,
-      "versions": [
-        {
-          "version": "1.0.2",
-          "date": "2023-02-08",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-08-2023/StatusMagic-1.0.2.ipa",
-          "size": 1218528
-        }
-      ]
-    },
-    {
-      "name": "VSCOPremium",
-      "bundleIdentifier": "co.visualsupply.cam",
-      "developerName": "IPA Fire / binnichtaktiv's iPA Library / Manpreet Singh @thisismanpreets",
-      "subtitle": "VSCO with premium features unlocked. Note: Install through TrollStore then reinstall via t",
-      "localizedDescription": "VSCO with premium features unlocked. Note: Install through TrollStore then reinstall via the AppStore or install it from the App Store then proceed to force install the TrollStore version. This process (might) keep the tweak working and should resolve any download problems.\nLast updated: 09-05-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/co.visualsupply.cam.png",
-      "tintColor": "#007AFF",
-      "version": "306.0.0",
-      "versionDate": "2023-02-08",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-08-2023/VSCOPremium-306.0.0.ipa",
-      "size": 110193844,
-      "versions": [
-        {
-          "version": "306.0.0",
-          "date": "2023-02-08",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/02-08-2023/VSCOPremium-306.0.0.ipa",
-          "size": 110193844
-        }
-      ]
-    },
-    {
-      "name": "Anonycord",
-      "bundleIdentifier": "live.cclerc.Anonycord",
-      "developerName": "c22dev",
-      "subtitle": "Background anonymous video recording. Similar functionality to SneakyCam by SparkDev\nLast",
-      "localizedDescription": "Background anonymous video recording. Similar functionality to SneakyCam by SparkDev\nLast updated: 01-31-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/live.cclerc.Anonycord.png",
-      "tintColor": "#007AFF",
-      "version": "1.2",
-      "versionDate": "2023-01-31",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-31-2023/Anonycord-1.2.ipa",
-      "size": 1392905,
-      "versions": [
-        {
-          "version": "1.2",
-          "date": "2023-01-31",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-31-2023/Anonycord-1.2.ipa",
-          "size": 1392905
-        }
-      ]
-    },
-    {
-      "name": "DramasFlic",
-      "bundleIdentifier": "com.bonov.sensial",
-      "developerName": "DPixel",
-      "subtitle": "Yet another HDO Play app. All in-app ads removed\nLast updated: 01-31-2023\nStatus: ⚠️",
-      "localizedDescription": "Yet another HDO Play app. All in-app ads removed\nLast updated: 01-31-2023\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.bonov.sensial.png",
-      "tintColor": "#007AFF",
-      "version": "4.0",
-      "versionDate": "2023-01-31",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-31-2023/DramasFlic-4.0.ipa",
-      "size": 17727292,
-      "versions": [
-        {
-          "version": "4.0",
-          "date": "2023-01-31",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-31-2023/DramasFlic-4.0.ipa",
-          "size": 17727292
-        }
-      ]
-    },
-    {
-      "name": "TrollBox",
-      "bundleIdentifier": "live.cclerc.trollbox",
-      "developerName": "c22dev",
-      "subtitle": "A bunch of TrollStore tools packed into one application. Tools include AirTroller, carrier",
-      "localizedDescription": "A bunch of TrollStore tools packed into one application. Tools include AirTroller, carrier changer, location simulation, passcode buttons theming, device (un)supervised spoof, etc. This is still in alpha, so expect bugs if you try it\nLast updated: 11-29-2023\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/live.cclerc.trollbox.png",
-      "tintColor": "#007AFF",
-      "version": "b0.1",
-      "versionDate": "2023-12-26",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-29-2023/TrollBox-b0.1.ipa",
-      "size": 14327984,
-      "versions": [
-        {
-          "version": "b0.1",
-          "date": "2023-12-26",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-29-2023/TrollBox-b0.1.ipa",
-          "size": 14327984
-        }
-      ]
-    },
-    {
-      "name": "u0Launcher",
-      "bundleIdentifier": "com.opa334.u0launcher",
-      "developerName": "opa334",
-      "subtitle": "After thinking this over for a couple months, I have elected to include a copy of u0Launch",
-      "localizedDescription": "After thinking this over for a couple months, I have elected to include a copy of u0Launcher, but NOT unc0ver itself. Download the latest unc0ver IPA from the official website. u0Launcher fixes the codesigning issue that some unc0ver users experience when installing unc0ver via TrollStore. Simply install unc0ver, then install u0Launcher, then launch u0Launcher and let it work its magic. Then launch unc0ver and jailbreak freely\nLast updated: 01-24-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.opa334.u0launcher.png",
-      "tintColor": "#007AFF",
-      "version": "1.0.1",
-      "versionDate": "2023-01-24",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-24-2023/u0Launcher-1.0.1.ipa",
-      "size": 217136,
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2023-01-24",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-24-2023/u0Launcher-1.0.1.ipa",
-          "size": 217136
-        }
-      ]
-    },
-    {
-      "name": "CarTube",
-      "bundleIdentifier": "com.avangelista.CarTube",
-      "developerName": "Avangelista",
-      "subtitle": "YouTube for CarPlay, without a jailbreak. Features include no ads, skip sponsored segments",
-      "localizedDescription": "YouTube for CarPlay, without a jailbreak. Features include no ads, skip sponsored segments via SponsorBlock, some system integrations, etc\nLast updated: 01-23-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.avangelista.CarTube.png",
-      "tintColor": "#007AFF",
-      "version": "1.3",
-      "versionDate": "2023-01-23",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-23-2023/CarTube-1.3.ipa",
-      "size": 574441,
-      "versions": [
-        {
-          "version": "1.3",
-          "date": "2023-01-23",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-23-2023/CarTube-1.3.ipa",
-          "size": 574441
-        }
-      ]
-    },
-    {
-      "name": "FileSwitcherX",
-      "bundleIdentifier": "com.straight-tamago.FileSwitcherX",
-      "developerName": "straight-tamago",
-      "subtitle": "Collection of MacDirtyCow tweaks. See app description on AppDB\nLast updated: 01-21-2023\nSt",
-      "localizedDescription": "Collection of MacDirtyCow tweaks. See app description on AppDB\nLast updated: 01-21-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.straight-tamago.FileSwitcherX.png",
-      "tintColor": "#007AFF",
-      "version": "1.7",
-      "versionDate": "2023-01-22",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-21-2023/FileSwitcherX-1.7.ipa",
-      "size": 2476981,
-      "versions": [
-        {
-          "version": "1.7",
-          "date": "2023-01-22",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-21-2023/FileSwitcherX-1.7.ipa",
-          "size": 2476981
-        }
-      ]
-    },
-    {
-      "name": "SpringForTwitter",
-      "bundleIdentifier": "com.jonny.spring",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "This is not working. I'm uploading this version for archival purposes. Note: Initially thi",
-      "localizedDescription": "This is not working. I'm uploading this version for archival purposes. Note: Initially this will work upon the first login after installation with TrollStore. However after restarting, it will start checking the App ID used for the purchase and close itself. I believe there's no way to bypass this..\nLast updated: 01-06-2024\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.jonny.spring.png",
-      "tintColor": "#007AFF",
-      "version": "4.3.1",
-      "versionDate": "2023-01-17",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-17-2023/SpringForTwitter-4.3.1.ipa",
-      "size": 39469083,
-      "versions": [
-        {
-          "version": "4.3.1",
-          "date": "2023-01-17",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-17-2023/SpringForTwitter-4.3.1.ipa",
-          "size": 39469083
-        }
-      ]
-    },
-    {
-      "name": "DirtyCowApp",
-      "bundleIdentifier": "com.mineek.dirtycow",
-      "developerName": "mineek / AppDB",
-      "subtitle": "An all-in-one app for tweaks for iOS 15-16.1.2\nLast updated: 08-12-2023\nStatus: ✅",
-      "localizedDescription": "An all-in-one app for tweaks for iOS 15-16.1.2\nLast updated: 08-12-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.mineek.dirtycow.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2023-01-05",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-04-2023/DirtyCowApp-1.0.ipa",
-      "size": 32877,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2023-01-05",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-04-2023/DirtyCowApp-1.0.ipa",
-          "size": 32877
-        }
-      ]
-    },
-    {
-      "name": "ImageSearch",
-      "bundleIdentifier": "com.ipopapp.imagesearchfree",
-      "developerName": "DPixel",
-      "subtitle": "Reverse Image Search App, cracked for pro features. Click Pro at the top right, then the p",
-      "localizedDescription": "Reverse Image Search App, cracked for pro features. Click Pro at the top right, then the purchase button.\nLast updated: 08-12-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.ipopapp.imagesearchfree.png",
-      "tintColor": "#007AFF",
-      "version": "6.6",
-      "versionDate": "2023-01-05",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-04-2023/ImageSearch-6.6.ipa",
-      "size": 10303693,
-      "versions": [
-        {
-          "version": "6.6",
-          "date": "2023-01-05",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-04-2023/ImageSearch-6.6.ipa",
-          "size": 10303693
-        }
-      ]
-    },
-    {
-      "name": "TrollTools",
-      "bundleIdentifier": "net.sourceloc.TrollTools",
-      "developerName": "sourcelocation",
-      "subtitle": "In short, an alternative to Mugunghwa. Use this if the other one gives you issues, and vic",
-      "localizedDescription": "In short, an alternative to Mugunghwa. Use this if the other one gives you issues, and vice versa\nLast updated: 01-04-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/net.sourceloc.TrollTools.png",
-      "tintColor": "#007AFF",
-      "version": "3.0",
-      "versionDate": "2023-12-26",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-04-2023/TrollTools-3.0.ipa",
-      "size": 4372418,
-      "versions": [
-        {
-          "version": "3.0",
-          "date": "2023-12-26",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-04-2023/TrollTools-3.0.ipa",
-          "size": 4372418
-        }
-      ]
-    },
-    {
-      "name": "DramaFlix",
-      "bundleIdentifier": "com.dramaflix.co",
-      "developerName": "N/A",
-      "subtitle": "Movie app, same as HDO Play but also slightly updated\nLast updated: 01-03-2023\nStatus: ⚠️",
-      "localizedDescription": "Movie app, same as HDO Play but also slightly updated\nLast updated: 01-03-2023\nStatus: ⚠️ ❔",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.dramaflix.co.png",
-      "tintColor": "#007AFF",
-      "version": "1.1.0",
-      "versionDate": "2023-01-03",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-03-2023/DramaFlix-1.1.0.ipa",
-      "size": 9164315,
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2023-01-03",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-03-2023/DramaFlix-1.1.0.ipa",
-          "size": 9164315
-        }
-      ]
-    },
-    {
-      "name": "FindUnfollow",
-      "bundleIdentifier": "co.iinvent.whounfollowed",
-      "developerName": "DPixel",
-      "subtitle": "Twitter followers manager. Know who unfollowed/blocked, track new followers, and a few oth",
-      "localizedDescription": "Twitter followers manager. Know who unfollowed/blocked, track new followers, and a few other stats\nLast updated: 01-03-2023\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/co.iinvent.whounfollowed.png",
-      "tintColor": "#007AFF",
-      "version": "4.2.2",
-      "versionDate": "2023-01-04",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-03-2023/FindUnfollow-4.2.2.ipa",
-      "size": 9517006,
-      "versions": [
-        {
-          "version": "4.2.2",
-          "date": "2023-01-04",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-03-2023/FindUnfollow-4.2.2.ipa",
-          "size": 9517006
-        }
-      ]
-    },
-    {
-      "name": "TrollMods",
-      "bundleIdentifier": "io.hex36.TrollMods",
-      "developerName": "aethercot",
-      "subtitle": "A collection of mods, based on the MacDirtyCow exploit, between iOS 15-16.1.2. Current mod",
-      "localizedDescription": "A collection of mods, based on the MacDirtyCow exploit, between iOS 15-16.1.2. Current mods include TrollLock by haxi0 and TrollFX by aethercot\nLast updated: 01-03-2023\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/io.hex36.TrollMods.png",
-      "tintColor": "#007AFF",
-      "version": "0.4",
-      "versionDate": "2023-01-03",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-03-2023/TrollMods-0.4.ipa",
-      "size": 4626929,
-      "versions": [
-        {
-          "version": "0.4",
-          "date": "2023-01-03",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-03-2023/TrollMods-0.4.ipa",
-          "size": 4626929
-        }
-      ]
-    },
-    {
-      "name": "MeituPlusPlus",
-      "bundleIdentifier": "com.meitu.mtxx",
-      "developerName": "iApps / iOS Tutorials + App Cracks",
-      "subtitle": "Meitu, a photo & AI Art generator, cracked for premium features. Note: You must log in fir",
-      "localizedDescription": "Meitu, a photo & AI Art generator, cracked for premium features. Note: You must log in first and even if it indicates you're not VIP, features are still working. (VIP+ remains inaccessible) + Despite Meitu being a complete photo editing tool it gathers a LOT of data!!\nLast updated: 09-05-2024\nStatus: ✅ ⭐",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.meitu.mtxx.png",
-      "tintColor": "#007AFF",
-      "version": "9.7.30",
-      "versionDate": "2023-01-02",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-01-2023/MeituPlusPlus-9.7.30.ipa",
-      "size": 221377534,
-      "versions": [
-        {
-          "version": "9.7.30",
-          "date": "2023-01-02",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/01-01-2023/MeituPlusPlus-9.7.30.ipa",
-          "size": 221377534
-        }
-      ]
-    },
-    {
-      "name": "DPixelGPT",
-      "bundleIdentifier": "com.dpixel.chatgpt",
-      "developerName": "DPixel",
-      "subtitle": "ChatGPT, without some of the UI glitches in the one I posted earlier, with a slightly more",
-      "localizedDescription": "ChatGPT, without some of the UI glitches in the one I posted earlier, with a slightly more up-to-date ChatGPT. Create your own account. You only get a limited number of questions per hour, so using one account between multiple people will just be an inconvenience.\nLast updated: 12-29-2022\nStatus: ❌",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.dpixel.chatgpt.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-12-29",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-29-2022/DPixelGPT-1.0.ipa",
-      "size": 1170406,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-12-29",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-29-2022/DPixelGPT-1.0.ipa",
-          "size": 1170406
-        }
-      ]
-    },
-    {
-      "name": "TikWipe",
-      "bundleIdentifier": "com.tikwipe.tikwipe",
-      "developerName": "DPixel",
-      "subtitle": "Injected with Satella. TikTok video downloader (not photos). Click purchase at the end of",
-      "localizedDescription": "Injected with Satella. TikTok video downloader (not photos). Click purchase at the end of the slideshow\nLast updated: 12-29-2022\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.tikwipe.tikwipe.png",
-      "tintColor": "#007AFF",
-      "version": "1.1.0",
-      "versionDate": "2022-12-29",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-29-2022/TikWipe-1.1.0.ipa",
-      "size": 7987560,
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2022-12-29",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-29-2022/TikWipe-1.1.0.ipa",
-          "size": 7987560
-        }
-      ]
-    },
-    {
-      "name": "TorBrowserPlusPlus",
-      "bundleIdentifier": "ch.b-eng.tor",
-      "developerName": "AppDB / DPixel / Manpreet Singh @thisismanpreets / binnichtaktiv's iPA Library",
-      "subtitle": "Tor Browser with premium features unlocked. Note: VPN also works.\nLast updated: 09-06-2024",
-      "localizedDescription": "Tor Browser with premium features unlocked. Note: VPN also works.\nLast updated: 09-06-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/ch.b-eng.tor.png",
-      "tintColor": "#007AFF",
-      "version": "3.2.10",
-      "versionDate": "2022-12-27",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-27-2022/TorBrowserPlusPlus-3.2.10.ipa",
-      "size": 72628445,
-      "versions": [
-        {
-          "version": "3.2.10",
-          "date": "2022-12-27",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-27-2022/TorBrowserPlusPlus-3.2.10.ipa",
-          "size": 72628445
-        }
-      ]
-    },
-    {
-      "name": "TrollLockReborn",
-      "bundleIdentifier": "org.haxi0.TrollLock",
-      "developerName": "haxi0",
-      "subtitle": "TrollLock, for iOS 15-16.1. This may still work if sideloaded, but do so at your own risk.",
-      "localizedDescription": "TrollLock, for iOS 15-16.1. This may still work if sideloaded, but do so at your own risk. Keep in mind, this app is currently set as a pre-release on the dev's GitHub\nLast updated: 12-25-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/org.haxi0.TrollLock.png",
-      "tintColor": "#007AFF",
-      "version": "0.2",
-      "versionDate": "2022-12-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-25-2022/TrollLockReborn-0.2.ipa",
-      "size": 1006984,
-      "versions": [
-        {
-          "version": "0.2",
-          "date": "2022-12-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-25-2022/TrollLockReborn-0.2.ipa",
-          "size": 1006984
-        }
-      ]
-    },
-    {
-      "name": "AppsManager",
-      "bundleIdentifier": "com.tigisoftware.ADManager",
-      "developerName": "TigiSoftware / CyPwn IPA Library",
-      "subtitle": "Not cracked. Apps Manager, for TrollStore! Create/restore backups, wipe data, etc, without",
-      "localizedDescription": "Not cracked. Apps Manager, for TrollStore! Create/restore backups, wipe data, etc, without a jailbreak.\nLast updated: 12-01-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.tigisoftware.ADManager.png",
-      "tintColor": "#007AFF",
-      "version": "1.8.1",
-      "versionDate": "2022-12-24",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-23-2022/AppsManager-1.8.1.ipa",
-      "size": 2052307,
-      "versions": [
-        {
-          "version": "1.8.1",
-          "date": "2022-12-24",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-23-2022/AppsManager-1.8.1.ipa",
-          "size": 2052307
-        }
-      ]
-    },
-    {
-      "name": "EhPanda",
-      "bundleIdentifier": "zeng.EhPanda",
-      "developerName": "EhPanda-Team",
-      "subtitle": "A strictly 18+ NSFW manga reader. Newer releases support only iOS 15, and newest releases",
-      "localizedDescription": "A strictly 18+ NSFW manga reader. Newer releases support only iOS 15, and newest releases only support iOS 16, which is not compatible with TrollStore. If you are on iOS 15 and want to test a newer version of the app, you will have to do that on your own.\nLast updated: 07-12-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/zeng.EhPanda.png",
-      "tintColor": "#007AFF",
-      "version": "1.0.2",
-      "versionDate": "2022-12-24",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-23-2022/EhPanda-1.0.2.ipa",
-      "size": 2696049,
-      "versions": [
-        {
-          "version": "1.0.2",
-          "date": "2022-12-24",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-23-2022/EhPanda-1.0.2.ipa",
-          "size": 2696049
-        }
-      ]
-    },
-    {
-      "name": "Violyn",
-      "bundleIdentifier": "Lilliana.Violyn",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "App that lets you browse CyPwn's database of tweaak debs, including old versions and remov",
-      "localizedDescription": "App that lets you browse CyPwn's database of tweaak debs, including old versions and removed tweaks\nLast updated: 12-17-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/Lilliana.Violyn.png",
-      "tintColor": "#007AFF",
-      "version": "1.4.1",
-      "versionDate": "2022-12-17",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-17-2022/Violyn-1.4.1.ipa",
-      "size": 1530145,
-      "versions": [
-        {
-          "version": "1.4.1",
-          "date": "2022-12-17",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-17-2022/Violyn-1.4.1.ipa",
-          "size": 1530145
-        }
-      ]
-    },
-    {
-      "name": "PlayTally",
-      "bundleIdentifier": "com.michaelclay.BackTracks",
-      "developerName": "N/A",
-      "subtitle": "Apple Music stats app that tracks playback like last.fm\nLast updated: 09-07-2024\nStatus: ✅",
-      "localizedDescription": "Apple Music stats app that tracks playback like last.fm\nLast updated: 09-07-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.michaelclay.BackTracks.png",
-      "tintColor": "#007AFF",
-      "version": "1.2.1",
-      "versionDate": "2022-12-09",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-08-2022/PlayTally-1.2.1.ipa",
-      "size": 12400723,
-      "versions": [
-        {
-          "version": "1.2.1",
-          "date": "2022-12-09",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-08-2022/PlayTally-1.2.1.ipa",
-          "size": 12400723
-        }
-      ]
-    },
-    {
-      "name": "AppCake",
-      "bundleIdentifier": "appcake2.iphonecake.com",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "iOS app for iPhoneCake, Newer UI, supports dark mode, slightly more user-friendly, less se",
-      "localizedDescription": "iOS app for iPhoneCake, Newer UI, supports dark mode, slightly more user-friendly, less search results than AppCake v6.1.3. Note: I merged AppCake 6/7 into one description field.\nLast updated: 12-01-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/appcake2.iphonecake.com.png",
-      "tintColor": "#007AFF",
-      "version": "6.1.3",
-      "versionDate": "2022-12-01",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-01-2022/AppCake-6.1.3.ipa",
-      "size": 20851899,
-      "versions": [
-        {
-          "version": "6.1.3",
-          "date": "2022-12-01",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-01-2022/AppCake-6.1.3.ipa",
-          "size": 20851899
-        }
-      ]
-    },
-    {
-      "name": "AirTroller",
-      "bundleIdentifier": "net.sourceloc.AirTroller",
-      "developerName": "sourcelocation",
-      "subtitle": "Since spammers like this are popular, and I already expect multiple people to ask me this",
-      "localizedDescription": "Since spammers like this are popular, and I already expect multiple people to ask me this question, no, this will not work if you sideload it. You need to install via TrollStore. There is a fork for iOS 12 users here. That being said, enjoy the reincarnation of TrollDrop!\nLast updated: 11-27-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/net.sourceloc.AirTroller.png",
-      "tintColor": "#007AFF",
-      "version": "1.1.1",
-      "versionDate": "2023-12-25",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-27-2022/AirTroller-1.1.1.ipa",
-      "size": 782388,
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2023-12-25",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-27-2022/AirTroller-1.1.1.ipa",
-          "size": 782388
-        }
-      ]
-    },
-    {
-      "name": "Bundlr",
-      "bundleIdentifier": "com.cpdigitaldarkroom.bundlr",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "App to quickly search up and copy bundleID's from App Store apps.\nLast updated: 11-22-2022",
-      "localizedDescription": "App to quickly search up and copy bundleID's from App Store apps.\nLast updated: 11-22-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.cpdigitaldarkroom.bundlr.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-22",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-22-2022/Bundlr-1.0.ipa",
-      "size": 227023,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-22",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-22-2022/Bundlr-1.0.ipa",
-          "size": 227023
-        }
-      ]
-    },
-    {
-      "name": "FineReaderPDFPro",
-      "bundleIdentifier": "com.abbyy.finescanner-pro",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "FineReader PDF, with pro features unlocked.\nLast updated: 06-16-2024\nStatus: ✅",
-      "localizedDescription": "FineReader PDF, with pro features unlocked.\nLast updated: 06-16-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.abbyy.finescanner-pro.png",
-      "tintColor": "#007AFF",
-      "version": "15.5.2",
-      "versionDate": "2022-11-22",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-22-2022/FineReaderPDFPro-15.5.2.ipa",
-      "size": 63996036,
-      "versions": [
-        {
-          "version": "15.5.2",
-          "date": "2022-11-22",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-22-2022/FineReaderPDFPro-15.5.2.ipa",
-          "size": 63996036
-        }
-      ]
-    },
-    {
-      "name": "BearPro",
-      "bundleIdentifier": "net.shinyfrog.bear-iOS",
-      "developerName": "zxcvbn's tweaked IPAs / Strejda603 / HertzSign iPA Library",
-      "subtitle": "Bear Notes, with pro features unlocked. If you already use Bear Notes from the App Store,",
-      "localizedDescription": "Bear Notes, with pro features unlocked. If you already use Bear Notes from the App Store, back up your notes before force installing this with TrollStore\nLast updated: 07-11-2024\nStatus: ✅ 🔵 ⭐",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/net.shinyfrog.bear-iOS.png",
-      "tintColor": "#007AFF",
-      "version": "1.9.7",
-      "versionDate": "2022-11-20",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-20-2022/BearPro-1.9.7.ipa",
-      "size": 18798823,
-      "versions": [
-        {
-          "version": "1.9.7",
-          "date": "2022-11-20",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-20-2022/BearPro-1.9.7.ipa",
-          "size": 18798823
-        }
-      ]
-    },
-    {
-      "name": "PostboxPocket",
-      "bundleIdentifier": "com.simplycode.PostBox-Pocket",
-      "developerName": "N/A",
-      "subtitle": "App Store version. App that lets you browse/add repos and download tweaks to install with",
-      "localizedDescription": "App Store version. App that lets you browse/add repos and download tweaks to install with your desired package manager\nLast updated: 11-15-2022\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.simplycode.PostBox-Pocket.png",
-      "tintColor": "#007AFF",
-      "version": "0.8.1-7",
-      "versionDate": "2022-11-15",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-15-2022/PostboxPocket-0.8.1-7.ipa",
-      "size": 17136146,
-      "versions": [
-        {
-          "version": "0.8.1-7",
-          "date": "2022-11-15",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-15-2022/PostboxPocket-0.8.1-7.ipa",
-          "size": 17136146
-        }
-      ]
-    },
-    {
-      "name": "Santander",
-      "bundleIdentifier": "com.serena.santander",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "Alternative file manager to Filza.\nLast updated: 11-14-2022\nStatus: ✅",
-      "localizedDescription": "Alternative file manager to Filza.\nLast updated: 11-14-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.serena.santander.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-14",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-14-2022/Santander-1.0.ipa",
-      "size": 4511320,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-14",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-14-2022/Santander-1.0.ipa",
-          "size": 4511320
-        }
-      ]
-    },
-    {
-      "name": "InstaSpring",
-      "bundleIdentifier": "org.haxi0.InstaSpring",
-      "developerName": "haxi0",
-      "subtitle": "App that instantly respring your phone\nLast updated: 11-12-2022\nStatus: ✅",
-      "localizedDescription": "App that instantly respring your phone\nLast updated: 11-12-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/org.haxi0.InstaSpring.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-12",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-12-2022/InstaSpring-1.0.ipa",
-      "size": 219436,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-12",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-12-2022/InstaSpring-1.0.ipa",
-          "size": 219436
-        }
-      ]
-    },
-    {
-      "name": "Reporizator",
-      "bundleIdentifier": "org.haxi0.Reporizator",
-      "developerName": "haxi0",
-      "subtitle": "App to add repos to your favorite package managers. Compatible with iOS 15+\nLast updated:",
-      "localizedDescription": "App to add repos to your favorite package managers. Compatible with iOS 15+\nLast updated: 11-12-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/org.haxi0.Reporizator.png",
-      "tintColor": "#007AFF",
-      "version": "1.1",
-      "versionDate": "2022-11-12",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-12-2022/Reporizator-1.1.ipa",
-      "size": 661635,
-      "versions": [
-        {
-          "version": "1.1",
-          "date": "2022-11-12",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-12-2022/Reporizator-1.1.ipa",
-          "size": 661635
-        }
-      ]
-    },
-    {
-      "name": "TrollNonce",
-      "bundleIdentifier": "com.opa334.trollnonce",
-      "developerName": "opa334",
-      "subtitle": "Nonce setter for jailed devices\nLast updated: 11-12-2022\nStatus: ✅",
-      "localizedDescription": "Nonce setter for jailed devices\nLast updated: 11-12-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.opa334.trollnonce.png",
-      "tintColor": "#007AFF",
-      "version": "1.1.1",
-      "versionDate": "2023-12-26",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-12-2022/TrollNonce-1.1.1.ipa",
-      "size": 253564,
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2023-12-26",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-12-2022/TrollNonce-1.1.1.ipa",
-          "size": 253564
-        }
-      ]
-    },
-    {
-      "name": "Kodi",
-      "bundleIdentifier": "org.xbmc.kodi-ios",
-      "developerName": "ArianaMinajj",
-      "subtitle": "Multi-featured media player/streamer. Note: Version 18.9 is the last version that will wor",
-      "localizedDescription": "Multi-featured media player/streamer. Note: Version 18.9 is the last version that will work with TrollStore on iOS 15 and below, new updates requires iOS 16.6 and up. Refer to this issue for more informations or to get the tvOS version.\nLast updated: 08-19-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/org.xbmc.kodi-ios.png",
-      "tintColor": "#007AFF",
-      "version": "18.9",
-      "versionDate": "2022-11-12",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-11-2022/Kodi-18.9.ipa",
-      "size": 92968359,
-      "versions": [
-        {
-          "version": "18.9",
-          "date": "2022-11-12",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-11-2022/Kodi-18.9.ipa",
-          "size": 92968359
-        }
-      ]
-    },
-    {
-      "name": "AppStorePlusPlus",
-      "bundleIdentifier": "com.cokepokes.AppStorePlus",
-      "developerName": "CokePokes",
-      "subtitle": "CokePokes' AppStore++ for TrollStore! Upgrade/downgrade App Store apps\nLast updated: 01-29",
-      "localizedDescription": "CokePokes' AppStore++ for TrollStore! Upgrade/downgrade App Store apps\nLast updated: 01-29-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.cokepokes.AppStorePlus.png",
-      "tintColor": "#007AFF",
-      "version": "1.0.3-2",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/AppStorePlusPlus-1.0.3-2.ipa",
-      "size": 17588239,
-      "versions": [
-        {
-          "version": "1.0.3-2",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/AppStorePlusPlus-1.0.3-2.ipa",
-          "size": 17588239
-        }
-      ]
-    },
-    {
-      "name": "Delta",
-      "bundleIdentifier": "com.rileytestut.Delta.Beta",
-      "developerName": "AltStore Official",
-      "subtitle": "Emulator for GBA, N64, and NDS\nLast updated: 09-23-2023\nStatus: ✅",
-      "localizedDescription": "Emulator for GBA, N64, and NDS\nLast updated: 09-23-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.rileytestut.Delta.Beta.png",
-      "tintColor": "#007AFF",
-      "version": "1.4b4",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/Delta-1.4b4.ipa",
-      "size": 42958876,
-      "versions": [
-        {
-          "version": "1.4b4",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/Delta-1.4b4.ipa",
-          "size": 42958876
-        }
-      ]
-    },
-    {
-      "name": "iFont",
-      "bundleIdentifier": "uk.co.codingcorner.iFont",
-      "developerName": "N/A",
-      "subtitle": "iFont for iOS 14.x. Personally decrypted for anyone who runs into the \"Minimum iOS x requi",
-      "localizedDescription": "iFont for iOS 14.x. Personally decrypted for anyone who runs into the \"Minimum iOS x required\" banner in the App Store\nLast updated: 11-10-2022\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/uk.co.codingcorner.iFont.png",
-      "tintColor": "#007AFF",
-      "version": "9.1.2",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/iFont-9.1.2.ipa",
-      "size": 33065900,
-      "versions": [
-        {
-          "version": "9.1.2",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/iFont-9.1.2.ipa",
-          "size": 33065900
-        }
-      ]
-    },
-    {
-      "name": "LocSim",
-      "bundleIdentifier": "com.mika.LocationSimulation",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "Location spoofer, not affiliated with udevs' locsim.\nLast updated: 03-11-2024\nStatus: ✅",
-      "localizedDescription": "Location spoofer, not affiliated with udevs' locsim.\nLast updated: 03-11-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.mika.LocationSimulation.png",
-      "tintColor": "#007AFF",
-      "version": "1.3.7",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/LocSim-1.3.7.ipa",
-      "size": 1917334,
-      "versions": [
-        {
-          "version": "1.3.7",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/LocSim-1.3.7.ipa",
-          "size": 1917334
-        }
-      ]
-    },
-    {
-      "name": "Mugunghwa",
-      "bundleIdentifier": "me.soongyu.mugunghwautil",
-      "developerName": "s8ngyu",
-      "subtitle": "App/passcode/badge theming for jailed devices via TrollStore\nLast updated: 10-28-2022\nStat",
-      "localizedDescription": "App/passcode/badge theming for jailed devices via TrollStore\nLast updated: 10-28-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/me.soongyu.mugunghwautil.png",
-      "tintColor": "#007AFF",
-      "version": "3.0.2",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/Mugunghwa-3.0.2.ipa",
-      "size": 3889341,
-      "versions": [
-        {
-          "version": "3.0.2",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/Mugunghwa-3.0.2.ipa",
-          "size": 3889341
-        }
-      ]
-    },
-    {
-      "name": "PlayDiary",
-      "bundleIdentifier": "com.pt.playdiary",
-      "developerName": "AppDB",
-      "subtitle": "HDO Play's catalog under a slightly different UI. See app description for HDO Play\nLast up",
-      "localizedDescription": "HDO Play's catalog under a slightly different UI. See app description for HDO Play\nLast updated: 11-10-2022\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.pt.playdiary.png",
-      "tintColor": "#007AFF",
-      "version": "1.1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/PlayDiary-1.1.0.ipa",
-      "size": 9147929,
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/PlayDiary-1.1.0.ipa",
-          "size": 9147929
-        }
-      ]
-    },
-    {
-      "name": "Clip",
-      "bundleIdentifier": "com.rileytestut.Clip",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "Clipboard manager for iOS\nLast updated: 10-17-2022\nStatus: ✅",
-      "localizedDescription": "Clipboard manager for iOS\nLast updated: 10-17-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.rileytestut.Clip.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/Clip.ipa",
-      "size": 422590,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/Clip.ipa",
-          "size": 422590
-        }
-      ]
-    },
-    {
-      "name": "DebToIPA",
-      "bundleIdentifier": "net.sourceloc.deb-to-ipa-app",
-      "developerName": "sourcelocation / AppDB",
-      "subtitle": "App that converts .deb files into IPA files, given that the deb is actually an application",
-      "localizedDescription": "App that converts .deb files into IPA files, given that the deb is actually an application with a GUI. Examples include Filza, Apps Manager, Sonic, etc.\nLast updated: 08-12-2023\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/net.sourceloc.deb-to-ipa-app.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/DebToIPA.ipa",
-      "size": 3537264,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/DebToIPA.ipa",
-          "size": 3537264
-        }
-      ]
-    },
-    {
-      "name": "HarpyReloaded",
-      "bundleIdentifier": "me.midnightchips.harpy-reloaded",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "Note: There are people that report this working, and people that report it broken. It's hi",
-      "localizedDescription": "Note: There are people that report this working, and people that report it broken. It's hit-and-miss at best. App that lets you block internet to other devices on the same network as yours\nLast updated: 10-17-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/me.midnightchips.harpy-reloaded.png",
-      "tintColor": "#007AFF",
-      "version": "1.0.1",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/HarpyReloaded-1.0.1.ipa",
-      "size": 4856799,
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/HarpyReloaded-1.0.1.ipa",
-          "size": 4856799
-        }
-      ]
-    },
-    {
-      "name": "HDOPlay",
-      "bundleIdentifier": "com.hdoplay.apt",
-      "developerName": "N/A",
-      "subtitle": "Released on the App Store for a short while, this app is one of the best streamers for TV",
-      "localizedDescription": "Released on the App Store for a short while, this app is one of the best streamers for TV shows and movies from Hulu, Netflix, Prime Video, Disney+, and more, even including some popular anime titles\nLast updated: 09-03-2022\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.hdoplay.apt.png",
-      "tintColor": "#007AFF",
-      "version": "1.0.2",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/HDOPlay-1.0.2.ipa",
-      "size": 23561400,
-      "versions": [
-        {
-          "version": "1.0.2",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/HDOPlay-1.0.2.ipa",
-          "size": 23561400
-        }
-      ]
-    },
-    {
-      "name": "IPSW",
-      "bundleIdentifier": "com.hyperixa.IPSW",
-      "developerName": "N/A",
-      "subtitle": "The app that Hyperixa/TitanD3v tried to bury. Basically just an iOS firmware sign status c",
-      "localizedDescription": "The app that Hyperixa/TitanD3v tried to bury. Basically just an iOS firmware sign status checker with a nice UI\nLast updated: 10-17-2022\nStatus: ⚠️ ❔",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.hyperixa.IPSW.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/IPSW.ipa",
-      "size": 5580043,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/IPSW.ipa",
-          "size": 5580043
-        }
-      ]
-    },
-    {
-      "name": "MobileTSS",
-      "bundleIdentifier": "luca.MobileTSS",
-      "developerName": "CyPwn IPA Library / lucaIz-ldx",
-      "subtitle": "Shsh blobs saver. May not work on iOS 15+\nLast updated: 10-17-2022\nStatus: ✅",
-      "localizedDescription": "Shsh blobs saver. May not work on iOS 15+\nLast updated: 10-17-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/luca.MobileTSS.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/MobileTSS.ipa",
-      "size": 828575,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/MobileTSS.ipa",
-          "size": 828575
-        }
-      ]
-    },
-    {
-      "name": "ModMyIPA",
-      "bundleIdentifier": "com.powen.ModMyIPA",
-      "developerName": "powenn",
-      "subtitle": "App info (name, bundleID, etc) editor, usually used if installing duplicates of the same a",
-      "localizedDescription": "App info (name, bundleID, etc) editor, usually used if installing duplicates of the same app\nLast updated: 10-28-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.powen.ModMyIPA.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/ModMyIPA.ipa",
-      "size": 2447058,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/ModMyIPA.ipa",
-          "size": 2447058
-        }
-      ]
-    },
-    {
-      "name": "NetflixChecker",
-      "bundleIdentifier": "com.julioverne.netflixchecker",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "App that checks a username-password combination, or list of them, against Netflix's server",
-      "localizedDescription": "App that checks a username-password combination, or list of them, against Netflix's servers\nLast updated: 11-10-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.julioverne.netflixchecker.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/NetflixChecker.ipa",
-      "size": 60283,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/NetflixChecker.ipa",
-          "size": 60283
-        }
-      ]
-    },
-    {
-      "name": "Opener",
-      "bundleIdentifier": "com.tijo.opener.Opener",
-      "developerName": "CyPwn IPA library",
-      "subtitle": "Redirects certain links to their respective apps. Useful for when certain links don't auto",
-      "localizedDescription": "Redirects certain links to their respective apps. Useful for when certain links don't automatically open in some TrollStore-installed apps.\nLast updated: 08-23-2024\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.tijo.opener.Opener.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/Opener.ipa",
-      "size": 1813888,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/Opener.ipa",
-          "size": 1813888
-        }
-      ]
-    },
-    {
-      "name": "ResolutionSetter",
-      "bundleIdentifier": "com.haoict.ResolutionSetterSwift",
-      "developerName": "haoict",
-      "subtitle": "Custom resolution setter for jailed devices\nLast updated: 10-17-2022\nStatus: ✅",
-      "localizedDescription": "Custom resolution setter for jailed devices\nLast updated: 10-17-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.haoict.ResolutionSetterSwift.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/ResolutionSetter.ipa",
-      "size": 316945,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/ResolutionSetter.ipa",
-          "size": 316945
-        }
-      ]
-    },
-    {
-      "name": "TrollSign",
-      "bundleIdentifier": "com.AppInstalleriOS.TrollSign",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "Modify an app's entitlements before installing\nLast updated: 11-09-2022\nStatus: ✅",
-      "localizedDescription": "Modify an app's entitlements before installing\nLast updated: 11-09-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.AppInstalleriOS.TrollSign.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/TrollSign.ipa",
-      "size": 2485747,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/TrollSign.ipa",
-          "size": 2485747
-        }
-      ]
-    },
-    {
-      "name": "TSStore",
-      "bundleIdentifier": "com.trst.storek",
-      "developerName": "CyPwn IPA Library",
-      "subtitle": "Another app that gathers some Trollstore compatible apps\nLast updated: 10-17-2022\nStatus:",
-      "localizedDescription": "Another app that gathers some Trollstore compatible apps\nLast updated: 10-17-2022\nStatus: ✅",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.trst.storek.png",
-      "tintColor": "#007AFF",
-      "version": "3.0.1",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/TSStore-3.0.1.ipa",
-      "size": 8840479,
-      "versions": [
-        {
-          "version": "3.0.1",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/TSStore-3.0.1.ipa",
-          "size": 8840479
-        }
-      ]
-    },
-    {
-      "name": "UberEats",
-      "bundleIdentifier": "com.ubercab.UberEats",
-      "developerName": "N/A",
-      "subtitle": "Uber Eats for iOS 14.x. Personally decrypted for anyone who runs into the \"Minimum iOS x r",
-      "localizedDescription": "Uber Eats for iOS 14.x. Personally decrypted for anyone who runs into the \"Minimum iOS x required\" banner in the App Store\nLast updated: 10-26-2022\nStatus: ⚠️",
-      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.ubercab.UberEats.png",
-      "tintColor": "#007AFF",
-      "version": "1.0",
-      "versionDate": "2022-11-10",
-      "versionDescription": "",
-      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/UberEats.ipa",
-      "size": 86639490,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2022-11-10",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-09-2022/UberEats.ipa",
-          "size": 86639490
-        }
-      ]
-    },
-    {
       "name": "OVinfoPro",
       "bundleIdentifier": "nl.ovapi.ios.ovinfo",
       "developerName": "Neoncat-OG IPA Library",
@@ -18129,6 +15783,52 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/03-09-2026/RemoteMousePro-5.312.ipa",
           "size": 42798128
+        }
+      ]
+    },
+    {
+      "name": "TwitchDvnloaderPlus",
+      "bundleIdentifier": "tv.twitch",
+      "developerName": "TrollStore AppsUpdates / level3tjg / twitchdvn / dayanch96 / ArianaMinajj",
+      "subtitle": "A compilation of TwitchAdBlock (23.4-0.1.5) and TwitchDvnloader (0.0.2). No ads + ability",
+      "localizedDescription": "A compilation of TwitchAdBlock (23.4-0.1.5) and TwitchDvnloader (0.0.2). No ads + ability to download Clips, VODs and Live Streams.\nLast updated: 26-04-2025\nStatus: ✅ 👍 ⭐",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/tv.twitch.png",
+      "tintColor": "#007AFF",
+      "version": "23.4-0.1.5",
+      "versionDate": "2025-04-25",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/26-04-2025/TwitchDvnloaderPlus-23.4-0.1.5.ipa",
+      "size": 150094691,
+      "versions": [
+        {
+          "version": "23.4-0.1.5",
+          "date": "2025-04-25",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/26-04-2025/TwitchDvnloaderPlus-23.4-0.1.5.ipa",
+          "size": 150094691
+        }
+      ]
+    },
+    {
+      "name": "EeveeSpotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "whoeevee / asdfzxcvbn / EeveeSpotify IPAs",
+      "subtitle": "As the successor of the original and now outdated Spotilife tweak, EeveeSpotify emerges as",
+      "localizedDescription": "As the successor of the original and now outdated Spotilife tweak, EeveeSpotify emerges as the first and only tweak (for now) with significant potential for accessing Spotify Premium. Note: To fix widgets, install Spotify from the App Store then proceed to force install Eevee over Spotify. Please refrain from opening issues here.\nLast updated: 08-10-2024\nStatus: ✅ ⭐ 👍",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.spotify.client.png",
+      "tintColor": "#007AFF",
+      "version": "9.0.2",
+      "versionDate": "2025-01-08",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/01-08-2025/EeveeSpotify-9.0.2.ipa",
+      "size": 83798628,
+      "versions": [
+        {
+          "version": "9.0.2",
+          "date": "2025-01-08",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/01-08-2025/EeveeSpotify-9.0.2.ipa",
+          "size": 83798628
         }
       ]
     },
@@ -18202,6 +15902,29 @@
       ]
     },
     {
+      "name": "CarTube",
+      "bundleIdentifier": "com.avangelista.CarTube",
+      "developerName": "Avangelista",
+      "subtitle": "YouTube for CarPlay, without a jailbreak. Features include no ads, skip sponsored segments",
+      "localizedDescription": "YouTube for CarPlay, without a jailbreak. Features include no ads, skip sponsored segments via SponsorBlock, some system integrations, etc\nLast updated: 01-23-2023\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.avangelista.CarTube.png",
+      "tintColor": "#007AFF",
+      "version": "1.3",
+      "versionDate": "2024-11-17",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-17-2024/CarTube-1.3.ipa",
+      "size": 574441,
+      "versions": [
+        {
+          "version": "1.3",
+          "date": "2024-11-17",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-17-2024/CarTube-1.3.ipa",
+          "size": 574441
+        }
+      ]
+    },
+    {
       "name": "Geranium",
       "bundleIdentifier": "live.cclerc.geranium",
       "developerName": "c22dev",
@@ -18267,6 +15990,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-14-2024/TRApp-2.7-422.tipa",
           "size": 4877044
+        }
+      ]
+    },
+    {
+      "name": "TrollBox",
+      "bundleIdentifier": "live.cclerc.trollbox",
+      "developerName": "c22dev",
+      "subtitle": "A bunch of TrollStore tools packed into one application. Tools include AirTroller, carrier",
+      "localizedDescription": "A bunch of TrollStore tools packed into one application. Tools include AirTroller, carrier changer, location simulation, passcode buttons theming, device (un)supervised spoof, etc. This is still in alpha, so expect bugs if you try it\nLast updated: 11-29-2023\nStatus: ❌",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/live.cclerc.trollbox.png",
+      "tintColor": "#007AFF",
+      "version": "0.2.",
+      "versionDate": "2024-11-14",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-14-2024/TrollBox-0.2.tipa",
+      "size": 26633972,
+      "versions": [
+        {
+          "version": "0.2.",
+          "date": "2024-11-14",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-14-2024/TrollBox-0.2.tipa",
+          "size": 26633972
         }
       ]
     },
@@ -18363,6 +16109,29 @@
       ]
     },
     {
+      "name": "inshot",
+      "bundleIdentifier": "com.camerasideas.InstaShot",
+      "developerName": "Neoncat-OG IPA Library",
+      "subtitle": "inshot by Neoncat-OG IPA Library",
+      "localizedDescription": "inshot by Neoncat-OG IPA Library",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.camerasideas.InstaShot.png",
+      "tintColor": "#007AFF",
+      "version": "1.72.0",
+      "versionDate": "2024-10-17",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/inshot/inshot-1.72.0.ipa",
+      "size": 128843318,
+      "versions": [
+        {
+          "version": "1.72.0",
+          "date": "2024-10-17",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/inshot/inshot-1.72.0.ipa",
+          "size": 128843318
+        }
+      ]
+    },
+    {
       "name": "ibisPaintPrime",
       "bundleIdentifier": "jp.ne.ibis.ibisPaintX",
       "developerName": "zxcvbn’s tweaked IPAs",
@@ -18451,6 +16220,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/appdb/appdb-1.1.6.ipa",
           "size": 23229778
+        }
+      ]
+    },
+    {
+      "name": "ZiniTeviPlusPlus",
+      "bundleIdentifier": "jb.zini.tevi",
+      "developerName": "AppDB",
+      "subtitle": "Another movie app, modded to remove ads and tracking. No need to toggle the disable tracki",
+      "localizedDescription": "Another movie app, modded to remove ads and tracking. No need to toggle the disable tracking options\nLast updated: 02-09-2023\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/jb.zini.tevi.png",
+      "tintColor": "#007AFF",
+      "version": "1.5.0",
+      "versionDate": "2024-10-17",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ZiniTeviPlusPlus/ZiniTeviPlusPlus-1.5.0.ipa",
+      "size": 7948926,
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2024-10-17",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ZiniTeviPlusPlus/ZiniTeviPlusPlus-1.5.0.ipa",
+          "size": 7948926
         }
       ]
     },
@@ -18800,6 +16592,29 @@
       ]
     },
     {
+      "name": "Violet",
+      "bundleIdentifier": "xyz.project.violet",
+      "developerName": "project-violet",
+      "subtitle": "Another strictly 18+ NSFW manga reader. App is a bit buggy - let it download the database,",
+      "localizedDescription": "Another strictly 18+ NSFW manga reader. App is a bit buggy - let it download the database, then close and reopen if it freezes. You will have to reopen the app after going into some sub-menus bc there's no way out of them (UI bugs). Supports iOS 14+\nLast updated: 05-26-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/xyz.project.violet.png",
+      "tintColor": "#007AFF",
+      "version": "1.29.1",
+      "versionDate": "2024-10-15",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Violet/Violet-1.29.1.ipa",
+      "size": 94249905,
+      "versions": [
+        {
+          "version": "1.29.1",
+          "date": "2024-10-15",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Violet/Violet-1.29.1.ipa",
+          "size": 94249905
+        }
+      ]
+    },
+    {
       "name": "VidsAIPro",
       "bundleIdentifier": "viral.vision.vids",
       "developerName": "binnichtaktiv's iPA Library",
@@ -18842,6 +16657,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/VesselFinderPro/VesselFinderPro-5.5.2.ipa",
           "size": 10667274
+        }
+      ]
+    },
+    {
+      "name": "VSCOPremium",
+      "bundleIdentifier": "co.visualsupply.cam",
+      "developerName": "IPA Fire / binnichtaktiv's iPA Library / Manpreet Singh @thisismanpreets",
+      "subtitle": "VSCO with premium features unlocked. Note: Install through TrollStore then reinstall via t",
+      "localizedDescription": "VSCO with premium features unlocked. Note: Install through TrollStore then reinstall via the AppStore or install it from the App Store then proceed to force install the TrollStore version. This process (might) keep the tweak working and should resolve any download problems.\nLast updated: 07-30-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/co.visualsupply.cam.png",
+      "tintColor": "#007AFF",
+      "version": "306.0.0",
+      "versionDate": "2024-10-15",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/VSCOPremium/VSCOPremium-306.0.0.ipa",
+      "size": 110193844,
+      "versions": [
+        {
+          "version": "306.0.0",
+          "date": "2024-10-15",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/VSCOPremium/VSCOPremium-306.0.0.ipa",
+          "size": 110193844
         }
       ]
     },
@@ -19237,6 +17075,52 @@
       ]
     },
     {
+      "name": "TorBrowserPremium",
+      "bundleIdentifier": "ch.b-eng.tor",
+      "developerName": "Neoncat-OG IPA Library",
+      "subtitle": "TorBrowserPremium by Neoncat-OG IPA Library",
+      "localizedDescription": "TorBrowserPremium by Neoncat-OG IPA Library",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/ch.b-eng.tor.png",
+      "tintColor": "#007AFF",
+      "version": "3.4.21",
+      "versionDate": "2024-10-14",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TorBrowserPremium/TorBrowserPremium-3.4.21.ipa",
+      "size": 124682319,
+      "versions": [
+        {
+          "version": "3.4.21",
+          "date": "2024-10-14",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TorBrowserPremium/TorBrowserPremium-3.4.21.ipa",
+          "size": 124682319
+        }
+      ]
+    },
+    {
+      "name": "TikTokLRDCracked",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "AppDB / KZStore* / IPA Fire / MeemNon / zxcvbn’s tweaked IPAs / iApps / iPAWiND / m7 / riadipa",
+      "subtitle": "TikTok, injected with a cracked version of TikTokLRD (3.4). Note: Support will not be prov",
+      "localizedDescription": "TikTok, injected with a cracked version of TikTokLRD (3.4). Note: Support will not be provided for this version, so please refrain from submitting any issues.\nLast updated: 01-23-2024\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.zhiliaoapp.musically.png",
+      "tintColor": "#007AFF",
+      "version": "2.5-31.9.0",
+      "versionDate": "2024-10-14",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TikTokLRDCracked/TikTokLRDCracked-2.5-31.9.0.ipa",
+      "size": 239968530,
+      "versions": [
+        {
+          "version": "2.5-31.9.0",
+          "date": "2024-10-14",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TikTokLRDCracked/TikTokLRDCracked-2.5-31.9.0.ipa",
+          "size": 239968530
+        }
+      ]
+    },
+    {
       "name": "Things3",
       "bundleIdentifier": "com.culturedcode.ThingsiPhone.WatchApp",
       "developerName": "N/A",
@@ -19256,6 +17140,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Things3/Things3-3.19.3.ipa",
           "size": 51164188
+        }
+      ]
+    },
+    {
+      "name": "TempoPro",
+      "bundleIdentifier": "com.quvideo.VISO",
+      "developerName": "DPixel / Manpreet Singh @thisismanpreets",
+      "subtitle": "Tempo, with pro features unlocked, not confirmed working on iOS 14.x.\nLast updated: 02-25-",
+      "localizedDescription": "Tempo, with pro features unlocked, not confirmed working on iOS 14.x.\nLast updated: 02-25-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.quvideo.VISO.png",
+      "tintColor": "#007AFF",
+      "version": "4.46.0",
+      "versionDate": "2024-10-14",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TempoPro/TempoPro-4.46.0.ipa",
+      "size": 91555638,
+      "versions": [
+        {
+          "version": "4.46.0",
+          "date": "2024-10-14",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/TempoPro/TempoPro-4.46.0.ipa",
+          "size": 91555638
         }
       ]
     },
@@ -19582,6 +17489,52 @@
       ]
     },
     {
+      "name": "StarVPNPlus",
+      "bundleIdentifier": "com.peach.app",
+      "developerName": "CyPwn IPA Library / AppDB",
+      "subtitle": "Star VPN with pro features unlocked\nLast updated: 06-04-2023\nStatus: ⚠️",
+      "localizedDescription": "Star VPN with pro features unlocked\nLast updated: 06-04-2023\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.peach.app.png",
+      "tintColor": "#007AFF",
+      "version": "3.7.0",
+      "versionDate": "2024-10-13",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/StarVPNPlus/StarVPNPlus-3.7.0.ipa",
+      "size": 8519310,
+      "versions": [
+        {
+          "version": "3.7.0",
+          "date": "2024-10-13",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/StarVPNPlus/StarVPNPlus-3.7.0.ipa",
+          "size": 8519310
+        }
+      ]
+    },
+    {
+      "name": "SpeedTestPremium",
+      "bundleIdentifier": "com.ookla.speedtest",
+      "developerName": "CyPwn IPA Library / Manpreet Singh @thisismanpreets",
+      "subtitle": "SpeedTest by Ookla, with premium features.\nLast updated: 06-04-2024\nStatus: ✅",
+      "localizedDescription": "SpeedTest by Ookla, with premium features.\nLast updated: 06-04-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.ookla.speedtest.png",
+      "tintColor": "#007AFF",
+      "version": "4.5.0",
+      "versionDate": "2024-10-13",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/SpeedTestPremium/SpeedTestPremium-4.5.0.ipa",
+      "size": 46344863,
+      "versions": [
+        {
+          "version": "4.5.0",
+          "date": "2024-10-13",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/SpeedTestPremium/SpeedTestPremium-4.5.0.ipa",
+          "size": 46344863
+        }
+      ]
+    },
+    {
       "name": "SparkPremium",
       "bundleIdentifier": "com.readdle.smartemail",
       "developerName": "zxcvbn's tweaked IPAs",
@@ -19601,6 +17554,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/SparkPremium/SparkPremium-3.6.2.ipa",
           "size": 184885684
+        }
+      ]
+    },
+    {
+      "name": "Snapchatiota",
+      "bundleIdentifier": "com.toyopagroup.picaboo",
+      "developerName": "Kanji's discord / nowesr1 / cotegod",
+      "subtitle": "SNAPCHAT HAS NOW IMPLEMENTED NEW SIDELOADING DETECTION MEASURES, MAKING ALL MODIFIED VERSI",
+      "localizedDescription": "SNAPCHAT HAS NOW IMPLEMENTED NEW SIDELOADING DETECTION MEASURES, MAKING ALL MODIFIED VERSIONS OF SNAPCHAT DETECTABLE. AS A RESULT, NO SNAPCHAT TWEAK IS SAFE. IT IS ADVISED TO DISCONTINUE USING ANY SNAPCHAT TWEAKS TO AVOID THE RISK OF HAVING YOUR ACCOUNT/DEVICE BANNED.\nLast updated: 06-02-2024\nStatus: ❌",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.toyopagroup.picaboo.png",
+      "tintColor": "#007AFF",
+      "version": "12.60-4.4.1",
+      "versionDate": "2024-10-13",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Snapchatiota/Snapchatiota-12.60-4.4.1.ipa",
+      "size": 105706025,
+      "versions": [
+        {
+          "version": "12.60-4.4.1",
+          "date": "2024-10-13",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Snapchatiota/Snapchatiota-12.60-4.4.1.ipa",
+          "size": 105706025
         }
       ]
     },
@@ -19651,6 +17627,29 @@
       ]
     },
     {
+      "name": "ShowMania",
+      "bundleIdentifier": "com.showmania.co",
+      "developerName": "DPixel / Manpreet Singh @thisismanpreets",
+      "subtitle": "Yet another HDO Play under a different name, modded for no ads\nLast updated: 06-25-2023\nSt",
+      "localizedDescription": "Yet another HDO Play under a different name, modded for no ads\nLast updated: 06-25-2023\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.showmania.co.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.5",
+      "versionDate": "2024-10-13",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ShowMania/ShowMania-1.0.5.ipa",
+      "size": 17483418,
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2024-10-13",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ShowMania/ShowMania-1.0.5.ipa",
+          "size": 17483418
+        }
+      ]
+    },
+    {
       "name": "ShowBox",
       "bundleIdentifier": "com.tovuen.play",
       "developerName": "Qamislo - Apps",
@@ -19670,6 +17669,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ShowBox/ShowBox-3.0.ipa",
           "size": 24663117
+        }
+      ]
+    },
+    {
+      "name": "SharkForMessenger",
+      "bundleIdentifier": "com.facebook.Messenger",
+      "developerName": "ipahost / CyPwn IPA Library / CydiaAbdullah / FayezUpdates",
+      "subtitle": "Messenger, injected with Shark by Michael Lema\nLast updated: 06-24-2023\nStatus: ⚠️",
+      "localizedDescription": "Messenger, injected with Shark by Michael Lema\nLast updated: 06-24-2023\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.facebook.Messenger.png",
+      "tintColor": "#007AFF",
+      "version": "2.2.1-311.0",
+      "versionDate": "2024-10-13",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/SharkForMessenger/SharkForMessenger-2.2.1-311.0.ipa",
+      "size": 34767265,
+      "versions": [
+        {
+          "version": "2.2.1-311.0",
+          "date": "2024-10-13",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/SharkForMessenger/SharkForMessenger-2.2.1-311.0.ipa",
+          "size": 34767265
         }
       ]
     },
@@ -19716,6 +17738,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/SenditDiamond/SenditDiamond-21.6.2.ipa",
           "size": 54214503
+        }
+      ]
+    },
+    {
+      "name": "SecondHand",
+      "bundleIdentifier": "com.leemin.SecondHand",
+      "developerName": "leminlimez",
+      "subtitle": "Add seconds and date to status bar clock on TrollStore devices Compatible with iOS 14.0-15",
+      "localizedDescription": "Add seconds and date to status bar clock on TrollStore devices Compatible with iOS 14.0-15.4.1\nLast updated: 11-28-2023\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.leemin.SecondHand.png",
+      "tintColor": "#007AFF",
+      "version": "1.1",
+      "versionDate": "2024-10-13",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/SecondHand/SecondHand-1.1.ipa",
+      "size": 2911445,
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2024-10-13",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/SecondHand/SecondHand-1.1.ipa",
+          "size": 2911445
         }
       ]
     },
@@ -19904,6 +17949,52 @@
       ]
     },
     {
+      "name": "RedditPlus",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "developerName": "AppDB / Ed0.ipa / Jacks_Apps / level3tjg / Manpreet Singh @thisismanpreeets / Sultan Mods",
+      "subtitle": "Reddit, injected with RedditFilter & RedditSideloadFix (level3tjg), and Riskkit. (AppleCra",
+      "localizedDescription": "Reddit, injected with RedditFilter & RedditSideloadFix (level3tjg), and Riskkit. (AppleCraxkhead)\nLast updated: 07-25-2024\nStatus: ❔",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.reddit.Reddit.png",
+      "tintColor": "#007AFF",
+      "version": "2022.44.0",
+      "versionDate": "2024-10-13",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/RedditPlus/RedditPlus-2022.44.0.ipa",
+      "size": 141904208,
+      "versions": [
+        {
+          "version": "2022.44.0",
+          "date": "2024-10-13",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/RedditPlus/RedditPlus-2022.44.0.ipa",
+          "size": 141904208
+        }
+      ]
+    },
+    {
+      "name": "ReFacePro",
+      "bundleIdentifier": "com.neocortext.doublicatapp",
+      "developerName": "iPAWiND",
+      "subtitle": "EOL for iOS 14.x. I will no longer be able to test new IPAs. For the last iOS 14 compatibl",
+      "localizedDescription": "EOL for iOS 14.x. I will no longer be able to test new IPAs. For the last iOS 14 compatible version of Reface Pro, grab it from the 12-14-2022 release. ReFace, a popular face-swap app, with pro features unlocked\nLast updated: 03-21-2023\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.neocortext.doublicatapp.png",
+      "tintColor": "#007AFF",
+      "version": "3.15.0",
+      "versionDate": "2024-10-12",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ReFacePro/ReFacePro-3.15.0.ipa",
+      "size": 44629260,
+      "versions": [
+        {
+          "version": "3.15.0",
+          "date": "2024-10-12",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ReFacePro/ReFacePro-3.15.0.ipa",
+          "size": 44629260
+        }
+      ]
+    },
+    {
       "name": "RadioAppPremium",
       "bundleIdentifier": "com.firstclass.radiofree",
       "developerName": "Lãng Khách🇻🇳",
@@ -20065,6 +18156,98 @@
       ]
     },
     {
+      "name": "PostboxPocket",
+      "bundleIdentifier": "com.simplycode.PostBox-Pocket",
+      "developerName": "N/A",
+      "subtitle": "App Store version. App that lets you browse/add repos and download tweaks to install with",
+      "localizedDescription": "App Store version. App that lets you browse/add repos and download tweaks to install with your desired package manager\nLast updated: 11-15-2022\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.simplycode.PostBox-Pocket.png",
+      "tintColor": "#007AFF",
+      "version": "0.8.1-7",
+      "versionDate": "2024-10-12",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PostboxPocket/PostboxPocket-0.8.1-7.ipa",
+      "size": 17136146,
+      "versions": [
+        {
+          "version": "0.8.1-7",
+          "date": "2024-10-12",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PostboxPocket/PostboxPocket-0.8.1-7.ipa",
+          "size": 17136146
+        }
+      ]
+    },
+    {
+      "name": "PolishPro",
+      "bundleIdentifier": "com.photoeditor.polish",
+      "developerName": "DPixel",
+      "subtitle": "Photo/video editor with a variety of different features as well as a clean interface, crac",
+      "localizedDescription": "Photo/video editor with a variety of different features as well as a clean interface, cracked for premium features. Full app description here\nLast updated: 07-06-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.photoeditor.polish.png",
+      "tintColor": "#007AFF",
+      "version": "1.6.3",
+      "versionDate": "2024-10-12",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PolishPro/PolishPro-1.6.3.ipa",
+      "size": 84943731,
+      "versions": [
+        {
+          "version": "1.6.3",
+          "date": "2024-10-12",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PolishPro/PolishPro-1.6.3.ipa",
+          "size": 84943731
+        }
+      ]
+    },
+    {
+      "name": "PlayTally",
+      "bundleIdentifier": "com.michaelclay.BackTracks",
+      "developerName": "N/A",
+      "subtitle": "Compatibility with TrollStore is limited, and it frequently experiences crashes with newer",
+      "localizedDescription": "Compatibility with TrollStore is limited, and it frequently experiences crashes with newer versions. As a result, I am considering its removal.\nLast updated: 12-08-2022\nStatus: ❌",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.michaelclay.BackTracks.png",
+      "tintColor": "#007AFF",
+      "version": "1.4.9",
+      "versionDate": "2024-10-12",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PlayTally/PlayTally-1.4.9.ipa",
+      "size": 13254491,
+      "versions": [
+        {
+          "version": "1.4.9",
+          "date": "2024-10-12",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PlayTally/PlayTally-1.4.9.ipa",
+          "size": 13254491
+        }
+      ]
+    },
+    {
+      "name": "PlayDiary",
+      "bundleIdentifier": "com.pt.playdiary",
+      "developerName": "AppDB",
+      "subtitle": "HDO Play's catalog under a slightly different UI. See app description for HDO Play\nLast up",
+      "localizedDescription": "HDO Play's catalog under a slightly different UI. See app description for HDO Play\nLast updated: 11-10-2022\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.pt.playdiary.png",
+      "tintColor": "#007AFF",
+      "version": "1.1.0",
+      "versionDate": "2024-10-12",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PlayDiary/PlayDiary-1.1.0.ipa",
+      "size": 9147929,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2024-10-12",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PlayDiary/PlayDiary-1.1.0.ipa",
+          "size": 9147929
+        }
+      ]
+    },
+    {
       "name": "PixelWeather",
       "bundleIdentifier": "com.woo-interactive.PixelWeather",
       "developerName": "N/A",
@@ -20130,6 +18313,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PicsewPro/PicsewPro-3.10.2.ipa",
           "size": 28741008
+        }
+      ]
+    },
+    {
+      "name": "PicsArtPlusPlus",
+      "bundleIdentifier": "com.picsart.studio",
+      "developerName": "zxcvbn’s tweaked IPAs / AppDB / CyPwn IPA Library / DPixel / Manpreet Singh @thisismanpreets / Qamislo - Apps / binnichtaktiv's iPA Library",
+      "subtitle": "PicsArt with premium features enbled.\nLast updated: 08-04-2024\nStatus: ✅ 👍 ⭐",
+      "localizedDescription": "PicsArt with premium features enbled.\nLast updated: 08-04-2024\nStatus: ✅ 👍 ⭐",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.picsart.studio.png",
+      "tintColor": "#007AFF",
+      "version": "21.0.2",
+      "versionDate": "2024-10-12",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PicsArtPlusPlus/PicsArtPlusPlus-21.0.2.ipa",
+      "size": 101722265,
+      "versions": [
+        {
+          "version": "21.0.2",
+          "date": "2024-10-12",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PicsArtPlusPlus/PicsArtPlusPlus-21.0.2.ipa",
+          "size": 101722265
         }
       ]
     },
@@ -20203,6 +18409,29 @@
       ]
     },
     {
+      "name": "PhotoshopExpress",
+      "bundleIdentifier": "com.adobe.PSMobile",
+      "developerName": "AppDB / FayezUpdates / iPAWiND / ipalibrary.me",
+      "subtitle": "Adobe's Photoshop Express, cracked for all premium features. except cloud storage\nLast upd",
+      "localizedDescription": "Adobe's Photoshop Express, cracked for all premium features. except cloud storage\nLast updated: 08-12-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.adobe.PSMobile.png",
+      "tintColor": "#007AFF",
+      "version": "23.10.0",
+      "versionDate": "2024-10-11",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PhotoshopExpress/PhotoshopExpress-23.10.0.ipa",
+      "size": 117862297,
+      "versions": [
+        {
+          "version": "23.10.0",
+          "date": "2024-10-11",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PhotoshopExpress/PhotoshopExpress-23.10.0.ipa",
+          "size": 117862297
+        }
+      ]
+    },
+    {
       "name": "PhotoroomPro",
       "bundleIdentifier": "com.dr1ven.eraser",
       "developerName": "binnichtaktiv's iPA Library",
@@ -20222,6 +18451,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PhotoroomPro/PhotoroomPro-6.0.9.ipa",
           "size": 91761621
+        }
+      ]
+    },
+    {
+      "name": "PhotomathPlus",
+      "bundleIdentifier": "com.microblink.PhotoMath",
+      "developerName": "DPixel / IPA Fire / zxcvbn’s tweaked IPAs",
+      "subtitle": "Photomath, with pro features unlocked\nLast updated: 06-30-2024\nStatus: ✅",
+      "localizedDescription": "Photomath, with pro features unlocked\nLast updated: 06-30-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.microblink.PhotoMath.png",
+      "tintColor": "#007AFF",
+      "version": "8.15.0",
+      "versionDate": "2024-10-11",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PhotomathPlus/PhotomathPlus-8.15.0.ipa",
+      "size": 12615196,
+      "versions": [
+        {
+          "version": "8.15.0",
+          "date": "2024-10-11",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/PhotomathPlus/PhotomathPlus-8.15.0.ipa",
+          "size": 12615196
         }
       ]
     },
@@ -20314,6 +18566,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Paste/Paste-4.0.1.ipa",
           "size": 56774818
+        }
+      ]
+    },
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "developerName": "N/A",
+      "subtitle": "Paperback is one of the two best manga readers on iOS (for anyone wondering, Aidoku is the",
+      "localizedDescription": "Paperback is one of the two best manga readers on iOS (for anyone wondering, Aidoku is the other). Only needed if you live in an area where your App Store doesn't have Paperback\nLast updated: 01-14-2024\nStatus: ✅ 👍",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/dev.faizandurrani.moe.paperback.app.png",
+      "tintColor": "#007AFF",
+      "version": "0.8.7",
+      "versionDate": "2024-10-11",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Paperback/Paperback-0.8.7.ipa",
+      "size": 10982924,
+      "versions": [
+        {
+          "version": "0.8.7",
+          "date": "2024-10-11",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Paperback/Paperback-0.8.7.ipa",
+          "size": 10982924
         }
       ]
     },
@@ -20456,6 +18731,29 @@
       ]
     },
     {
+      "name": "Otraku",
+      "bundleIdentifier": "com.otraku.app",
+      "developerName": "lotusprey",
+      "subtitle": "Unofficial AniList viewer, much better UI and stats than MyAniList or others on the App St",
+      "localizedDescription": "Unofficial AniList viewer, much better UI and stats than MyAniList or others on the App Store\nLast updated: 07-01-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.otraku.app.png",
+      "tintColor": "#007AFF",
+      "version": "1.2.7plus2-ios16plus",
+      "versionDate": "2024-10-13",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Otraku/Otraku-1.2.7plus2-ios16plus.ipa",
+      "size": 9939478,
+      "versions": [
+        {
+          "version": "1.2.7plus2-ios16plus",
+          "date": "2024-10-13",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Otraku/Otraku-1.2.7plus2-ios16plus.ipa",
+          "size": 9939478
+        }
+      ]
+    },
+    {
       "name": "OsmAndMapsPlus",
       "bundleIdentifier": "net.osmand.maps",
       "developerName": "Qamislo - Apps",
@@ -20475,6 +18773,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/OsmAndMapsPlus/OsmAndMapsPlus-4.7.6.ipa",
           "size": 101594696
+        }
+      ]
+    },
+    {
+      "name": "Opener",
+      "bundleIdentifier": "com.tijo.opener.Opener",
+      "developerName": "CyPwn IPA library",
+      "subtitle": "Redirects certain links to their respective apps. Useful for when certain links don't auto",
+      "localizedDescription": "Redirects certain links to their respective apps. Useful for when certain links don't automatically open in some TrollStore-installed apps.\nLast updated: 07-18-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.tijo.opener.Opener.png",
+      "tintColor": "#007AFF",
+      "version": "1.12.1",
+      "versionDate": "2024-10-11",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Opener/Opener-1.12.1.ipa",
+      "size": 619940,
+      "versions": [
+        {
+          "version": "1.12.1",
+          "date": "2024-10-11",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Opener/Opener-1.12.1.ipa",
+          "size": 619940
         }
       ]
     },
@@ -20521,6 +18842,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/OniriPremium/OniriPremium-4.5.5.ipa",
           "size": 80376918
+        }
+      ]
+    },
+    {
+      "name": "ObjectRemoval",
+      "bundleIdentifier": "com.skysoft.removalfree",
+      "developerName": "FayezUpdates",
+      "subtitle": "Injected with Premium. App description here. App lets you remove objects from images using",
+      "localizedDescription": "Injected with Premium. App description here. App lets you remove objects from images using AI (more or less working). All features should be working, just ignore the premium sections.\nLast updated: 07-18-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.skysoft.removalfree.png",
+      "tintColor": "#007AFF",
+      "version": "3.8.7",
+      "versionDate": "2024-10-11",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ObjectRemoval/ObjectRemoval-3.8.7.ipa",
+      "size": 64666410,
+      "versions": [
+        {
+          "version": "3.8.7",
+          "date": "2024-10-11",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ObjectRemoval/ObjectRemoval-3.8.7.ipa",
+          "size": 64666410
         }
       ]
     },
@@ -20613,6 +18957,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/NightSkyPlus/NightSkyPlus-12.2.ipa",
           "size": 659348721
+        }
+      ]
+    },
+    {
+      "name": "Nicegram",
+      "bundleIdentifier": "app.nicegram",
+      "developerName": "CyPwn IPA Library / AppDB / IPA Library / MeemNon / DPixel / zxcvbn’s tweaked IPAs / iOS Tutorials + App Cracks",
+      "subtitle": "Nicegram, cracked for premium features (including having the translate button next to mess",
+      "localizedDescription": "Nicegram, cracked for premium features (including having the translate button next to messages in chats). In order to unlock Premium, click on \"Assistant\" at the bottom, then on \"Unleash your Nicegram perks\" and finally click on \"start\" at the bottom. Note: I highly recommend switching to Swiftgram.\nLast updated: 08-05-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/app.nicegram.png",
+      "tintColor": "#007AFF",
+      "version": "1.1.5",
+      "versionDate": "2024-10-11",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Nicegram/Nicegram-1.1.5.ipa",
+      "size": 195552923,
+      "versions": [
+        {
+          "version": "1.1.5",
+          "date": "2024-10-11",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Nicegram/Nicegram-1.1.5.ipa",
+          "size": 195552923
         }
       ]
     },
@@ -20824,6 +19191,29 @@
       ]
     },
     {
+      "name": "MovieBoxPro",
+      "bundleIdentifier": "com.xd.mbp31",
+      "developerName": "AppDB / DPixel / IPA Fire",
+      "subtitle": "MovieBoxPro, without ads\nLast updated: 01-20-2024\nStatus: ✅",
+      "localizedDescription": "MovieBoxPro, without ads\nLast updated: 01-20-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.xd.mbp31.png",
+      "tintColor": "#007AFF",
+      "version": "11.8",
+      "versionDate": "2024-10-11",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/MovieBoxPro/MovieBoxPro-11.8.ipa",
+      "size": 137967748,
+      "versions": [
+        {
+          "version": "11.8",
+          "date": "2024-10-11",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/MovieBoxPro/MovieBoxPro-11.8.ipa",
+          "size": 137967748
+        }
+      ]
+    },
+    {
       "name": "MotionleapPro",
       "bundleIdentifier": "com.lightricks.Enlight-Phoenix",
       "developerName": "Manpreet Singh @thisismanpreets",
@@ -20962,6 +19352,29 @@
       ]
     },
     {
+      "name": "MeituPlusPlus",
+      "bundleIdentifier": "com.meitu.mtxx",
+      "developerName": "iApps / iOS Tutorials + App Cracks",
+      "subtitle": "Meitu, a photo & AI Art generator, cracked for premium features. Note: You must log in fir",
+      "localizedDescription": "Meitu, a photo & AI Art generator, cracked for premium features. Note: You must log in first and even if it indicates you're not VIP, features are still working. (VIP+ remains inaccessible) + Despite Meitu being a complete photo editing tool it gathers a LOT of data!!\nLast updated: 07-16-2024\nStatus: ✅ ⭐",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.meitu.mtxx.png",
+      "tintColor": "#007AFF",
+      "version": "10.1.0",
+      "versionDate": "2024-10-10",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/MeituPlusPlus/MeituPlusPlus-10.1.0.ipa",
+      "size": 234111510,
+      "versions": [
+        {
+          "version": "10.1.0",
+          "date": "2024-10-10",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/MeituPlusPlus/MeituPlusPlus-10.1.0.ipa",
+          "size": 234111510
+        }
+      ]
+    },
+    {
       "name": "MatterPremium",
       "bundleIdentifier": "com.Matter.MatterApp",
       "developerName": "Lãng Khách🇻🇳",
@@ -21077,6 +19490,29 @@
       ]
     },
     {
+      "name": "LokLok",
+      "bundleIdentifier": "com.xoumb.mp3.video.player",
+      "developerName": "N/A",
+      "subtitle": "HDO Box clone. see original app description for more info\nLast updated: 07-17-2023\nStatus:",
+      "localizedDescription": "HDO Box clone. see original app description for more info\nLast updated: 07-17-2023\nStatus: ⚠️ ❔",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.xoumb.mp3.video.player.png",
+      "tintColor": "#007AFF",
+      "version": "5.0",
+      "versionDate": "2024-10-09",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/LokLok/LokLok-5.0.ipa",
+      "size": 22035388,
+      "versions": [
+        {
+          "version": "5.0",
+          "date": "2024-10-09",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/LokLok/LokLok-5.0.ipa",
+          "size": 22035388
+        }
+      ]
+    },
+    {
       "name": "LocketWidgetGold",
       "bundleIdentifier": "com.locket.Locket",
       "developerName": "ipalibrary.me",
@@ -21096,6 +19532,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/LocketWidgetGold/LocketWidgetGold-1.63.0.ipa",
           "size": 91019398
+        }
+      ]
+    },
+    {
+      "name": "LocSim",
+      "bundleIdentifier": "com.mika.LocationSimulation",
+      "developerName": "CyPwn IPA Library",
+      "subtitle": "Location spoofer, not affiliated with udevs' locsim.\nLast updated: 03-11-2024\nStatus: ✅",
+      "localizedDescription": "Location spoofer, not affiliated with udevs' locsim.\nLast updated: 03-11-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.mika.LocationSimulation.png",
+      "tintColor": "#007AFF",
+      "version": "1.3.7",
+      "versionDate": "2024-10-09",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/LocSim/LocSim-1.3.7.ipa",
+      "size": 1917334,
+      "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2024-10-09",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/LocSim/LocSim-1.3.7.ipa",
+          "size": 1917334
         }
       ]
     },
@@ -21192,6 +19651,29 @@
       ]
     },
     {
+      "name": "Kodi",
+      "bundleIdentifier": "org.xbmc.kodi-ios",
+      "developerName": "ArianaMinajj",
+      "subtitle": "Multi-featured media player/streamer. Note: Version 18.9 is the last version that will wor",
+      "localizedDescription": "Multi-featured media player/streamer. Note: Version 18.9 is the last version that will work with TrollStore on iOS 15 and below, new updates requires iOS 16.6 and up. Refer to this issue for more informations.\nLast updated: 04-07-2024\nStatus: ❔",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/org.xbmc.kodi-ios.png",
+      "tintColor": "#007AFF",
+      "version": "20.2",
+      "versionDate": "2024-10-09",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Kodi/Kodi-20.2.ipa",
+      "size": 139017750,
+      "versions": [
+        {
+          "version": "20.2",
+          "date": "2024-10-09",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Kodi/Kodi-20.2.ipa",
+          "size": 139017750
+        }
+      ]
+    },
+    {
       "name": "KleinanzeigenPlus",
       "bundleIdentifier": "com.ebaykleinanzeigen.ebc",
       "developerName": "binnichtaktiv's iPA Library / jkhsjdhjs",
@@ -21211,6 +19693,75 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/KleinanzeigenPlus/KleinanzeigenPlus-100.16.0.ipa",
           "size": 178228936
+        }
+      ]
+    },
+    {
+      "name": "FacebookE0",
+      "bundleIdentifier": "com.facebook.Facebook",
+      "developerName": "Neoncat-OG IPA Library",
+      "subtitle": "FacebookE0 by Neoncat-OG IPA Library",
+      "localizedDescription": "FacebookE0 by Neoncat-OG IPA Library",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.facebook.Facebook.png",
+      "tintColor": "#007AFF",
+      "version": "473.0.0",
+      "versionDate": "2024-10-06",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/FacebookE0/FacebookE0-v473.0.0.ipa",
+      "size": 156246009,
+      "versions": [
+        {
+          "version": "473.0.0",
+          "date": "2024-10-06",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/FacebookE0/FacebookE0-v473.0.0.ipa",
+          "size": 156246009
+        }
+      ]
+    },
+    {
+      "name": "ESignNoLogs",
+      "bundleIdentifier": "p3.xyz.yyyue.esign",
+      "developerName": "r/sideloaded",
+      "subtitle": "ESign without its telemetry.\nLast updated: 07-17-2024\nStatus: ✅ 👍",
+      "localizedDescription": "ESign without its telemetry.\nLast updated: 07-17-2024\nStatus: ✅ 👍",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/p3.xyz.yyyue.esign.png",
+      "tintColor": "#007AFF",
+      "version": "5.0-1.1",
+      "versionDate": "2024-10-06",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ESignNoLogs/ESignNoLogs-5.0-1.1.ipa",
+      "size": 8042159,
+      "versions": [
+        {
+          "version": "5.0-1.1",
+          "date": "2024-10-06",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ESignNoLogs/ESignNoLogs-5.0-1.1.ipa",
+          "size": 8042159
+        }
+      ]
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta.Beta",
+      "developerName": "AltStore Official",
+      "subtitle": "Emulator for GBA, N64, and NDS\nLast updated: 09-23-2023\nStatus: ✅",
+      "localizedDescription": "Emulator for GBA, N64, and NDS\nLast updated: 09-23-2023\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.rileytestut.Delta.Beta.png",
+      "tintColor": "#007AFF",
+      "version": "1.4rc",
+      "versionDate": "2024-10-06",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Delta/Delta-1.4rc.ipa",
+      "size": 46299284,
+      "versions": [
+        {
+          "version": "1.4rc",
+          "date": "2024-10-06",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Delta/Delta-1.4rc.ipa",
+          "size": 46299284
         }
       ]
     },
@@ -21353,6 +19904,52 @@
       ]
     },
     {
+      "name": "BeRealBea",
+      "bundleIdentifier": "AlexisBarreyat.BeReal",
+      "developerName": "yandevelop / zxcvbn's tweaked IPAs / Ed0.ipa",
+      "subtitle": "BeReal, injected with the tweak Bea. Same as Unblur with more features, full tweak descrip",
+      "localizedDescription": "BeReal, injected with the tweak Bea. Same as Unblur with more features, full tweak description here.\nLast updated: 08-02-2024\nStatus: ✅ 👍 ⭐",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/AlexisBarreyat.BeReal.png",
+      "tintColor": "#007AFF",
+      "version": "1.0-0.36.2",
+      "versionDate": "2024-10-06",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/BeRealBea/BeRealBea-1.0-0.36.2.ipa",
+      "size": 25156227,
+      "versions": [
+        {
+          "version": "1.0-0.36.2",
+          "date": "2024-10-06",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/BeRealBea/BeRealBea-1.0-0.36.2.ipa",
+          "size": 25156227
+        }
+      ]
+    },
+    {
+      "name": "Antoine",
+      "bundleIdentifier": "com.serena.Antoine",
+      "developerName": "SerenaKit",
+      "subtitle": "This app is TrollStore-only. An OSLog UI for iOS & iPadOS devices, Antoine allows you to v",
+      "localizedDescription": "This app is TrollStore-only. An OSLog UI for iOS & iPadOS devices, Antoine allows you to view System Logs in real time, with the ability to filter logs by process, message, type, etc, as well additional stream options\nLast updated: 09-19-2023\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.serena.Antoine.png",
+      "tintColor": "#007AFF",
+      "version": "1.3.tipa.ipa.",
+      "versionDate": "2024-10-03",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Antoine/Antoine-1.3.tipa.ipa.tipa",
+      "size": 1623275,
+      "versions": [
+        {
+          "version": "1.3.tipa.ipa.",
+          "date": "2024-10-03",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Antoine/Antoine-1.3.tipa.ipa.tipa",
+          "size": 1623275
+        }
+      ]
+    },
+    {
       "name": "AnimeNow",
       "bundleIdentifier": "com.errorerrorerror.animenow",
       "developerName": "Neoncat-OG IPA Library",
@@ -21372,6 +19969,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/AnimeNow/AnimeNow-1.0.0b1.ipa",
           "size": 6691352
+        }
+      ]
+    },
+    {
+      "name": "InfusePro",
+      "bundleIdentifier": "com.firecore.infuse",
+      "developerName": "Suffuse-Team / InfusePlus",
+      "subtitle": "Injected with InfusePlus by dayanch96. Fancy media/video player, cracked for premium. Full",
+      "localizedDescription": "Injected with InfusePlus by dayanch96. Fancy media/video player, cracked for premium. Full app description here\nLast updated: 08-09-2024\nStatus: ✅ 👍",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.firecore.infuse.png",
+      "tintColor": "#007AFF",
+      "version": "7.4.10",
+      "versionDate": "2024-10-03",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/InfusePro/InfusePro-7.4.10.ipa",
+      "size": 44545614,
+      "versions": [
+        {
+          "version": "7.4.10",
+          "date": "2024-10-03",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/InfusePro/InfusePro-7.4.10.ipa",
+          "size": 44545614
         }
       ]
     },
@@ -21418,6 +20038,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ImgPlayPro/ImgPlayPro-6.3.17.ipa",
           "size": 128605516
+        }
+      ]
+    },
+    {
+      "name": "ImageSearch",
+      "bundleIdentifier": "com.ipopapp.imagesearchfree",
+      "developerName": "DPixel",
+      "subtitle": "Reverse Image Search App, cracked for pro features. Click Pro at the top right, then the p",
+      "localizedDescription": "Reverse Image Search App, cracked for pro features. Click Pro at the top right, then the purchase button.\nLast updated: 08-12-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.ipopapp.imagesearchfree.png",
+      "tintColor": "#007AFF",
+      "version": "6.6",
+      "versionDate": "2024-10-01",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ImageSearch/ImageSearch-6.6.ipa",
+      "size": 10303693,
+      "versions": [
+        {
+          "version": "6.6",
+          "date": "2024-10-01",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ImageSearch/ImageSearch-6.6.ipa",
+          "size": 10303693
         }
       ]
     },
@@ -21514,6 +20157,29 @@
       ]
     },
     {
+      "name": "HdoPlay",
+      "bundleIdentifier": "com.hdoplay.apt",
+      "developerName": "N/A",
+      "subtitle": "Released on the App Store for a short while, this app is one of the best streamers for TV",
+      "localizedDescription": "Released on the App Store for a short while, this app is one of the best streamers for TV shows and movies from Hulu, Netflix, Prime Video, Disney+, and more, even including some popular anime titles\nLast updated: 09-03-2022\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hdoplay.apt.png",
+      "tintColor": "#007AFF",
+      "version": "1.0",
+      "versionDate": "2024-10-01",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/HdoPlay/HdoPlay.ipa",
+      "size": 23561400,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2024-10-01",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/HdoPlay/HdoPlay.ipa",
+          "size": 23561400
+        }
+      ]
+    },
+    {
       "name": "HPHogwartsMystery",
       "bundleIdentifier": "com.tinyco.potter",
       "developerName": "Neoncat-OG IPA Library",
@@ -21602,6 +20268,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Grammarly/Grammarly-4.0.0.ipa",
           "size": 156360115
+        }
+      ]
+    },
+    {
+      "name": "GoogleNews",
+      "bundleIdentifier": "com.google.GoogleDigitalEditions",
+      "developerName": "AppDB",
+      "subtitle": "Full app description here. This IPA is tweaked to bypass most paywalls, etc..\nLast updated",
+      "localizedDescription": "Full app description here. This IPA is tweaked to bypass most paywalls, etc..\nLast updated: 07-03-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.google.GoogleDigitalEditions.png",
+      "tintColor": "#007AFF",
+      "version": "5.87",
+      "versionDate": "2024-10-01",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/GoogleNews/GoogleNews-5.87.ipa",
+      "size": 46477554,
+      "versions": [
+        {
+          "version": "5.87",
+          "date": "2024-10-01",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/GoogleNews/GoogleNews-5.87.ipa",
+          "size": 46477554
         }
       ]
     },
@@ -21928,6 +20617,29 @@
       ]
     },
     {
+      "name": "FineReaderPDFPro",
+      "bundleIdentifier": "com.abbyy.finescanner-pro",
+      "developerName": "CyPwn IPA Library",
+      "subtitle": "FineReader PDF, with pro features unlocked.\nLast updated: 06-16-2024\nStatus: ✅",
+      "localizedDescription": "FineReader PDF, with pro features unlocked.\nLast updated: 06-16-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.abbyy.finescanner-pro.png",
+      "tintColor": "#007AFF",
+      "version": "15.6.4",
+      "versionDate": "2024-09-30",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/FineReaderPDFPro/FineReaderPDFPro-15.6.4.ipa",
+      "size": 66167334,
+      "versions": [
+        {
+          "version": "15.6.4",
+          "date": "2024-09-30",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/FineReaderPDFPro/FineReaderPDFPro-15.6.4.ipa",
+          "size": 66167334
+        }
+      ]
+    },
+    {
       "name": "Feather",
       "bundleIdentifier": "kh.crysalis.feather",
       "developerName": "Neoncat-OG IPA Library",
@@ -22066,6 +20778,29 @@
       ]
     },
     {
+      "name": "EhPanda",
+      "bundleIdentifier": "zeng.EhPanda",
+      "developerName": "EhPanda-Team",
+      "subtitle": "A strictly 18+ NSFW manga reader. Newer releases support only iOS 15, and newest releases",
+      "localizedDescription": "A strictly 18+ NSFW manga reader. Newer releases support only iOS 15, and newest releases only support iOS 16, which is not compatible with TrollStore. If you are on iOS 15 and want to test a newer version of the app, you will have to do that on your own.\nLast updated: 07-12-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/zeng.EhPanda.png",
+      "tintColor": "#007AFF",
+      "version": "2.7.4",
+      "versionDate": "2024-09-29",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/EhPanda/EhPanda-2.7.4.ipa",
+      "size": 6685295,
+      "versions": [
+        {
+          "version": "2.7.4",
+          "date": "2024-09-29",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/EhPanda/EhPanda-2.7.4.ipa",
+          "size": 6685295
+        }
+      ]
+    },
+    {
       "name": "EarthquakePro",
       "bundleIdentifier": "org.tranquilli.Earthquake",
       "developerName": "DPixel / Paisseon",
@@ -22108,6 +20843,52 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/DuolingoMax/DuolingoMax-7.23.0.ipa",
           "size": 113443307
+        }
+      ]
+    },
+    {
+      "name": "DramasFlic",
+      "bundleIdentifier": "com.bonov.sensial",
+      "developerName": "DPixel",
+      "subtitle": "Yet another HDO Play app. All in-app ads removed\nLast updated: 01-31-2023\nStatus: ⚠️",
+      "localizedDescription": "Yet another HDO Play app. All in-app ads removed\nLast updated: 01-31-2023\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.bonov.sensial.png",
+      "tintColor": "#007AFF",
+      "version": "4.0",
+      "versionDate": "2024-09-29",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/DramasFlic/DramasFlic-4.0.ipa",
+      "size": 17727292,
+      "versions": [
+        {
+          "version": "4.0",
+          "date": "2024-09-29",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/DramasFlic/DramasFlic-4.0.ipa",
+          "size": 17727292
+        }
+      ]
+    },
+    {
+      "name": "DramaFlix",
+      "bundleIdentifier": "com.dramaflix.co",
+      "developerName": "N/A",
+      "subtitle": "Movie app, same as HDO Play but also slightly updated\nLast updated: 01-03-2023\nStatus: ⚠️",
+      "localizedDescription": "Movie app, same as HDO Play but also slightly updated\nLast updated: 01-03-2023\nStatus: ⚠️ ❔",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.dramaflix.co.png",
+      "tintColor": "#007AFF",
+      "version": "1.1.0",
+      "versionDate": "2024-09-29",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/DramaFlix/DramaFlix-1.1.0.ipa",
+      "size": 9164315,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2024-09-29",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/DramaFlix/DramaFlix-1.1.0.ipa",
+          "size": 9164315
         }
       ]
     },
@@ -22158,6 +20939,29 @@
       ]
     },
     {
+      "name": "DebToIPA",
+      "bundleIdentifier": "net.sourceloc.deb-to-ipa-app",
+      "developerName": "sourcelocation / AppDB",
+      "subtitle": "App that converts .deb files into IPA files, given that the deb is actually an application",
+      "localizedDescription": "App that converts .deb files into IPA files, given that the deb is actually an application with a GUI. Examples include Filza, Apps Manager, Sonic, etc.\nLast updated: 08-12-2023\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/net.sourceloc.deb-to-ipa-app.png",
+      "tintColor": "#007AFF",
+      "version": "1.0",
+      "versionDate": "2024-09-29",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/DebToIPA/DebToIPA.ipa",
+      "size": 3537264,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2024-09-29",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/DebToIPA/DebToIPA.ipa",
+          "size": 3537264
+        }
+      ]
+    },
+    {
       "name": "DarkNoisePro",
       "bundleIdentifier": "com.charliemchapman.dark-noise",
       "developerName": "Lãng Khách🇻🇳",
@@ -22200,6 +21004,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Crunchyroll/Crunchyroll-4.40.0.ipa",
           "size": 72594141
+        }
+      ]
+    },
+    {
+      "name": "Cowabunga",
+      "bundleIdentifier": "com.leemin.Cowabunga",
+      "developerName": "leminlimez",
+      "subtitle": "If you're using a device with a home button, please read this. A Jailed toolbox applicatio",
+      "localizedDescription": "If you're using a device with a home button, please read this. A Jailed toolbox application for iOS 14.0-16.1.2 using CVE-2022-46689. Changes are permanent on iOS 14-14.8.1, use at your own risk\nLast updated: 06-04-2023\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.leemin.Cowabunga.png",
+      "tintColor": "#007AFF",
+      "version": "10.0.2",
+      "versionDate": "2024-09-28",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Cowabunga/Cowabunga-10.0.2.ipa",
+      "size": 21557066,
+      "versions": [
+        {
+          "version": "10.0.2",
+          "date": "2024-09-28",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Cowabunga/Cowabunga-10.0.2.ipa",
+          "size": 21557066
         }
       ]
     },
@@ -22572,6 +21399,29 @@
       ]
     },
     {
+      "name": "BlackHole",
+      "bundleIdentifier": "com.shadow.blackhole1160.ios",
+      "developerName": "Sangwan5688",
+      "subtitle": "Music player with a very nice UI that streams from YouTube Music. Supports downloading, pl",
+      "localizedDescription": "Music player with a very nice UI that streams from YouTube Music. Supports downloading, playlist creation, playlist imports, app backups, etc.\nLast updated: 03-06-2024\nStatus: ❌",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.shadow.blackhole1160.ios.png",
+      "tintColor": "#007AFF",
+      "version": "1.15.10",
+      "versionDate": "2024-09-27",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/BlackHole/BlackHole-1.15.10.ipa",
+      "size": 17380366,
+      "versions": [
+        {
+          "version": "1.15.10",
+          "date": "2024-09-27",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/BlackHole/BlackHole-1.15.10.ipa",
+          "size": 17380366
+        }
+      ]
+    },
+    {
       "name": "BenkyoPro",
       "bundleIdentifier": "app.benkyo.Benkyo",
       "developerName": "Neoncat-OG IPA Library",
@@ -22614,6 +21464,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/BeautyPlusPremium/BeautyPlusPremium-7.7.060.ipa",
           "size": 236260218
+        }
+      ]
+    },
+    {
+      "name": "BearPro",
+      "bundleIdentifier": "net.shinyfrog.bear-iOS",
+      "developerName": "zxcvbn's tweaked IPAs / Strejda603 / HertzSign iPA Library",
+      "subtitle": "Bear Notes, with pro features unlocked. If you already use Bear Notes from the App Store,",
+      "localizedDescription": "Bear Notes, with pro features unlocked. If you already use Bear Notes from the App Store, back up your notes before force installing this with TrollStore\nLast updated: 07-11-2024\nStatus: ✅ ⭐",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/net.shinyfrog.bear-iOS.png",
+      "tintColor": "#007AFF",
+      "version": "2.0.15",
+      "versionDate": "2024-09-28",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/BearPro/BearPro-2.0.15.ipa",
+      "size": 31176993,
+      "versions": [
+        {
+          "version": "2.0.15",
+          "date": "2024-09-28",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/BearPro/BearPro-2.0.15.ipa",
+          "size": 31176993
         }
       ]
     },
@@ -22752,6 +21625,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/AsTools/AsTools-2.1.7.ipa",
           "size": 14918039
+        }
+      ]
+    },
+    {
+      "name": "AppsManager",
+      "bundleIdentifier": "com.tigisoftware.ADManager",
+      "developerName": "TigiSoftware / CyPwn IPA Library",
+      "subtitle": "Not cracked. Apps Manager, for TrollStore! Create/restore backups, wipe data, etc, without",
+      "localizedDescription": "Not cracked. Apps Manager, for TrollStore! Create/restore backups, wipe data, etc, without a jailbreak.\nLast updated: 12-01-2023\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.tigisoftware.ADManager.png",
+      "tintColor": "#007AFF",
+      "version": "1.8.1",
+      "versionDate": "2024-09-27",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/AppsManager/AppsManager-1.8.1.ipa",
+      "size": 2052307,
+      "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2024-09-27",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/AppsManager/AppsManager-1.8.1.ipa",
+          "size": 2052307
         }
       ]
     },
@@ -22940,6 +21836,29 @@
       ]
     },
     {
+      "name": "Aidoku",
+      "bundleIdentifier": "xyz.skitty.Aidoku",
+      "developerName": "Aidoku",
+      "subtitle": "Webtoon/manga browser\nLast updated: 05-13-2024\nStatus: ✅",
+      "localizedDescription": "Webtoon/manga browser\nLast updated: 05-13-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/xyz.skitty.Aidoku.png",
+      "tintColor": "#007AFF",
+      "version": "0.6.6",
+      "versionDate": "2024-09-27",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Aidoku/Aidoku-0.6.6.ipa",
+      "size": 3235795,
+      "versions": [
+        {
+          "version": "0.6.6",
+          "date": "2024-09-27",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Aidoku/Aidoku-0.6.6.ipa",
+          "size": 3235795
+        }
+      ]
+    },
+    {
       "name": "AdobeScanPremium",
       "bundleIdentifier": "com.adobe.scan.ios",
       "developerName": "binnichtaktiv's iPA Library",
@@ -23074,6 +21993,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/AIChatbotGeniePro/AIChatbotGeniePro-5.4.0.ipa",
           "size": 54206994
+        }
+      ]
+    },
+    {
+      "name": "AIChatSmithPremium",
+      "bundleIdentifier": "co.vulcanlabs.moodtracker",
+      "developerName": "تطبيقات IPA 🌙 / DPixel",
+      "subtitle": "A UI for ChatGPT/GPT-4, has a some different AI assistants, including email writer, comedi",
+      "localizedDescription": "A UI for ChatGPT/GPT-4, has a some different AI assistants, including email writer, comedian, plagiarism checker, etc. Full app description here\nLast updated: 08-02-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/co.vulcanlabs.moodtracker.png",
+      "tintColor": "#007AFF",
+      "version": "6.1",
+      "versionDate": "2024-09-27",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/AIChatSmithPremium/AIChatSmithPremium-6.1.ipa",
+      "size": 48912919,
+      "versions": [
+        {
+          "version": "6.1",
+          "date": "2024-09-27",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/AIChatSmithPremium/AIChatSmithPremium-6.1.ipa",
+          "size": 48912919
         }
       ]
     },
@@ -24965,6 +23907,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/2.2.0/Provenance.ipa",
           "size": 59768832
+        }
+      ]
+    },
+    {
+      "name": "Anonycord",
+      "bundleIdentifier": "live.cclerc.Anonycord",
+      "developerName": "c22Dev",
+      "subtitle": "A video-recorder without preview.",
+      "localizedDescription": "A video-recorder without preview. Record without your screen showing anything. Helpful for possibly abused individuals, or to play a prank.\n\nStatus: ✅",
+      "iconURL": "https://cdn.omnidev.org/2024_08_07_04s_Kleki-lQ.png",
+      "tintColor": "#007AFF",
+      "version": "1.2",
+      "versionDate": "2024-10-09",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/c22dev/Anonycord/releases/download/1.2/Anonycord.ipa",
+      "size": 12375230,
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2024-10-09",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/c22dev/Anonycord/releases/download/1.2/Anonycord.ipa",
+          "size": 12375230
         }
       ]
     },
