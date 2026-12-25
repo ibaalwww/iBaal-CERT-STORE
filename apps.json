@@ -6832,6 +6832,43 @@
       ]
     },
     {
+      "name": "Xenith",
+      "bundleIdentifier": "org.xenith.app",
+      "developerName": "ibuhs",
+      "subtitle": "Xenith by ibuhs",
+      "localizedDescription": "Xenith by ibuhs",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.xenith.app-35d4e4087aad.png",
+      "tintColor": "#007AFF",
+      "version": "emulators-v0.3.1",
+      "versionDate": "2026-12-25T04:34:41Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-WiiU-Emulators-Only.ipa",
+      "size": 122659284,
+      "versions": [
+        {
+          "version": "emulators-v0.3.1",
+          "date": "2026-12-25T04:34:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-WiiU-Emulators-Only.ipa",
+          "size": 122659284
+        },
+        {
+          "version": "emulators-v0.3.1",
+          "date": "2026-12-25T04:34:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Xbox-Emulators-Only.ipa",
+          "size": 81047458
+        },
+        {
+          "version": "0.3.1",
+          "date": "2026-12-25T04:34:41Z",
+          "localizedDescription": "<div align=\"center\">",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Emulators-Only.ipa",
+          "size": 402336434
+        }
+      ]
+    },
+    {
       "name": "DRIV3R-for-iOS",
       "bundleIdentifier": "com.bc.driv3rios",
       "developerName": "b4ttycre4se",
