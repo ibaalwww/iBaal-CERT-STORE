@@ -428,12 +428,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.69.0",
-      "versionDate": "2026-12-25T19:41:32Z",
-      "versionDescription": "astral 0.69.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let themes draw the chat background with their own shader (#2086)\n\n### Fixed\n\n- studio: show mirrored videos as videos (#2088)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.69.0/astral-0.69.0-slim.ipa",
-      "size": 82412231,
+      "version": "0.70.0",
+      "versionDate": "2026-12-25T21:06:47Z",
+      "versionDescription": "astral 0.70.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: run a server in the simulator (#2089)\n\n### Fixed\n\n- core: keep hours, reminders and notifications that used to get lost (#2087)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.70.0/astral-0.70.0-slim.ipa",
+      "size": 82451262,
       "versions": [
+        {
+          "version": "0.70.0",
+          "date": "2026-12-25T21:06:47Z",
+          "localizedDescription": "astral 0.70.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: run a server in the simulator (#2089)\n\n### Fixed\n\n- core: keep hours, reminders and notifications that used to get lost (#2087)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.70.0/astral-0.70.0-slim.ipa",
+          "size": 82451262
+        },
         {
           "version": "0.69.0",
           "date": "2026-12-25T19:41:32Z",
@@ -496,13 +503,6 @@
           "localizedDescription": "astral 0.61.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: update astral through the right source, signer or package manager (#1965)\n\n### Fixed\n\n- core: repair packs, themes, links and plural texts (#1958)\n- release: ship only signed addons and scanned Discord builds, on time (#1960)\n- core: keep shares, pushes and reminders when Discord starts cold (#1962)\n- core: keep logins out of what addons hear (#1959)\n- studio: keep whole themes, whole plugins from VS Code and lighter pages (#1964)\n- studio: keep all work when syncing, using several tabs or several computers (#1957)\n- core: repair cold-start links, speech, haptics, notifications and signing dates (#1955)\n- studio: keep your own work when editing together, packing fonts and importing zips (#1954)\n\n7 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.61.0/astral-0.61.0-slim.ipa",
           "size": 80707796
-        },
-        {
-          "version": "0.60.1",
-          "date": "2026-12-25T00:17:57Z",
-          "localizedDescription": "astral 0.60.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: harden drawing, databases, sockets and messages of addons (#1952)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.60.1/astral-0.60.1-slim.ipa",
-          "size": 80664165
         }
       ]
     },
