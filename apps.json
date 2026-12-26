@@ -7610,12 +7610,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
-      "versionDate": "2026-12-26T11:42:05Z",
+      "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
+      "versionDate": "2026-12-26T12:17:34Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-e10f99167174.ipa",
-      "size": 26920036,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-e51925ffc70e.tipa",
+      "size": 27024182,
       "versions": [
+        {
+          "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
+          "date": "2026-12-26T12:17:34Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-e51925ffc70e.tipa",
+          "size": 27024182
+        },
+        {
+          "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
+          "date": "2026-12-26T12:17:34Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-8ef54db7d28e.ipa",
+          "size": 26926827
+        },
         {
           "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
           "date": "2026-12-26T11:42:05Z",
@@ -7671,20 +7685,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-e15ec12d98ef.ipa",
           "size": 26697787
-        },
-        {
-          "version": "1.8.0",
-          "date": "2026-12-25T14:50:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.tipa",
-          "size": 26266207
-        },
-        {
-          "version": "1.8.0",
-          "date": "2026-12-25T14:49:56Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.ipa",
-          "size": 26173861
         }
       ]
     },
