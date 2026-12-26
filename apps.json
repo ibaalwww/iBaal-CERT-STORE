@@ -32,65 +32,72 @@
   "apps": [
     {
       "name": "FilzaJailedDS",
-      "bundleIdentifier": "com.tigisoftware.Filza",
+      "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "subtitle": "Filza Jailed Darksword, support iOS 17.0-26.0.1. This repo open source the tweak inject in",
-      "localizedDescription": "Filza Jailed Darksword, support iOS 17.0-26.0.1. This repo open source the tweak inject into the Filza iPA (4.0.0 and back, 4.0.2 seems crash something)",
+      "subtitle": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inje",
+      "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "2.2",
-      "versionDate": "2026-04-25T00:21:29Z",
-      "versionDescription": "Fixed for M1-M4 finally? (not tested, just a new version after the latest pull request from @Kinue72)",
-      "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/2.2/Filza.ipa",
-      "size": 14213420,
+      "version": "3.0",
+      "versionDate": "2026-12-26T05:33:31Z",
+      "versionDescription": "initial support iOS 27.0-27.2.1",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.0/FilzaJailed27.ipa",
+      "size": 21231598,
       "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-26T05:33:31Z",
+          "localizedDescription": "initial support iOS 27.0-27.2.1",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.0/FilzaJailed27.ipa",
+          "size": 21231598
+        },
         {
           "version": "2.2",
           "date": "2026-04-25T00:21:29Z",
           "localizedDescription": "Fixed for M1-M4 finally? (not tested, just a new version after the latest pull request from @Kinue72)",
-          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/2.2/Filza.ipa",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/2.2/Filza.ipa",
           "size": 14213420
         },
         {
           "version": "2.1",
           "date": "2026-04-18T09:55:42Z",
           "localizedDescription": "- Fix for M series device (especially for M4 devices)\r\n- Bundle application owned by _installd now can be edited/replaced/modified (`/var/containers/Bundle/Application`)\r\nNote: Just don't touch any mach-o binary otherwise your app will crashed due to codesign\r\n\r\n\r\n_______\r\nMy initial plan was edit entire `/var/` to mobile owned but i got some issues on install overwrite application so set mobile to `/var/` is kinda risk, i think i only set it on `/Application` is fine, if you need any folder owned by higher mobile permission, please check source code to edit it, i assume a lot of people will want to edit to remove blacklist cert, please check the source code and DIY.",
-          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/2.1/FilzaJailed.ipa",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/2.1/FilzaJailed.ipa",
           "size": 14070975
         },
         {
           "version": "2.0",
           "date": "2026-04-06T06:35:44Z",
           "localizedDescription": "FIX:\r\n- A18 Pro (iPhone 16 Pro/Pro Max), M1-M4 device is now able to use (thanks to @rooootdev), you should wait at least 1 minutes on these device to make sure it's running, then pull down to refresh. It should work.\r\n- Apps Manager is now able to use.\r\nKnow issue:\r\n- Does not show app's size on disk in Apps Manager, still a WIP.",
-          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/2.0/FilzaJailed.ipa",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/2.0/FilzaJailed.ipa",
           "size": 14203949
         },
         {
           "version": "1.3",
           "date": "2026-04-05T12:36:39Z",
           "localizedDescription": "Fix: A18 device (iPhone 16/16 Plus/16e), it may take up to 1 minute to let the exploit works so please patient!\r\nKnow issue: A18 Pro device panic (iPhone 16 Pro/Pro Max)\r\nPlease do a PR if you have device and can fix the A18 Pro. I don't have any A18 Pro device so i can only fixed for A18.",
-          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/1.3/FilzaJailed.ipa",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/1.3/FilzaJailed.ipa",
           "size": 14194730
         },
         {
           "version": "1.2",
           "date": "2026-04-05T02:55:46Z",
           "localizedDescription": "Fix for A18 device lol (since `pe_v2()` was totally a place holder)",
-          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/1.2/FilzaJailed.ipa",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/1.2/FilzaJailed.ipa",
           "size": 14050074
         },
         {
           "version": "1.1",
           "date": "2026-04-04T23:38:23Z",
           "localizedDescription": "Fix the alert: main binary was modified",
-          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/1.1/FilzaJailed.ipa",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/1.1/FilzaJailed.ipa",
           "size": 14050104
         },
         {
           "version": "1.0",
           "date": "2026-04-04T22:57:36Z",
           "localizedDescription": "Support all iOS/iPadOS from iOS 17.0-18.7.1 and 26.0-26.0.1\r\n(Note that on iOS 26, iPhone 17 series has MTE restriction so it will panic your device instantly if you open this app)",
-          "downloadURL": "https://github.com/34306/FilzaJailedDS/releases/download/1.0/FilzaJailed.ipa",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/1.0/FilzaJailed.ipa",
           "size": 14048067
         }
       ]
@@ -15279,12 +15286,19 @@
       "localizedDescription": "Xenios XBOX360 emulator port for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
       "tintColor": "#FF5733",
-      "version": "release-v2.4.8-build-12688",
-      "versionDate": "2026-12-26T02:56:36Z",
+      "version": "release-v2.4.8-build-12689",
+      "versionDate": "2026-12-26T05:52:37Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12688-a7949439b3f7.ipa",
-      "size": 54794778,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12689-ee8987c8fd21.ipa",
+      "size": 54802161,
       "versions": [
+        {
+          "version": "release-v2.4.8-build-12689",
+          "date": "2026-12-26T05:52:37Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12689-ee8987c8fd21.ipa",
+          "size": 54802161
+        },
         {
           "version": "release-v2.4.8-build-12688",
           "date": "2026-12-26T02:56:36Z",
@@ -15347,13 +15361,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-0f5a12441c2c871f7d880044d80bea5fc7cb6931-ca9705e575f5.ipa",
           "size": 46116525
-        },
-        {
-          "version": "18cb3a1890b06d9837c2c52a485e5a74bb6641cc",
-          "date": "2026-12-17T12:55:27Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-18cb3a1890b06d9837c2c52a485e5a74bb6641cc-1dd590635f91.ipa",
-          "size": 46116551
         }
       ]
     },
@@ -17570,6 +17577,29 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-23-2022/EhPanda-1.0.2.ipa",
           "size": 2696049
+        }
+      ]
+    },
+    {
+      "name": "Filza",
+      "bundleIdentifier": "com.tigisoftware.Filza",
+      "developerName": "TigiSoftware / CyPwn IPA Library / iOS_TrollStore",
+      "subtitle": "Cracked, NoURLScheme version requested. iOS filesystem explorer. Note: If you can't get an",
+      "localizedDescription": "Cracked, NoURLScheme version requested. iOS filesystem explorer. Note: If you can't get an app back from the AppStore after installing it with TS, this might be useful.\nLast updated: 01-03-2024\nStatus: ✅ 👍",
+      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.tigisoftware.Filza.png",
+      "tintColor": "#007AFF",
+      "version": "4.0.0",
+      "versionDate": "2022-12-22",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-22-2022/Filza-4.0.0.ipa",
+      "size": 13977293,
+      "versions": [
+        {
+          "version": "4.0.0",
+          "date": "2022-12-22",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-22-2022/Filza-4.0.0.ipa",
+          "size": 13977293
         }
       ]
     },
