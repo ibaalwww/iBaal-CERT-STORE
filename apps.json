@@ -6874,12 +6874,26 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "0.3.21",
-      "versionDate": "2026-12-26T10:27:13Z",
+      "version": "0.3.22",
+      "versionDate": "2026-12-26T11:46:56Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.21/DroidDeck.ipa",
-      "size": 5391771,
+      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.22/DroidDeck.ipa",
+      "size": 5392034,
       "versions": [
+        {
+          "version": "0.3.22",
+          "date": "2026-12-26T11:46:56Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.22/DroidDeck.ipa",
+          "size": 5392034
+        },
+        {
+          "version": "59ea9b4ab5e0a7c77fd4dde6e756d020215ee4fb",
+          "date": "2026-12-26T11:19:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-59ea9b4ab5e0a7c77fd4dde6e756d020215ee4fb-ab2b737bff90.ipa",
+          "size": 5392030
+        },
         {
           "version": "0.3.21",
           "date": "2026-12-26T10:27:13Z",
@@ -6935,20 +6949,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.18/DroidDeck.ipa",
           "size": 5391390
-        },
-        {
-          "version": "4dea3c1c4caa6d896f9633a276fbe9b1b804af0c",
-          "date": "2026-12-26T06:49:43Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4dea3c1c4caa6d896f9633a276fbe9b1b804af0c-b3c1a793adc1.ipa",
-          "size": 5390915
-        },
-        {
-          "version": "07aefefcbdf613dfcb2419241f44b38403458688",
-          "date": "2026-12-26T04:57:31Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-07aefefcbdf613dfcb2419241f44b38403458688-130108683b87.ipa",
-          "size": 5410215
         }
       ]
     },
@@ -7524,12 +7524,19 @@
       "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.4.0-build322",
-      "versionDate": "2026-12-26T09:22:04Z",
+      "version": "1.4.1-build323",
+      "versionDate": "2026-12-26T11:24:07Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.0-build322/ALink-Apps-Plus-1.4.0-build322.ipa",
-      "size": 580143476,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.1-build323/ALink-Apps-Plus-1.4.1-build323.ipa",
+      "size": 577802268,
       "versions": [
+        {
+          "version": "1.4.1-build323",
+          "date": "2026-12-26T11:24:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.1-build323/ALink-Apps-Plus-1.4.1-build323.ipa",
+          "size": 577802268
+        },
         {
           "version": "1.4.0-build322",
           "date": "2026-12-26T09:22:04Z",
@@ -7592,13 +7599,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build274/ALink-Apps-Plus-1.2.9-build274.ipa",
           "size": 579193870
-        },
-        {
-          "version": "1.2.9-build273",
-          "date": "2026-12-18T06:06:55Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.9-build273/ALink-Apps-Plus-1.2.9-build273.ipa",
-          "size": 579184050
         }
       ]
     },
@@ -7610,12 +7610,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf",
-      "versionDate": "2026-12-26T10:36:25Z",
+      "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
+      "versionDate": "2026-12-26T11:42:05Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf-d02a42141497.tipa",
-      "size": 27017381,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-e10f99167174.ipa",
+      "size": 26920036,
       "versions": [
+        {
+          "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
+          "date": "2026-12-26T11:42:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-e10f99167174.ipa",
+          "size": 26920036
+        },
+        {
+          "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
+          "date": "2026-12-26T11:42:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-2d17cdb6a162.tipa",
+          "size": 27017395
+        },
         {
           "version": "33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf",
           "date": "2026-12-26T10:36:25Z",
@@ -7671,20 +7685,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.ipa",
           "size": 26173861
-        },
-        {
-          "version": "fa3ec7fdf05941a2d33a5acba4fded6762240104",
-          "date": "2026-12-25T12:58:32Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-fa3ec7fdf05941a2d33a5acba4fded6762240104-54c403e84dde.tipa",
-          "size": 26266202
-        },
-        {
-          "version": "fa3ec7fdf05941a2d33a5acba4fded6762240104",
-          "date": "2026-12-25T12:58:32Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-fa3ec7fdf05941a2d33a5acba4fded6762240104-35b3e84125f2.ipa",
-          "size": 26173856
         }
       ]
     },
