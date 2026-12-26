@@ -6853,12 +6853,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "0.3.15",
-      "versionDate": "2026-12-25T23:40:58Z",
+      "version": "0.3.16",
+      "versionDate": "2026-12-26T03:10:21Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.15/DroidDeck.ipa",
-      "size": 5389930,
+      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.16/DroidDeck.ipa",
+      "size": 5389932,
       "versions": [
+        {
+          "version": "0.3.16",
+          "date": "2026-12-26T03:10:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.16/DroidDeck.ipa",
+          "size": 5389932
+        },
         {
           "version": "0.3.15",
           "date": "2026-12-25T23:40:58Z",
@@ -8035,12 +8042,19 @@
       "localizedDescription": "GitHub project request: asac123/BrogueCE-1.15.1-zh-ios.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.broguece.ios-zh-49dbc325c561.png",
       "tintColor": "#007AFF",
-      "version": "8.0",
-      "versionDate": "2026-12-12T15:42:36Z",
+      "version": "8.0.1",
+      "versionDate": "2026-12-26T03:15:39Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0/BrogueCE-1.16-zh-ios-unsigned.ipa",
+      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0.1/BrogueCE-1.16-zh-ios-unsigned.ipa",
       "size": 1502380,
       "versions": [
+        {
+          "version": "8.0.1",
+          "date": "2026-12-26T03:15:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0.1/BrogueCE-1.16-zh-ios-unsigned.ipa",
+          "size": 1502380
+        },
         {
           "version": "8.0",
           "date": "2026-12-12T15:42:36Z",
