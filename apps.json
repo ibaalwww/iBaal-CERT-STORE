@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.3",
-      "versionDate": "2026-12-26T12:36:13Z",
-      "versionDescription": "fix:\r\n- iPhone SE2, iPhone 11 series\r\n- iPhone Duo on pre-install build\r\n- iPhone 17 Pro Max\r\n- iPads",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.3/FilzaJailed27.ipa",
-      "size": 21255578,
+      "version": "3.4",
+      "versionDate": "2026-12-26T23:03:26Z",
+      "versionDescription": "hopefully fixed:\r\n- permission on file\r\n- stuff for stable\r\n- (i dont have se on 27.0.1 so idk why did it not work)",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
+      "size": 21282612,
       "versions": [
+        {
+          "version": "3.4",
+          "date": "2026-12-26T23:03:26Z",
+          "localizedDescription": "hopefully fixed:\r\n- permission on file\r\n- stuff for stable\r\n- (i dont have se on 27.0.1 so idk why did it not work)",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
+          "size": 21282612
+        },
         {
           "version": "3.3",
           "date": "2026-12-26T12:36:13Z",
@@ -106,13 +113,6 @@
           "localizedDescription": "Fix for A18 device lol (since `pe_v2()` was totally a place holder)",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/1.2/FilzaJailed.ipa",
           "size": 14050074
-        },
-        {
-          "version": "1.1",
-          "date": "2026-04-04T23:38:23Z",
-          "localizedDescription": "Fix the alert: main binary was modified",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/1.1/FilzaJailed.ipa",
-          "size": 14050104
         }
       ]
     },
@@ -6941,12 +6941,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "f64e6e061c32c54dec5fe95517bbbc91ad2740d1",
-      "versionDate": "2026-12-26T22:40:00Z",
+      "version": "bf0e453a01787711d4c372199215a7b7ce277265",
+      "versionDate": "2026-12-26T23:07:56Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f64e6e061c32c54dec5fe95517bbbc91ad2740d1-63a9c336a89c.ipa",
-      "size": 5454905,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-bf0e453a01787711d4c372199215a7b7ce277265-c38bc0a02294.ipa",
+      "size": 5455624,
       "versions": [
+        {
+          "version": "bf0e453a01787711d4c372199215a7b7ce277265",
+          "date": "2026-12-26T23:07:56Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-bf0e453a01787711d4c372199215a7b7ce277265-c38bc0a02294.ipa",
+          "size": 5455624
+        },
         {
           "version": "f64e6e061c32c54dec5fe95517bbbc91ad2740d1",
           "date": "2026-12-26T22:40:00Z",
@@ -7009,13 +7016,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6df6179ea0f0e58fa87b9dc709ef31937f7a024b-be6a4642f291.ipa",
           "size": 5446800
-        },
-        {
-          "version": "f363421d0c1d57a8a88f41a4e0628649f387598b",
-          "date": "2026-12-26T19:48:48Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f363421d0c1d57a8a88f41a4e0628649f387598b-13a14830d271.ipa",
-          "size": 5443487
         }
       ]
     },
