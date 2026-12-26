@@ -11913,12 +11913,19 @@
       "localizedDescription": "ico-pc by nathanialf",
       "iconURL": "https://avatars.githubusercontent.com/u/9949052?v=4",
       "tintColor": "#007AFF",
-      "version": "0.12.7",
-      "versionDate": "2026-12-23T00:36:13Z",
+      "version": "0.12.8",
+      "versionDate": "2026-12-26T01:47:34Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.7/ico-pc-v0.12.7-ios-unsigned.ipa",
-      "size": 11733491,
+      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
+      "size": 11828653,
       "versions": [
+        {
+          "version": "0.12.8",
+          "date": "2026-12-26T01:47:34Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
+          "size": 11828653
+        },
         {
           "version": "0.12.7",
           "date": "2026-12-23T00:36:13Z",
@@ -11981,13 +11988,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
           "size": 11349965
-        },
-        {
-          "version": "0.12.0",
-          "date": "2026-12-03T19:34:31Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-ios-unsigned.ipa",
-          "size": 11131948
         }
       ]
     },
