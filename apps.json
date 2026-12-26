@@ -3297,17 +3297,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-25T14:31:59Z",
-      "versionDescription": "* Enable JIT in Linux and macOS containers through SwipDebug\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS containers for non-jailbroken devices\n* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O b",
+      "versionDate": "2026-12-26T07:01:31Z",
+      "versionDescription": "* Pin SwipDebug to nightly\n* Update SwipDebugKit and SwiptermKit with Darwin JIT and Xcode support\n* Fix app icons being downloaded again by every incremental update\n* Update package source links to packages.swipt.io\n* Publish AltStore and TrollApps sources through swipt-packages\n* Enable JIT in Linux and macOS containers through SwipDebug\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS containers for non-jailbroken devices\n* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts an",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 49266873,
+      "size": 49704243,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-25T14:31:59Z",
-          "localizedDescription": "* Enable JIT in Linux and macOS containers through SwipDebug\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS containers for non-jailbroken devices\n* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts and background clipboard access on jailbroken devices\n* Add swipterm command for jailbroken devices\n* Add JIT support for macOS containers\n* Add macOS containers\n* Adopt explicit USB/IP device keys and snapshot API in SwiptermKit\n* Fix native kernel boot panic with xcode-27 Mach-O b",
+          "date": "2026-12-26T07:01:31Z",
+          "localizedDescription": "* Pin SwipDebug to nightly\n* Update SwipDebugKit and SwiptermKit with Darwin JIT and Xcode support\n* Fix app icons being downloaded again by every incremental update\n* Update package source links to packages.swipt.io\n* Publish AltStore and TrollApps sources through swipt-packages\n* Enable JIT in Linux and macOS containers through SwipDebug\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS containers for non-jailbroken devices\n* Add Xcode account sign-in for macOS containers\n* Fix memory limit and slow process start in macOS containers\n* Keep containers running in the background by default\n* Fix clipboard prompts an",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 49266873
+          "size": 49704243
         },
         {
           "version": "0.1.1",
@@ -6860,12 +6860,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "4dea3c1c4caa6d896f9633a276fbe9b1b804af0c",
-      "versionDate": "2026-12-26T06:49:43Z",
+      "version": "0.3.18",
+      "versionDate": "2026-12-26T07:12:40Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4dea3c1c4caa6d896f9633a276fbe9b1b804af0c-b3c1a793adc1.ipa",
-      "size": 5390915,
+      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.18/DroidDeck.ipa",
+      "size": 5391390,
       "versions": [
+        {
+          "version": "0.3.18",
+          "date": "2026-12-26T07:12:40Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.18/DroidDeck.ipa",
+          "size": 5391390
+        },
         {
           "version": "4dea3c1c4caa6d896f9633a276fbe9b1b804af0c",
           "date": "2026-12-26T06:49:43Z",
@@ -6928,13 +6935,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
           "size": 5389578
-        },
-        {
-          "version": "2c4c270f293ae82e91d3b0c3ea9e1d475a141039",
-          "date": "2026-12-25T18:29:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2c4c270f293ae82e91d3b0c3ea9e1d475a141039-50ed33b07496.ipa",
-          "size": 5389423
         }
       ]
     },
