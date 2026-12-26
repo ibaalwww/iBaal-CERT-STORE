@@ -6881,6 +6881,59 @@
       ]
     },
     {
+      "name": "Spider-Man-3-for-iOS",
+      "bundleIdentifier": "dev.sm3.probe",
+      "developerName": "b4ttycre4se",
+      "subtitle": "GitHub project request: b4ttycre4se/Spider-Man-3-for-iOS.",
+      "localizedDescription": "GitHub project request: b4ttycre4se/Spider-Man-3-for-iOS.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.sm3.probe-00314d830aff.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.0",
+      "versionDate": "2026-12-24T02:38:01Z",
+      "versionDescription": "The first public release of the unofficial native iPhone port of **Spider-Man 3** (Xbox 360). No game files are included.",
+      "downloadURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
+      "size": 25936757,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-24T02:38:01Z",
+          "localizedDescription": "The first public release of the unofficial native iPhone port of **Spider-Man 3** (Xbox 360). No game files are included.",
+          "downloadURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
+          "size": 25936757
+        }
+      ]
+    },
+    {
+      "name": "ePhone",
+      "bundleIdentifier": "com.ephone.app",
+      "developerName": "ePhone-ios",
+      "subtitle": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
+      "localizedDescription": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ephone.app-3d8700d89426.png",
+      "tintColor": "#007AFF",
+      "version": "2.2.6-build.73",
+      "versionDate": "2026-12-26T18:56:33Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+      "size": 63168714,
+      "versions": [
+        {
+          "version": "2.2.6-build.73",
+          "date": "2026-12-26T18:56:33Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+          "size": 63168714
+        },
+        {
+          "version": "2.2.6",
+          "date": "2026-12-26T17:44:45Z",
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.6, build 73.",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+          "size": 63145861
+        }
+      ]
+    },
+    {
       "name": "DroidDeck-iOS",
       "bundleIdentifier": "com.droiddeck.ios",
       "developerName": "Droid-Deck",
@@ -6888,12 +6941,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "5d6f12a8abf8fe5af9a12a53298f8ed6734a53b7",
-      "versionDate": "2026-12-26T17:59:54Z",
+      "version": "8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d",
+      "versionDate": "2026-12-26T18:29:22Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5d6f12a8abf8fe5af9a12a53298f8ed6734a53b7-f3df9dbda92c.ipa",
-      "size": 5433064,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d-068a7d212c26.ipa",
+      "size": 5436295,
       "versions": [
+        {
+          "version": "8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d",
+          "date": "2026-12-26T18:29:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d-068a7d212c26.ipa",
+          "size": 5436295
+        },
         {
           "version": "5d6f12a8abf8fe5af9a12a53298f8ed6734a53b7",
           "date": "2026-12-26T17:59:54Z",
@@ -6956,13 +7016,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-ab0be26ec5389bc672862eebb65d37615075c26e-75d7a32c30ec.ipa",
           "size": 5392184
-        },
-        {
-          "version": "a808398b644390b18684c612878ee1602c03f6d0",
-          "date": "2026-12-26T16:04:33Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a808398b644390b18684c612878ee1602c03f6d0-f4719c000615.ipa",
-          "size": 5428183
         }
       ]
     },
