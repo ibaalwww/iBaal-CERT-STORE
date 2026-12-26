@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.78.1",
-      "versionDate": "2026-12-26T20:47:15Z",
-      "versionDescription": "astral 0.78.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- hook: refuse to move an address form iced-x86 cannot encode (#2139)\n- core: stop name labels from vanishing and redraws from repeating (#2138)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.78.1/astral-0.78.1-slim.ipa",
-      "size": 83876732,
+      "version": "0.79.0",
+      "versionDate": "2026-12-26T22:17:25Z",
+      "versionDescription": "astral 0.79.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: tell addons when Discord never answered, and fix twelve addons (#2145)\n\n### Fixed\n\n- core: keep settings, saved files and addons that could get lost (#2143)\n- studio: survive outages while syncing and editing together (#2144)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.79.0/astral-0.79.0-slim.ipa",
+      "size": 83883510,
       "versions": [
+        {
+          "version": "0.79.0",
+          "date": "2026-12-26T22:17:25Z",
+          "localizedDescription": "astral 0.79.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: tell addons when Discord never answered, and fix twelve addons (#2145)\n\n### Fixed\n\n- core: keep settings, saved files and addons that could get lost (#2143)\n- studio: survive outages while syncing and editing together (#2144)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.79.0/astral-0.79.0-slim.ipa",
+          "size": 83883510
+        },
         {
           "version": "0.78.1",
           "date": "2026-12-26T20:47:15Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.71.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- share themes as pictures and catch mixed-up IDs (#2096)\n- service: the astral bot answers no to anyone asking for an ETA (#2098)\n- addons: held media, signed-in accounts, server events and undo for settings (#2095)\n- themes: draw a theme's own shader on Android (#2094)\n- lua: durations, unpacked parameters and web answers that survive a restart (#2093)\n\n### Faster\n\n- marketplace: ask for install counts only when an addon shows them (#2099)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.71.0/astral-0.71.0-slim.ipa",
           "size": 82646463
-        },
-        {
-          "version": "0.70.0",
-          "date": "2026-12-25T21:06:47Z",
-          "localizedDescription": "astral 0.70.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: run a server in the simulator (#2089)\n\n### Fixed\n\n- core: keep hours, reminders and notifications that used to get lost (#2087)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.70.0/astral-0.70.0-slim.ipa",
-          "size": 82451262
         }
       ]
     },
@@ -733,8 +733,8 @@
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
-      "subtitle": "An an app that installs Sidestore on iOS 27, fully on-device",
-      "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
+      "subtitle": "An an app similar to iLoader, but fully on-device on iOS 27",
+      "localizedDescription": "An an app similar to iLoader, but fully on-device on iOS 27",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/frizzlem-sideinstaller.png",
       "tintColor": "#007AFF",
       "version": "2.7.1",
@@ -6941,12 +6941,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "1c714012aa3e3b7a787aff4871f8a197791661df",
-      "versionDate": "2026-12-26T21:50:55Z",
+      "version": "6a32eb0859c26a40c8c9c886bc7013f3359b910c",
+      "versionDate": "2026-12-26T22:12:42Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-1c714012aa3e3b7a787aff4871f8a197791661df-5e34c7f1839d.ipa",
-      "size": 5453027,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6a32eb0859c26a40c8c9c886bc7013f3359b910c-e566274dfcc1.ipa",
+      "size": 5454184,
       "versions": [
+        {
+          "version": "6a32eb0859c26a40c8c9c886bc7013f3359b910c",
+          "date": "2026-12-26T22:12:42Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6a32eb0859c26a40c8c9c886bc7013f3359b910c-e566274dfcc1.ipa",
+          "size": 5454184
+        },
         {
           "version": "1c714012aa3e3b7a787aff4871f8a197791661df",
           "date": "2026-12-26T21:50:55Z",
@@ -7009,13 +7016,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2055fe92bc5eaf376f7d21424de241339105a122-23f040cdeff3.ipa",
           "size": 5440023
-        },
-        {
-          "version": "8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d",
-          "date": "2026-12-26T18:29:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d-068a7d212c26.ipa",
-          "size": 5436295
         }
       ]
     },
@@ -7138,12 +7138,19 @@
       "localizedDescription": "Similar to the last request I made, this is made by the same group and includes both their document scanner and wallet apps in the same repo. While available in the App Store, they provide prebuilt IPAs that can be easily sideloaded.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.cardwallet-d4b6fda9a180.png",
       "tintColor": "#007AFF",
-      "version": "com.akylas.cardwallet/ios/alpha/2.00.4/74",
-      "versionDate": "2026-12-26T21:53:29Z",
+      "version": "com.akylas.documentscanner/ios/alpha/2.00.4/95",
+      "versionDate": "2026-12-26T22:14:10Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.4/74/nsdocumentscanner.ipa",
-      "size": 30746891,
+      "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.documentscanner/ios/alpha/2.00.4/95/nsdocumentscanner.ipa",
+      "size": 28426725,
       "versions": [
+        {
+          "version": "com.akylas.documentscanner/ios/alpha/2.00.4/95",
+          "date": "2026-12-26T22:14:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.documentscanner/ios/alpha/2.00.4/95/nsdocumentscanner.ipa",
+          "size": 28426725
+        },
         {
           "version": "com.akylas.cardwallet/ios/alpha/2.00.4/74",
           "date": "2026-12-26T21:53:29Z",
