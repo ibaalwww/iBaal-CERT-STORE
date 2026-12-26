@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.0",
-      "versionDate": "2026-12-26T05:33:31Z",
-      "versionDescription": "initial support iOS 27.0-27.2.1",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.0/FilzaJailed27.ipa",
-      "size": 21231598,
+      "version": "3.1",
+      "versionDate": "2026-12-26T08:35:55Z",
+      "versionDescription": "fix bug A16, 27.0.1",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.1/FilzaJailed27.ipa",
+      "size": 21237010,
       "versions": [
+        {
+          "version": "3.1",
+          "date": "2026-12-26T08:35:55Z",
+          "localizedDescription": "fix bug A16, 27.0.1",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.1/FilzaJailed27.ipa",
+          "size": 21237010
+        },
         {
           "version": "3.0",
           "date": "2026-12-26T05:33:31Z",
@@ -435,12 +442,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.71.0",
-      "versionDate": "2026-12-25T22:43:10Z",
-      "versionDescription": "astral 0.71.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- share themes as pictures and catch mixed-up IDs (#2096)\n- service: the astral bot answers no to anyone asking for an ETA (#2098)\n- addons: held media, signed-in accounts, server events and undo for settings (#2095)\n- themes: draw a theme's own shader on Android (#2094)\n- lua: durations, unpacked parameters and web answers that survive a restart (#2093)\n\n### Faster\n\n- marketplace: ask for install counts only when an addon shows them (#2099)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.71.0/astral-0.71.0-slim.ipa",
-      "size": 82646463,
+      "version": "0.72.0",
+      "versionDate": "2026-12-26T08:45:34Z",
+      "versionDescription": "astral 0.72.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- shaders: shaders as their own addon type, drawn with Vulkan on Android (#2100)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.72.0/astral-0.72.0-slim.ipa",
+      "size": 82650422,
       "versions": [
+        {
+          "version": "0.72.0",
+          "date": "2026-12-26T08:45:34Z",
+          "localizedDescription": "astral 0.72.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- shaders: shaders as their own addon type, drawn with Vulkan on Android (#2100)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.72.0/astral-0.72.0-slim.ipa",
+          "size": 82650422
+        },
         {
           "version": "0.71.0",
           "date": "2026-12-25T22:43:10Z",
@@ -503,13 +517,6 @@
           "localizedDescription": "astral 0.63.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: waiting updates ask once, messages wait their turn and newest means newest (#1988)\n- studio: record, cut and even out a sound pack's sounds (#1993)\n- studio: restyle one element by tapping it on the phone (#1994)\n- themes: add Save Point, the 8-bit handheld bundle (#1978)\n\n### Fixed\n\n- channel-typing-indicators: let the dots go while other channels are busy (#1989)\n- core: keep crossed-out text in the form Discord uses (#1991)\n- web: show search results when a marketplace address is opened (#1983)\n- plugins: redraw only what changed in Message Logger, Reaction Avatars and Show Timeout Duration (#1986)\n- studio: keep a plugin's whole manifest when it is remixed or imported (#1990)\n- core: make installing, syncing and removing addons say and do the right thing (#1972)\n- core: let Where It Runs cover drawing and threads (#1975)\n- ci: compare main with the last commit that passed (#1976)\n\n### Faster\n\n-",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.63.0/astral-0.63.0-slim.ipa",
           "size": 80794840
-        },
-        {
-          "version": "0.62.0",
-          "date": "2026-12-25T03:34:45Z",
-          "localizedDescription": "astral 0.62.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- service: keep pack pictures in their own store (#1981)\n- studio: make sounds, recover from engine crashes and check plugins off the main thread (#1967)\n- addons: proclaim Hear Ye, the medieval manuscript bundle (#1979)\n\n### Fixed\n\n- core: keep picker previews and sizes on their own files (#1973)\n- tools: keep addon API versions right after old betas are deleted (#1980)\n- core: limit addon queries and gateway frames, and undo what addons switched on (#1969)\n\n7 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.62.0/astral-0.62.0-slim.ipa",
-          "size": 80723302
         }
       ]
     },
@@ -1633,12 +1640,19 @@
       "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/k007-k-bitchord.png",
       "tintColor": "#007AFF",
-      "version": "1.8.0",
-      "versionDate": "2026-12-23T15:15:19Z",
-      "versionDescription": "## What's new\n\n- **Karaoke (Beta)** lets you adjust vocals, drums, bass and other instruments separately. Turn it on in Settings → Playback, then tap the microphone in Lyrics to download the optional model. It runs on your device and can increase battery use.\n- Lyrics now support background vocals, syllable timing and embedded lyrics in local MP3 files. The active line stays in place more reliably after scrolling.\n- Choose a portrait crop for full-screen artwork and use a hardware keyboard for playback, lyrics and search.\n- Replay fills in missing genres and keeps podcasts out of music charts.\n- Add-ons can renew expired URLs when you opt in and supply a private renewal link from your provider.\n\n## Playback and library\n\n- Slow YouTube requests can try another client, and copied logs include more detail when playback is refused.\n- Improved Automix transitions, audio processing and Google Drive restore cancellation.\n- Fixed reversed skip arrows and artwork overlap in right-to-left layout",
-      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.8.0/BitChord-v1.8.0.ipa",
-      "size": 63364583,
+      "version": "1.8.1",
+      "versionDate": "2026-12-26T08:46:04Z",
+      "versionDescription": "## What's new\n\n- On supported iPhones with iOS 18 or later, BitChord now works with **Music Haptics**. Enable it in iOS Settings → Accessibility. Availability depends on the recording and its identifier.\n- Long-press a downloaded song or album to select it without starting playback. BitChord keeps the selection in view and asks before removing an imported file.\n\n## Playback and stability\n\n- Fixed a gapless playback path where the timer could advance without sound. Quality upgrades now keep the original playing until the replacement is ready and preserve the position while paused.\n- Improved language matching and stopped reusing older, unverified substitute tracks. BitChord respects add-on rate limits and reports playback refusals more clearly.\n- Both music players keep video local during AirPlay. Dolby Atmos playback prepares the audio route earlier and keeps a stereo fallback.\n- Four-stem Karaoke uses less memory and can switch to Vocals Only when resources are limited.\n\n## Accounts a",
+      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.8.1/BitChord-v1.8.1.ipa",
+      "size": 63550725,
       "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-26T08:46:04Z",
+          "localizedDescription": "## What's new\n\n- On supported iPhones with iOS 18 or later, BitChord now works with **Music Haptics**. Enable it in iOS Settings → Accessibility. Availability depends on the recording and its identifier.\n- Long-press a downloaded song or album to select it without starting playback. BitChord keeps the selection in view and asks before removing an imported file.\n\n## Playback and stability\n\n- Fixed a gapless playback path where the timer could advance without sound. Quality upgrades now keep the original playing until the replacement is ready and preserve the position while paused.\n- Improved language matching and stopped reusing older, unverified substitute tracks. BitChord respects add-on rate limits and reports playback refusals more clearly.\n- Both music players keep video local during AirPlay. Dolby Atmos playback prepares the audio route earlier and keeps a stereo fallback.\n- Four-stem Karaoke uses less memory and can switch to Vocals Only when resources are limited.\n\n## Accounts a",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.8.1/BitChord-v1.8.1.ipa",
+          "size": 63550725
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-23T15:15:19Z",
@@ -1701,13 +1715,6 @@
           "localizedDescription": "## Changes in v1.3.4 (Build 17)\n\n- **Local Music Auto-Sync & Apple Music Library (`abf7287`):**\n  - Added persistent Files folder linking (`Link folder`, `Rescan folder`, `Change folder`, `Unlink folder`) with incremental size/modification caching so newly added audio tracks import automatically.\n  - Added optional **Apple Music library** (`MPMediaLibrary`) sync in **Local Music** and **Settings → Storage**, wiring `ipod-library://` playback, quality inspection, Library Search, and CarPlay listing.\n- **Sideloader App Group Widget Resolution (`2385825`):**\n  - Updated `SharedConstants` to dynamically resolve shared App Group IDs across `ALTAppGroups`, `embedded.mobileprovision` entitlements, `group.<bundleID>`, and team-ID suffixes for broader sideloader/signer compatibility.\n- **Playback, Widgets & Sources Polish (`d36eab8`, `d94993f`, `0e19f1d`):**\n  - Skipped quality upgrade probes/UI and source read-ahead when all ranked sources are disabled for faster YouTube playback start.\n  - Re",
           "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.4/BitChord-v1.3.4.ipa",
           "size": 51233832
-        },
-        {
-          "version": "1.3.3",
-          "date": "2026-12-10T19:55:00Z",
-          "localizedDescription": "## Changes in v1.3.3 (Build 16)\n\n- **Widget Rendering, Previews & Extension Memory Fix (`1fcfe94`):**\n  - Fixed Light Mode `Glass` widget whiteout so the frosted smoked-obsidian container remains crisp across both Light and Dark Mode Home Screens.\n  - Unified **Settings → Widgets** previews with the live WidgetKit layouts, cleaned up studio sample artwork, and fixed `4×4` play button contrast.\n  - Reduced WidgetKit extension memory footprint to prevent widgets getting stuck on grey redacted placeholders (Issue #1): downsampled artwork via `ImageIO` (`540px` max / `144px` blur canvas), shared `NSCache`, zero-I/O `placeholder(in:)`, compact `12`-entry timelines, and replaced `ProgressView(timerInterval:)` with `WidgetProgressBar` inside `LockProgressTrack`.\n- **Launch Update Toast Notification (`71cb8a2`):**\n  - Extracted shared `AppUpdateService` and added a floating Liquid Glass update pill toast above the MiniPlayer (`New update vX.Y.Z · Update`) on launch when a newer GitHub release ",
-          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.3/BitChord-v1.3.3.ipa",
-          "size": 51096838
         }
       ]
     },
@@ -11839,12 +11846,19 @@
       "localizedDescription": "ipa-wo-hynis-jutsu by mcpebd",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mojang.minecraftpe.hynis-14bfbd92d7ee.png",
       "tintColor": "#007AFF",
-      "version": "26.70",
-      "versionDate": "2026-12-09T02:25:29Z",
+      "version": "26.71",
+      "versionDate": "2026-12-26T08:39:25Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.70/Minecraft-Hynis%2BHyniSwizzleFPS-26.70.ipa",
-      "size": 391962076,
+      "downloadURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.71/Minecraft-Hynis%2BHyniSwizzleFPS-26.71.ipa",
+      "size": 392029992,
       "versions": [
+        {
+          "version": "26.71",
+          "date": "2026-12-26T08:39:25Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.71/Minecraft-Hynis%2BHyniSwizzleFPS-26.71.ipa",
+          "size": 392029992
+        },
         {
           "version": "26.70",
           "date": "2026-12-09T02:25:29Z",
