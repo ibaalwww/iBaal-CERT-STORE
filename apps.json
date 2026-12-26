@@ -630,12 +630,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.1.0-60000023",
-      "versionDate": "2026-12-26T02:57:13Z",
-      "versionDescription": "紫序 LilaShift 6.1.0 测试版发布\n构建号 60000023 · 测试版\n\n本次更新\n\n液态玻璃全面扩容\n· 新增 TikTok、B站国际版、大众点评、京东、Facebook、Instagram、Messenger、YouTube\n· 130 个 App 逐个探查适配，键集支持热更新\n· QQ、微信、小红书、X 修复补强\n\n新功能\n· 多任务小窗（台前调度完整版）\n· 动态壁纸：视频壁纸、壁纸包导入\n· 钱包卡面：56 款图库、批量更换、皮肤包\n· 独立 5G 补齐漫游功能\n· 侧载更新追踪\n\n新工具\n· AI 整理桌面、OTA 更新阻断、描述文件管理、AirDrop 常开、重复文件清理等\n\n修复优化\n· 一键还原提速并改为写回原值\n· 缓存清理增强、拨号键盘清晰度修复\n\n说明：本版为测试版，新功能未经全面真机验证，尝鲜请先备份；正式版仍为 6.0.0。问题反馈请回群里说明机型与系统版本。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.0-60000023/LilaShift_Full_6.1.0_60000023_resign.ipa",
-      "size": 36631887,
+      "version": "6.1.0-60000024",
+      "versionDate": "2026-12-26T03:47:28Z",
+      "versionDescription": "6.1.0 测试版 60000024 小更新：多任务小窗（原台前调度）已放进首页「常用」区，点进去直接开关；主预设页与预设实验室里的名字同步统一为「多任务小窗」。其余内容与 60000023 相同。仍为测试版，未经真机验证不转正式版。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.0-60000024/LilaShift_Full_6.1.0_60000024_resign.ipa",
+      "size": 36660041,
       "versions": [
+        {
+          "version": "6.1.0-60000024",
+          "date": "2026-12-26T03:47:28Z",
+          "localizedDescription": "6.1.0 测试版 60000024 小更新：多任务小窗（原台前调度）已放进首页「常用」区，点进去直接开关；主预设页与预设实验室里的名字同步统一为「多任务小窗」。其余内容与 60000023 相同。仍为测试版，未经真机验证不转正式版。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.0-60000024/LilaShift_Full_6.1.0_60000024_resign.ipa",
+          "size": 36660041
+        },
         {
           "version": "6.1.0-60000023",
           "date": "2026-12-26T02:57:13Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000004）正式版\n\n本版修复（针对 60000002 群测反馈）：\n- 首页检测卡死已修复：检测改为限时异步，不再长时间停在「未检测」。\n- 写入报 errno=1 已修复：写入全程单一租约、先验真可写、失败自动重试，并给出定性原因提示，不再只剩一句英文错误。\n- 新增地区两档：一键解锁与 eSIM 地区可选「仅改区域 LL」（默认，保留国行双卡兼容）或「完整美版 LL + LL/A」（含对应美版 A 型号，带醒目风险提示；本机机型不在型号表内则不写型号并注明）。\n- 失败提示定性：签名缺父授权等情况会直接说明原因与改签办法。\n\n已知问题（如实标注）：\n- iOS 27.4 写入请重点复测，本版改善情况以真机结果为准，不保证全部可用。\n- 钱包点卡闪退个案仍在定位中，请把 .ips 崩溃日志发官方群。\n- Duo 写入后在紫序内读回显示问题，修复已完成、将在下一包（60000005）发布。\n- 同一功能在不同设备/签名下可用性可能不同；写入失败请把机型、iOS 版本、证书类型与截图发官方群。\n\n上一正式版 6.0.0（Build 60000002，Release v6.0.0）保留作回滚。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000004/LilaShift_Full_6.0.0_60000004_resign.ipa",
           "size": 34126910
-        },
-        {
-          "version": "6.0.0",
-          "date": "2026-12-23T01:13:35Z",
-          "localizedDescription": "# 紫序 6.0.0 正式版（60000002）\n\n- 核心读写已在 iOS 27.3（Duo）、27.3.1（18 Pro Max）真机修改成功，27.2 读取已验证；\n- 令牌助手请用 1.0.4（补齐 Library 令牌）；Facet 随机包名证书需导入三条令牌；\n- 已知问题：iOS 27.4 写入目前仍可能失败（原因已定位、正在修复）；个别设备首页检测可能长时间停在未检测（下一版修复）；钱包点卡闪退个案定位中；\n- 同一功能在不同设备/签名下可用性可能不同，写入失败请把机型、iOS 版本、证书类型与截图发官方群；\n- 上一正式版 5.8.0（58000063）保留可回滚。\n\n---\n\n# LilaShift 6.0.0 Stable (Build 60000002)\n\n- Core read/write verified working on real devices: iOS 27.3 (Duo) and 27.3.1 (18 Pro Max); read verified on 27.2.\n- Use Token Helper 1.0.4 (adds the Library token); Facet with a random-bundle-ID certificate needs all three tokens imported.\n- Known issues: writing may still fail on iOS 27.4 (cause identified, fix in progress); on some devices the home-page check may stay on \"not checked\" for a long time (fixed in the next build); isolated wallet-card crash reports are being investigated.\n- Availability of the same feature can differ by device and signing setup; if a write fails, please send your model, iOS version, certificate type and a screensho",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0/LilaShift_Full_6.0.0_60000002_resign.ipa",
-          "size": 34086828
         }
       ]
     },
@@ -6853,12 +6853,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "0.3.16",
-      "versionDate": "2026-12-26T03:10:21Z",
+      "version": "0.3.17",
+      "versionDate": "2026-12-26T03:30:01Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.16/DroidDeck.ipa",
-      "size": 5389932,
+      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.17/DroidDeck.ipa",
+      "size": 5389951,
       "versions": [
+        {
+          "version": "0.3.17",
+          "date": "2026-12-26T03:30:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.17/DroidDeck.ipa",
+          "size": 5389951
+        },
         {
           "version": "0.3.16",
           "date": "2026-12-26T03:10:21Z",
@@ -6921,13 +6928,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
           "size": 5388638
-        },
-        {
-          "version": "69d6aea369371fb8fe21ef272ca224ce4d151329",
-          "date": "2026-12-25T17:23:06Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.droiddeck.ios-f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c.ipa",
-          "size": 5388633
         }
       ]
     },
