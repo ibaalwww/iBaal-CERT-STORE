@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.74.0",
-      "versionDate": "2026-12-26T12:35:44Z",
-      "versionDescription": "astral 0.74.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: pictures, flags, pages and storage size for addons (#2116)\n- studio: a photo library on the simulated phone (#2115)\n\n### Fixed\n\n- core: keep sign-in, timers and pictures right in the background (#2112)\n- web: one copy of the editor's view package, and check types in CI (#2113)\n- studio: the phone does what addons ask, or says it can't (#2114)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.74.0/astral-0.74.0-slim.ipa",
-      "size": 82670323,
+      "version": "0.75.0",
+      "versionDate": "2026-12-26T14:02:03Z",
+      "versionDescription": "astral 0.75.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- install: check a signed app before installing it (#2118)\n- settings: list the addons that need attention (#2121)\n\n### Fixed\n\n- ios: keep Discord's shared files out of the visible folder (#2117)\n\n4 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.75.0/astral-0.75.0-slim.ipa",
+      "size": 83581287,
       "versions": [
+        {
+          "version": "0.75.0",
+          "date": "2026-12-26T14:02:03Z",
+          "localizedDescription": "astral 0.75.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- install: check a signed app before installing it (#2118)\n- settings: list the addons that need attention (#2121)\n\n### Fixed\n\n- ios: keep Discord's shared files out of the visible folder (#2117)\n\n4 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.75.0/astral-0.75.0-slim.ipa",
+          "size": 83581287
+        },
         {
           "version": "0.74.0",
           "date": "2026-12-26T12:35:44Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.66.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ui: patch any property by its Phoenix name (#2017)\n- plugins: keep the text of deleted messages in Message Logger (#2023)\n- studio: open pictures, videos and avatars full screen (#2026)\n\n### Fixed\n\n- sdk: the new addon syntax needs API 0.26.0 (#2025)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.66.0/astral-0.66.0-slim.ipa",
           "size": 80930866
-        },
-        {
-          "version": "0.65.0",
-          "date": "2026-12-25T09:59:52Z",
-          "localizedDescription": "astral 0.65.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: skip whole chains, short table fields and else after a local (#2012)\n- tools: breakpoints with a condition, a hit count or a message (#2013)\n- commands: choices, limits, subcommands and more option types (#2016)\n- core: stack, picture and withdraw notifications (#2006)\n- updates: keep building in the background and resume downloads (#2008)\n- web: voice messages, picture grids, spoilers and new messages in the simulated phone (#2019)\n- sdk: let addons take back what they added (#2010)\n- studio: mark misspelled names while typing and fix two compiler errors (#2004)\n\n### Fixed\n\n- service: keep settings that are too large and remember deleted cloud data (#2002)\n- web: simulated phone reacts when popped out, pings and draws like Discord (#2003)\n- addons: shared links, long texts and dates that follow the phone's clock (#2000)\n- core: keep notification replies until they can be sent (#2005)\n- core: hold ",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.65.0/astral-0.65.0-slim.ipa",
-          "size": 80920761
         }
       ]
     },
@@ -6874,12 +6874,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "e085fe7d1837dde9a90e6d5988a14c365fb49d8a",
-      "versionDate": "2026-12-26T13:35:26Z",
+      "version": "615ebeae4c7b5c854fb7d6d3936d3f729f064f35",
+      "versionDate": "2026-12-26T14:19:53Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e085fe7d1837dde9a90e6d5988a14c365fb49d8a-8f77013fb1fc.ipa",
-      "size": 5416481,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-615ebeae4c7b5c854fb7d6d3936d3f729f064f35-801f57c431d1.ipa",
+      "size": 5417735,
       "versions": [
+        {
+          "version": "615ebeae4c7b5c854fb7d6d3936d3f729f064f35",
+          "date": "2026-12-26T14:19:53Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-615ebeae4c7b5c854fb7d6d3936d3f729f064f35-801f57c431d1.ipa",
+          "size": 5417735
+        },
         {
           "version": "e085fe7d1837dde9a90e6d5988a14c365fb49d8a",
           "date": "2026-12-26T13:35:26Z",
@@ -6942,13 +6949,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5c4892739085bae7c66ea0450a52ff1e6736a652-f0a50e8ec145.ipa",
           "size": 5391705
-        },
-        {
-          "version": "7ec10eb9f33cb4d56d9177ace395791072ce9289",
-          "date": "2026-12-26T07:29:36Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-7ec10eb9f33cb4d56d9177ace395791072ce9289-940068402548.ipa",
-          "size": 5391736
         }
       ]
     },
