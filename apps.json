@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.2",
-      "versionDate": "2026-12-26T10:01:21Z",
-      "versionDescription": "Release 3.2",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.2/FilzaJailed27.ipa",
-      "size": 21246807,
+      "version": "3.3",
+      "versionDate": "2026-12-26T12:36:13Z",
+      "versionDescription": "fix:\r\n- iPhone SE2, iPhone 11 series\r\n- iPhone Duo on pre-install build\r\n- iPhone 17 Pro Max\r\n- iPads",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.3/FilzaJailed27.ipa",
+      "size": 21255578,
       "versions": [
+        {
+          "version": "3.3",
+          "date": "2026-12-26T12:36:13Z",
+          "localizedDescription": "fix:\r\n- iPhone SE2, iPhone 11 series\r\n- iPhone Duo on pre-install build\r\n- iPhone 17 Pro Max\r\n- iPads",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.3/FilzaJailed27.ipa",
+          "size": 21255578
+        },
         {
           "version": "3.2",
           "date": "2026-12-26T10:01:21Z",
@@ -106,13 +113,6 @@
           "localizedDescription": "Fix the alert: main binary was modified",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/1.1/FilzaJailed.ipa",
           "size": 14050104
-        },
-        {
-          "version": "1.0",
-          "date": "2026-04-04T22:57:36Z",
-          "localizedDescription": "Support all iOS/iPadOS from iOS 17.0-18.7.1 and 26.0-26.0.1\r\n(Note that on iOS 26, iPhone 17 series has MTE restriction so it will panic your device instantly if you open this app)",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/1.0/FilzaJailed.ipa",
-          "size": 14048067
         }
       ]
     },
@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.73.0",
-      "versionDate": "2026-12-26T10:52:04Z",
-      "versionDescription": "astral 0.73.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- bot: the astral bot as a serenity program with commands (#2101)\n\n### Fixed\n\n- bot: connect with the current rustls (#2108)\n\n7 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.73.0/astral-0.73.0-slim.ipa",
-      "size": 82649057,
+      "version": "0.74.0",
+      "versionDate": "2026-12-26T12:35:44Z",
+      "versionDescription": "astral 0.74.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: pictures, flags, pages and storage size for addons (#2116)\n- studio: a photo library on the simulated phone (#2115)\n\n### Fixed\n\n- core: keep sign-in, timers and pictures right in the background (#2112)\n- web: one copy of the editor's view package, and check types in CI (#2113)\n- studio: the phone does what addons ask, or says it can't (#2114)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.74.0/astral-0.74.0-slim.ipa",
+      "size": 82670323,
       "versions": [
+        {
+          "version": "0.74.0",
+          "date": "2026-12-26T12:35:44Z",
+          "localizedDescription": "astral 0.74.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: pictures, flags, pages and storage size for addons (#2116)\n- studio: a photo library on the simulated phone (#2115)\n\n### Fixed\n\n- core: keep sign-in, timers and pictures right in the background (#2112)\n- web: one copy of the editor's view package, and check types in CI (#2113)\n- studio: the phone does what addons ask, or says it can't (#2114)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.74.0/astral-0.74.0-slim.ipa",
+          "size": 82670323
+        },
         {
           "version": "0.73.0",
           "date": "2026-12-26T10:52:04Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.65.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: skip whole chains, short table fields and else after a local (#2012)\n- tools: breakpoints with a condition, a hit count or a message (#2013)\n- commands: choices, limits, subcommands and more option types (#2016)\n- core: stack, picture and withdraw notifications (#2006)\n- updates: keep building in the background and resume downloads (#2008)\n- web: voice messages, picture grids, spoilers and new messages in the simulated phone (#2019)\n- sdk: let addons take back what they added (#2010)\n- studio: mark misspelled names while typing and fix two compiler errors (#2004)\n\n### Fixed\n\n- service: keep settings that are too large and remember deleted cloud data (#2002)\n- web: simulated phone reacts when popped out, pings and draws like Discord (#2003)\n- addons: shared links, long texts and dates that follow the phone's clock (#2000)\n- core: keep notification replies until they can be sent (#2005)\n- core: hold ",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.65.0/astral-0.65.0-slim.ipa",
           "size": 80920761
-        },
-        {
-          "version": "0.64.0",
-          "date": "2026-12-25T07:26:00Z",
-          "localizedDescription": "astral 0.64.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: keep packs' files with the account and share packs with a link (#1996)\n- studio: take a whole emoji set in one drop (#1995)\n- core: give addons more room to read and draw (#1977)\n\n### Fixed\n\n- addons: long text, files in every kind of post, mutes and slow mode (#1998)\n- core: report the versions that crashed and save settings together (#2001)\n- service: keep astral roles, support credit and the Discord invite working (#1999)\n- addons: badges after a failure, kept text styles, dates, ranges and voice messages (#1997)\n\n### Faster\n\n- core: do less work when rows leave and when a theme is on (#1992)\n\n4 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.64.0/astral-0.64.0-slim.ipa",
-          "size": 80811623
         }
       ]
     },
@@ -2625,12 +2625,19 @@
       "localizedDescription": "OwO Network IPA release Repository",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/owo-network-repo.png",
       "tintColor": "#007AFF",
-      "version": "PiliPlus_2.2.1",
-      "versionDate": "2026-11-14T13:09:07Z",
-      "versionDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1",
-      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.1/PiliPlus_2.2.1_Nothing_%40repo.owo.network.ipa",
-      "size": 25053075,
+      "version": "PiliPlus_2.2.2-pre",
+      "versionDate": "2026-12-26T12:37:19Z",
+      "versionDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.2-pre/PiliPlus_2.2.2-pre_Nothing_%40repo.owo.network.ipa",
+      "size": 25152372,
       "versions": [
+        {
+          "version": "PiliPlus_2.2.2-pre",
+          "date": "2026-12-26T12:37:19Z",
+          "localizedDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.2-pre/PiliPlus_2.2.2-pre_Nothing_%40repo.owo.network.ipa",
+          "size": 25152372
+        },
         {
           "version": "PiliPlus_2.2.1",
           "date": "2026-11-14T13:09:07Z",
@@ -2693,13 +2700,6 @@
           "localizedDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.4",
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.1.4/PiliPlus_2.1.4_Nothing_%40repo.owo.network.ipa",
           "size": 23983183
-        },
-        {
-          "version": "PiliPlus_2.1.3.1",
-          "date": "2026-09-05T10:09:27Z",
-          "localizedDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.3.1",
-          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.1.3.1/PiliPlus_2.1.3.1_Nothing_%40repo.owo.network.ipa",
-          "size": 23970852
         }
       ]
     },
@@ -3311,17 +3311,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-26T10:04:33Z",
-      "versionDescription": "* Fix memory exhaustion when building Swipterm in macOS containers\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app preferences\n* Enable JIT for Linux and macOS containers through SwipDebug\n* Fix app icons being downloaded again by every incremental update\n* Update package source links to packages.swipt.io\n* Publish AltStore and TrollApps sources through swipt-packages\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS container",
+      "versionDate": "2026-12-26T12:56:04Z",
+      "versionDescription": "* Update SwiptermKit for faster container sizing and stable Xcode paths\n* Localize Apple Account sign-in and terminal controls\n* Run Xcode installations in terminal sessions\n* Support Apple Account password sign-in and verification code resends\n* Share terminal resizing and cancellation across container setup commands\n* Support initial commands and interactive input in terminal sessions\n* Add a keyboard dismissal button to the vertical terminal toolbar\n* Show progress and allow retries when measuring container size\n* Prevent the terminal toolbar from hiding on scroll\n* Merge the Debug build fix into local main\n* Fix memory exhaustion when building Swipterm in macOS containers\n* Prevent Homebrew from fetching its Git repository during installs\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app prefere",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 50964844,
+      "size": 51619018,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-26T10:04:33Z",
-          "localizedDescription": "* Fix memory exhaustion when building Swipterm in macOS containers\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app preferences\n* Enable JIT for Linux and macOS containers through SwipDebug\n* Fix app icons being downloaded again by every incremental update\n* Update package source links to packages.swipt.io\n* Publish AltStore and TrollApps sources through swipt-packages\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS container",
+          "date": "2026-12-26T12:56:04Z",
+          "localizedDescription": "* Update SwiptermKit for faster container sizing and stable Xcode paths\n* Localize Apple Account sign-in and terminal controls\n* Run Xcode installations in terminal sessions\n* Support Apple Account password sign-in and verification code resends\n* Share terminal resizing and cancellation across container setup commands\n* Support initial commands and interactive input in terminal sessions\n* Add a keyboard dismissal button to the vertical terminal toolbar\n* Show progress and allow retries when measuring container size\n* Prevent the terminal toolbar from hiding on scroll\n* Merge the Debug build fix into local main\n* Fix memory exhaustion when building Swipterm in macOS containers\n* Prevent Homebrew from fetching its Git repository during installs\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app prefere",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 50964844
+          "size": 51619018
         },
         {
           "version": "0.1.1",
@@ -4114,18 +4114,18 @@
       "localizedDescription": "AniBaka 是一个基于 Flutter 的跨平台番剧聚合与媒体播放客户端，支持多番剧源、弹幕、字幕、离线缓存与本地媒体库，并提供动漫实时超分辨率画质增强。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
       "tintColor": "#60B0F0",
-      "version": "5.3.0",
-      "versionDate": "2026-12-12T12:32:00Z",
-      "versionDescription": "### 播放与选集\r\n\r\n- 修复片源倒序、缺集或穿插特别篇时，续播、上一集、下一集和 DLNA 投屏可能跳错集的问题。\r\n- 新增「切到后台时暂停播放」开关，默认开启。切到后台、切换剧集或关闭播放页时，都会保存当前进度。\r\n- 优化进度条拖动体验，拖动时预览目标位置，松手后跳转。短距离快进、快退或调整弹幕偏移后，弹幕会立即重新对时。\r\n- 修复快速连续选集时，较早的播放请求覆盖最后一次选择，或上一集的弹幕、片头片尾标注出现在当前集的问题。\r\n- 优化「一起看」的播放进度与房间状态同步。断线重连后恢复控制权限，聊天消息重复到达或中途漏收时会重新校准记录。\r\n\r\n### 追番与观看历史\r\n\r\n- 新增选集列表长按标记，可直接切换单集的「看过」状态。标记先保存在本机，已连接 Bangumi 时会同步到对应分集。（#44，@Yullieuli）\r\n- 单集看完的判定从 95% 调整为 90%。开启「播放完成自动点格子」后，达到该进度即可标记看过。（#44，@Yullieuli）\r\n- 优化播放页「追番」按钮，可直接选择想看、在看、看过、搁置或抛弃。修改后立即显示新状态，并保留原有评分、标签、短评和观看进度。（#44，@Yullieuli）\r\n- 优化追番列表，大量收藏可分页加载，剩余集数会结合本机标记和 Bangumi 进度计算。AniBaka 服务器暂时无法连接时，可查看上次缓存的收藏。（#44，@Yullieuli）\r\n- 修复 Bangumi 同步中断或返回不完整列表时可能误删收藏的问题。切换账号后，各账号的待同步修改分别保存。\r\n- 观看历史按番剧归并，可展开查看每一集的记录，也可按作品多选删除。切换播放源后，同一部番剧的记录仍可一起查看。（#44，@Yullieuli）\r\n\r\n### 搜索与播放源\r\n\r\n- 重做播放源选择面板，集中显示目标集数、搜索进度和可即播线路。多个来源指向同一视频地址时会合并展示，仍可手动选择来源与线路。\r\n- 优化自动换源。播放失败时先刷新当前地址，再尝试同一集的其他线路和匹配片源。手动选源优先，减少同名作品、不同季度之间的误匹配。\r\n- 聚合搜索现在会陆续显示各来源的结果。单个来源搜索失败时可直接重试，遇到站点验证时可在应用内打开验证页，完成后继续搜索。（#44，@Yullieuli）\r\n- 优化规则中心的订阅刷新与规则选择。同一规则出现在多个订阅中时，优先采用可下载的较新版本。\r\n\r\n### 下载与媒体库\r\n\r\n- 修复批量缓存可能选错集数或线路的问题。任务沿用提交时的选择，关闭选集面板或继续换源播放后，下载仍可在后台进行。\r\n- 优化 HLS 断点续传。重试时复用与当前播放列表匹配的已下载分片，修复部分按字节范围切片的视频下载不完整的问题。\r\n- 修复部分 HLS 片源预加载下一集时混用两集分片的问题。优化磁力链接与种子的边下边播，拖动进度时优先下载目标位置所需的数据。\r\n- 修复 WebDAV 目录名含空格、`#` 或 `?` 时可能无法打开的问题。目录读取失败可直接重试，空目录和没有可播放文件的目录会分别提示。\r\n\r\n### 平台与界面\r\n\r\n- Windows 首页新增「继续观看」，优先显示今日更新的番剧。点击可从上次位置续播，已看完当前集时可接着播放下一集。（#44，@Yullieuli）\r\n- Windows 播放器支持滚轮调节播放音量，全屏时鼠标静置会自动隐藏。倍速、画面、投屏和「一起看」统一使用侧边面板，手机竖屏时从底部打开。（#44，@Yullieuli）\r\n- 移除 Windows 实验室中的 DLSS 5 视频增强及其帧生成选项。修复 AnimeJaNai「同帧对比」期间切集后仍等待上一集画面的问题。\r\n- Android 新增 `gpu-next` 视频渲染选项，设备不兼容时自动回退到 `gpu`。\r\n- 优化 Android TV 遥控器操作，方向键可快进、快退，返回键逐层收起选集面板和播放控件。刷新登录二维码后旧码失效，关闭日志导出窗口时会结束临时分享。\r\n\r\n### 首页、社区与应用更新\r\n\r\n- 优化首页轮播、排行榜和长评论列表的加载与滚动，减少重复请求。切换标签页后保留浏览位置。\r\n- 修正更新时间表中深夜放送和跨日上线的归属，改善周日深夜与下周一交界处的剧集显示。\r\n- 修复社区评论连续点击时重复发送的问题。发送失败会保留草稿，发送期间新输入的文字也会保留。\r\n- 应用线路切换即时生效。番剧详情、放送表等公开接口暂时不可用时，会自动尝试备用线路。（#44，@Yullieuli）\r\n- 更新服务暂时不可用时，自动从 GitHub Releases 检查当前平台的版本。修复已安装最新版仍可能收到强制更新提示的问题。（#44，@Yullieuli）\r\n- 重整手机、桌面与 TV 共用的播放逻辑。\r\n## What's Changed\r\n* fix(player): 按集号定位剧集、支持长按标记看过，修复追番无响应 by @Yullieuli in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n## New Contributors\r\n* @Yullieuli made their first contribution in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.2.5+261113...5.3.0+261211",
-      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
-      "size": 23663604,
+      "version": "5.3.1",
+      "versionDate": "2026-12-26T12:26:21Z",
+      "versionDescription": "### 播放与控制\r\n- **音量增益最高 200%**：播放器新增软件音量放大支持，手势上滑突破 100% 时带有阻尼停顿与触觉反馈，音量指示条以高亮色区分增益区间；在移动端、桌面端及 TV 端播放器设置中同步加入实时音量调节，按下系统音量减键时自动平滑退出增益。\r\n- **播放器架构与稳定性优化**：解耦播放核心、控制浮层、弹幕、片头片尾跳过、一起看与画面增强模块，减少跨功能状态互相干扰；TV 端播放器默认采用沉浸式全屏并精简冗余控件重建。\r\n\r\n### 番剧详情与首页\r\n- **详情页动态氛围主题**：番剧详情页与换源面板支持根据封面或剧照自动提取配色，生成局部动态主题色，并延迟至页面入场后取色与缓存，兼顾沉浸感与流畅度。\r\n- **跨端详情页统一重构**：统一移动端、桌面端与 TV 端的详情页信息结构，补全分集剧照预览、列表/网格视图切换、正序/倒序排序、单集观看进度展示，以及角色与制作人员详情弹窗；桌面宽屏端采用三栏布局，将海报、资料与分集固定在两侧，中间专注浏览评论、角色、制作人员与相关推荐。\r\n- **首页布局与自定义选项**：优化宽屏与横屏下的首页轮播横幅比例，避免遮挡下方内容；修复排行榜卡片在部分中文字体下可能出现的标题截断或溢出问题；移动端应用设置新增「显示里世界按钮」开关（默认关闭）。\r\n\r\n### 性能、网络与平台兼容\r\n- **启动速度与转场流畅度提升**：并行化应用冷启动流程、延迟加载非首屏缓存、自定义大字体改为后台线程读取与校验，并按当前亮暗模式按需构建主题；首页启动时跳过未过期的缓存板块重复刷新；移动端详情页改用轻量裁剪展开过渡，移除全屏截图缩放以降低转场掉帧。\r\n- **iOS 局域网权限适配**：补全 iOS 局域网权限声明与首次触发后自动重试机制，修复首次使用 DLNA 投屏或扫码登录 TV 端时因系统权限弹窗导致连接失败的问题。\r\n- **Android 网络安全增强**：默认禁止 Android 网络安全配置中的明文 HTTP 流量，提升整体通信安全性。\r\n\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.3.0+261211...5.3.1+261226",
+      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
+      "size": 22595812,
       "versions": [
         {
-          "version": "5.3.0",
-          "date": "2026-12-12T12:32:00Z",
-          "localizedDescription": "### 播放与选集\r\n\r\n- 修复片源倒序、缺集或穿插特别篇时，续播、上一集、下一集和 DLNA 投屏可能跳错集的问题。\r\n- 新增「切到后台时暂停播放」开关，默认开启。切到后台、切换剧集或关闭播放页时，都会保存当前进度。\r\n- 优化进度条拖动体验，拖动时预览目标位置，松手后跳转。短距离快进、快退或调整弹幕偏移后，弹幕会立即重新对时。\r\n- 修复快速连续选集时，较早的播放请求覆盖最后一次选择，或上一集的弹幕、片头片尾标注出现在当前集的问题。\r\n- 优化「一起看」的播放进度与房间状态同步。断线重连后恢复控制权限，聊天消息重复到达或中途漏收时会重新校准记录。\r\n\r\n### 追番与观看历史\r\n\r\n- 新增选集列表长按标记，可直接切换单集的「看过」状态。标记先保存在本机，已连接 Bangumi 时会同步到对应分集。（#44，@Yullieuli）\r\n- 单集看完的判定从 95% 调整为 90%。开启「播放完成自动点格子」后，达到该进度即可标记看过。（#44，@Yullieuli）\r\n- 优化播放页「追番」按钮，可直接选择想看、在看、看过、搁置或抛弃。修改后立即显示新状态，并保留原有评分、标签、短评和观看进度。（#44，@Yullieuli）\r\n- 优化追番列表，大量收藏可分页加载，剩余集数会结合本机标记和 Bangumi 进度计算。AniBaka 服务器暂时无法连接时，可查看上次缓存的收藏。（#44，@Yullieuli）\r\n- 修复 Bangumi 同步中断或返回不完整列表时可能误删收藏的问题。切换账号后，各账号的待同步修改分别保存。\r\n- 观看历史按番剧归并，可展开查看每一集的记录，也可按作品多选删除。切换播放源后，同一部番剧的记录仍可一起查看。（#44，@Yullieuli）\r\n\r\n### 搜索与播放源\r\n\r\n- 重做播放源选择面板，集中显示目标集数、搜索进度和可即播线路。多个来源指向同一视频地址时会合并展示，仍可手动选择来源与线路。\r\n- 优化自动换源。播放失败时先刷新当前地址，再尝试同一集的其他线路和匹配片源。手动选源优先，减少同名作品、不同季度之间的误匹配。\r\n- 聚合搜索现在会陆续显示各来源的结果。单个来源搜索失败时可直接重试，遇到站点验证时可在应用内打开验证页，完成后继续搜索。（#44，@Yullieuli）\r\n- 优化规则中心的订阅刷新与规则选择。同一规则出现在多个订阅中时，优先采用可下载的较新版本。\r\n\r\n### 下载与媒体库\r\n\r\n- 修复批量缓存可能选错集数或线路的问题。任务沿用提交时的选择，关闭选集面板或继续换源播放后，下载仍可在后台进行。\r\n- 优化 HLS 断点续传。重试时复用与当前播放列表匹配的已下载分片，修复部分按字节范围切片的视频下载不完整的问题。\r\n- 修复部分 HLS 片源预加载下一集时混用两集分片的问题。优化磁力链接与种子的边下边播，拖动进度时优先下载目标位置所需的数据。\r\n- 修复 WebDAV 目录名含空格、`#` 或 `?` 时可能无法打开的问题。目录读取失败可直接重试，空目录和没有可播放文件的目录会分别提示。\r\n\r\n### 平台与界面\r\n\r\n- Windows 首页新增「继续观看」，优先显示今日更新的番剧。点击可从上次位置续播，已看完当前集时可接着播放下一集。（#44，@Yullieuli）\r\n- Windows 播放器支持滚轮调节播放音量，全屏时鼠标静置会自动隐藏。倍速、画面、投屏和「一起看」统一使用侧边面板，手机竖屏时从底部打开。（#44，@Yullieuli）\r\n- 移除 Windows 实验室中的 DLSS 5 视频增强及其帧生成选项。修复 AnimeJaNai「同帧对比」期间切集后仍等待上一集画面的问题。\r\n- Android 新增 `gpu-next` 视频渲染选项，设备不兼容时自动回退到 `gpu`。\r\n- 优化 Android TV 遥控器操作，方向键可快进、快退，返回键逐层收起选集面板和播放控件。刷新登录二维码后旧码失效，关闭日志导出窗口时会结束临时分享。\r\n\r\n### 首页、社区与应用更新\r\n\r\n- 优化首页轮播、排行榜和长评论列表的加载与滚动，减少重复请求。切换标签页后保留浏览位置。\r\n- 修正更新时间表中深夜放送和跨日上线的归属，改善周日深夜与下周一交界处的剧集显示。\r\n- 修复社区评论连续点击时重复发送的问题。发送失败会保留草稿，发送期间新输入的文字也会保留。\r\n- 应用线路切换即时生效。番剧详情、放送表等公开接口暂时不可用时，会自动尝试备用线路。（#44，@Yullieuli）\r\n- 更新服务暂时不可用时，自动从 GitHub Releases 检查当前平台的版本。修复已安装最新版仍可能收到强制更新提示的问题。（#44，@Yullieuli）\r\n- 重整手机、桌面与 TV 共用的播放逻辑。\r\n## What's Changed\r\n* fix(player): 按集号定位剧集、支持长按标记看过，修复追番无响应 by @Yullieuli in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n## New Contributors\r\n* @Yullieuli made their first contribution in https://github.com/AniBakaBaka/AniBaka/pull/44\r\n\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.2.5+261113...5.3.0+261211",
-          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
-          "size": 23663604
+          "version": "5.3.1",
+          "date": "2026-12-26T12:26:21Z",
+          "localizedDescription": "### 播放与控制\r\n- **音量增益最高 200%**：播放器新增软件音量放大支持，手势上滑突破 100% 时带有阻尼停顿与触觉反馈，音量指示条以高亮色区分增益区间；在移动端、桌面端及 TV 端播放器设置中同步加入实时音量调节，按下系统音量减键时自动平滑退出增益。\r\n- **播放器架构与稳定性优化**：解耦播放核心、控制浮层、弹幕、片头片尾跳过、一起看与画面增强模块，减少跨功能状态互相干扰；TV 端播放器默认采用沉浸式全屏并精简冗余控件重建。\r\n\r\n### 番剧详情与首页\r\n- **详情页动态氛围主题**：番剧详情页与换源面板支持根据封面或剧照自动提取配色，生成局部动态主题色，并延迟至页面入场后取色与缓存，兼顾沉浸感与流畅度。\r\n- **跨端详情页统一重构**：统一移动端、桌面端与 TV 端的详情页信息结构，补全分集剧照预览、列表/网格视图切换、正序/倒序排序、单集观看进度展示，以及角色与制作人员详情弹窗；桌面宽屏端采用三栏布局，将海报、资料与分集固定在两侧，中间专注浏览评论、角色、制作人员与相关推荐。\r\n- **首页布局与自定义选项**：优化宽屏与横屏下的首页轮播横幅比例，避免遮挡下方内容；修复排行榜卡片在部分中文字体下可能出现的标题截断或溢出问题；移动端应用设置新增「显示里世界按钮」开关（默认关闭）。\r\n\r\n### 性能、网络与平台兼容\r\n- **启动速度与转场流畅度提升**：并行化应用冷启动流程、延迟加载非首屏缓存、自定义大字体改为后台线程读取与校验，并按当前亮暗模式按需构建主题；首页启动时跳过未过期的缓存板块重复刷新；移动端详情页改用轻量裁剪展开过渡，移除全屏截图缩放以降低转场掉帧。\r\n- **iOS 局域网权限适配**：补全 iOS 局域网权限声明与首次触发后自动重试机制，修复首次使用 DLNA 投屏或扫码登录 TV 端时因系统权限弹窗导致连接失败的问题。\r\n- **Android 网络安全增强**：默认禁止 Android 网络安全配置中的明文 HTTP 流量，提升整体通信安全性。\r\n\r\n**Full Changelog**: https://github.com/AniBakaBaka/AniBaka/compare/5.3.0+261211...5.3.1+261226",
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
+          "size": 22595812
         }
       ]
     },
@@ -7894,12 +7894,19 @@
       "localizedDescription": "Please add IPA Watch, a free, open-source app that tracks updates for sideloaded iOS apps. Please use the original IPA from GitHub Releases",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.ipawatch.app-512c14ab13d2.png",
       "tintColor": "#007AFF",
-      "version": "1.3.8",
-      "versionDate": "2026-12-24T08:59:41Z",
+      "version": "1.4",
+      "versionDate": "2026-12-26T12:35:30Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.8/IPA-Watch-1.3.8-unsigned.ipa",
-      "size": 116050825,
+      "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa",
+      "size": 116155425,
       "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-26T12:35:30Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.4/IPA-Watch-1.4-unsigned.ipa",
+          "size": 116155425
+        },
         {
           "version": "1.3.8",
           "date": "2026-12-24T08:59:41Z",
@@ -7962,13 +7969,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.0/IPA-Watch-1.3.0-build-53-unsigned.ipa",
           "size": 4144185
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-12-06T05:49:13Z",
-          "localizedDescription": "## What's new",
-          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.1.0/IPA-Watch-1.1.0-build-42-unsigned.ipa",
-          "size": 3443130
         }
       ]
     },
@@ -11738,17 +11738,17 @@
       "iconURL": "https://repo.getzeus.app/assets/apps/ipogo/icon.jpg",
       "tintColor": "#007AFF",
       "version": "0.441.2",
-      "versionDate": "2026-12-22T00:00:00Z",
+      "versionDate": "2026-12-26T00:00:00Z",
       "versionDescription": "",
-      "downloadURL": "https://ipogo.app/download/ipogo-4.8.4.ipa",
-      "size": 148655361,
+      "downloadURL": "https://ipogo.app/download/ipogo-4.8.5.ipa",
+      "size": 148665861,
       "versions": [
         {
           "version": "0.441.2",
-          "date": "2026-12-22T00:00:00Z",
+          "date": "2026-12-26T00:00:00Z",
           "localizedDescription": "",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.8.4.ipa",
-          "size": 148655361
+          "downloadURL": "https://ipogo.app/download/ipogo-4.8.5.ipa",
+          "size": 148665861
         },
         {
           "version": "0.441.1",
