@@ -7610,12 +7610,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "08d7140de229693f0cb648a3dd925beb981815bb",
-      "versionDate": "2026-12-26T10:07:24Z",
+      "version": "33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf",
+      "versionDate": "2026-12-26T10:36:25Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-08d7140de229693f0cb648a3dd925beb981815bb-6f9a07971b7c.tipa",
-      "size": 26999327,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf-d02a42141497.tipa",
+      "size": 27017381,
       "versions": [
+        {
+          "version": "33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf",
+          "date": "2026-12-26T10:36:25Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf-d02a42141497.tipa",
+          "size": 27017381
+        },
+        {
+          "version": "33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf",
+          "date": "2026-12-26T10:36:25Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-33baa3214a8ac2691746bbe29e1b5ce4b5c03dbf-926a29c2f985.ipa",
+          "size": 26920020
+        },
         {
           "version": "08d7140de229693f0cb648a3dd925beb981815bb",
           "date": "2026-12-26T10:07:24Z",
@@ -7671,20 +7685,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-fa3ec7fdf05941a2d33a5acba4fded6762240104-35b3e84125f2.ipa",
           "size": 26173856
-        },
-        {
-          "version": "44dfa53c04da807d4e9c5254c44745290ebdffee",
-          "date": "2026-12-25T11:14:39Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-44dfa53c04da807d4e9c5254c44745290ebdffee-6c9ca52b39da.tipa",
-          "size": 26249335
-        },
-        {
-          "version": "44dfa53c04da807d4e9c5254c44745290ebdffee",
-          "date": "2026-12-25T11:14:39Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-44dfa53c04da807d4e9c5254c44745290ebdffee-fbd18740557a.ipa",
-          "size": 26157060
         }
       ]
     },
@@ -8679,12 +8679,19 @@
       "localizedDescription": "GitHub project request: ITZproVenom/Gamestream.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.gamestream.app-608e7f3ddb54.png",
       "tintColor": "#007AFF",
-      "version": "latest-ios",
-      "versionDate": "2026-12-18T17:33:10Z",
+      "version": "ios-beta-20261226-1113-cf86f4f",
+      "versionDate": "2026-12-26T11:24:44Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios/Arcveil-unsigned.ipa",
-      "size": 30273500,
+      "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261226-1113-cf86f4f/Arcveil-unsigned.ipa",
+      "size": 35873655,
       "versions": [
+        {
+          "version": "ios-beta-20261226-1113-cf86f4f",
+          "date": "2026-12-26T11:24:44Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261226-1113-cf86f4f/Arcveil-unsigned.ipa",
+          "size": 35873655
+        },
         {
           "version": "latest-ios",
           "date": "2026-12-18T17:33:10Z",
@@ -8747,13 +8754,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2138-9bc2096/Arcveil-unsigned.ipa",
           "size": 25564725
-        },
-        {
-          "version": "ios-beta-20261217-2112-61aa435",
-          "date": "2026-12-17T21:12:08Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2112-61aa435/Arcveil-unsigned.ipa",
-          "size": 25493273
         }
       ]
     },
