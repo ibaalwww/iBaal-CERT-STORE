@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.77.0",
-      "versionDate": "2026-12-26T17:18:25Z",
-      "versionDescription": "astral 0.77.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: answer voice and member requests to the gateway (#2132)\n- tools: look for steps that repeat a reported addon crash (#2130)\n\n8 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.77.0/astral-0.77.0-slim.ipa",
-      "size": 83574411,
+      "version": "0.78.0",
+      "versionDate": "2026-12-26T19:03:57Z",
+      "versionDescription": "astral 0.78.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: polls, voice messages, bot buttons and events checked against a real phone (#2137)\n- studio: long chats that load as you scroll, and addon jobs beside the phone (#2136)\n- studio: update the simulated screen the way Discord does (#2135)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.78.0/astral-0.78.0-slim.ipa",
+      "size": 83577508,
       "versions": [
+        {
+          "version": "0.78.0",
+          "date": "2026-12-26T19:03:57Z",
+          "localizedDescription": "astral 0.78.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: polls, voice messages, bot buttons and events checked against a real phone (#2137)\n- studio: long chats that load as you scroll, and addon jobs beside the phone (#2136)\n- studio: update the simulated screen the way Discord does (#2135)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.78.0/astral-0.78.0-slim.ipa",
+          "size": 83577508
+        },
         {
           "version": "0.77.0",
           "date": "2026-12-26T17:18:25Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.69.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let themes draw the chat background with their own shader (#2086)\n\n### Fixed\n\n- studio: show mirrored videos as videos (#2088)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.69.0/astral-0.69.0-slim.ipa",
           "size": 82412231
-        },
-        {
-          "version": "0.68.0",
-          "date": "2026-12-25T16:16:10Z",
-          "localizedDescription": "astral 0.68.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- lint: space, wrap and indent Lua code on its tree (#2084)\n- core: open an installed addon from its marketplace page (#2082)\n- lsp: reshape code from VS Code and the studio (#2079)\n- lsp: know the type of most variables (#2074)\n- core: living backgrounds that drift behind the chat (#2073)\n- lsp: follow types into the other files of an addon (#2068)\n- pluto: describe lists, fixed choices and named types (#2061)\n- sdk: live rooms between phones that run the same addon (#2062)\n- core: change single parts of Discord, in your own words on iPhones (#2060)\n- sdk: compare and sort text in every language (#2045)\n- core: use your own photos as chat background and home screen icon (#2042)\n- debugger: pause where an addon fails and change variables (#2059)\n- pluto: build lists from loops and add to the end of a list (#2048)\n- core: open a page for every marketplace addon (#2055)\n- ios: draw bars and sheets with Apple",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.68.0/astral-0.68.0-slim.ipa",
-          "size": 81935008
         }
       ]
     },
@@ -6912,17 +6912,17 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ephone.app-3d8700d89426.png",
       "tintColor": "#007AFF",
       "version": "2.2.6-build.73",
-      "versionDate": "2026-12-26T18:56:33Z",
+      "versionDate": "2026-12-26T19:27:52Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
-      "size": 63168714,
+      "size": 63169606,
       "versions": [
         {
           "version": "2.2.6-build.73",
-          "date": "2026-12-26T18:56:33Z",
+          "date": "2026-12-26T19:27:52Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
-          "size": 63168714
+          "size": 63169606
         },
         {
           "version": "2.2.6",
@@ -6941,12 +6941,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d",
-      "versionDate": "2026-12-26T18:29:22Z",
+      "version": "2055fe92bc5eaf376f7d21424de241339105a122",
+      "versionDate": "2026-12-26T18:58:03Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d-068a7d212c26.ipa",
-      "size": 5436295,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2055fe92bc5eaf376f7d21424de241339105a122-23f040cdeff3.ipa",
+      "size": 5440023,
       "versions": [
+        {
+          "version": "2055fe92bc5eaf376f7d21424de241339105a122",
+          "date": "2026-12-26T18:58:03Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2055fe92bc5eaf376f7d21424de241339105a122-23f040cdeff3.ipa",
+          "size": 5440023
+        },
         {
           "version": "8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d",
           "date": "2026-12-26T18:29:22Z",
@@ -7009,13 +7016,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5933202050ac8b99ec15b7869c0964a8a08b94a8-54bfeb09adbb.ipa",
           "size": 5392083
-        },
-        {
-          "version": "ab0be26ec5389bc672862eebb65d37615075c26e",
-          "date": "2026-12-26T16:10:12Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-ab0be26ec5389bc672862eebb65d37615075c26e-75d7a32c30ec.ipa",
-          "size": 5392184
         }
       ]
     },
