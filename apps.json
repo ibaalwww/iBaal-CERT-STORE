@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.72.0",
-      "versionDate": "2026-12-26T08:45:34Z",
-      "versionDescription": "astral 0.72.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- shaders: shaders as their own addon type, drawn with Vulkan on Android (#2100)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.72.0/astral-0.72.0-slim.ipa",
-      "size": 82650422,
+      "version": "0.73.0",
+      "versionDate": "2026-12-26T10:52:04Z",
+      "versionDescription": "astral 0.73.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- bot: the astral bot as a serenity program with commands (#2101)\n\n### Fixed\n\n- bot: connect with the current rustls (#2108)\n\n7 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.73.0/astral-0.73.0-slim.ipa",
+      "size": 82649057,
       "versions": [
+        {
+          "version": "0.73.0",
+          "date": "2026-12-26T10:52:04Z",
+          "localizedDescription": "astral 0.73.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- bot: the astral bot as a serenity program with commands (#2101)\n\n### Fixed\n\n- bot: connect with the current rustls (#2108)\n\n7 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.73.0/astral-0.73.0-slim.ipa",
+          "size": 82649057
+        },
         {
           "version": "0.72.0",
           "date": "2026-12-26T08:45:34Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.64.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: keep packs' files with the account and share packs with a link (#1996)\n- studio: take a whole emoji set in one drop (#1995)\n- core: give addons more room to read and draw (#1977)\n\n### Fixed\n\n- addons: long text, files in every kind of post, mutes and slow mode (#1998)\n- core: report the versions that crashed and save settings together (#2001)\n- service: keep astral roles, support credit and the Discord invite working (#1999)\n- addons: badges after a failure, kept text styles, dates, ranges and voice messages (#1997)\n\n### Faster\n\n- core: do less work when rows leave and when a theme is on (#1992)\n\n4 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.64.0/astral-0.64.0-slim.ipa",
           "size": 80811623
-        },
-        {
-          "version": "0.63.0",
-          "date": "2026-12-25T05:24:26Z",
-          "localizedDescription": "astral 0.63.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: waiting updates ask once, messages wait their turn and newest means newest (#1988)\n- studio: record, cut and even out a sound pack's sounds (#1993)\n- studio: restyle one element by tapping it on the phone (#1994)\n- themes: add Save Point, the 8-bit handheld bundle (#1978)\n\n### Fixed\n\n- channel-typing-indicators: let the dots go while other channels are busy (#1989)\n- core: keep crossed-out text in the form Discord uses (#1991)\n- web: show search results when a marketplace address is opened (#1983)\n- plugins: redraw only what changed in Message Logger, Reaction Avatars and Show Timeout Duration (#1986)\n- studio: keep a plugin's whole manifest when it is remixed or imported (#1990)\n- core: make installing, syncing and removing addons say and do the right thing (#1972)\n- core: let Where It Runs cover drawing and threads (#1975)\n- ci: compare main with the last commit that passed (#1976)\n\n### Faster\n\n-",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.63.0/astral-0.63.0-slim.ipa",
-          "size": 80794840
         }
       ]
     },
@@ -2418,14 +2418,14 @@
       "tintColor": "#007AFF",
       "version": "3.0.0",
       "versionDate": "2026-12-25T11:46:08Z",
-      "versionDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\n- When you resume in Maximum Speed mode, Boost gives previously active cellular data a first request if the allowance permits and at least 4 MiB remain. The download card explains when cellular is idle.\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.",
+      "versionDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\r\n\r\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\r\n- When you resume in Maximum Speed mode, Boost gives previously active cellular data a first request if the allowance permits and at least 4 MiB remain. The download card explains when cellular is idle.\r\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\r\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\r\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\r\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\r\n\r\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https:",
       "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
       "size": 59923958,
       "versions": [
         {
           "version": "3.0.0",
           "date": "2026-12-25T11:46:08Z",
-          "localizedDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\n- When you resume in Maximum Speed mode, Boost gives previously active cellular data a first request if the allowance permits and at least 4 MiB remain. The download card explains when cellular is idle.\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.",
+          "localizedDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\r\n\r\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\r\n- When you resume in Maximum Speed mode, Boost gives previously active cellular data a first request if the allowance permits and at least 4 MiB remain. The download card explains when cellular is idle.\r\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\r\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\r\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\r\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\r\n\r\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https:",
           "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
           "size": 59923958
         },
@@ -15760,12 +15760,19 @@
       "localizedDescription": "JESSI by Baconium",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/JESSI-icon.png",
       "tintColor": "#4A90E2",
-      "version": "1.2",
-      "versionDate": "2026-12-24T19:53:41Z",
+      "version": "1.2.1",
+      "versionDate": "2026-12-26T10:53:20Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/jessi-1.2-d8ac45e35ad9.ipa",
-      "size": 25403222,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/jessi-1.2.1-53d166c8c853.ipa",
+      "size": 19092560,
       "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-26T10:53:20Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/jessi-1.2.1-53d166c8c853.ipa",
+          "size": 19092560
+        },
         {
           "version": "1.2",
           "date": "2026-12-24T19:53:41Z",
@@ -15828,13 +15835,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Baconium/JESSI/releases/download/b5/JESSI.ipa",
           "size": 7976762
-        },
-        {
-          "version": "super-beta",
-          "date": "2026-02-23T20:08:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Baconium/JESSI/releases/download/super-beta/JESSI-1.ipa",
-          "size": 7931849
         }
       ]
     },
