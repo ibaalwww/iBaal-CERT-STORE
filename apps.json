@@ -2411,16 +2411,16 @@
       "tintColor": "#007AFF",
       "version": "3.0.0",
       "versionDate": "2026-12-25T11:46:08Z",
-      "versionDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or sign it with your preferred sideloading tool. The full app includes the Safari and Share extensions.\n\n[Android v2.0.0](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/tag/v2.0.0) remains available separately.",
+      "versionDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or sign it with your preferred sideloading tool. The full app includes the Safari and Share extensions.\n\n[Android v2.0.0](https://github.com/Muh",
       "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
-      "size": 13401084,
+      "size": 59922750,
       "versions": [
         {
           "version": "3.0.0",
           "date": "2026-12-25T11:46:08Z",
-          "localizedDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or sign it with your preferred sideloading tool. The full app includes the Safari and Share extensions.\n\n[Android v2.0.0](https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/tag/v2.0.0) remains available separately.",
+          "localizedDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or sign it with your preferred sideloading tool. The full app includes the Safari and Share extensions.\n\n[Android v2.0.0](https://github.com/Muh",
           "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
-          "size": 13401084
+          "size": 59922750
         },
         {
           "version": "2.0.0",
@@ -2704,12 +2704,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.3.3",
-      "versionDate": "2026-12-26T07:32:44Z",
-      "versionDescription": "```js\r\n\r\n1.改进：下架应用 图标显示\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/588a1955-d2ce-45a6-a906-49d069d3b5fc\" />\r\n<img width=\"1320\" height=\"2368\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bba25b82-6919-4f66-8f4a-b4a50a66d844\" />",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
-      "size": 70289665,
+      "version": "3.3.4",
+      "versionDate": "2026-12-26T09:57:05Z",
+      "versionDescription": "```js\r\n\r\n1.改进：TF页，从 Swift 改成 Rust\r\n\r\n```",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
+      "size": 70370411,
       "versions": [
+        {
+          "version": "3.3.4",
+          "date": "2026-12-26T09:57:05Z",
+          "localizedDescription": "```js\r\n\r\n1.改进：TF页，从 Swift 改成 Rust\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
+          "size": 70370411
+        },
         {
           "version": "3.3.3",
           "date": "2026-12-26T07:32:44Z",
@@ -2772,13 +2779,6 @@
           "localizedDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n\r\n```",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
           "size": 70327636
-        },
-        {
-          "version": "3.2.4",
-          "date": "2026-12-19T03:56:37Z",
-          "localizedDescription": "```js\r\n\r\n1.调整：改动几处UI元素的细节\r\n\r\n```\r\n<img width=\"1320\" height=\"2156\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ceaa396f-4161-4d97-b5b1-c121e4098883\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
-          "size": 70320106
         }
       ]
     },
@@ -7603,12 +7603,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "1.8.0",
-      "versionDate": "2026-12-25T14:50:10Z",
+      "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
+      "versionDate": "2026-12-26T09:43:31Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.tipa",
-      "size": 26266207,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-9847ae18856e.tipa",
+      "size": 26794075,
       "versions": [
+        {
+          "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
+          "date": "2026-12-26T09:43:31Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-9847ae18856e.tipa",
+          "size": 26794075
+        },
+        {
+          "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
+          "date": "2026-12-26T09:43:31Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-e15ec12d98ef.ipa",
+          "size": 26697787
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-25T14:50:10Z",
@@ -7664,20 +7678,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5037cac7bc00ae06290f5ddaf4da725356ab1b30-f58eda2b7428.ipa",
           "size": 26157060
-        },
-        {
-          "version": "879c8cb2b77152348b5337915e035f233f2b4acb",
-          "date": "2026-12-24T17:06:51Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-879c8cb2b77152348b5337915e035f233f2b4acb-21b3140b6dcd.tipa",
-          "size": 26031594
-        },
-        {
-          "version": "879c8cb2b77152348b5337915e035f233f2b4acb",
-          "date": "2026-12-24T17:06:51Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-879c8cb2b77152348b5337915e035f233f2b4acb-d14aa874873e.ipa",
-          "size": 25940572
         }
       ]
     },
