@@ -6941,12 +6941,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "6a32eb0859c26a40c8c9c886bc7013f3359b910c",
-      "versionDate": "2026-12-26T22:12:42Z",
+      "version": "e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7",
+      "versionDate": "2026-12-26T22:22:27Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6a32eb0859c26a40c8c9c886bc7013f3359b910c-e566274dfcc1.ipa",
-      "size": 5454184,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7-b8cde9dad640.ipa",
+      "size": 5454116,
       "versions": [
+        {
+          "version": "e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7",
+          "date": "2026-12-26T22:22:27Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7-b8cde9dad640.ipa",
+          "size": 5454116
+        },
         {
           "version": "6a32eb0859c26a40c8c9c886bc7013f3359b910c",
           "date": "2026-12-26T22:12:42Z",
@@ -7009,13 +7016,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-eb4cfa1fe76b4efc8e0f4592640351fea98197e5-145e56f0c45e.ipa",
           "size": 5441883
-        },
-        {
-          "version": "2055fe92bc5eaf376f7d21424de241339105a122",
-          "date": "2026-12-26T18:58:03Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2055fe92bc5eaf376f7d21424de241339105a122-23f040cdeff3.ipa",
-          "size": 5440023
         }
       ]
     },
