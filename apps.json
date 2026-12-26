@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.75.0",
-      "versionDate": "2026-12-26T14:02:03Z",
-      "versionDescription": "astral 0.75.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- install: check a signed app before installing it (#2118)\n- settings: list the addons that need attention (#2121)\n\n### Fixed\n\n- ios: keep Discord's shared files out of the visible folder (#2117)\n\n4 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.75.0/astral-0.75.0-slim.ipa",
-      "size": 83581287,
+      "version": "0.76.0",
+      "versionDate": "2026-12-26T15:27:31Z",
+      "versionDescription": "astral 0.76.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: refresh one element, and have the studio say when that would do (#2124)\n- api: names that carry values, and failures an addon can tell apart (#2122)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.76.0/astral-0.76.0-slim.ipa",
+      "size": 83587801,
       "versions": [
+        {
+          "version": "0.76.0",
+          "date": "2026-12-26T15:27:31Z",
+          "localizedDescription": "astral 0.76.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: refresh one element, and have the studio say when that would do (#2124)\n- api: names that carry values, and failures an addon can tell apart (#2122)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.76.0/astral-0.76.0-slim.ipa",
+          "size": 83587801
+        },
         {
           "version": "0.75.0",
           "date": "2026-12-26T14:02:03Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.67.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: draw and use every part a bot can build a message from (#2030)\n- plugins: translate seven tool addons (#2037)\n- studio: drag examples into projects and put projects in order (#2041)\n- plugins: translate twelve notification and people addons (#2031)\n- sdk: describe Pluto's built-in functions in editors and docs (#2027)\n- plugins: translate the internal addons (#2034)\n- studio: show Discord's own notifications while the phone is locked (#2033)\n- ui: send Discord's elements the events they listen to (#2018)\n- plugins: translate ten writing and file addons (#2032)\n- sdk: let addons read files while they upload and send exact voice message lengths (#2022)\n- ios: show the Discord app's notifications through a shortcut (#2009)\n- tools: show the values that made an addon test fail (#2029)\n- plugins: translate eighteen look and media addons (#2028)\n\n### Fixed\n\n- core: stop redrawing endless animations 60 ",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.67.0/astral-0.67.0-slim.ipa",
           "size": 81013394
-        },
-        {
-          "version": "0.66.0",
-          "date": "2026-12-25T12:22:06Z",
-          "localizedDescription": "astral 0.66.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ui: patch any property by its Phoenix name (#2017)\n- plugins: keep the text of deleted messages in Message Logger (#2023)\n- studio: open pictures, videos and avatars full screen (#2026)\n\n### Fixed\n\n- sdk: the new addon syntax needs API 0.26.0 (#2025)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.66.0/astral-0.66.0-slim.ipa",
-          "size": 80930866
         }
       ]
     },
@@ -3311,17 +3311,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-26T12:56:04Z",
-      "versionDescription": "* Update SwiptermKit for faster container sizing and stable Xcode paths\n* Localize Apple Account sign-in and terminal controls\n* Run Xcode installations in terminal sessions\n* Support Apple Account password sign-in and verification code resends\n* Share terminal resizing and cancellation across container setup commands\n* Support initial commands and interactive input in terminal sessions\n* Add a keyboard dismissal button to the vertical terminal toolbar\n* Show progress and allow retries when measuring container size\n* Prevent the terminal toolbar from hiding on scroll\n* Merge the Debug build fix into local main\n* Fix memory exhaustion when building Swipterm in macOS containers\n* Prevent Homebrew from fetching its Git repository during installs\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app prefere",
+      "versionDate": "2026-12-26T15:30:50Z",
+      "versionDescription": "* Bump Swipterm version to 0.2.0\n* Fix missed SwipDebug authorization retries on activation\n* Prepare release drafts in a separate workflow\n* Update SwiptermKit for faster container sizing and stable Xcode paths\n* Localize Apple Account sign-in and terminal controls\n* Run Xcode installations in terminal sessions\n* Support Apple Account password sign-in and verification code resends\n* Share terminal resizing and cancellation across container setup commands\n* Support initial commands and interactive input in terminal sessions\n* Add a keyboard dismissal button to the vertical terminal toolbar\n* Show progress and allow retries when measuring container size\n* Prevent the terminal toolbar from hiding on scroll\n* Merge the Debug build fix into local main\n* Fix memory exhaustion when building Swipterm in macOS containers\n* Prevent Homebrew from fetching its Git repository during installs\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selec",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 51619018,
+      "size": 51622149,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-26T12:56:04Z",
-          "localizedDescription": "* Update SwiptermKit for faster container sizing and stable Xcode paths\n* Localize Apple Account sign-in and terminal controls\n* Run Xcode installations in terminal sessions\n* Support Apple Account password sign-in and verification code resends\n* Share terminal resizing and cancellation across container setup commands\n* Support initial commands and interactive input in terminal sessions\n* Add a keyboard dismissal button to the vertical terminal toolbar\n* Show progress and allow retries when measuring container size\n* Prevent the terminal toolbar from hiding on scroll\n* Merge the Debug build fix into local main\n* Fix memory exhaustion when building Swipterm in macOS containers\n* Prevent Homebrew from fetching its Git repository during installs\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app prefere",
+          "date": "2026-12-26T15:30:50Z",
+          "localizedDescription": "* Bump Swipterm version to 0.2.0\n* Fix missed SwipDebug authorization retries on activation\n* Prepare release drafts in a separate workflow\n* Update SwiptermKit for faster container sizing and stable Xcode paths\n* Localize Apple Account sign-in and terminal controls\n* Run Xcode installations in terminal sessions\n* Support Apple Account password sign-in and verification code resends\n* Share terminal resizing and cancellation across container setup commands\n* Support initial commands and interactive input in terminal sessions\n* Add a keyboard dismissal button to the vertical terminal toolbar\n* Show progress and allow retries when measuring container size\n* Prevent the terminal toolbar from hiding on scroll\n* Merge the Debug build fix into local main\n* Fix memory exhaustion when building Swipterm in macOS containers\n* Prevent Homebrew from fetching its Git repository during installs\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selec",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 51619018
+          "size": 51622149
         },
         {
           "version": "0.1.1",
@@ -6874,12 +6874,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "8c9b9d213db56bc11e30d21c9c6151dbbc00572b",
-      "versionDate": "2026-12-26T14:30:24Z",
+      "version": "12304702ac4e486f59090e1a47656472e25a46c9",
+      "versionDate": "2026-12-26T15:11:34Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8c9b9d213db56bc11e30d21c9c6151dbbc00572b-c4f5d1fae428.ipa",
-      "size": 5419567,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-12304702ac4e486f59090e1a47656472e25a46c9-f56279aec8b7.ipa",
+      "size": 5422464,
       "versions": [
+        {
+          "version": "12304702ac4e486f59090e1a47656472e25a46c9",
+          "date": "2026-12-26T15:11:34Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-12304702ac4e486f59090e1a47656472e25a46c9-f56279aec8b7.ipa",
+          "size": 5422464
+        },
         {
           "version": "8c9b9d213db56bc11e30d21c9c6151dbbc00572b",
           "date": "2026-12-26T14:30:24Z",
@@ -6942,13 +6949,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6c8c047332a2ef49b0e1d3024a852055343fbc8c-ad937444c273.ipa",
           "size": 5391703
-        },
-        {
-          "version": "0.3.19",
-          "date": "2026-12-26T07:53:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.19/DroidDeck.ipa",
-          "size": 5391710
         }
       ]
     },
