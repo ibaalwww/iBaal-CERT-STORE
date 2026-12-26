@@ -6874,12 +6874,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "615ebeae4c7b5c854fb7d6d3936d3f729f064f35",
-      "versionDate": "2026-12-26T14:19:53Z",
+      "version": "8c9b9d213db56bc11e30d21c9c6151dbbc00572b",
+      "versionDate": "2026-12-26T14:30:24Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-615ebeae4c7b5c854fb7d6d3936d3f729f064f35-801f57c431d1.ipa",
-      "size": 5417735,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8c9b9d213db56bc11e30d21c9c6151dbbc00572b-c4f5d1fae428.ipa",
+      "size": 5419567,
       "versions": [
+        {
+          "version": "8c9b9d213db56bc11e30d21c9c6151dbbc00572b",
+          "date": "2026-12-26T14:30:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8c9b9d213db56bc11e30d21c9c6151dbbc00572b-c4f5d1fae428.ipa",
+          "size": 5419567
+        },
         {
           "version": "615ebeae4c7b5c854fb7d6d3936d3f729f064f35",
           "date": "2026-12-26T14:19:53Z",
@@ -6942,13 +6949,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.19/DroidDeck.ipa",
           "size": 5391710
-        },
-        {
-          "version": "5c4892739085bae7c66ea0450a52ff1e6736a652",
-          "date": "2026-12-26T07:38:03Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5c4892739085bae7c66ea0450a52ff1e6736a652-f0a50e8ec145.ipa",
-          "size": 5391705
         }
       ]
     },
@@ -7041,12 +7041,19 @@
       "localizedDescription": "This is in the App Store, but it is available in a IPA format on their GitHub and I’m under the opinion that the less control a giant company has over my device the better.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.weather-643e3e54c4c8.png",
       "tintColor": "#007AFF",
-      "version": "3.03.1",
-      "versionDate": "2026-12-14T21:40:33Z",
-      "versionDescription": "### Bug fixes",
-      "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
-      "size": 27575878,
+      "version": "ios/alpha/3.03.3/174",
+      "versionDate": "2026-12-26T14:53:53Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.3/174/ossweather.ipa",
+      "size": 27430793,
       "versions": [
+        {
+          "version": "ios/alpha/3.03.3/174",
+          "date": "2026-12-26T14:53:53Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.3/174/ossweather.ipa",
+          "size": 27430793
+        },
         {
           "version": "3.03.1",
           "date": "2026-12-14T21:40:33Z",
@@ -7610,12 +7617,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
-      "versionDate": "2026-12-26T12:17:34Z",
+      "version": "1.8.1",
+      "versionDate": "2026-12-26T14:47:29Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-e51925ffc70e.tipa",
-      "size": 27024182,
+      "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.1/iLoaderX.ipa",
+      "size": 26926827,
       "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-26T14:47:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.1/iLoaderX.ipa",
+          "size": 26926827
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-12-26T14:47:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.1/iLoaderX.tipa",
+          "size": 27024182
+        },
         {
           "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
           "date": "2026-12-26T12:17:34Z",
@@ -7671,20 +7692,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-08d7140de229693f0cb648a3dd925beb981815bb-f1acdeba6dc2.ipa",
           "size": 26902186
-        },
-        {
-          "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
-          "date": "2026-12-26T09:43:31Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-9847ae18856e.tipa",
-          "size": 26794075
-        },
-        {
-          "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
-          "date": "2026-12-26T09:43:31Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-e15ec12d98ef.ipa",
-          "size": 26697787
         }
       ]
     },
@@ -9477,12 +9484,26 @@
       "localizedDescription": "GitHub project request: pwnapplehat/TetherlessiOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ipaside.tetherless-460838b00ee7.png",
       "tintColor": "#007AFF",
-      "version": "1.2.8",
-      "versionDate": "2026-12-21T05:01:49Z",
+      "version": "1.2.9",
+      "versionDate": "2026-12-26T14:31:01Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.8/Tetherless-1.2.8-Legacy.ipa",
-      "size": 7240365,
+      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.9/Tetherless-1.2.9-Legacy.ipa",
+      "size": 7246813,
       "versions": [
+        {
+          "version": "1.2.9",
+          "date": "2026-12-26T14:31:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.9/Tetherless-1.2.9-Legacy.ipa",
+          "size": 7246813
+        },
+        {
+          "version": "1.2.9",
+          "date": "2026-12-26T14:31:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.9/Tetherless-1.2.9-Modern.ipa",
+          "size": 7238985
+        },
         {
           "version": "1.2.8",
           "date": "2026-12-21T05:01:49Z",
@@ -9538,20 +9559,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.5/Tetherless-1.2.5-Modern.ipa",
           "size": 7173542
-        },
-        {
-          "version": "1.2.3",
-          "date": "2026-11-18T11:39:53Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.3/Tetherless-1.2.3-Legacy.ipa",
-          "size": 7135021
-        },
-        {
-          "version": "1.2.3",
-          "date": "2026-11-18T11:39:53Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.3/Tetherless-1.2.3-Modern.ipa",
-          "size": 7128314
         }
       ]
     },
