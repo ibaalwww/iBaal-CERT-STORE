@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.1",
-      "versionDate": "2026-12-26T08:35:55Z",
-      "versionDescription": "fix bug A16, 27.0.1",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.1/FilzaJailed27.ipa",
-      "size": 21237010,
+      "version": "3.2",
+      "versionDate": "2026-12-26T10:01:21Z",
+      "versionDescription": "Release 3.2",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.2/FilzaJailed27.ipa",
+      "size": 21246807,
       "versions": [
+        {
+          "version": "3.2",
+          "date": "2026-12-26T10:01:21Z",
+          "localizedDescription": "Release 3.2",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.2/FilzaJailed27.ipa",
+          "size": 21246807
+        },
         {
           "version": "3.1",
           "date": "2026-12-26T08:35:55Z",
@@ -2411,16 +2418,16 @@
       "tintColor": "#007AFF",
       "version": "3.0.0",
       "versionDate": "2026-12-25T11:46:08Z",
-      "versionDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or sign it with your preferred sideloading tool. The full app includes the Safari and Share extensions.\n\n[Android v2.0.0](https://github.com/Muh",
+      "versionDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\n- When you resume in Maximum Speed mode, Boost gives previously active cellular data a first request if the allowance permits and at least 4 MiB remain. The download card explains when cellular is idle.\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.",
       "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
-      "size": 59922750,
+      "size": 59923958,
       "versions": [
         {
           "version": "3.0.0",
           "date": "2026-12-25T11:46:08Z",
-          "localizedDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or sign it with your preferred sideloading tool. The full app includes the Safari and Share extensions.\n\n[Android v2.0.0](https://github.com/Muh",
+          "localizedDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\n\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\n- When you resume in Maximum Speed mode, Boost gives previously active cellular data a first request if the allowance permits and at least 4 MiB remain. The download card explains when cellular is idle.\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\n\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https://github.",
           "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
-          "size": 59922750
+          "size": 59923958
         },
         {
           "version": "2.0.0",
@@ -2706,14 +2713,14 @@
       "tintColor": "#007AFF",
       "version": "3.3.4",
       "versionDate": "2026-12-26T09:57:05Z",
-      "versionDescription": "```js\r\n\r\n1.改进：TF页，从 Swift 改成 Rust\r\n\r\n```",
+      "versionDescription": "```js\r\n\r\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust\r\n\r\n```",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
       "size": 70370411,
       "versions": [
         {
           "version": "3.3.4",
           "date": "2026-12-26T09:57:05Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：TF页，从 Swift 改成 Rust\r\n\r\n```",
+          "localizedDescription": "```js\r\n\r\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust\r\n\r\n```",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
           "size": 70370411
         },
@@ -3304,17 +3311,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-26T07:45:07Z",
-      "versionDescription": "* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app preferences\n* Enable JIT for Linux and macOS containers through SwipDebug\n* Fix app icons being downloaded again by every incremental update\n* Update package source links to packages.swipt.io\n* Publish AltStore and TrollApps sources through swipt-packages\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS containers for non-jailbroken devices\n* Add Xcode account sign-in for macOS ",
+      "versionDate": "2026-12-26T10:04:33Z",
+      "versionDescription": "* Fix memory exhaustion when building Swipterm in macOS containers\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app preferences\n* Enable JIT for Linux and macOS containers through SwipDebug\n* Fix app icons being downloaded again by every incremental update\n* Update package source links to packages.swipt.io\n* Publish AltStore and TrollApps sources through swipt-packages\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS container",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 50992999,
+      "size": 50964844,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-26T07:45:07Z",
-          "localizedDescription": "* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app preferences\n* Enable JIT for Linux and macOS containers through SwipDebug\n* Fix app icons being downloaded again by every incremental update\n* Update package source links to packages.swipt.io\n* Publish AltStore and TrollApps sources through swipt-packages\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS containers for non-jailbroken devices\n* Add Xcode account sign-in for macOS ",
+          "date": "2026-12-26T10:04:33Z",
+          "localizedDescription": "* Fix memory exhaustion when building Swipterm in macOS containers\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selection to macOS containers\n* Release the CLI background assertion when Swipterm fails to respond\n* Store developer certificates in app preferences\n* Enable JIT for Linux and macOS containers through SwipDebug\n* Fix app icons being downloaded again by every incremental update\n* Update package source links to packages.swipt.io\n* Publish AltStore and TrollApps sources through swipt-packages\n* Speed up Debug builds with a shared compilation cache\n* Run builds manually to save macOS runner time\n* Fix iOS builds canceled for lack of GitHub runners\n* Update SwiptermKit\n* Add network control and USB devices to macOS containers\n* Add audio support to containers\n* Add launchd services and SSH to macOS containers\n* Add power usage statistics to macOS containers\n* Add virtual Mac identity for Xcode accounts\n* Add macOS container",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 50992999
+          "size": 50964844
         },
         {
           "version": "0.1.1",
@@ -6867,12 +6874,26 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "0.3.20",
-      "versionDate": "2026-12-26T08:21:41Z",
+      "version": "0.3.21",
+      "versionDate": "2026-12-26T10:27:13Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.20/DroidDeck.ipa",
-      "size": 5391706,
+      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.21/DroidDeck.ipa",
+      "size": 5391771,
       "versions": [
+        {
+          "version": "0.3.21",
+          "date": "2026-12-26T10:27:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.21/DroidDeck.ipa",
+          "size": 5391771
+        },
+        {
+          "version": "47edbd07e230e52155092c87070c00a2ff17f13d",
+          "date": "2026-12-26T09:46:40Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-47edbd07e230e52155092c87070c00a2ff17f13d-e73c5bc5151f.ipa",
+          "size": 5391766
+        },
         {
           "version": "0.3.20",
           "date": "2026-12-26T08:21:41Z",
@@ -6928,20 +6949,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-07aefefcbdf613dfcb2419241f44b38403458688-130108683b87.ipa",
           "size": 5410215
-        },
-        {
-          "version": "0.3.17",
-          "date": "2026-12-26T03:30:01Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.17/DroidDeck.ipa",
-          "size": 5389951
-        },
-        {
-          "version": "0.3.16",
-          "date": "2026-12-26T03:10:21Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.16/DroidDeck.ipa",
-          "size": 5389932
         }
       ]
     },
@@ -7603,12 +7610,26 @@
       "localizedDescription": "iLoaderX by iamgasgass",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "tintColor": "#007AFF",
-      "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
-      "versionDate": "2026-12-26T09:43:31Z",
+      "version": "08d7140de229693f0cb648a3dd925beb981815bb",
+      "versionDate": "2026-12-26T10:07:24Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-9847ae18856e.tipa",
-      "size": 26794075,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-08d7140de229693f0cb648a3dd925beb981815bb-6f9a07971b7c.tipa",
+      "size": 26999327,
       "versions": [
+        {
+          "version": "08d7140de229693f0cb648a3dd925beb981815bb",
+          "date": "2026-12-26T10:07:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-08d7140de229693f0cb648a3dd925beb981815bb-6f9a07971b7c.tipa",
+          "size": 26999327
+        },
+        {
+          "version": "08d7140de229693f0cb648a3dd925beb981815bb",
+          "date": "2026-12-26T10:07:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-08d7140de229693f0cb648a3dd925beb981815bb-f1acdeba6dc2.ipa",
+          "size": 26902186
+        },
         {
           "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
           "date": "2026-12-26T09:43:31Z",
@@ -7663,20 +7684,6 @@
           "date": "2026-12-25T11:14:39Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-44dfa53c04da807d4e9c5254c44745290ebdffee-fbd18740557a.ipa",
-          "size": 26157060
-        },
-        {
-          "version": "5037cac7bc00ae06290f5ddaf4da725356ab1b30",
-          "date": "2026-12-25T10:45:58Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5037cac7bc00ae06290f5ddaf4da725356ab1b30-d9a762ea5baf.tipa",
-          "size": 26249336
-        },
-        {
-          "version": "5037cac7bc00ae06290f5ddaf4da725356ab1b30",
-          "date": "2026-12-25T10:45:58Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5037cac7bc00ae06290f5ddaf4da725356ab1b30-f58eda2b7428.ipa",
           "size": 26157060
         }
       ]
