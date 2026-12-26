@@ -630,12 +630,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.0.0-60000014",
-      "versionDate": "2026-12-24T19:39:52Z",
-      "versionDescription": "紫序 LilaShift 6.0.0（Build 60000014）正式版\n\n本版主修系统 VPN、钱包点卡与 Siri 规则三组真机反馈问题：\n- 修复系统设置里 VPN 开关打不开：连接时把配置一并存进系统档案，系统设置里拨开关可用上次配置直接重连\n- 修复 App 与系统显示状态不一致，并清理换签安装攒出的重复档案\n- 连接时不再出现「配置未能写入共享容器」的误报提示\n- 修复钱包点开卡片闪退（用户已确认修好）\n- 补回 Siri 与 Apple Intelligence 共存规则 14 条，内置默认规则共 1,665 条\n- 全量自动化测试通过（单元 1900 项、界面 16 项，0 失败）\n\n系统 VPN 三项已经过用户设备确认；Siri 共存规则的实际效果待更多机型反馈确认。上一正式版 6.0.0（60000011）保留可回滚。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000014/LilaShift_Full_6.0.0_60000014_resign.ipa",
-      "size": 34937763,
+      "version": "6.1.0-60000023",
+      "versionDate": "2026-12-26T02:57:13Z",
+      "versionDescription": "紫序 LilaShift 6.1.0 测试版发布\n构建号 60000023 · 测试版\n\n本次更新\n\n液态玻璃全面扩容\n· 新增 TikTok、B站国际版、大众点评、京东、Facebook、Instagram、Messenger、YouTube\n· 130 个 App 逐个探查适配，键集支持热更新\n· QQ、微信、小红书、X 修复补强\n\n新功能\n· 多任务小窗（台前调度完整版）\n· 动态壁纸：视频壁纸、壁纸包导入\n· 钱包卡面：56 款图库、批量更换、皮肤包\n· 独立 5G 补齐漫游功能\n· 侧载更新追踪\n\n新工具\n· AI 整理桌面、OTA 更新阻断、描述文件管理、AirDrop 常开、重复文件清理等\n\n修复优化\n· 一键还原提速并改为写回原值\n· 缓存清理增强、拨号键盘清晰度修复\n\n说明：本版为测试版，新功能未经全面真机验证，尝鲜请先备份；正式版仍为 6.0.0。问题反馈请回群里说明机型与系统版本。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.0-60000023/LilaShift_Full_6.1.0_60000023_resign.ipa",
+      "size": 36631887,
       "versions": [
+        {
+          "version": "6.1.0-60000023",
+          "date": "2026-12-26T02:57:13Z",
+          "localizedDescription": "紫序 LilaShift 6.1.0 测试版发布\n构建号 60000023 · 测试版\n\n本次更新\n\n液态玻璃全面扩容\n· 新增 TikTok、B站国际版、大众点评、京东、Facebook、Instagram、Messenger、YouTube\n· 130 个 App 逐个探查适配，键集支持热更新\n· QQ、微信、小红书、X 修复补强\n\n新功能\n· 多任务小窗（台前调度完整版）\n· 动态壁纸：视频壁纸、壁纸包导入\n· 钱包卡面：56 款图库、批量更换、皮肤包\n· 独立 5G 补齐漫游功能\n· 侧载更新追踪\n\n新工具\n· AI 整理桌面、OTA 更新阻断、描述文件管理、AirDrop 常开、重复文件清理等\n\n修复优化\n· 一键还原提速并改为写回原值\n· 缓存清理增强、拨号键盘清晰度修复\n\n说明：本版为测试版，新功能未经全面真机验证，尝鲜请先备份；正式版仍为 6.0.0。问题反馈请回群里说明机型与系统版本。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.0-60000023/LilaShift_Full_6.1.0_60000023_resign.ipa",
+          "size": 36631887
+        },
         {
           "version": "6.0.0-60000014",
           "date": "2026-12-24T19:39:52Z",
@@ -698,13 +705,6 @@
           "localizedDescription": "# 紫序 6.0.0 正式版（60000002）\n\n- 核心读写已在 iOS 27.3（Duo）、27.3.1（18 Pro Max）真机修改成功，27.2 读取已验证；\n- 令牌助手请用 1.0.4（补齐 Library 令牌）；Facet 随机包名证书需导入三条令牌；\n- 已知问题：iOS 27.4 写入目前仍可能失败（原因已定位、正在修复）；个别设备首页检测可能长时间停在未检测（下一版修复）；钱包点卡闪退个案定位中；\n- 同一功能在不同设备/签名下可用性可能不同，写入失败请把机型、iOS 版本、证书类型与截图发官方群；\n- 上一正式版 5.8.0（58000063）保留可回滚。\n\n---\n\n# LilaShift 6.0.0 Stable (Build 60000002)\n\n- Core read/write verified working on real devices: iOS 27.3 (Duo) and 27.3.1 (18 Pro Max); read verified on 27.2.\n- Use Token Helper 1.0.4 (adds the Library token); Facet with a random-bundle-ID certificate needs all three tokens imported.\n- Known issues: writing may still fail on iOS 27.4 (cause identified, fix in progress); on some devices the home-page check may stay on \"not checked\" for a long time (fixed in the next build); isolated wallet-card crash reports are being investigated.\n- Availability of the same feature can differ by device and signing setup; if a write fails, please send your model, iOS version, certificate type and a screensho",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0/LilaShift_Full_6.0.0_60000002_resign.ipa",
           "size": 34086828
-        },
-        {
-          "version": "5.8.0",
-          "date": "2026-12-19T18:38:55Z",
-          "localizedDescription": "**5.8.0 · Build 58000063** · 2026-12-23 · Full\n\n这一版先把 58000062 的稳定版内容完整带上：钱包点卡、应用源、缓存页、节点导入四项回归修复，缓存真清理，签名体检精简，教程移入「我的」，影像与健康功能三态自动识别。在此基础上，钱包卡片直接对回 Facet 开源原版实现（此前自改的缩略图管线整套移除），首页去掉问号与说明小字，并合入性能优化第一批。另新增 GestaltX 父授权移植（splork 路线，位于实验入口），为 iOS 27.3 及以上提供一条新的令牌获取通道：父授权走直书签、Photos 遍历与 fid 三通道，令牌按系统版本分流，27.3+ 走竞态路线、失败回退旧路。\n\n> **真机验证尚未完成。** 钱包点卡与 GestaltX 父授权未经真机验证，尚无完整 Swift 测试全部通过的记录。Duo 抖音布局、温控状态回读不在本版修复范围。若现有版本使用正常，可以先保留当前安装和备份。\n\n[官网下载与校验](https://fafa888.uk/downloads/) · [安装指南](https://fafa888.uk/help/) · [设备兼容性](https://fafa888.uk/compatibility/) · [问题反馈](https://fafa888.uk/community/)\n\n## 下载哪一个包？\n\n| 包型 | 构建号 | 适用情况 |\n| :-- | :-- | :-- |\n| **Full** | `58000063` | 包含内置 VPN 隧道。请确认签名支持 `packet-tunnel`，并匹配主应用和网络扩展。 |\n| **Free** | `58000050` | 本次没有发布同构建的 Free 包。使用个人 Apple 账户签名时，可选保留的这个版本。 |\n\n两种 IPA 都需要自行签名。使用绑定特定应用标识的证书时，应用标识必须匹配。请在重签前，按完整文件名对照附件 `SHA256SUMS` 核对原包。\n\n- 本次文件：`LilaShift_Full_5.8.0_58000063_unsigned.ipa`\n- SHA-256：`0254d090f4ff9c2204917c254d6f75a74ce3787046d64749dfd3ed2426e97",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v5.8.0/LilaShift_Free_5.8.0_58000047_unsigned.ipa",
-          "size": 22451561
         }
       ]
     },
@@ -15265,12 +15265,19 @@
       "localizedDescription": "Xenios XBOX360 emulator port for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
       "tintColor": "#FF5733",
-      "version": "release-v2.4.7-build-12582",
-      "versionDate": "2026-12-22T01:27:04Z",
+      "version": "release-v2.4.8-build-12688",
+      "versionDate": "2026-12-26T02:56:36Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.7-build-12582-7204609608cb.ipa",
-      "size": 46913203,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12688-a7949439b3f7.ipa",
+      "size": 54794778,
       "versions": [
+        {
+          "version": "release-v2.4.8-build-12688",
+          "date": "2026-12-26T02:56:36Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12688-a7949439b3f7.ipa",
+          "size": 54794778
+        },
         {
           "version": "release-v2.4.7-build-12582",
           "date": "2026-12-22T01:27:04Z",
@@ -15333,13 +15340,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-18cb3a1890b06d9837c2c52a485e5a74bb6641cc-1dd590635f91.ipa",
           "size": 46116551
-        },
-        {
-          "version": "release-v2.4.0-build-12434",
-          "date": "2026-12-17T12:40:14Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12434-dbd5c090f014.ipa",
-          "size": 46116535
         }
       ]
     },
