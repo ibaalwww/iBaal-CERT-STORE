@@ -3310,12 +3310,19 @@
       "localizedDescription": "A container environment and Ghostty-based terminal for iOS.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
-      "version": "nightly",
-      "versionDate": "2026-12-26T15:30:50Z",
-      "versionDescription": "* Bump Swipterm version to 0.2.0\n* Fix missed SwipDebug authorization retries on activation\n* Prepare release drafts in a separate workflow\n* Update SwiptermKit for faster container sizing and stable Xcode paths\n* Localize Apple Account sign-in and terminal controls\n* Run Xcode installations in terminal sessions\n* Support Apple Account password sign-in and verification code resends\n* Share terminal resizing and cancellation across container setup commands\n* Support initial commands and interactive input in terminal sessions\n* Add a keyboard dismissal button to the vertical terminal toolbar\n* Show progress and allow retries when measuring container size\n* Prevent the terminal toolbar from hiding on scroll\n* Merge the Debug build fix into local main\n* Fix memory exhaustion when building Swipterm in macOS containers\n* Prevent Homebrew from fetching its Git repository during installs\n* Track nightly builds in release metadata and use lightweight tags\n* Add Xcode installation and tool selec",
-      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
+      "version": "0.2.0",
+      "versionDate": "2026-12-26T15:33:30Z",
+      "versionDescription": "- Add macOS containers for jailbroken and non-jailbroken devices\n- Add Xcode installation, version switching, developer account sign-in, and system tool selection in macOS containers\n- Add 15 built-in Linux distributions and OCI container image support\n- Add host directory mounts\n- Add USB device management and USB/IP sharing\n- Add audio playback and recording for containers\n- Enable JIT for Linux and macOS containers through SwipDebug\n- Keep containers running in the background by default\n- Expand the `swipterm` CLI with file, system, and terminal commands, host program execution, and a host `swipterm` command on jailbroken devices",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.0/Swipterm.ipa",
       "size": 51622149,
       "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-26T15:33:30Z",
+          "localizedDescription": "- Add macOS containers for jailbroken and non-jailbroken devices\n- Add Xcode installation, version switching, developer account sign-in, and system tool selection in macOS containers\n- Add 15 built-in Linux distributions and OCI container image support\n- Add host directory mounts\n- Add USB device management and USB/IP sharing\n- Add audio playback and recording for containers\n- Enable JIT for Linux and macOS containers through SwipDebug\n- Keep containers running in the background by default\n- Expand the `swipterm` CLI with file, system, and terminal commands, host program execution, and a host `swipterm` command on jailbroken devices",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.0/Swipterm.ipa",
+          "size": 51622149
+        },
         {
           "version": "nightly",
           "date": "2026-12-26T15:30:50Z",
