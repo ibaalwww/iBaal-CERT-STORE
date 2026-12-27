@@ -2337,12 +2337,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "2.7.1",
-      "versionDate": "2026-12-22T15:27:07Z",
-      "versionDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-      "size": 8638961,
+      "version": "3.0.1",
+      "versionDate": "2026-12-27T12:05:00Z",
+      "versionDescription": "## What’s changed in 3.0.1\r\n\r\n- **Installed Wallpapers** now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\r\n- **App Caches** shows real app names and icons from the LaunchServices records instead of UUIDs.\r\n- **hotd0g** no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented.\r\n- The **Cloud** gallery’s Camlo Official channel loads from the public Camlo wallpaper repository again, alongside CAPlayground, Nugget, and the built-in landscapes.\r\n- The new **Wallpapers, Studio, Cloud, and Settings** screens are fully translated across all 13 languages.\r\n\r\n## Highlights from Samae 3.0\r\n\r\n- **Automatic access** — Terminus runs automatically on iOS 27.0–27.2.1 (24A/24B), including full file access and the MobileGestalt cache with no carrier folder. iOS 27.3–27.4 beta 1 uses hotd0g with an automatic carrier, while iOS 26 keeps hotd0g/blobswap and Splork.\r\n- **A rebuilt wallpaper suite** — Samae Studio’s new layout ",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
+      "size": 17784926,
       "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-27T12:05:00Z",
+          "localizedDescription": "## What’s changed in 3.0.1\r\n\r\n- **Installed Wallpapers** now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\r\n- **App Caches** shows real app names and icons from the LaunchServices records instead of UUIDs.\r\n- **hotd0g** no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented.\r\n- The **Cloud** gallery’s Camlo Official channel loads from the public Camlo wallpaper repository again, alongside CAPlayground, Nugget, and the built-in landscapes.\r\n- The new **Wallpapers, Studio, Cloud, and Settings** screens are fully translated across all 13 languages.\r\n\r\n## Highlights from Samae 3.0\r\n\r\n- **Automatic access** — Terminus runs automatically on iOS 27.0–27.2.1 (24A/24B), including full file access and the MobileGestalt cache with no carrier folder. iOS 27.3–27.4 beta 1 uses hotd0g with an automatic carrier, while iOS 26 keeps hotd0g/blobswap and Splork.\r\n- **A rebuilt wallpaper suite** — Samae Studio’s new layout ",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
+          "size": 17784926
+        },
         {
           "version": "2.7.1",
           "date": "2026-12-22T15:27:07Z",
@@ -2398,13 +2405,6 @@
           "localizedDescription": "# Samae 1.8\r\n\r\n## ✨ New: CarPlay Wallpaper\r\n- Replace your CarPlay wallpaper with your own images (Dark/Light slots), ported from CarCanvas.\r\n- Per-slot photo picker with Apply / Restore, a Quick Start guide, and a channel-order setting.\r\n\r\n## 🎨 Icon Theming\r\n- Themed apps now open **directly with no redirect** — fixes themed icons bouncing through a link/Safari (adopted CowabungaLite's URL-omission method).\r\n- New **Hide labels on themed apps** toggle to remove the name under themed icons.\r\n- App names now come from **LaunchServices**, so names are correct (e.g. iTunes Store, Contacts, Google Meet) instead of guessed from the bundle ID.\r\n- Stripped leftover non-English characters from built-in app names.\r\n- Fixed the **\"you don't have permission to remove webclip\"** error when restoring a theme.\r\n\r\n## 🧹 Cleaner\r\n- App Caches are now grouped into **App Data**, **App Groups**, and **Extensions**.\r\n- App names resolved via LaunchServices; fixed the scan hanging or showing nothing.\r\n\r\n## ",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.8/Samae-v1.8.ipa",
           "size": 6414370
-        },
-        {
-          "version": "1.7",
-          "date": "2026-12-15T18:03:56Z",
-          "localizedDescription": "## Samae v1.7\r\n\r\n### ✨ New: Cleaner\r\nA new **Cleaner** section in Tools to free up space:\r\n- **App Caches** — scans every app's `Library/Caches` + `tmp`, lists each app with the exact space it will free (largest first), and cleans one app or all at once.\r\n- **Logs** — shows the size of `/var/mobile/Library/Logs` (crash, diagnostic and system logs) and clears it on demand.\r\n\r\nDeletion uses direct `unlink`/`rmdir` syscalls through the process-wide hotd0g sandbox extension, so it reliably removes files FileManager can't.\r\n\r\n### 🎨 Icon theming\r\n- **Real app names.** Themed icons now read each app's actual display name straight from its bundle `Info.plist` (`CFBundleDisplayName`/`CFBundleName`), instead of guessing from the bundle id's last component. Fixes wrong labels like *MobileAddressBook* (→ Contacts) and *Tachyon* (→ Google Meet).\r\n- Themed-app launch URL is now `https://samae.local` (Wallet kept empty), so themed icons stop opening stray links/actions.\r\n\r\n### 🧩 System Tweaks\r\n- **`S",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/1.7/Samae-v1.7.ipa",
-          "size": 6304190
         }
       ]
     },
@@ -3332,10 +3332,10 @@
         },
         {
           "version": "nightly",
-          "date": "2026-12-27T09:41:33Z",
-          "localizedDescription": "* Automate Swipterm nightly builds on Linux ARM64\n* Reduce the size of the bundled macOS base system",
+          "date": "2026-12-27T12:27:33Z",
+          "localizedDescription": "* Update SwiptermKit for the latest container systems\n* Fix hidden errors in Swipterm and improve Xcode account management\n* Update SwipDebugKit to 0.1.2\n* Automate Swipterm nightly builds on Linux ARM64\n* Reduce the size of the bundled macOS base system",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 41868867
+          "size": 46014358
         },
         {
           "version": "0.2.0",
@@ -6964,12 +6964,40 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "4fe746cd5e7d9d540cbff8424a4092c25b8914e6",
-      "versionDate": "2026-12-27T11:37:14Z",
+      "version": "d61531f64802d310e2e4424a15559c75371d3899",
+      "versionDate": "2026-12-27T12:21:27Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4fe746cd5e7d9d540cbff8424a4092c25b8914e6-a874d44a3af8.ipa",
-      "size": 5523037,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d61531f64802d310e2e4424a15559c75371d3899-8729a81b702f.ipa",
+      "size": 5523061,
       "versions": [
+        {
+          "version": "d61531f64802d310e2e4424a15559c75371d3899",
+          "date": "2026-12-27T12:21:27Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d61531f64802d310e2e4424a15559c75371d3899-8729a81b702f.ipa",
+          "size": 5523061
+        },
+        {
+          "version": "ed0339f712cf12a53cfb2cdd3e97b9ef9dd9e865",
+          "date": "2026-12-27T12:14:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-ed0339f712cf12a53cfb2cdd3e97b9ef9dd9e865-b5a3b792fd23.ipa",
+          "size": 5392030
+        },
+        {
+          "version": "849b3ae3ea381785f5d6d47258beb473c6e49c5d",
+          "date": "2026-12-27T12:11:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-849b3ae3ea381785f5d6d47258beb473c6e49c5d-e9723a1c3117.ipa",
+          "size": 5522994
+        },
+        {
+          "version": "5fa85e1c8985a79f32d70ea8133ed24a69347dc2",
+          "date": "2026-12-27T12:04:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5fa85e1c8985a79f32d70ea8133ed24a69347dc2-449cc09a0244.ipa",
+          "size": 5522897
+        },
         {
           "version": "4fe746cd5e7d9d540cbff8424a4092c25b8914e6",
           "date": "2026-12-27T11:37:14Z",
@@ -7011,34 +7039,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-43fb875fe2a38c9ff6d94c49539089620ee7bedb-cf2df45a7790.ipa",
           "size": 5522647
-        },
-        {
-          "version": "492078fb81e593420a0e87f201508b2298bf3737",
-          "date": "2026-12-27T10:21:08Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-492078fb81e593420a0e87f201508b2298bf3737-b9c915ab0582.ipa",
-          "size": 5522606
-        },
-        {
-          "version": "995081d9f897cc72f00ebcd18875684eb2042054",
-          "date": "2026-12-27T10:11:44Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-995081d9f897cc72f00ebcd18875684eb2042054-22e7599a4d7c.ipa",
-          "size": 5522605
-        },
-        {
-          "version": "9c3a07b314cf4b2260ba43bd1e4fe390356db32f",
-          "date": "2026-12-27T10:01:36Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-9c3a07b314cf4b2260ba43bd1e4fe390356db32f-b082ea5f4716.ipa",
-          "size": 5522607
-        },
-        {
-          "version": "5ac97c0d353ffd26e73a6cf2fc8ffd0318912f6b",
-          "date": "2026-12-27T09:44:59Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5ac97c0d353ffd26e73a6cf2fc8ffd0318912f6b-97307a159e7c.ipa",
-          "size": 5522608
         }
       ]
     },
@@ -25982,234 +25982,6 @@
           "localizedDescription": "v17.36.4 (5.3.11): The changelog can be found at\nhttps://github.com/qnblackcat/CercubePlus/releases/latest",
           "downloadURL": "https://github.com/qnblackcat/CercubePlus/releases/download/v17.36.4-5.3.11/CercubePlus_17.36.4_5.3.11.ipa",
           "size": 101187584
-        }
-      ]
-    },
-    {
-      "name": "PostBox",
-      "bundleIdentifier": "com.simplycode.PostBox",
-      "developerName": "PostBox Team",
-      "subtitle": "The latest jailbreak news at your fingertips",
-      "localizedDescription": "• A pool of feeds. Enjoy a lively feed of various sources to always stay connected with the jailbreak scene. Sources are updated frequently so you don't miss out!\n\n• Powered externally. PostBox enables support for third-party jailbreak sources such as r/jailbreak and iDownloadBlog. More content will be coming soon in the future.\n\n• Repositories are libraries of packages. PostBox contains over 200 repos for centralization and provides a system for efficient repo finding. You can now effortlessly look for information that will previously require painstaking work.\n\n• Intuitive design. Buttons with different contrast prompts users for interaction. Animations, haptics and color changes enable engaging feedback when selected.\n\n• Review packages. The ability to review packages creates new opportunities for users and developers alike. Any package can be reviewed regardless of repository or depiction differences.",
-      "iconURL": "https://static.appdb.to/images/cydia-102005202-icon-1661962646.png",
-      "tintColor": "b3b3b3",
-      "version": "0.8.1",
-      "versionDate": "2023-05-14",
-      "versionDescription": "• Added PostBox v0.8.1",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/PostBox.v0.8.1.ipa",
-      "size": 8474074,
-      "versions": [
-        {
-          "version": "0.8.1",
-          "date": "2023-05-14",
-          "localizedDescription": "• Added PostBox v0.8.1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/PostBox.v0.8.1.ipa",
-          "size": 8080000
-        }
-      ]
-    },
-    {
-      "name": "emuThreeDS",
-      "bundleIdentifier": "com.antique.emuThreeDS",
-      "developerName": "Antique",
-      "subtitle": "A Nintendo 3DS emulator for IOS",
-      "localizedDescription": "Nintendo 3DS emulator for Apple devices based on Citra.",
-      "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/5wBkakf.png",
-      "tintColor": "acaea8",
-      "version": "1.0.5.2",
-      "versionDate": "2023-05-13",
-      "versionDescription": "Added:\n\n• Emulation menu to the in-game options button.\n• Pause and resume emulation option to the Emulation menu.\n• Preload textures by default to improve performance.\n• Portrait touch and drag support.\nReimplemented landscape mode for testing (screens will not be side-by-side yet).\n\nChanged:\n\n• Layout of the emulation to display below the status bar.\n• Increased priority of the emulation thread to squeeze out more performance.\n\nFixed:\n\n• Issue where the status bar would display black text on a black background.",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/emuThreeDS.v1.0.5.2.ipa",
-      "size": 31732972,
-      "versions": [
-        {
-          "version": "1.0.5.2",
-          "date": "2023-05-13",
-          "localizedDescription": "Added:\n\n• Emulation menu to the in-game options button.\n• Pause and resume emulation option to the Emulation menu.\n• Preload textures by default to improve performance.\n• Portrait touch and drag support.\nReimplemented landscape mode for testing (screens will not be side-by-side yet).\n\nChanged:\n\n• Layout of the emulation to display below the status bar.\n• Increased priority of the emulation thread to squeeze out more performance.\n\nFixed:\n\n• Issue where the status bar would display black text on a black background.",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/emuThreeDS.v1.0.5.2.ipa",
-          "size": 30300000
-        }
-      ]
-    },
-    {
-      "name": "Scarlet",
-      "bundleIdentifier": "com.DebianArch.ScarletPersonalXYZZZ",
-      "developerName": "DebianArch",
-      "subtitle": "Get more than an app store. Get Scarlet.",
-      "localizedDescription": "NOTE: The developer does not change the version (1.0), so if you see new features online or if the app stops working, uninstall and reinstall the app. The download link on AltStore is from the official website so what you download here will always be the latest.\n\nAlso, getting scarlet from AltStore means that you will never lose the app if you keep refreshing - downloading it from the official website will likely result in the certificate being revoked and you have to wait for it to be resigned.\n\n\nWhy Us?\n\nScarlet offers a new community for developers to submit their paid apps, allowing users to seamlessly protect themselves from revokes. Our goal getting into Scarlet is to give everybody access to a store that doesn't tell people to do the workarounds. Instead, we created an app with every user in mind to bring a smooth experience.\n\n\nTrue repo system\n\nScarlet offers the first ever true repo system for all users.\nWhat is a true repo system ? - Our repo system supports jailbreak repos and jailed users can make use of some features added to the side.\nThese include 1. Force install jailbroken apps while jailed\n2. Automatically/Manually injects the tweak into the app it's meant for(no jailbreak required)\n\nWe include native repos specifically designed for Scarlet. Developers have the ability to choose a dylibs/debs to inject into the specificed app.\n \n\nMade by Pros\n\nScarlet's GUI was designed by Xeviks.\nHe has brought color, vibrancy, movement, and modernity - yet keeping the look simplistic.\nDebianArch is the solo-dev of the Scarlet app and is bringing innovative features to reshape the community that was left unchanged.",
-      "iconURL": "https://pbs.twimg.com/profile_images/1367920028813787144/cwvAQV9f_400x400.jpg",
-      "tintColor": "8d2229",
-      "version": "1.0",
-      "versionDate": "2023-04-24",
-      "versionDescription": "• Added Ability to import/Export app backups.\n• Added ability to modify IPA (Add/Remove Tweaks etc.)",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/ScarletAlpha.ipa",
-      "size": 15515487,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2023-04-24",
-          "localizedDescription": "• Added Ability to import/Export app backups.\n• Added ability to modify IPA (Add/Remove Tweaks etc.)",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/ScarletAlpha.ipa",
-          "size": 15515487
-        }
-      ]
-    },
-    {
-      "name": "Odyssey",
-      "bundleIdentifier": "org.coolstar.odyssey",
-      "developerName": "Odyssey Team",
-      "subtitle": "A new jailbreak for a new era.",
-      "localizedDescription": "Supporting iOS Versions: 13.0 - 13.7.\n\nOdyssey is the first jailbreak to be written almost entirely in Swift. Completely open source and welcomes community contributions and pull requests, as a tribute to the dearly departed s0uthwes and his continued optimism and faith in the project. Comes with the open source Procursus bootstrap, designed from the ground up with openness and compatiblity in mind. Along with a new tweak injection platform, libhooker.",
-      "iconURL": "https://theodyssey.dev/assets/images/icon.png",
-      "tintColor": "9766a7",
-      "version": "1.4.3",
-      "versionDate": "2023-04-03",
-      "versionDescription": "• Updated Sileo to 2.3-1",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Odyssey.Jailbreak.v1.4.3.ipa",
-      "size": 27204395,
-      "versions": [
-        {
-          "version": "1.4.3",
-          "date": "2023-04-03",
-          "localizedDescription": "• Update Sileo to 2.3-1",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Odyssey.Jailbreak.v1.4.3.ipa",
-          "size": 27200000
-        }
-      ]
-    },
-    {
-      "name": "Taurine",
-      "bundleIdentifier": "org.coolstar.taurine",
-      "developerName": "Odyssey Team",
-      "subtitle": "Time to get amped.",
-      "localizedDescription": "Taurine is an iOS 14.0-14.8.1 jailbreak, utilizing Procursus and Libhooker.",
-      "iconURL": "https://taurine.app/assets/images/icon.png",
-      "tintColor": "9e3a47",
-      "version": "1.1.7-3",
-      "versionDate": "2023-09-23",
-      "versionDescription": "• Fix kfd change being implemented incorrectly",
-      "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
-      "size": 32244737,
-      "versions": [
-        {
-          "version": "1.1.7-3",
-          "date": "2023-09-23",
-          "localizedDescription": "• Fix kfd change being implemented incorrectly",
-          "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
-          "size": 30838370
-        },
-        {
-          "version": "1.1.6",
-          "date": "2022-07-17",
-          "localizedDescription": "• Backports DER entitlement fixes from Taurine15\n• Backports codesignature fixes from Taurine15\n• Backports various other fixes from Taurine15",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Taurine.Jailbreak.v1.1.6.ipa",
-          "size": 31938370
-        }
-      ]
-    },
-    {
-      "name": "Atrasis",
-      "bundleIdentifier": "com.atrasis.original",
-      "developerName": "Atrasis Team",
-      "subtitle": "A modded Clash of Clans server!",
-      "localizedDescription": "This is a modded Clash of Clans private server. You have unlimited gems, elixir and gold. Write /help in the Global Chat for comands.\n\nNOTE: IF THE APP REQUIRES AN UPDATE, REINSTALL FROM THIS LINK AS THE DOWNLOAD URL IS ALWAYS THE LATEST AND I DO NOT MANUALLY CHANGE IT.\n\nTO KEEP YOUR PROGRESS, MAKE AN ATRASIS ID, ITS DONE THE SAME AS IF YOU ARE MAKING A SUPERCELL ID, AND SIGN IN AFTER REINSTALLING\n\n\nPlease keep in mind that this mod is not affiliated with, endorsed, sponsored, or specifically approved by Supercell and Supercell is not responsible for it.\n\nModded by Ksyrex. His Telegram group➡️ https://t.me/+wwYy4wEMS1gwMTAy",
-      "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/WfWpKOF.png",
-      "tintColor": "9e6193",
-      "version": "18.400.8",
-      "versionDate": "2026-08-06",
-      "versionDescription": "• Link now only installs latest version.",
-      "downloadURL": "https://atrasisclash.net/server-original-ios-download-ipa.php",
-      "size": 506956293,
-      "versions": [
-        {
-          "version": "18.400.8",
-          "date": "2026-08-06",
-          "localizedDescription": "• Link now only installs latest version.",
-          "downloadURL": "https://atrasisclash.net/server-original-ios-download-ipa.php",
-          "size": 506956293
-        }
-      ]
-    },
-    {
-      "name": "Null's Royale",
-      "bundleIdentifier": "nt.nr.ios",
-      "developerName": "Null",
-      "subtitle": "A modded Clash Royale server!",
-      "localizedDescription": "Looking for free gems, gold and resources on Clash Royale? Null's Royale can make it happen for you.\n\n• Unlock all cards - You can get all cards in Clash Royale for free now, including custom cards in challenges.\n\n• Unlimited resources -  No more worries about using up all the gems and gold in Clash Royale. You can get unlimited amount of these resources now.\n\n• Battle withe real players - Have fun competing with real players online in pvp mode with stable network.",
-      "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/ZDQVF7n.jpeg",
-      "tintColor": "092949",
-      "version": "4.88.4",
-      "versionDate": "2024-05-10",
-      "versionDescription": "• Updated Clash Royale to v4.88.4",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.v4.88.4.Nulls.ipa",
-      "size": 345169728,
-      "versions": [
-        {
-          "version": "4.88.4",
-          "date": "2024-05-10",
-          "localizedDescription": "• Updated Clash Royale to v4.88.4",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.v4.88.4.Nulls.ipa",
-          "size": 329000000
-        },
-        {
-          "version": "3.3186.7",
-          "date": "2023-05-11",
-          "localizedDescription": "• Updated Clash Royale to v3.3186.7",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.Null.s.v3.3186.7.ipa",
-          "size": 234000000
-        },
-        {
-          "version": "3.3074.6",
-          "date": "2023-04-06",
-          "localizedDescription": "• Updated Clash Royale to v3.3074.6",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.v3.3074.6.ipa",
-          "size": 160000000
-        }
-      ]
-    },
-    {
-      "name": "Angry Birds Space",
-      "bundleIdentifier": "com.rovio.AngryBirdsSpace",
-      "developerName": "Rovio",
-      "subtitle": "Removed from the App Store!",
-      "localizedDescription": "The #1 mobile game of all time blasts off into space!\n\nPlay over 300 interstellar levels across 10 planets – including our very own Solar System!\n\nWhether it’s the icy orbs of Cold Cuts, the volcanic explosiveness of Red Planet, Utopia – a planet made entirely of junk food, or even our own Solar System, each episode offers intergalactic fun at every turn! And the low-gravity environment of space results in spectacular gameplay ranging from slow-motion puzzles to lightspeed destruction. With brand new birds, special abilities, and a whole galaxy to explore, the sky is no longer the limit!\n\n-----\n\n“Intergalactic phenomenon worth every penny” – AppCraver\n\n“Takes the fundamental physics-based flinging of the original and turns it on its head... It's satisfying, yet completely familiar, and is heaps of pig-smashing fun.” – Gamespot\n\n“Anyone burnt out on vanilla bird flinging will enjoy the game's out-of-this-world adventure.” -- IGN\n\n-----\n\n- Over 300 interstellar levels!\n- New playable characters!\n- Unique special abilities for each bird!\n- Zero-gravity space adventures!\n- Trick shots using planets’ gravity!\n- Hidden bonus levels!\n- Beautifully detailed backgrounds!\n- Daily Missions!\n\n-----\n\nJoin the global phenomenon as it goes galactic!\n\nBecome a fan of Angry Birds on Facebook:\nhttp://facebook.angrybirds.com\n\nFollow us on Twitter:\nhttp://twitter.angrybirds.com\n\nTerms of Use: https://www.rovio.com/terms-of-service\nPrivacy Policy: https://www.rovio.com/privacy\n\nThis application may require internet connectivity and subsequent data transfer charges may apply.\n\n\nImportant Message for Parents\n\nThis game may include:\n- Direct links to social networking websites that are intended for an audience over the age of 13.\n- Direct links to the internet that can take players away from the game with the potential to browse any web page.\n- Advertising of Rovio products and also products from select partners.\n- The option to make in-app purchases. The bill payer should always be consulted beforehand.",
-      "iconURL": "https://img.ipa4fun.com/63/2d/06/501968250-logo.webp",
-      "tintColor": "06253f",
-      "version": "2.2.13",
-      "versionDate": "2018-05-25",
-      "versionDescription": "• We addressed some minor issues in order to improve the user experience.",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Angry.Birds.Space.v2.2.13.ipa",
-      "size": 9,
-      "versions": [
-        {
-          "version": "2.2.13",
-          "date": "2018-05-25",
-          "localizedDescription": "• We addressed some minor issues in order to improve the user experience.",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Angry.Birds.Space.v2.2.13.ipa",
-          "size": 49900000
-        }
-      ]
-    },
-    {
-      "name": "Angry Birds Star Wars",
-      "bundleIdentifier": "com.rovio.angrybirdsstarwars",
-      "developerName": "Rovio",
-      "subtitle": "Removed from the App Store!",
-      "localizedDescription": "JOIN THE ANGRY BIRDS IN THEIR BIGGEST ADVENTURE YET!\n\nA long time ago in a galaxy far, far away... a group of desperate rebel birds faced off against a galactic menace: the Empire’s evil Pigtroopers!\n\nRebel birds, striking from a hidden base, have won their first victory against the evil Imperial Pigs. During the battle, Rebel spies managed to steal secret plans to the Empire’s ultimate weapon, the PIG STAR, and are racing to deliver the plans to the Rebel Birds. Now they need your help!\n\nJoin an epic adventure with the Angry Birds in the legendary Star Wars™ universe! Use the Force, wield your lightsaber, and blast away Pigtroopers on an intergalactic journey from the deserts of Tatooine to the depths of the Pig Star -- where you’ll face off against the terrifying Darth Vader, Dark Lord of the Pigs! Can you become a Jedi Master and restore freedom to the galaxy?\n\nTime to grab your lightsaber and join the adventure! May the birds be with you!\n\nHOURS AND HOURS OF ENGAGING GAMEPLAY - Explore more than 100 levels in iconic locations like Tatooine and the Pig Star. Can you dodge Imperial pigs, laser turrets, Tusken Raider pigs, and the dark side of the Force to get all three stars?\n\nNEW GAMEPLAY MECHANICS - Use lightsabers, Blasters and Jedi powers to wreak havoc on the Imperial Pigs!\n\nLEVEL UP YOUR BIRDS - Keep playing and level up your birds to improve their skills!\n\nSECRETS AND HIDDEN GOODIES - Can you unlock all the R2-D2 and C-3PO bonus levels?\n\nFREE UPDATES - This is only the beginning of the epic saga!\n\nTHE MIGHTY FALCON\nStuck on a tricky level? Earn stars and call the Mighty Falcon to rain down the destruction. New goals, achievements and gameplay!\n\nPATH OF THE JEDI\nThe ultimate training ground for a Young Jedi, this episode features 40 Dagobah Challenge Levels with Jedi Master Yoda! Master the Path of the Jedi to unlock the ultimate Lightsaber! Available as an in-app purchase, or by earning three stars on every level.\n\nFollow @angrybirds on Twitter\n\nWatch the videos, read the comics and submit fan art at angrybirds.com/starwars\n\nLike us at facebook.com/angrybirds and say hello!\n\nTerms of Use: https://www.rovio.com/terms-of-use\nPrivacy Policy: https://www.rovio.com/privacy\n\nThis application may require internet connectivity and subsequent data transfer charges may apply.\n\n\nImportant Message for Parents\n\nThis game may include:\n- Direct links to social networking websites that are intended for an audience over the age of 13.\n- Direct links to the internet that can take players away from the game with the potential to browse any web page.\n- Advertising of Rovio products and also products from select partners.\n- The option to make in-app purchases. The bill payer should always be consulted beforehand.",
-      "iconURL": "https://img.ipa4fun.com/56/fa/23/557138109-logo.webp",
-      "tintColor": "082448",
-      "version": "1.5.12",
-      "versionDate": "2018-05-25",
-      "versionDescription": "• We addressed some minor issues in order to improve the user experience.",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Angry.Birds.Star.Wars.v1.5.12.ipa",
-      "size": 9,
-      "versions": [
-        {
-          "version": "1.5.12",
-          "date": "2018-05-25",
-          "localizedDescription": "• We addressed some minor issues in order to improve the user experience.",
-          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Angry.Birds.Star.Wars.v1.5.12.ipa",
-          "size": 58200000
         }
       ]
     },
