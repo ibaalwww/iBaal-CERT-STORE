@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.1.5-60000030",
-      "versionDate": "2026-12-27T19:07:25Z",
-      "versionDescription": "# 紫序 LilaShift 6.1.5 正式版 · 60000030\n\n6.1.5 是淘宝应用玻璃的角标修复版，只改这一处，其余内容与 6.1.2 完全相同。本版已通过全部 2115 项自动化测试，本版改动已在真机验证通过（iPhone Air）。\n\n## 本版修复\n\n- 淘宝：消息角标此前渲染异常，只显示为一个空白的白色圆点，位置还偏离了消息图标。本版调整了淘宝玻璃启用键集中的两颗布局键，角标恢复正常显示（橙色数字、位置归位）。真机验证：角标显示正常，底栏其余图标与点按不受影响。\n\n## 已知事项\n\n- 淘宝玻璃：停在「首页」时，底栏第一个图标暂不显示（图标位置可正常点按，功能不受影响）。该现象自淘宝玻璃移植以来一直存在，与本版改动无关，正在继续排查；其余图标显示正常。\n- 抖音玻璃：经多台设备实测，抖音 41.6.0 的底栏玻璃由抖音服务端按账号下发，本地写入无法使其生效，目前不可用；待抖音改版后重新评估。紫序内的抖音写入代码保留，开关打开不会影响抖音正常使用。\n- 6.1.2 的其余应用玻璃效果与遗留真机验证项（VPN 长连接、Face ID、独立 5G 驻留）状态不变，仍在逐项点验中；如遇异常请反馈应用名与现象，可随时回退 6.1.2（60000027）。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.5-60000030/LilaShift_Full_6.1.5_60000030_resign.ipa",
-      "size": 36971055,
+      "version": "6.1.8-60000033",
+      "versionDate": "2026-12-27T21:31:41Z",
+      "versionDescription": "# 紫序 LilaShift v6.1.8（构建 60000033）\n\n基于 v6.1.5（60000030）的合并正式版，含三处改动：\n\n## 本版改动\n- **淘宝角标改用单键组合**：60000030 的角标修复在两颗布局键上脱离上游写法，本版收窄为一颗——保留容器键关闭（60000031 单键包已隔离确认角标修复由它决定），叠层布局恢复上游原值（两颗都改时，选中态的首页图标不显示）。\n- **SpringBoard 调整页中文化补全**：该页此前有 100 条文字（46 条开关标题、46 条说明、8 个分组名）从未收进翻译目录、只能显示英文，现已全部补齐（含简体/繁体中文及全部发行语言）。\n- **抖音玻璃标注为不可用**：多台设备实测证明抖音 41.6.0 的底栏玻璃由抖音服务端按账号下发，本地写入无法生效（断网冷启动亦然）。卡片已改为不可用说明、不再提供开关，批量检查/恢复自动跳过；待抖音改版后重新评估。\n\n## 验证状态\n- 云端完整验证（构建 #97，提交 e5a9f362）：XCTest 2115 项全过（逻辑 2099 + 界面 16），0 失败。仅最后的签名候选导出步骤因未配置苹果签名材料失败（长期已知缺口，与历次正式版相同）。\n- 淘宝角标修复本体已在 60000030 真机验证；本版的单键组合与调整页中文化随本版推送，待真机复核。\n- 其余功能沿用 v6.1.2 / v6.1.5 的验证状态。\n\n## 已知事项\n- 抖音底栏玻璃不可用（服务端按账号下发，见上）。\n- 系统字体替换在 iOS 26/27 不可行，字体安装器页已如实说明（系统级注册需要苹果单独审批的字体安装权限，当前签名不具备）。\n\n## 回滚\n- 上一正式版 v6.1.5 / 60000030（OTA sequence 28）。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.8-60000033/LilaShift_Full_6.1.8_60000033_resign.ipa",
+      "size": 37070764,
       "versions": [
+        {
+          "version": "6.1.8-60000033",
+          "date": "2026-12-27T21:31:41Z",
+          "localizedDescription": "# 紫序 LilaShift v6.1.8（构建 60000033）\n\n基于 v6.1.5（60000030）的合并正式版，含三处改动：\n\n## 本版改动\n- **淘宝角标改用单键组合**：60000030 的角标修复在两颗布局键上脱离上游写法，本版收窄为一颗——保留容器键关闭（60000031 单键包已隔离确认角标修复由它决定），叠层布局恢复上游原值（两颗都改时，选中态的首页图标不显示）。\n- **SpringBoard 调整页中文化补全**：该页此前有 100 条文字（46 条开关标题、46 条说明、8 个分组名）从未收进翻译目录、只能显示英文，现已全部补齐（含简体/繁体中文及全部发行语言）。\n- **抖音玻璃标注为不可用**：多台设备实测证明抖音 41.6.0 的底栏玻璃由抖音服务端按账号下发，本地写入无法生效（断网冷启动亦然）。卡片已改为不可用说明、不再提供开关，批量检查/恢复自动跳过；待抖音改版后重新评估。\n\n## 验证状态\n- 云端完整验证（构建 #97，提交 e5a9f362）：XCTest 2115 项全过（逻辑 2099 + 界面 16），0 失败。仅最后的签名候选导出步骤因未配置苹果签名材料失败（长期已知缺口，与历次正式版相同）。\n- 淘宝角标修复本体已在 60000030 真机验证；本版的单键组合与调整页中文化随本版推送，待真机复核。\n- 其余功能沿用 v6.1.2 / v6.1.5 的验证状态。\n\n## 已知事项\n- 抖音底栏玻璃不可用（服务端按账号下发，见上）。\n- 系统字体替换在 iOS 26/27 不可行，字体安装器页已如实说明（系统级注册需要苹果单独审批的字体安装权限，当前签名不具备）。\n\n## 回滚\n- 上一正式版 v6.1.5 / 60000030（OTA sequence 28）。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.8-60000033/LilaShift_Full_6.1.8_60000033_resign.ipa",
+          "size": 37070764
+        },
         {
           "version": "6.1.5-60000030",
           "date": "2026-12-27T19:07:25Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000009）正式版\n\n## 本版变更\n\n- **全源码严格审计一轮**：逐模块与上游原版对照，共修复 60 多项差异；新增守护测试与本地全量检查均已通过，审计报告随项目档案留存。\n- **应用容器管理改走正确路线**：此前容器根目录能列出 368 个条目、却进不去每个容器读元数据，名单最终只剩紫序自己——根因是令牌只覆盖根目录这一层。本版名单以系统应用清单为准，再用核心通道逐个容器授权访问、逐个回读验证，失败原因具名显示；真清缓存与开屏广告名单同源受益。\n- **核心读写与上游对齐 8 项**：获取路径恢复上游分发、沙盒令牌改走上游消费方式、写租约拆分并同租约提交、可写判定改文件级试开仲裁等，逐项与 GestaltX 原版比对后修正。\n- **Facet 修复 22 项**：删除两处假授权、钱包不再写坏文件、角标回读校验后才删快照、提示音回滚名单修正、符号链接只解除链接本体、逐工具独立探针等。\n- **网络修复 11 项**：EMP 校验和与重放窗口、VMess 参数消费、Clash 转换补齐、Hysteria v1 具名提示、订阅校验修正、配额提醒计数持久化等。\n- **美化恢复**：玻璃材质与透明度、背景三层恢复到此前实测通过版本的数值，并去掉逐卡合成开销（同为卡顿嫌疑之一）。\n- **接线修复**：健康后台同步的假开关改为失败回滚开关与界面状态、壁纸目录开关改为即时落盘；纯说明小字按口径清理，风险警告与功能性披露保留。\n\n## 如实说明\n\n- 本版**未经真机实测**，容器枚举、核心读写、冷重启持久性与 Facet 各工具的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000008）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000009)\n\n- Full-source strict audit: every module compared line by line against its upstream original, with 60+ discrepancies fixed; new guard tests and the local full check suite ",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000009/LilaShift_Full_6.0.0_60000009_resign.ipa",
           "size": 34642343
-        },
-        {
-          "version": "6.0.0-60000008",
-          "date": "2026-12-23T07:59:19Z",
-          "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000008）正式版\n\n## 本版变更\n\n- **梯子导入修复**：sub:// 订阅链接现可直接导入（此前类型里写着支持、实际在校验环节就被拒）；小火箭 / v2rayN 的老式 vless、vmess 链接（地址整段 Base64 包裹、参数名是 peer/pbk/sid 那一套）现已识别；从系统分享进来的导入路径一并修复；一份内容里混有坏节点时逐条跳过并汇总说明，不再整单失败；不支持的节点改为具名中文提示，写明是哪种情况、怎么办。\n- **节点与订阅可复制链接导出**：节点可一键复制为标准链接、订阅可复制为 https 或 sub:// 链接，粘贴到小火箭等客户端即可导入。\n- **真清缓存与应用容器名单修复**：应用名单改走系统应用清单——此前名单判据借错了功能、又依赖 iOS 27.3 起已被封的旧通道，名单会塌到只剩紫序自己；现在列不出的应用会计数说明，失败原因（授权被拒、目录读不到等）具名显示，不再用一句泛化提示带过。\n- **开屏广告名单同修**：与容器名单同源的问题一并修复，页面提示按实际情况分开写明。\n- **应用液态玻璃按签名分档**：绑定包名证书、通配证书、免费签走自授权，不再被弹窗要求粘贴 blobswap 令牌；失败时按签名档位写清真实原因。\n- **左滑返回卡顿修复一处**：进页面时在转场动画期间同步写「最近使用」记录会触发全树重渲染，已改为转场后再落盘；其余结构性嫌疑待对比后再定。\n- **一键还原入口进「我的」页**：在「我的」页第一屏显眼位置新增入口，与工具页原入口指向同一页面。\n- **App 内令牌助手下载换官网 1.0.5**（60000007 的遗留项，本版补上）。\n- 附带修正：iOS 27.3 正式版曾被版本哨兵误判为可用通道，相关提示与拦截未生效，本版已修正。\n\n## 如实说明\n\n- 本版**未经真机实测**，导入、容器名单与液态玻璃分档的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000007）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000008)\n\n- Node import fixes: sub:// subscription",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000008/LilaShift_Full_6.0.0_60000008_resign.ipa",
-          "size": 34619504
         }
       ]
     },
@@ -2632,12 +2632,19 @@
       "localizedDescription": "OwO Network IPA release Repository",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/owo-network-repo.png",
       "tintColor": "#007AFF",
-      "version": "PiliPlus_2.2.2-pre",
-      "versionDate": "2026-12-26T12:37:19Z",
-      "versionDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre",
-      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.2-pre/PiliPlus_2.2.2-pre_Nothing_%40repo.owo.network.ipa",
-      "size": 25152372,
+      "version": "PiliPlus_2.2.2-pre2",
+      "versionDate": "2026-12-27T21:57:18Z",
+      "versionDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre2",
+      "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.2-pre2/PiliPlus_2.2.2-pre2_Nothing_%40repo.owo.network.ipa",
+      "size": 25155285,
       "versions": [
+        {
+          "version": "PiliPlus_2.2.2-pre2",
+          "date": "2026-12-27T21:57:18Z",
+          "localizedDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre2",
+          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.2.2-pre2/PiliPlus_2.2.2-pre2_Nothing_%40repo.owo.network.ipa",
+          "size": 25155285
+        },
         {
           "version": "PiliPlus_2.2.2-pre",
           "date": "2026-12-26T12:37:19Z",
@@ -2700,13 +2707,6 @@
           "localizedDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.5",
           "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.1.5/PiliPlus_2.1.5_Nothing_%40repo.owo.network.ipa",
           "size": 23999265
-        },
-        {
-          "version": "PiliPlus_2.1.4",
-          "date": "2026-09-13T11:17:53Z",
-          "localizedDescription": "Automatically synced from https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.4",
-          "downloadURL": "https://github.com/OwO-Network/Repo/releases/download/PiliPlus_2.1.4/PiliPlus_2.1.4_Nothing_%40repo.owo.network.ipa",
-          "size": 23983183
         }
       ]
     },
@@ -6971,12 +6971,40 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "33d0c4bcaa68639b8d34b7711297e0c46e14fb22",
-      "versionDate": "2026-12-27T21:05:51Z",
+      "version": "77c5f0b34ea1cb08935cbb62a658cf7657193c4b",
+      "versionDate": "2026-12-27T21:47:49Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-33d0c4bcaa68639b8d34b7711297e0c46e14fb22-3a1331d3b67c.ipa",
-      "size": 5394336,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-77c5f0b34ea1cb08935cbb62a658cf7657193c4b-d3986de9d821.ipa",
+      "size": 5394007,
       "versions": [
+        {
+          "version": "77c5f0b34ea1cb08935cbb62a658cf7657193c4b",
+          "date": "2026-12-27T21:47:49Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-77c5f0b34ea1cb08935cbb62a658cf7657193c4b-d3986de9d821.ipa",
+          "size": 5394007
+        },
+        {
+          "version": "3d1eddd26e4e3b15f2efcbfb89c2078f99738c84",
+          "date": "2026-12-27T21:36:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-3d1eddd26e4e3b15f2efcbfb89c2078f99738c84-f1d4bae9fe06.ipa",
+          "size": 5394011
+        },
+        {
+          "version": "58e075d1520173b26c60022e1846b9b157b32c0c",
+          "date": "2026-12-27T21:32:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-58e075d1520173b26c60022e1846b9b157b32c0c-93347ca529a7.ipa",
+          "size": 5394705
+        },
+        {
+          "version": "9ad34675862fbc354292c3aab3faf53dcbe22ea9",
+          "date": "2026-12-27T21:25:56Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-9ad34675862fbc354292c3aab3faf53dcbe22ea9-d9dbfcb3ec0d.ipa",
+          "size": 5394011
+        },
         {
           "version": "33d0c4bcaa68639b8d34b7711297e0c46e14fb22",
           "date": "2026-12-27T21:05:51Z",
@@ -7018,34 +7046,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-720ccbd309720f7cdd6b2d081fc1c8e3f6b9712d-c4f180c6b46c.ipa",
           "size": 5394176
-        },
-        {
-          "version": "b4b877ec2869c9b027a1de3c2094f21749983470",
-          "date": "2026-12-27T19:57:19Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-b4b877ec2869c9b027a1de3c2094f21749983470-b563b6af4b76.ipa",
-          "size": 5394556
-        },
-        {
-          "version": "0fcd58c126076d0ca96c4806b5b2f375c4d9f64e",
-          "date": "2026-12-27T19:46:50Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-0fcd58c126076d0ca96c4806b5b2f375c4d9f64e-ba46384ff4dc.ipa",
-          "size": 5394011
-        },
-        {
-          "version": "ba70661b440d4e741f1d94d34026bdd908a4484c",
-          "date": "2026-12-27T19:44:21Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-ba70661b440d4e741f1d94d34026bdd908a4484c-a3f3184ef174.ipa",
-          "size": 5394010
-        },
-        {
-          "version": "031bc20d2970289ac213afbac661f8836d342980",
-          "date": "2026-12-27T19:24:17Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-031bc20d2970289ac213afbac661f8836d342980-6f812eee4c8b.ipa",
-          "size": 5394228
         }
       ]
     },
@@ -7325,12 +7325,26 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "ab42611c4434326aef26865f0b643796f9e42200",
-      "versionDate": "2026-12-27T21:16:48Z",
+      "version": "534db9ed9f98c31525a912b77de0a6e27979b899",
+      "versionDate": "2026-12-27T21:43:28Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ab42611c4434326aef26865f0b643796f9e42200-7d02edddb9cc.ipa",
-      "size": 10447629,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-534db9ed9f98c31525a912b77de0a6e27979b899-37c37fc968bb.ipa",
+      "size": 10457594,
       "versions": [
+        {
+          "version": "534db9ed9f98c31525a912b77de0a6e27979b899",
+          "date": "2026-12-27T21:43:28Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-534db9ed9f98c31525a912b77de0a6e27979b899-37c37fc968bb.ipa",
+          "size": 10457594
+        },
+        {
+          "version": "fa48a1980acd0fc30a47c84dbfa94be5b4169aa4",
+          "date": "2026-12-27T21:26:49Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-fa48a1980acd0fc30a47c84dbfa94be5b4169aa4-94caf44e8aca.ipa",
+          "size": 10448625
+        },
         {
           "version": "ab42611c4434326aef26865f0b643796f9e42200",
           "date": "2026-12-27T21:16:48Z",
@@ -7386,20 +7400,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-a8abe85405fb6c7eef27b2c409d893e607cfc006-f10f122ae220.ipa",
           "size": 10415869
-        },
-        {
-          "version": "37cfb698cfdbb2f7a33159cb93ba38a9667e9dab",
-          "date": "2026-12-27T18:12:46Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-37cfb698cfdbb2f7a33159cb93ba38a9667e9dab-8c7acc49efdb.ipa",
-          "size": 10416280
-        },
-        {
-          "version": "ccffa31f5a950c53e445bb144f59c74a9a08de99",
-          "date": "2026-12-27T18:04:29Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ccffa31f5a950c53e445bb144f59c74a9a08de99-297abbfd0b66.ipa",
-          "size": 10419326
         }
       ]
     },
