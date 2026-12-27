@@ -5493,17 +5493,17 @@
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
       "tintColor": "#0784FC",
       "version": "3.8.18",
-      "versionDate": "2026-12-27T12:37:23Z",
-      "versionDescription": "**Commit:** [9f1b58f4fdba7618a0878f3bd956b2c5c3b92d7c](https://github.com/LiveContainer/LiveContainer/commit/9f1b58f4fdba7618a0878f3bd956b2c5c3b92d7c)\n**Message:** Sign tweak when added\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52109176521/attempts/1).",
+      "versionDate": "2026-12-27T13:27:15Z",
+      "versionDescription": "**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\n**Message:** allow add-on to set badge for a tab\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-      "size": 22044530,
+      "size": 22045396,
       "versions": [
         {
           "version": "3.8.18",
-          "date": "2026-12-27T12:37:23Z",
-          "localizedDescription": "**Commit:** [9f1b58f4fdba7618a0878f3bd956b2c5c3b92d7c](https://github.com/LiveContainer/LiveContainer/commit/9f1b58f4fdba7618a0878f3bd956b2c5c3b92d7c)\n**Message:** Sign tweak when added\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52109176521/attempts/1).",
+          "date": "2026-12-27T13:27:15Z",
+          "localizedDescription": "**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\n**Message:** allow add-on to set badge for a tab\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22044530
+          "size": 22045396
         }
       ]
     },
@@ -6067,18 +6067,18 @@
       "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
       "tintColor": "#42A5F5",
-      "version": "3.0.2",
-      "versionDate": "2026-12-25T17:39:00Z",
-      "versionDescription": "## 简体中文\n\n- 订阅清单：支持自由组合标签与作者创建订阅清单，在动态页随时切换；支持多条件筛选、屏蔽词与预览，macOS 支持固定到侧边栏（#12）。\n- 智能过滤：屏蔽设置新增垃圾内容与攻击性评论过滤，并可选配 AI 过滤引擎；支持查看最近 100 条过滤记录与一键清空。\n- 历史与备份：完整备份新增订阅清单，支持插画与小说浏览历史合并导入导出。\n- 问题修复：修复部分 Pixivision 文章图片无法加载，优化 macOS 订阅列表流畅度与封面比例，精简冗余设置项。\n\n## English\n\n- Subscription Lists: Combine favorite tags and creators into custom lists accessible right in the Feed tab, with filters, blocked keywords, preview, and macOS sidebar pinning (#12).\n- Smart Filtering: Added spam work/comment filtering and offensive comment filtering in Shield Settings, with an optional AI filter engine, a recent-100 filtered log, and one-tap clear.\n- Backup & History: Included Subscription Lists in full backups and unified illustration/novel browsing history import & export.\n- Fixes & Polish: Fixed Pixivision article images failing to load on seasonal-effect pages, improved macOS feed smoothness and cover aspect ratios, and cleaned up outdated settings.",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.2/PixAP-iOS.ipa",
-      "size": 31478586,
+      "version": "3.0.3",
+      "versionDate": "2026-12-27T13:09:17Z",
+      "versionDescription": "## 简体中文\n\n- 移动端：大图「分享」改回单点直达，评论区可点头像进画师主页，订阅清单支持拖拽排序，清空历史增加确认。\n- 原生 macOS：新增快捷键导航、卡片右键菜单与 `⌘+点击` 新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。\n- 修复与优化：修复双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。\n\n## English\n\n- iOS & iPadOS: Single-tap Share in the image viewer, tap comment avatars to open creator profiles, drag-to-reorder Subscription Lists, and history clear confirmation.\n- Native macOS: Added keyboard shortcuts, `⌘+Click` new windows & context menus, full-window/sleep App Lock, and one-click offline translation download.\n- Fixes & Polish: Improved multi-provider AI translation isolation, novel reader progress & ruby text rendering, widget mute sync, and overall stability.",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
+      "size": 31751580,
       "versions": [
         {
-          "version": "3.0.2",
-          "date": "2026-12-25T17:39:00Z",
-          "localizedDescription": "## 简体中文\n\n- 订阅清单：支持自由组合标签与作者创建订阅清单，在动态页随时切换；支持多条件筛选、屏蔽词与预览，macOS 支持固定到侧边栏（#12）。\n- 智能过滤：屏蔽设置新增垃圾内容与攻击性评论过滤，并可选配 AI 过滤引擎；支持查看最近 100 条过滤记录与一键清空。\n- 历史与备份：完整备份新增订阅清单，支持插画与小说浏览历史合并导入导出。\n- 问题修复：修复部分 Pixivision 文章图片无法加载，优化 macOS 订阅列表流畅度与封面比例，精简冗余设置项。\n\n## English\n\n- Subscription Lists: Combine favorite tags and creators into custom lists accessible right in the Feed tab, with filters, blocked keywords, preview, and macOS sidebar pinning (#12).\n- Smart Filtering: Added spam work/comment filtering and offensive comment filtering in Shield Settings, with an optional AI filter engine, a recent-100 filtered log, and one-tap clear.\n- Backup & History: Included Subscription Lists in full backups and unified illustration/novel browsing history import & export.\n- Fixes & Polish: Fixed Pixivision article images failing to load on seasonal-effect pages, improved macOS feed smoothness and cover aspect ratios, and cleaned up outdated settings.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.2/PixAP-iOS.ipa",
-          "size": 31478586
+          "version": "3.0.3",
+          "date": "2026-12-27T13:09:17Z",
+          "localizedDescription": "## 简体中文\n\n- 移动端：大图「分享」改回单点直达，评论区可点头像进画师主页，订阅清单支持拖拽排序，清空历史增加确认。\n- 原生 macOS：新增快捷键导航、卡片右键菜单与 `⌘+点击` 新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。\n- 修复与优化：修复双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。\n\n## English\n\n- iOS & iPadOS: Single-tap Share in the image viewer, tap comment avatars to open creator profiles, drag-to-reorder Subscription Lists, and history clear confirmation.\n- Native macOS: Added keyboard shortcuts, `⌘+Click` new windows & context menus, full-window/sleep App Lock, and one-click offline translation download.\n- Fixes & Polish: Improved multi-provider AI translation isolation, novel reader progress & ruby text rendering, widget mute sync, and overall stability.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
+          "size": 31751580
         }
       ]
     },
@@ -6964,12 +6964,26 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "b61ab5f4db25ad53efcd7329210932ede30cedb9",
-      "versionDate": "2026-12-27T12:57:33Z",
+      "version": "a8ab80b0231aab5ca102761ac183680d6e3633a8",
+      "versionDate": "2026-12-27T13:46:21Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-b61ab5f4db25ad53efcd7329210932ede30cedb9-66381c412e2f.ipa",
-      "size": 5523002,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a8ab80b0231aab5ca102761ac183680d6e3633a8-d722c3ab0239.ipa",
+      "size": 5392769,
       "versions": [
+        {
+          "version": "a8ab80b0231aab5ca102761ac183680d6e3633a8",
+          "date": "2026-12-27T13:46:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a8ab80b0231aab5ca102761ac183680d6e3633a8-d722c3ab0239.ipa",
+          "size": 5392769
+        },
+        {
+          "version": "2dc91200472a248034630ee43c3706c922d6589b",
+          "date": "2026-12-27T13:19:51Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2dc91200472a248034630ee43c3706c922d6589b-5a43ad36e058.ipa",
+          "size": 5523004
+        },
         {
           "version": "b61ab5f4db25ad53efcd7329210932ede30cedb9",
           "date": "2026-12-27T12:57:33Z",
@@ -7025,20 +7039,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5fa85e1c8985a79f32d70ea8133ed24a69347dc2-449cc09a0244.ipa",
           "size": 5522897
-        },
-        {
-          "version": "4fe746cd5e7d9d540cbff8424a4092c25b8914e6",
-          "date": "2026-12-27T11:37:14Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4fe746cd5e7d9d540cbff8424a4092c25b8914e6-a874d44a3af8.ipa",
-          "size": 5523037
-        },
-        {
-          "version": "2b38ee6acf658c05b9d75837db11f0c83f843fe4",
-          "date": "2026-12-27T11:30:18Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2b38ee6acf658c05b9d75837db11f0c83f843fe4-e1fb4322bb87.ipa",
-          "size": 5523034
         }
       ]
     },
@@ -9616,12 +9616,26 @@
       "localizedDescription": "GitHub project request: pwnapplehat/TetherlessiOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ipaside.tetherless-460838b00ee7.png",
       "tintColor": "#007AFF",
-      "version": "1.2.9",
-      "versionDate": "2026-12-26T14:31:01Z",
+      "version": "1.2.10",
+      "versionDate": "2026-12-27T13:50:04Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.9/Tetherless-1.2.9-Legacy.ipa",
-      "size": 7246813,
+      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.10/Tetherless-1.2.10-Legacy.ipa",
+      "size": 7294839,
       "versions": [
+        {
+          "version": "1.2.10",
+          "date": "2026-12-27T13:50:04Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.10/Tetherless-1.2.10-Legacy.ipa",
+          "size": 7294839
+        },
+        {
+          "version": "1.2.10",
+          "date": "2026-12-27T13:50:04Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.10/Tetherless-1.2.10-Modern.ipa",
+          "size": 7288546
+        },
         {
           "version": "1.2.9",
           "date": "2026-12-26T14:31:01Z",
@@ -9677,20 +9691,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.6/Tetherless-1.2.6-Modern.ipa",
           "size": 7177134
-        },
-        {
-          "version": "1.2.5",
-          "date": "2026-11-19T19:53:07Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.5/Tetherless-1.2.5-Legacy.ipa",
-          "size": 7179009
-        },
-        {
-          "version": "1.2.5",
-          "date": "2026-11-19T19:53:07Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.5/Tetherless-1.2.5-Modern.ipa",
-          "size": 7173542
         }
       ]
     },
