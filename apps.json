@@ -7325,12 +7325,19 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "d110bba6703cf683990819361bb6373f1f400ef1",
-      "versionDate": "2026-12-27T20:05:35Z",
+      "version": "9c2e1c7cffbeff8c29844f0dfec537eb8915d919",
+      "versionDate": "2026-12-27T20:47:31Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-d110bba6703cf683990819361bb6373f1f400ef1-2be6dd55e4c7.ipa",
-      "size": 10449220,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-9c2e1c7cffbeff8c29844f0dfec537eb8915d919-3f8a10d1e652.ipa",
+      "size": 10450558,
       "versions": [
+        {
+          "version": "9c2e1c7cffbeff8c29844f0dfec537eb8915d919",
+          "date": "2026-12-27T20:47:31Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-9c2e1c7cffbeff8c29844f0dfec537eb8915d919-3f8a10d1e652.ipa",
+          "size": 10450558
+        },
         {
           "version": "d110bba6703cf683990819361bb6373f1f400ef1",
           "date": "2026-12-27T20:05:35Z",
@@ -7393,13 +7400,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ee33fa4e5f2fe10113fdaa4544f78794bbbc7d07-79e64ad0bed2.ipa",
           "size": 10416110
-        },
-        {
-          "version": "ec26a236559316182c696a058da9090c494c4d46",
-          "date": "2026-12-27T17:17:50Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ec26a236559316182c696a058da9090c494c4d46-adc9d6d34a75.ipa",
-          "size": 10416443
         }
       ]
     },
