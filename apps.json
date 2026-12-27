@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.5",
-      "versionDate": "2026-12-27T10:24:13Z",
-      "versionDescription": "fix:\n- file permissions: paste / replace / delete / rename / create in folders owned by root or _installd (app bundles, /var/preferences, ...). When an operation is denied, the item in the way is handed to mobile and the operation is repeated. Anything on the system volume (/sbin, /System, ...) stays read-only.\n- folders only root can open (mode 700, e.g. /var/root) can be listed\n- the Copy button of an error alert now includes the start of the log too\n\nnot fixed yet: iPhone 11 / 11 Pro / SE 2 on 27.0 and 27.0.1 (27.2.1 works). If you have one, please send the text of the Copy button from this version.",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
-      "size": 21303642,
+      "version": "3.6",
+      "versionDate": "2026-12-27T14:01:13Z",
+      "versionDescription": "**Fixed**\n- iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1: changing a file's owner failed with `pid N is not on allproc` (#114). On these phones a kernel read takes about two seconds, so the process list could change while it was being walked. The walk now recovers from that (564b4ab).\n\n**Notes**\n- This fix was checked on an iPad M5 only; I have no A13 device. On A13 the first permission change after opening the app can still take a few minutes, and the app does not respond during that time. Please wait for it.\n- Not fixed yet: iPhone 11 / 11 Pro / SE 2 on 27.0 and 27.0.1 (#110).",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
+      "size": 21304979,
       "versions": [
+        {
+          "version": "3.6",
+          "date": "2026-12-27T14:01:13Z",
+          "localizedDescription": "**Fixed**\n- iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1: changing a file's owner failed with `pid N is not on allproc` (#114). On these phones a kernel read takes about two seconds, so the process list could change while it was being walked. The walk now recovers from that (564b4ab).\n\n**Notes**\n- This fix was checked on an iPad M5 only; I have no A13 device. On A13 the first permission change after opening the app can still take a few minutes, and the app does not respond during that time. Please wait for it.\n- Not fixed yet: iPhone 11 / 11 Pro / SE 2 on 27.0 and 27.0.1 (#110).",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
+          "size": 21304979
+        },
         {
           "version": "3.5",
           "date": "2026-12-27T10:24:13Z",
@@ -106,13 +113,6 @@
           "localizedDescription": "FIX:\r\n- A18 Pro (iPhone 16 Pro/Pro Max), M1-M4 device is now able to use (thanks to @rooootdev), you should wait at least 1 minutes on these device to make sure it's running, then pull down to refresh. It should work.\r\n- Apps Manager is now able to use.\r\nKnow issue:\r\n- Does not show app's size on disk in Apps Manager, still a WIP.",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/2.0/FilzaJailed.ipa",
           "size": 14203949
-        },
-        {
-          "version": "1.3",
-          "date": "2026-04-05T12:36:39Z",
-          "localizedDescription": "Fix: A18 device (iPhone 16/16 Plus/16e), it may take up to 1 minute to let the exploit works so please patient!\r\nKnow issue: A18 Pro device panic (iPhone 16 Pro/Pro Max)\r\nPlease do a PR if you have device and can fix the A18 Pro. I don't have any A18 Pro device so i can only fixed for A18.",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/1.3/FilzaJailed.ipa",
-          "size": 14194730
         }
       ]
     },
@@ -3317,12 +3317,19 @@
       "localizedDescription": "A container environment and Ghostty-based terminal for iOS.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
-      "version": "0.2.1",
-      "versionDate": "2026-12-27T01:25:53Z",
-      "versionDescription": "* Fixes and improvements",
-      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.1/Swipterm.ipa",
-      "size": 51605680,
+      "version": "0.2.2",
+      "versionDate": "2026-12-27T14:15:22Z",
+      "versionDescription": "* Add Xcode account support\n* Fixes and improvements",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.2/Swipterm.ipa",
+      "size": 45367246,
       "versions": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-27T14:15:22Z",
+          "localizedDescription": "* Add Xcode account support\n* Fixes and improvements",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.2/Swipterm.ipa",
+          "size": 45367246
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-27T01:25:53Z",
@@ -3332,10 +3339,10 @@
         },
         {
           "version": "nightly",
-          "date": "2026-12-27T12:27:33Z",
-          "localizedDescription": "* Update SwiptermKit for the latest container systems\n* Fix hidden errors in Swipterm and improve Xcode account management\n* Update SwipDebugKit to 0.1.2\n* Automate Swipterm nightly builds on Linux ARM64\n* Reduce the size of the bundled macOS base system",
+          "date": "2026-12-27T14:12:58Z",
+          "localizedDescription": "* Support manual and local Swipterm nightly releases\n* Open terminal management sheets fully expanded\n* Fix Xcode account and team labels and add sign-out controls\n* Unify developer certificate setup and reject expired imports\n* Update SwiptermKit for the latest container systems\n* Fix hidden errors in Swipterm and improve Xcode account management\n* Update SwipDebugKit to 0.1.2\n* Automate Swipterm nightly builds on Linux ARM64\n* Reduce the size of the bundled macOS base system",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 46014358
+          "size": 45367246
         },
         {
           "version": "0.2.0",
@@ -7318,12 +7325,19 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "e4278a9bb62368e9d1302088f24b57ec249db705",
-      "versionDate": "2026-12-25T10:53:30Z",
+      "version": "f5ec38f564530ddf6960b2efdb0efb49d19c3bfd",
+      "versionDate": "2026-12-27T14:23:13Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e4278a9bb62368e9d1302088f24b57ec249db705-d6f058de8a98.ipa",
-      "size": 6890285,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-f5ec38f564530ddf6960b2efdb0efb49d19c3bfd-896d12e26d72.ipa",
+      "size": 6915863,
       "versions": [
+        {
+          "version": "f5ec38f564530ddf6960b2efdb0efb49d19c3bfd",
+          "date": "2026-12-27T14:23:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-f5ec38f564530ddf6960b2efdb0efb49d19c3bfd-896d12e26d72.ipa",
+          "size": 6915863
+        },
         {
           "version": "e4278a9bb62368e9d1302088f24b57ec249db705",
           "date": "2026-12-25T10:53:30Z",
@@ -7386,13 +7400,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-3aec71f5d67ad436af03bc45b3f534fa4dedebc5-0a800825dfcb.ipa",
           "size": 6033899
-        },
-        {
-          "version": "b72d0321aac61e515e3944b6d43b1eace7612d73",
-          "date": "2026-12-22T11:10:20Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-b72d0321aac61e515e3944b6d43b1eace7612d73-813aaa8ad82d.ipa",
-          "size": 6033970
         }
       ]
     },
