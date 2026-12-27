@@ -6971,12 +6971,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "86d5373ea8a06cbabbf90d238a0fa05ebd2f5d38",
-      "versionDate": "2026-12-27T20:40:24Z",
+      "version": "33d0c4bcaa68639b8d34b7711297e0c46e14fb22",
+      "versionDate": "2026-12-27T21:05:51Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-86d5373ea8a06cbabbf90d238a0fa05ebd2f5d38-101463bd1d77.ipa",
-      "size": 5394595,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-33d0c4bcaa68639b8d34b7711297e0c46e14fb22-3a1331d3b67c.ipa",
+      "size": 5394336,
       "versions": [
+        {
+          "version": "33d0c4bcaa68639b8d34b7711297e0c46e14fb22",
+          "date": "2026-12-27T21:05:51Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-33d0c4bcaa68639b8d34b7711297e0c46e14fb22-3a1331d3b67c.ipa",
+          "size": 5394336
+        },
         {
           "version": "86d5373ea8a06cbabbf90d238a0fa05ebd2f5d38",
           "date": "2026-12-27T20:40:24Z",
@@ -7039,13 +7046,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-031bc20d2970289ac213afbac661f8836d342980-6f812eee4c8b.ipa",
           "size": 5394228
-        },
-        {
-          "version": "6a6a86c390266c9ef280edfc495d9aab863ea5d2",
-          "date": "2026-12-27T19:15:51Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6a6a86c390266c9ef280edfc495d9aab863ea5d2-2e4c89ac9c73.ipa",
-          "size": 5394225
         }
       ]
     },
@@ -7325,12 +7325,26 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "9c2e1c7cffbeff8c29844f0dfec537eb8915d919",
-      "versionDate": "2026-12-27T20:47:31Z",
+      "version": "ab42611c4434326aef26865f0b643796f9e42200",
+      "versionDate": "2026-12-27T21:16:48Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-9c2e1c7cffbeff8c29844f0dfec537eb8915d919-3f8a10d1e652.ipa",
-      "size": 10450558,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ab42611c4434326aef26865f0b643796f9e42200-7d02edddb9cc.ipa",
+      "size": 10447629,
       "versions": [
+        {
+          "version": "ab42611c4434326aef26865f0b643796f9e42200",
+          "date": "2026-12-27T21:16:48Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ab42611c4434326aef26865f0b643796f9e42200-7d02edddb9cc.ipa",
+          "size": 10447629
+        },
+        {
+          "version": "66a156c8dbab11e44a11257f51b9210934ed7ab4",
+          "date": "2026-12-27T21:08:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-66a156c8dbab11e44a11257f51b9210934ed7ab4-f9e264d74c44.ipa",
+          "size": 10450713
+        },
         {
           "version": "9c2e1c7cffbeff8c29844f0dfec537eb8915d919",
           "date": "2026-12-27T20:47:31Z",
@@ -7386,20 +7400,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ccffa31f5a950c53e445bb144f59c74a9a08de99-297abbfd0b66.ipa",
           "size": 10419326
-        },
-        {
-          "version": "2b9d3845228edd85044e1ff7a96e2e31ee24b4c8",
-          "date": "2026-12-27T17:50:41Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-2b9d3845228edd85044e1ff7a96e2e31ee24b4c8-a6edcafa904a.ipa",
-          "size": 10416423
-        },
-        {
-          "version": "ee33fa4e5f2fe10113fdaa4544f78794bbbc7d07",
-          "date": "2026-12-27T17:33:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ee33fa4e5f2fe10113fdaa4544f78794bbbc7d07-79e64ad0bed2.ipa",
-          "size": 10416110
         }
       ]
     },
