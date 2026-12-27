@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.80.0",
-      "versionDate": "2026-12-26T23:39:14Z",
-      "versionDescription": "astral 0.80.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: record holding, sliding, typing and other people in scenarios (#2147)\n\n### Faster\n\n- lua: shorter holds while addons read answers and start (#2148)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.80.0/astral-0.80.0-slim.ipa",
-      "size": 83884770,
+      "version": "0.81.0",
+      "versionDate": "2026-12-27T00:17:08Z",
+      "versionDescription": "astral 0.81.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: gateway handlers by event, named routes, mentions and ID lists (#2149)\n- lsp: show problems in the addon's files that aren't open (#2150)\n- lua: write a choice without its enum, and shorter code by command (#2151)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.81.0/astral-0.81.0-slim.ipa",
+      "size": 83894579,
       "versions": [
+        {
+          "version": "0.81.0",
+          "date": "2026-12-27T00:17:08Z",
+          "localizedDescription": "astral 0.81.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: gateway handlers by event, named routes, mentions and ID lists (#2149)\n- lsp: show problems in the addon's files that aren't open (#2150)\n- lua: write a choice without its enum, and shorter code by command (#2151)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.81.0/astral-0.81.0-slim.ipa",
+          "size": 83894579
+        },
         {
           "version": "0.80.0",
           "date": "2026-12-26T23:39:14Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.73.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- bot: the astral bot as a serenity program with commands (#2101)\n\n### Fixed\n\n- bot: connect with the current rustls (#2108)\n\n7 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.73.0/astral-0.73.0-slim.ipa",
           "size": 82649057
-        },
-        {
-          "version": "0.72.0",
-          "date": "2026-12-26T08:45:34Z",
-          "localizedDescription": "astral 0.72.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- shaders: shaders as their own addon type, drawn with Vulkan on Android (#2100)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.72.0/astral-0.72.0-slim.ipa",
-          "size": 82650422
         }
       ]
     },
@@ -6934,12 +6934,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "ec52cc8aa9147cbd3b4a7ce8bd9c42e59711cb43",
-      "versionDate": "2026-12-26T23:47:53Z",
+      "version": "33704e78229666da2bead93d1896b8341ff4dc85",
+      "versionDate": "2026-12-27T00:07:49Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-ec52cc8aa9147cbd3b4a7ce8bd9c42e59711cb43-e79f1ef0cc4d.ipa",
-      "size": 5457560,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-33704e78229666da2bead93d1896b8341ff4dc85-8deb36c96ae2.ipa",
+      "size": 5462161,
       "versions": [
+        {
+          "version": "33704e78229666da2bead93d1896b8341ff4dc85",
+          "date": "2026-12-27T00:07:49Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-33704e78229666da2bead93d1896b8341ff4dc85-8deb36c96ae2.ipa",
+          "size": 5462161
+        },
         {
           "version": "ec52cc8aa9147cbd3b4a7ce8bd9c42e59711cb43",
           "date": "2026-12-26T23:47:53Z",
@@ -7002,13 +7009,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2529ec31c184023ddc0984d3851c9711325cf6a9-2f99b701c9d9.ipa",
           "size": 5451735
-        },
-        {
-          "version": "73cb36afff05967a8b7bccb0f356802e3f39c270",
-          "date": "2026-12-26T20:53:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-73cb36afff05967a8b7bccb0f356802e3f39c270-f2dc695a6264.ipa",
-          "size": 5450005
         }
       ]
     },
