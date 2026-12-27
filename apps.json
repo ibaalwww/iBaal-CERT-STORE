@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.79.0",
-      "versionDate": "2026-12-26T22:17:25Z",
-      "versionDescription": "astral 0.79.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: tell addons when Discord never answered, and fix twelve addons (#2145)\n\n### Fixed\n\n- core: keep settings, saved files and addons that could get lost (#2143)\n- studio: survive outages while syncing and editing together (#2144)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.79.0/astral-0.79.0-slim.ipa",
-      "size": 83883510,
+      "version": "0.80.0",
+      "versionDate": "2026-12-26T23:39:14Z",
+      "versionDescription": "astral 0.80.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: record holding, sliding, typing and other people in scenarios (#2147)\n\n### Faster\n\n- lua: shorter holds while addons read answers and start (#2148)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.80.0/astral-0.80.0-slim.ipa",
+      "size": 83884770,
       "versions": [
+        {
+          "version": "0.80.0",
+          "date": "2026-12-26T23:39:14Z",
+          "localizedDescription": "astral 0.80.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: record holding, sliding, typing and other people in scenarios (#2147)\n\n### Faster\n\n- lua: shorter holds while addons read answers and start (#2148)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.80.0/astral-0.80.0-slim.ipa",
+          "size": 83884770
+        },
         {
           "version": "0.79.0",
           "date": "2026-12-26T22:17:25Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.72.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- shaders: shaders as their own addon type, drawn with Vulkan on Android (#2100)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.72.0/astral-0.72.0-slim.ipa",
           "size": 82650422
-        },
-        {
-          "version": "0.71.0",
-          "date": "2026-12-25T22:43:10Z",
-          "localizedDescription": "astral 0.71.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- share themes as pictures and catch mixed-up IDs (#2096)\n- service: the astral bot answers no to anyone asking for an ETA (#2098)\n- addons: held media, signed-in accounts, server events and undo for settings (#2095)\n- themes: draw a theme's own shader on Android (#2094)\n- lua: durations, unpacked parameters and web answers that survive a restart (#2093)\n\n### Faster\n\n- marketplace: ask for install counts only when an addon shows them (#2099)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.71.0/astral-0.71.0-slim.ipa",
-          "size": 82646463
         }
       ]
     },
@@ -3310,19 +3310,12 @@
       "localizedDescription": "A container environment and Ghostty-based terminal for iOS.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
-      "version": "0.2.1",
-      "versionDate": "2026-12-26T16:54:00Z",
-      "versionDescription": "- Remove the multicast entitlement from the sideloaded IPA",
-      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.1/Swipterm.ipa",
-      "size": 51620183,
+      "version": "0.2.0",
+      "versionDate": "2026-12-26T15:33:30Z",
+      "versionDescription": "- Add macOS containers for jailbroken and non-jailbroken devices\n- Add Xcode installation, version switching, developer account sign-in, and system tool selection in macOS containers\n- Add 15 built-in Linux distributions and OCI container image support\n- Add host directory mounts\n- Add USB device management and USB/IP sharing\n- Add audio playback and recording for containers\n- Enable JIT for Linux and macOS containers through SwipDebug\n- Keep containers running in the background by default\n- Expand the `swipterm` CLI with file, system, and terminal commands, host program execution, and a host `swipterm` command on jailbroken devices",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.0/Swipterm.ipa",
+      "size": 51622149,
       "versions": [
-        {
-          "version": "0.2.1",
-          "date": "2026-12-26T16:54:00Z",
-          "localizedDescription": "- Remove the multicast entitlement from the sideloaded IPA",
-          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.1/Swipterm.ipa",
-          "size": 51620183
-        },
         {
           "version": "0.2.0",
           "date": "2026-12-26T15:33:30Z",
@@ -6941,12 +6934,26 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "bf0e453a01787711d4c372199215a7b7ce277265",
-      "versionDate": "2026-12-26T23:07:56Z",
+      "version": "ec52cc8aa9147cbd3b4a7ce8bd9c42e59711cb43",
+      "versionDate": "2026-12-26T23:47:53Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-bf0e453a01787711d4c372199215a7b7ce277265-c38bc0a02294.ipa",
-      "size": 5455624,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-ec52cc8aa9147cbd3b4a7ce8bd9c42e59711cb43-e79f1ef0cc4d.ipa",
+      "size": 5457560,
       "versions": [
+        {
+          "version": "ec52cc8aa9147cbd3b4a7ce8bd9c42e59711cb43",
+          "date": "2026-12-26T23:47:53Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-ec52cc8aa9147cbd3b4a7ce8bd9c42e59711cb43-e79f1ef0cc4d.ipa",
+          "size": 5457560
+        },
+        {
+          "version": "8cdb054e8e85baac63ad4e53838f6b2311ef2b37",
+          "date": "2026-12-26T23:30:07Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8cdb054e8e85baac63ad4e53838f6b2311ef2b37-0a6a496134ca.ipa",
+          "size": 5456346
+        },
         {
           "version": "bf0e453a01787711d4c372199215a7b7ce277265",
           "date": "2026-12-26T23:07:56Z",
@@ -7002,20 +7009,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-73cb36afff05967a8b7bccb0f356802e3f39c270-f2dc695a6264.ipa",
           "size": 5450005
-        },
-        {
-          "version": "799f8be486b3393915cc913342f753f44eadc0d5",
-          "date": "2026-12-26T20:17:40Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-799f8be486b3393915cc913342f753f44eadc0d5-0183e1e6693e.ipa",
-          "size": 5448985
-        },
-        {
-          "version": "6df6179ea0f0e58fa87b9dc709ef31937f7a024b",
-          "date": "2026-12-26T20:02:33Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6df6179ea0f0e58fa87b9dc709ef31937f7a024b-be6a4642f291.ipa",
-          "size": 5446800
         }
       ]
     },
