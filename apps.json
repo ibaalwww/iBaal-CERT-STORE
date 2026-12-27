@@ -5492,18 +5492,18 @@
       "localizedDescription": "An app launcher that runs iOS apps without actually installing them. This build of LiveContainer comes with a built-in SideStore for refreshing your apps.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/LiveContainer+SideStore/icon.webp",
       "tintColor": "#0784FC",
-      "version": "3.8.16",
-      "versionDate": "2026-12-18T16:09:00Z",
-      "versionDescription": "**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+      "version": "3.8.18",
+      "versionDate": "2026-12-27T12:37:23Z",
+      "versionDescription": "**Commit:** [9f1b58f4fdba7618a0878f3bd956b2c5c3b92d7c](https://github.com/LiveContainer/LiveContainer/commit/9f1b58f4fdba7618a0878f3bd956b2c5c3b92d7c)\n**Message:** Sign tweak when added\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52109176521/attempts/1).",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-      "size": 22029601,
+      "size": 22044530,
       "versions": [
         {
-          "version": "3.8.16",
-          "date": "2026-12-18T16:09:00Z",
-          "localizedDescription": "**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+          "version": "3.8.18",
+          "date": "2026-12-27T12:37:23Z",
+          "localizedDescription": "**Commit:** [9f1b58f4fdba7618a0878f3bd956b2c5c3b92d7c](https://github.com/LiveContainer/LiveContainer/commit/9f1b58f4fdba7618a0878f3bd956b2c5c3b92d7c)\n**Message:** Sign tweak when added\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52109176521/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22029601
+          "size": 22044530
         }
       ]
     },
@@ -5745,18 +5745,18 @@
       "localizedDescription": "MoviePilot 的 iOS 客户端，使用系统原生导航、搜索与快捷面板，业务页面、弹窗和插件界面复用 MoviePilot-Frontend，支持 iOS 26+ 的 Liquid Glass、侧滑返回、卡片长按菜单与前后台恢复。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "tintColor": "#8844F6",
-      "version": "2.2.0",
-      "versionDate": "2026-12-26T08:22:48Z",
-      "versionDescription": "MoviePilot **2.2.0** 正式发布 **Apple TV（tvOS）、Android TV 与鸿蒙智慧屏（HarmonyOS NEXT TV）三大电视端独立全原生客户端**，同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 手机/平板客户端。\n\n### 本次更新\n\n- 修复 Android 电视在显示表面就绪前起播导致的黑屏，改善软解设备的画面输出。三端电视均可在设置里切换自动解码和强制软解。\n- Android 手机和电视在拖动进度后如持续大量丢帧，会自动减轻画面渲染负载，保留精确定位和原有音轨。\n- 修复媒体库搜索和部分来源的详情跳转，补充最近搜索、电视合集与订阅入口。\n- 调整浅色模式对比度、移动端悬浮控件和电视遥控器焦点，修复智慧屏订阅操作及扫码配对地址。\n\n### 本版本核心亮点\n\n- **三大电视端全原生客户端齐发（Apple TV / Android TV / 鸿蒙智慧屏）**：\n  - **统一客厅影院设计语言**：全系采用暗夜光学液态玻璃胶囊顶栏、官方同源 BrandMark 标识、100% 全出血实时羽化海报动态背景与无边框 6 列海报墙；聚焦客厅观影体验，完整提供影院首页（继续观看 / 最近入库 / 我的收藏 / 正在追剧）、媒体库海报墙、剧集 / 单季 / 单集三层详情与「你可能喜欢」关联推荐、精简订阅（零内嵌按钮卡片，遥控点击弹出居中玻璃操作浮层，支持添加/取消订阅）与 30 天追剧日历、1:1 专辑封面音乐中心与全屏 LRC 同步歌词、全局搜索，以及成员与极简电视设置，剔除所有复杂后端管理项。\n  - **Apple TV（tvOS）**：独立 `MoviePilotTV` Target，内置 AetherEngine 7.83.1 4K 播放（直连路由探测、章节打点、弹幕叠加、Info Shelf 与片尾连播）、Bonjour 局域网发现与 `MoviePilotTVTopShelf` 桌面推荐扩展。\n  - **Android TV**：独立 Leanback 模块（`com.moviepilot.app.tv`，可与手机版并行安装），内置 D-Pad 焦点弹簧缩放、NSD 局域网自动发现与 MPV 4K 硬件解码/弹幕播放；同时彻底精简移除 Android 手机端内原有的 TV 专用适配代码，让手机与大屏职责清晰分离。\n  - **HarmonyOS NEXT 智慧屏**：独立 `tv_entry` 模块（`deviceTypes: [\"tv\"]`），内置原生 `QRCode` 局域网免密配对、方向键焦点导航和全屏歌词播控，视频播放与手机共用 IJK 引擎。\n- **三端手机 App 统一扫一扫免密授权三大电视端**：iOS / iPadOS、Android 与 HarmonyOS NEXT 均在「更多 → 账号安全 → 连接电视端」（或设置中心入口）提供统一原生扫码配对入口，兼容 Apple TV、Android TV 与鸿蒙智慧屏。仅接受同一局域网配对端点，并在确认卡片核对电视地址、6 位屏幕配对码与当前账号后才发起无重定向一次性令牌授权；同时保留系统相机网页配对兜底与家庭多成员切换。\n- **HarmonyOS NEXT 平板与折叠屏全形态适配及沉浸光感升级**：入口包正式声明支持手机、折叠屏与平板（`deviceTypes: [\"phone\", \"tablet\"]`、`fullscreen / split / floating` 多窗），完整接入折合/展开/三折叠状态与物理折痕避让，实现外屏 4+1 底栏与内屏/平板侧栏零状态丢失无缝切换、半折叠横屏「悬停观影 / 悬停音乐」分屏播控；全面适配 HarmonyOS 7（API 26）官方 `ImmersiveMaterial`（应用级开关 + 全量半模态弹窗沉浸材质 + 沉浸软键盘）及硬件光学毛玻璃与 `hdsEffect.pointLight` 动态受光，并在「主题与外观」提供「沉浸动态光感」开关。\n- **支持跨渠道 AI 助手会话延续**：移动端支持直接继续在其他渠道发起的 AI 智能助手会话，修复 Android 切回会话等待停止确认时误报新消息的问题。\n- **Apple 生态目录统一重构**：将原 `ios/` 顶层目录整合为 `apple/`，统一承接 iOS、iPadOS、WidgetKit、Apple TV 与 Top Shelf 共享原生工程与核心库。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.0` | `MoviePilot-2.2.0-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.0` | `MoviePilot-2.2.0-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.0` | `MoviePilot-2.2.0-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 10+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.0` | `MoviePilot-2.2.0-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.0` | `MoviePilot-2.2.0-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `53`（Android 版本代码 `2020053`，HarmonyOS 版本代码 `2020053`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[8bf658cd29cb927c357485a0b5c112cfd1b82d4c](https://github.com/jxxghp/MoviePilot-App/commit/8bf658cd29cb927c357485a0b5c112cfd1b82d4c)。",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-legacy-unsigned.ipa",
-      "size": 31295845,
+      "version": "2.2.1",
+      "versionDate": "2026-12-27T11:46:45Z",
+      "versionDescription": "MoviePilot **2.2.1** 更新手机、平板和电视内置播放器。已有外部媒体服务器可以继续使用。\n\n### 本次更新\n\n- **播放与追剧**。多版本影片可按设备能力选版或手动切换。音轨和字幕偏好跟随账号，切集时按语言和用途重新匹配。电视端改进遥控器焦点、章节预览、跳过片段和播放诊断。\n- **Android 手机、平板和电视**。修正快速拖动后落点偏移、系统进度滞后和部分片源播放卡顿。硬解失败时可回退软解。增加双字幕、音频延迟、帧率匹配与可选 HDMI 直通，遇到无声时可切回 PCM。32 位电视盒子请选 Android TV 通用包。\n- **未加密蓝光原盘**。Android 和鸿蒙可操作支持的 HDMV 菜单。Apple 可从标题和章节列表进入正片或花絮。修复切回正片时的断点与部分原盘的章节定位问题。\n- **Apple TV、iPhone 和 iPad**。标准版增强杜比视界和多声道处理，实际输出取决于片源、系统及音响设备。Apple TV 补齐 Top Shelf 扩展配置、宽幅图片和高分辨率图标。\n- **鸿蒙手机、平板和智慧屏**。支持远程 ISO 多标题选择，改进双字幕、字幕偏移、跨季连播和同源播放。\n- **MoviePilot 自有媒体库**。断网后可在恢复连接时补报进度，避免旧设备覆盖新断点。配合支持这些功能的 V3 后端，可按分组归并跨库版本，按成员限制观看分级，并按需选择自适应清晰度或字幕烧录版本。\n\n### 可选的自有媒体库\n\n配合含本地库功能的 [MoviePilot V3 后端](https://github.com/jxxghp/MoviePilot/blob/v3/docs/local-media-library.md)，管理员可为家庭成员分配目录。支持按成员续播、同片多版本、本地 NFO 和外挂字幕。配置 FFmpeg 后可按需预览，单独开启转换后可以选择兼容版本。现有后端升级 App 后不会自动扫描目录或开启转换。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.1` | `MoviePilot-2.2.1-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.1` | `MoviePilot-2.2.1-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.1` | `MoviePilot-2.2.1-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.1` | `MoviePilot-2.2.1-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.1` | `MoviePilot-2.2.1-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.1` | `MoviePilot-2.2.1-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 10+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.1` | `MoviePilot-2.2.1-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.1` | `MoviePilot-2.2.1-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.1` | `MoviePilot-2.2.1-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `54`（Android 版本代码 `2020154`，HarmonyOS 版本代码 `2020154`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[bc3c0e39e5e9aa668d8e267c27a877d119dc6ffa](https://github.com/jxxghp/MoviePilot-App/commit/bc3c0e39e5e9aa668d8e267c27a877d119dc6ffa)。",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-ios-legacy-unsigned.ipa",
+      "size": 31449513,
       "versions": [
         {
-          "version": "2.2.0",
-          "date": "2026-12-26T08:22:48Z",
-          "localizedDescription": "MoviePilot **2.2.0** 正式发布 **Apple TV（tvOS）、Android TV 与鸿蒙智慧屏（HarmonyOS NEXT TV）三大电视端独立全原生客户端**，同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 手机/平板客户端。\n\n### 本次更新\n\n- 修复 Android 电视在显示表面就绪前起播导致的黑屏，改善软解设备的画面输出。三端电视均可在设置里切换自动解码和强制软解。\n- Android 手机和电视在拖动进度后如持续大量丢帧，会自动减轻画面渲染负载，保留精确定位和原有音轨。\n- 修复媒体库搜索和部分来源的详情跳转，补充最近搜索、电视合集与订阅入口。\n- 调整浅色模式对比度、移动端悬浮控件和电视遥控器焦点，修复智慧屏订阅操作及扫码配对地址。\n\n### 本版本核心亮点\n\n- **三大电视端全原生客户端齐发（Apple TV / Android TV / 鸿蒙智慧屏）**：\n  - **统一客厅影院设计语言**：全系采用暗夜光学液态玻璃胶囊顶栏、官方同源 BrandMark 标识、100% 全出血实时羽化海报动态背景与无边框 6 列海报墙；聚焦客厅观影体验，完整提供影院首页（继续观看 / 最近入库 / 我的收藏 / 正在追剧）、媒体库海报墙、剧集 / 单季 / 单集三层详情与「你可能喜欢」关联推荐、精简订阅（零内嵌按钮卡片，遥控点击弹出居中玻璃操作浮层，支持添加/取消订阅）与 30 天追剧日历、1:1 专辑封面音乐中心与全屏 LRC 同步歌词、全局搜索，以及成员与极简电视设置，剔除所有复杂后端管理项。\n  - **Apple TV（tvOS）**：独立 `MoviePilotTV` Target，内置 AetherEngine 7.83.1 4K 播放（直连路由探测、章节打点、弹幕叠加、Info Shelf 与片尾连播）、Bonjour 局域网发现与 `MoviePilotTVTopShelf` 桌面推荐扩展。\n  - **Android TV**：独立 Leanback 模块（`com.moviepilot.app.tv`，可与手机版并行安装），内置 D-Pad 焦点弹簧缩放、NSD 局域网自动发现与 MPV 4K 硬件解码/弹幕播放；同时彻底精简移除 Android 手机端内原有的 TV 专用适配代码，让手机与大屏职责清晰分离。\n  - **HarmonyOS NEXT 智慧屏**：独立 `tv_entry` 模块（`deviceTypes: [\"tv\"]`），内置原生 `QRCode` 局域网免密配对、方向键焦点导航和全屏歌词播控，视频播放与手机共用 IJK 引擎。\n- **三端手机 App 统一扫一扫免密授权三大电视端**：iOS / iPadOS、Android 与 HarmonyOS NEXT 均在「更多 → 账号安全 → 连接电视端」（或设置中心入口）提供统一原生扫码配对入口，兼容 Apple TV、Android TV 与鸿蒙智慧屏。仅接受同一局域网配对端点，并在确认卡片核对电视地址、6 位屏幕配对码与当前账号后才发起无重定向一次性令牌授权；同时保留系统相机网页配对兜底与家庭多成员切换。\n- **HarmonyOS NEXT 平板与折叠屏全形态适配及沉浸光感升级**：入口包正式声明支持手机、折叠屏与平板（`deviceTypes: [\"phone\", \"tablet\"]`、`fullscreen / split / floating` 多窗），完整接入折合/展开/三折叠状态与物理折痕避让，实现外屏 4+1 底栏与内屏/平板侧栏零状态丢失无缝切换、半折叠横屏「悬停观影 / 悬停音乐」分屏播控；全面适配 HarmonyOS 7（API 26）官方 `ImmersiveMaterial`（应用级开关 + 全量半模态弹窗沉浸材质 + 沉浸软键盘）及硬件光学毛玻璃与 `hdsEffect.pointLight` 动态受光，并在「主题与外观」提供「沉浸动态光感」开关。\n- **支持跨渠道 AI 助手会话延续**：移动端支持直接继续在其他渠道发起的 AI 智能助手会话，修复 Android 切回会话等待停止确认时误报新消息的问题。\n- **Apple 生态目录统一重构**：将原 `ios/` 顶层目录整合为 `apple/`，统一承接 iOS、iPadOS、WidgetKit、Apple TV 与 Top Shelf 共享原生工程与核心库。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.0` | `MoviePilot-2.2.0-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.0` | `MoviePilot-2.2.0-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.0` | `MoviePilot-2.2.0-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 10+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.0` | `MoviePilot-2.2.0-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.0` | `MoviePilot-2.2.0-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `53`（Android 版本代码 `2020053`，HarmonyOS 版本代码 `2020053`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[8bf658cd29cb927c357485a0b5c112cfd1b82d4c](https://github.com/jxxghp/MoviePilot-App/commit/8bf658cd29cb927c357485a0b5c112cfd1b82d4c)。",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-legacy-unsigned.ipa",
-          "size": 31295845
+          "version": "2.2.1",
+          "date": "2026-12-27T11:46:45Z",
+          "localizedDescription": "MoviePilot **2.2.1** 更新手机、平板和电视内置播放器。已有外部媒体服务器可以继续使用。\n\n### 本次更新\n\n- **播放与追剧**。多版本影片可按设备能力选版或手动切换。音轨和字幕偏好跟随账号，切集时按语言和用途重新匹配。电视端改进遥控器焦点、章节预览、跳过片段和播放诊断。\n- **Android 手机、平板和电视**。修正快速拖动后落点偏移、系统进度滞后和部分片源播放卡顿。硬解失败时可回退软解。增加双字幕、音频延迟、帧率匹配与可选 HDMI 直通，遇到无声时可切回 PCM。32 位电视盒子请选 Android TV 通用包。\n- **未加密蓝光原盘**。Android 和鸿蒙可操作支持的 HDMV 菜单。Apple 可从标题和章节列表进入正片或花絮。修复切回正片时的断点与部分原盘的章节定位问题。\n- **Apple TV、iPhone 和 iPad**。标准版增强杜比视界和多声道处理，实际输出取决于片源、系统及音响设备。Apple TV 补齐 Top Shelf 扩展配置、宽幅图片和高分辨率图标。\n- **鸿蒙手机、平板和智慧屏**。支持远程 ISO 多标题选择，改进双字幕、字幕偏移、跨季连播和同源播放。\n- **MoviePilot 自有媒体库**。断网后可在恢复连接时补报进度，避免旧设备覆盖新断点。配合支持这些功能的 V3 后端，可按分组归并跨库版本，按成员限制观看分级，并按需选择自适应清晰度或字幕烧录版本。\n\n### 可选的自有媒体库\n\n配合含本地库功能的 [MoviePilot V3 后端](https://github.com/jxxghp/MoviePilot/blob/v3/docs/local-media-library.md)，管理员可为家庭成员分配目录。支持按成员续播、同片多版本、本地 NFO 和外挂字幕。配置 FFmpeg 后可按需预览，单独开启转换后可以选择兼容版本。现有后端升级 App 后不会自动扫描目录或开启转换。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.1` | `MoviePilot-2.2.1-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.1` | `MoviePilot-2.2.1-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.1` | `MoviePilot-2.2.1-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.1` | `MoviePilot-2.2.1-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.1` | `MoviePilot-2.2.1-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.1` | `MoviePilot-2.2.1-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 10+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.1` | `MoviePilot-2.2.1-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.1` | `MoviePilot-2.2.1-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.1` | `MoviePilot-2.2.1-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `54`（Android 版本代码 `2020154`，HarmonyOS 版本代码 `2020154`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[bc3c0e39e5e9aa668d8e267c27a877d119dc6ffa](https://github.com/jxxghp/MoviePilot-App/commit/bc3c0e39e5e9aa668d8e267c27a877d119dc6ffa)。",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-ios-legacy-unsigned.ipa",
+          "size": 31449513
         }
       ]
     },
@@ -6964,12 +6964,33 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "d61531f64802d310e2e4424a15559c75371d3899",
-      "versionDate": "2026-12-27T12:21:27Z",
+      "version": "f5b6e092d357ab04688b8438ccfefa59482bcd09",
+      "versionDate": "2026-12-27T12:49:54Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d61531f64802d310e2e4424a15559c75371d3899-8729a81b702f.ipa",
-      "size": 5523061,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f5b6e092d357ab04688b8438ccfefa59482bcd09-f26f7a545ac9.ipa",
+      "size": 5392405,
       "versions": [
+        {
+          "version": "f5b6e092d357ab04688b8438ccfefa59482bcd09",
+          "date": "2026-12-27T12:49:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f5b6e092d357ab04688b8438ccfefa59482bcd09-f26f7a545ac9.ipa",
+          "size": 5392405
+        },
+        {
+          "version": "a7ece02c8cc541463834102dcf02df7cec522e2d",
+          "date": "2026-12-27T12:40:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a7ece02c8cc541463834102dcf02df7cec522e2d-d8a2f11dd1c1.ipa",
+          "size": 5523001
+        },
+        {
+          "version": "291fc14df2e4d580c420e8a525a9bab23ee8dca7",
+          "date": "2026-12-27T12:34:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-291fc14df2e4d580c420e8a525a9bab23ee8dca7-09b62f5ef132.ipa",
+          "size": 5523000
+        },
         {
           "version": "d61531f64802d310e2e4424a15559c75371d3899",
           "date": "2026-12-27T12:21:27Z",
@@ -7018,27 +7039,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-90c9f88f39ba65e27e6750eec0728d1a2eb9f6c4-ad3951ce57bf.ipa",
           "size": 5523035
-        },
-        {
-          "version": "0d6d470bb8170f98bc054ea44d977284df25fb9a",
-          "date": "2026-12-27T11:08:31Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-0d6d470bb8170f98bc054ea44d977284df25fb9a-8afbf4dc4d37.ipa",
-          "size": 5522990
-        },
-        {
-          "version": "8c15d67bb9766dc49d6333436c1f2147dea1a149",
-          "date": "2026-12-27T10:57:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8c15d67bb9766dc49d6333436c1f2147dea1a149-427a9d45c348.ipa",
-          "size": 5522988
-        },
-        {
-          "version": "43fb875fe2a38c9ff6d94c49539089620ee7bedb",
-          "date": "2026-12-27T10:33:42Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-43fb875fe2a38c9ff6d94c49539089620ee7bedb-cf2df45a7790.ipa",
-          "size": 5522647
         }
       ]
     },
@@ -9778,12 +9778,19 @@
       "localizedDescription": "ARMSX3 by ARMSX2",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.armsx3.ARMSX3-3b24dd12022d.png",
       "tintColor": "#007AFF",
-      "version": "6e2d86b9efcfe60fbea345ced7c42441883f01c8",
-      "versionDate": "2026-12-11T15:25:00Z",
+      "version": "6247d87da42bbc2d2eb79dd858d81e551c9e45e7",
+      "versionDate": "2026-12-27T11:59:18Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-6e2d86b9efcfe60fbea345ced7c42441883f01c8-7847b415eb72.ipa",
-      "size": 47324453,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-6247d87da42bbc2d2eb79dd858d81e551c9e45e7-2f317a7dd8c5.ipa",
+      "size": 47548330,
       "versions": [
+        {
+          "version": "6247d87da42bbc2d2eb79dd858d81e551c9e45e7",
+          "date": "2026-12-27T11:59:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-6247d87da42bbc2d2eb79dd858d81e551c9e45e7-2f317a7dd8c5.ipa",
+          "size": 47548330
+        },
         {
           "version": "6e2d86b9efcfe60fbea345ced7c42441883f01c8",
           "date": "2026-12-11T15:25:00Z",
@@ -9846,13 +9853,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-2321631ae361135a926995c890c4ffd436e5fec2-1e499727a9da.ipa",
           "size": 47260718
-        },
-        {
-          "version": "96a31084ba8ab58ba004a9dd66406fcdc57d3ac4",
-          "date": "2026-12-05T12:40:41Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-96a31084ba8ab58ba004a9dd66406fcdc57d3ac4-672ff73a23c1.ipa",
-          "size": 47259807
         }
       ]
     },
@@ -25982,6 +25982,234 @@
           "localizedDescription": "v17.36.4 (5.3.11): The changelog can be found at\nhttps://github.com/qnblackcat/CercubePlus/releases/latest",
           "downloadURL": "https://github.com/qnblackcat/CercubePlus/releases/download/v17.36.4-5.3.11/CercubePlus_17.36.4_5.3.11.ipa",
           "size": 101187584
+        }
+      ]
+    },
+    {
+      "name": "PostBox",
+      "bundleIdentifier": "com.simplycode.PostBox",
+      "developerName": "PostBox Team",
+      "subtitle": "The latest jailbreak news at your fingertips",
+      "localizedDescription": "• A pool of feeds. Enjoy a lively feed of various sources to always stay connected with the jailbreak scene. Sources are updated frequently so you don't miss out!\n\n• Powered externally. PostBox enables support for third-party jailbreak sources such as r/jailbreak and iDownloadBlog. More content will be coming soon in the future.\n\n• Repositories are libraries of packages. PostBox contains over 200 repos for centralization and provides a system for efficient repo finding. You can now effortlessly look for information that will previously require painstaking work.\n\n• Intuitive design. Buttons with different contrast prompts users for interaction. Animations, haptics and color changes enable engaging feedback when selected.\n\n• Review packages. The ability to review packages creates new opportunities for users and developers alike. Any package can be reviewed regardless of repository or depiction differences.",
+      "iconURL": "https://static.appdb.to/images/cydia-102005202-icon-1661962646.png",
+      "tintColor": "b3b3b3",
+      "version": "0.8.1",
+      "versionDate": "2023-05-14",
+      "versionDescription": "• Added PostBox v0.8.1",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/PostBox.v0.8.1.ipa",
+      "size": 8474074,
+      "versions": [
+        {
+          "version": "0.8.1",
+          "date": "2023-05-14",
+          "localizedDescription": "• Added PostBox v0.8.1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/PostBox.v0.8.1.ipa",
+          "size": 8080000
+        }
+      ]
+    },
+    {
+      "name": "emuThreeDS",
+      "bundleIdentifier": "com.antique.emuThreeDS",
+      "developerName": "Antique",
+      "subtitle": "A Nintendo 3DS emulator for IOS",
+      "localizedDescription": "Nintendo 3DS emulator for Apple devices based on Citra.",
+      "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/5wBkakf.png",
+      "tintColor": "acaea8",
+      "version": "1.0.5.2",
+      "versionDate": "2023-05-13",
+      "versionDescription": "Added:\n\n• Emulation menu to the in-game options button.\n• Pause and resume emulation option to the Emulation menu.\n• Preload textures by default to improve performance.\n• Portrait touch and drag support.\nReimplemented landscape mode for testing (screens will not be side-by-side yet).\n\nChanged:\n\n• Layout of the emulation to display below the status bar.\n• Increased priority of the emulation thread to squeeze out more performance.\n\nFixed:\n\n• Issue where the status bar would display black text on a black background.",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/emuThreeDS.v1.0.5.2.ipa",
+      "size": 31732972,
+      "versions": [
+        {
+          "version": "1.0.5.2",
+          "date": "2023-05-13",
+          "localizedDescription": "Added:\n\n• Emulation menu to the in-game options button.\n• Pause and resume emulation option to the Emulation menu.\n• Preload textures by default to improve performance.\n• Portrait touch and drag support.\nReimplemented landscape mode for testing (screens will not be side-by-side yet).\n\nChanged:\n\n• Layout of the emulation to display below the status bar.\n• Increased priority of the emulation thread to squeeze out more performance.\n\nFixed:\n\n• Issue where the status bar would display black text on a black background.",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/emuThreeDS.v1.0.5.2.ipa",
+          "size": 30300000
+        }
+      ]
+    },
+    {
+      "name": "Scarlet",
+      "bundleIdentifier": "com.DebianArch.ScarletPersonalXYZZZ",
+      "developerName": "DebianArch",
+      "subtitle": "Get more than an app store. Get Scarlet.",
+      "localizedDescription": "NOTE: The developer does not change the version (1.0), so if you see new features online or if the app stops working, uninstall and reinstall the app. The download link on AltStore is from the official website so what you download here will always be the latest.\n\nAlso, getting scarlet from AltStore means that you will never lose the app if you keep refreshing - downloading it from the official website will likely result in the certificate being revoked and you have to wait for it to be resigned.\n\n\nWhy Us?\n\nScarlet offers a new community for developers to submit their paid apps, allowing users to seamlessly protect themselves from revokes. Our goal getting into Scarlet is to give everybody access to a store that doesn't tell people to do the workarounds. Instead, we created an app with every user in mind to bring a smooth experience.\n\n\nTrue repo system\n\nScarlet offers the first ever true repo system for all users.\nWhat is a true repo system ? - Our repo system supports jailbreak repos and jailed users can make use of some features added to the side.\nThese include 1. Force install jailbroken apps while jailed\n2. Automatically/Manually injects the tweak into the app it's meant for(no jailbreak required)\n\nWe include native repos specifically designed for Scarlet. Developers have the ability to choose a dylibs/debs to inject into the specificed app.\n \n\nMade by Pros\n\nScarlet's GUI was designed by Xeviks.\nHe has brought color, vibrancy, movement, and modernity - yet keeping the look simplistic.\nDebianArch is the solo-dev of the Scarlet app and is bringing innovative features to reshape the community that was left unchanged.",
+      "iconURL": "https://pbs.twimg.com/profile_images/1367920028813787144/cwvAQV9f_400x400.jpg",
+      "tintColor": "8d2229",
+      "version": "1.0",
+      "versionDate": "2023-04-24",
+      "versionDescription": "• Added Ability to import/Export app backups.\n• Added ability to modify IPA (Add/Remove Tweaks etc.)",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/ScarletAlpha.ipa",
+      "size": 15515487,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2023-04-24",
+          "localizedDescription": "• Added Ability to import/Export app backups.\n• Added ability to modify IPA (Add/Remove Tweaks etc.)",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/ScarletAlpha.ipa",
+          "size": 15515487
+        }
+      ]
+    },
+    {
+      "name": "Odyssey",
+      "bundleIdentifier": "org.coolstar.odyssey",
+      "developerName": "Odyssey Team",
+      "subtitle": "A new jailbreak for a new era.",
+      "localizedDescription": "Supporting iOS Versions: 13.0 - 13.7.\n\nOdyssey is the first jailbreak to be written almost entirely in Swift. Completely open source and welcomes community contributions and pull requests, as a tribute to the dearly departed s0uthwes and his continued optimism and faith in the project. Comes with the open source Procursus bootstrap, designed from the ground up with openness and compatiblity in mind. Along with a new tweak injection platform, libhooker.",
+      "iconURL": "https://theodyssey.dev/assets/images/icon.png",
+      "tintColor": "9766a7",
+      "version": "1.4.3",
+      "versionDate": "2023-04-03",
+      "versionDescription": "• Updated Sileo to 2.3-1",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Odyssey.Jailbreak.v1.4.3.ipa",
+      "size": 27204395,
+      "versions": [
+        {
+          "version": "1.4.3",
+          "date": "2023-04-03",
+          "localizedDescription": "• Update Sileo to 2.3-1",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Odyssey.Jailbreak.v1.4.3.ipa",
+          "size": 27200000
+        }
+      ]
+    },
+    {
+      "name": "Taurine",
+      "bundleIdentifier": "org.coolstar.taurine",
+      "developerName": "Odyssey Team",
+      "subtitle": "Time to get amped.",
+      "localizedDescription": "Taurine is an iOS 14.0-14.8.1 jailbreak, utilizing Procursus and Libhooker.",
+      "iconURL": "https://taurine.app/assets/images/icon.png",
+      "tintColor": "9e3a47",
+      "version": "1.1.7-3",
+      "versionDate": "2023-09-23",
+      "versionDescription": "• Fix kfd change being implemented incorrectly",
+      "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
+      "size": 32244737,
+      "versions": [
+        {
+          "version": "1.1.7-3",
+          "date": "2023-09-23",
+          "localizedDescription": "• Fix kfd change being implemented incorrectly",
+          "downloadURL": "https://github.com/Odyssey-Team/Taurine/releases/download/1.1.7-3/Taurine.1.1.7-3.ipa",
+          "size": 30838370
+        },
+        {
+          "version": "1.1.6",
+          "date": "2022-07-17",
+          "localizedDescription": "• Backports DER entitlement fixes from Taurine15\n• Backports codesignature fixes from Taurine15\n• Backports various other fixes from Taurine15",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Taurine.Jailbreak.v1.1.6.ipa",
+          "size": 31938370
+        }
+      ]
+    },
+    {
+      "name": "Atrasis",
+      "bundleIdentifier": "com.atrasis.original",
+      "developerName": "Atrasis Team",
+      "subtitle": "A modded Clash of Clans server!",
+      "localizedDescription": "This is a modded Clash of Clans private server. You have unlimited gems, elixir and gold. Write /help in the Global Chat for comands.\n\nNOTE: IF THE APP REQUIRES AN UPDATE, REINSTALL FROM THIS LINK AS THE DOWNLOAD URL IS ALWAYS THE LATEST AND I DO NOT MANUALLY CHANGE IT.\n\nTO KEEP YOUR PROGRESS, MAKE AN ATRASIS ID, ITS DONE THE SAME AS IF YOU ARE MAKING A SUPERCELL ID, AND SIGN IN AFTER REINSTALLING\n\n\nPlease keep in mind that this mod is not affiliated with, endorsed, sponsored, or specifically approved by Supercell and Supercell is not responsible for it.\n\nModded by Ksyrex. His Telegram group➡️ https://t.me/+wwYy4wEMS1gwMTAy",
+      "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/WfWpKOF.png",
+      "tintColor": "9e6193",
+      "version": "18.400.8",
+      "versionDate": "2026-08-06",
+      "versionDescription": "• Link now only installs latest version.",
+      "downloadURL": "https://atrasisclash.net/server-original-ios-download-ipa.php",
+      "size": 506956293,
+      "versions": [
+        {
+          "version": "18.400.8",
+          "date": "2026-08-06",
+          "localizedDescription": "• Link now only installs latest version.",
+          "downloadURL": "https://atrasisclash.net/server-original-ios-download-ipa.php",
+          "size": 506956293
+        }
+      ]
+    },
+    {
+      "name": "Null's Royale",
+      "bundleIdentifier": "nt.nr.ios",
+      "developerName": "Null",
+      "subtitle": "A modded Clash Royale server!",
+      "localizedDescription": "Looking for free gems, gold and resources on Clash Royale? Null's Royale can make it happen for you.\n\n• Unlock all cards - You can get all cards in Clash Royale for free now, including custom cards in challenges.\n\n• Unlimited resources -  No more worries about using up all the gems and gold in Clash Royale. You can get unlimited amount of these resources now.\n\n• Battle withe real players - Have fun competing with real players online in pvp mode with stable network.",
+      "iconURL": "https://external-content.duckduckgo.com/iu/?u=https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/ZDQVF7n.jpeg",
+      "tintColor": "092949",
+      "version": "4.88.4",
+      "versionDate": "2024-05-10",
+      "versionDescription": "• Updated Clash Royale to v4.88.4",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.v4.88.4.Nulls.ipa",
+      "size": 345169728,
+      "versions": [
+        {
+          "version": "4.88.4",
+          "date": "2024-05-10",
+          "localizedDescription": "• Updated Clash Royale to v4.88.4",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.v4.88.4.Nulls.ipa",
+          "size": 329000000
+        },
+        {
+          "version": "3.3186.7",
+          "date": "2023-05-11",
+          "localizedDescription": "• Updated Clash Royale to v3.3186.7",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.Null.s.v3.3186.7.ipa",
+          "size": 234000000
+        },
+        {
+          "version": "3.3074.6",
+          "date": "2023-04-06",
+          "localizedDescription": "• Updated Clash Royale to v3.3074.6",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Clash.Royale.v3.3074.6.ipa",
+          "size": 160000000
+        }
+      ]
+    },
+    {
+      "name": "Angry Birds Space",
+      "bundleIdentifier": "com.rovio.AngryBirdsSpace",
+      "developerName": "Rovio",
+      "subtitle": "Removed from the App Store!",
+      "localizedDescription": "The #1 mobile game of all time blasts off into space!\n\nPlay over 300 interstellar levels across 10 planets – including our very own Solar System!\n\nWhether it’s the icy orbs of Cold Cuts, the volcanic explosiveness of Red Planet, Utopia – a planet made entirely of junk food, or even our own Solar System, each episode offers intergalactic fun at every turn! And the low-gravity environment of space results in spectacular gameplay ranging from slow-motion puzzles to lightspeed destruction. With brand new birds, special abilities, and a whole galaxy to explore, the sky is no longer the limit!\n\n-----\n\n“Intergalactic phenomenon worth every penny” – AppCraver\n\n“Takes the fundamental physics-based flinging of the original and turns it on its head... It's satisfying, yet completely familiar, and is heaps of pig-smashing fun.” – Gamespot\n\n“Anyone burnt out on vanilla bird flinging will enjoy the game's out-of-this-world adventure.” -- IGN\n\n-----\n\n- Over 300 interstellar levels!\n- New playable characters!\n- Unique special abilities for each bird!\n- Zero-gravity space adventures!\n- Trick shots using planets’ gravity!\n- Hidden bonus levels!\n- Beautifully detailed backgrounds!\n- Daily Missions!\n\n-----\n\nJoin the global phenomenon as it goes galactic!\n\nBecome a fan of Angry Birds on Facebook:\nhttp://facebook.angrybirds.com\n\nFollow us on Twitter:\nhttp://twitter.angrybirds.com\n\nTerms of Use: https://www.rovio.com/terms-of-service\nPrivacy Policy: https://www.rovio.com/privacy\n\nThis application may require internet connectivity and subsequent data transfer charges may apply.\n\n\nImportant Message for Parents\n\nThis game may include:\n- Direct links to social networking websites that are intended for an audience over the age of 13.\n- Direct links to the internet that can take players away from the game with the potential to browse any web page.\n- Advertising of Rovio products and also products from select partners.\n- The option to make in-app purchases. The bill payer should always be consulted beforehand.",
+      "iconURL": "https://img.ipa4fun.com/63/2d/06/501968250-logo.webp",
+      "tintColor": "06253f",
+      "version": "2.2.13",
+      "versionDate": "2018-05-25",
+      "versionDescription": "• We addressed some minor issues in order to improve the user experience.",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Angry.Birds.Space.v2.2.13.ipa",
+      "size": 9,
+      "versions": [
+        {
+          "version": "2.2.13",
+          "date": "2018-05-25",
+          "localizedDescription": "• We addressed some minor issues in order to improve the user experience.",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Angry.Birds.Space.v2.2.13.ipa",
+          "size": 49900000
+        }
+      ]
+    },
+    {
+      "name": "Angry Birds Star Wars",
+      "bundleIdentifier": "com.rovio.angrybirdsstarwars",
+      "developerName": "Rovio",
+      "subtitle": "Removed from the App Store!",
+      "localizedDescription": "JOIN THE ANGRY BIRDS IN THEIR BIGGEST ADVENTURE YET!\n\nA long time ago in a galaxy far, far away... a group of desperate rebel birds faced off against a galactic menace: the Empire’s evil Pigtroopers!\n\nRebel birds, striking from a hidden base, have won their first victory against the evil Imperial Pigs. During the battle, Rebel spies managed to steal secret plans to the Empire’s ultimate weapon, the PIG STAR, and are racing to deliver the plans to the Rebel Birds. Now they need your help!\n\nJoin an epic adventure with the Angry Birds in the legendary Star Wars™ universe! Use the Force, wield your lightsaber, and blast away Pigtroopers on an intergalactic journey from the deserts of Tatooine to the depths of the Pig Star -- where you’ll face off against the terrifying Darth Vader, Dark Lord of the Pigs! Can you become a Jedi Master and restore freedom to the galaxy?\n\nTime to grab your lightsaber and join the adventure! May the birds be with you!\n\nHOURS AND HOURS OF ENGAGING GAMEPLAY - Explore more than 100 levels in iconic locations like Tatooine and the Pig Star. Can you dodge Imperial pigs, laser turrets, Tusken Raider pigs, and the dark side of the Force to get all three stars?\n\nNEW GAMEPLAY MECHANICS - Use lightsabers, Blasters and Jedi powers to wreak havoc on the Imperial Pigs!\n\nLEVEL UP YOUR BIRDS - Keep playing and level up your birds to improve their skills!\n\nSECRETS AND HIDDEN GOODIES - Can you unlock all the R2-D2 and C-3PO bonus levels?\n\nFREE UPDATES - This is only the beginning of the epic saga!\n\nTHE MIGHTY FALCON\nStuck on a tricky level? Earn stars and call the Mighty Falcon to rain down the destruction. New goals, achievements and gameplay!\n\nPATH OF THE JEDI\nThe ultimate training ground for a Young Jedi, this episode features 40 Dagobah Challenge Levels with Jedi Master Yoda! Master the Path of the Jedi to unlock the ultimate Lightsaber! Available as an in-app purchase, or by earning three stars on every level.\n\nFollow @angrybirds on Twitter\n\nWatch the videos, read the comics and submit fan art at angrybirds.com/starwars\n\nLike us at facebook.com/angrybirds and say hello!\n\nTerms of Use: https://www.rovio.com/terms-of-use\nPrivacy Policy: https://www.rovio.com/privacy\n\nThis application may require internet connectivity and subsequent data transfer charges may apply.\n\n\nImportant Message for Parents\n\nThis game may include:\n- Direct links to social networking websites that are intended for an audience over the age of 13.\n- Direct links to the internet that can take players away from the game with the potential to browse any web page.\n- Advertising of Rovio products and also products from select partners.\n- The option to make in-app purchases. The bill payer should always be consulted beforehand.",
+      "iconURL": "https://img.ipa4fun.com/56/fa/23/557138109-logo.webp",
+      "tintColor": "082448",
+      "version": "1.5.12",
+      "versionDate": "2018-05-25",
+      "versionDescription": "• We addressed some minor issues in order to improve the user experience.",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Angry.Birds.Star.Wars.v1.5.12.ipa",
+      "size": 9,
+      "versions": [
+        {
+          "version": "1.5.12",
+          "date": "2018-05-25",
+          "localizedDescription": "• We addressed some minor issues in order to improve the user experience.",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Angry.Birds.Star.Wars.v1.5.12.ipa",
+          "size": 58200000
         }
       ]
     },
