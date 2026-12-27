@@ -2416,12 +2416,19 @@
       "localizedDescription": "Bond Wi-Fi and Cellular into one download stream on iOS & Android — native libtorrent, USB-C export, and SHA-256 verification.",
       "iconURL": "https://avatars.githubusercontent.com/u/60593463?v=4",
       "tintColor": "#007AFF",
-      "version": "3.0.0",
-      "versionDate": "2026-12-25T11:46:08Z",
-      "versionDescription": "FlowDownload 3.0.0 (build 8) for iPhone and iPad requires iOS 17 or later.\r\n\r\n- Boost now shows estimated time remaining based on recent file progress. This update improves speed readings after retries and resumes, corrects progress percentages and the range map, and rounds torrent ETAs up to the displayed unit.\r\n- When you resume in Maximum Speed mode, Boost gives previously active cellular data a first request if the allowance permits and at least 4 MiB remain. The download card explains when cellular is idle.\r\n- Choose Maximum Speed, Balanced, or Data Saver to control how Boost uses cellular data.\r\n- Boost adjusts parallel downloads to changing connection speeds and can split slow ranges near the end of a transfer.\r\n- Interrupted ranges can resume from retained bytes after timeouts or lost connections.\r\n- Compatible downloads can use multiple sources and verify the completed file against a SHA-256 checksum.\r\n\r\nDownload **FlowDownload-v3.0.0.ipa** with [FlowDownload Installer](https:",
-      "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.0.0/FlowDownload-v3.0.0.ipa",
-      "size": 59923958,
+      "version": "3.2.0",
+      "versionDate": "2026-12-27T02:06:27Z",
+      "versionDescription": "FlowDownload 3.2.0 (Build 10) for iPhone and iPad requires iOS 17 or later.\n\n- Normal downloads use a background URLSession and a custom Live Activity with progress, speed and estimated time remaining when available.\n- Open Downloads or Files from the new Home Screen widgets.\n- Recover from dropped connections, timeouts and HTTP 429 rate limits with bounded retries. Normal downloads to custom folders need local storage before export.\n- Boost improves cellular recovery after resume. Boost and torrents keep the system progress card when continued processing is active, avoiding duplicate custom progress.\n\nDownload **FlowDownload-v3.2.0.ipa** and sign it with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or your preferred sideloading tool. The unsigned Full package uses four App IDs for the app, Share, Safari and FlowLive. Keep FlowLive for widgets and custom Live Activities. Older installer versions may list three IDs for Full. Share On",
+      "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.2.0/FlowDownload-v3.2.0.ipa",
+      "size": 13717977,
       "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-27T02:06:27Z",
+          "localizedDescription": "FlowDownload 3.2.0 (Build 10) for iPhone and iPad requires iOS 17 or later.\n\n- Normal downloads use a background URLSession and a custom Live Activity with progress, speed and estimated time remaining when available.\n- Open Downloads or Files from the new Home Screen widgets.\n- Recover from dropped connections, timeouts and HTTP 429 rate limits with bounded retries. Normal downloads to custom folders need local storage before export.\n- Boost improves cellular recovery after resume. Boost and torrents keep the system progress card when continued processing is active, avoiding duplicate custom progress.\n\nDownload **FlowDownload-v3.2.0.ipa** and sign it with [FlowDownload Installer](https://github.com/Muhammad-Favel/FlowDownload-Installer/releases/latest) or your preferred sideloading tool. The unsigned Full package uses four App IDs for the app, Share, Safari and FlowLive. Keep FlowLive for widgets and custom Live Activities. Older installer versions may list three IDs for Full. Share On",
+          "downloadURL": "https://github.com/Muhammad-Favel/FlowDownload-Releases/releases/download/v3.2.0/FlowDownload-v3.2.0.ipa",
+          "size": 13717977
+        },
         {
           "version": "3.0.0",
           "date": "2026-12-25T11:46:08Z",
@@ -6964,12 +6971,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "88aa82a5292c31d3930e85ed7cffc8d10caed908",
-      "versionDate": "2026-12-27T01:42:51Z",
+      "version": "4c9700e67fb5f73d0c08c5692aa31897761f6152",
+      "versionDate": "2026-12-27T01:56:54Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-88aa82a5292c31d3930e85ed7cffc8d10caed908-3cb724bf880a.ipa",
-      "size": 5474723,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4c9700e67fb5f73d0c08c5692aa31897761f6152-9d430e2dff54.ipa",
+      "size": 5476868,
       "versions": [
+        {
+          "version": "4c9700e67fb5f73d0c08c5692aa31897761f6152",
+          "date": "2026-12-27T01:56:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4c9700e67fb5f73d0c08c5692aa31897761f6152-9d430e2dff54.ipa",
+          "size": 5476868
+        },
         {
           "version": "88aa82a5292c31d3930e85ed7cffc8d10caed908",
           "date": "2026-12-27T01:42:51Z",
@@ -7032,13 +7046,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f64e6e061c32c54dec5fe95517bbbc91ad2740d1-63a9c336a89c.ipa",
           "size": 5454905
-        },
-        {
-          "version": "e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7",
-          "date": "2026-12-26T22:22:27Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7-b8cde9dad640.ipa",
-          "size": 5454116
         }
       ]
     },
