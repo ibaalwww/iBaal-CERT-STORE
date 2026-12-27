@@ -11219,12 +11219,19 @@
       "localizedDescription": "Ymir-iOS by JMillz269",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.jmillz269.ymir-f0589928f315.png",
       "tintColor": "#007AFF",
-      "version": "309e73a565d48fee5d7f5d21dec048bae459d291",
-      "versionDate": "2026-12-27T18:52:49Z",
+      "version": "52f5554d0774d28314fc00a0b0efb8dc59daa355",
+      "versionDate": "2026-12-27T21:45:11Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4a1a129c09874263ac2e03acc0269a61-309e73a565d48fee5d7f5d21dec048bae459d291-f781cc1bce2d.ipa",
-      "size": 10773926,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4a1a129c09874263ac2e03acc0269a61-52f5554d0774d28314fc00a0b0efb8dc59daa355-9dcf8f2df4e3.ipa",
+      "size": 10781358,
       "versions": [
+        {
+          "version": "52f5554d0774d28314fc00a0b0efb8dc59daa355",
+          "date": "2026-12-27T21:45:11Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4a1a129c09874263ac2e03acc0269a61-52f5554d0774d28314fc00a0b0efb8dc59daa355-9dcf8f2df4e3.ipa",
+          "size": 10781358
+        },
         {
           "version": "309e73a565d48fee5d7f5d21dec048bae459d291",
           "date": "2026-12-27T18:52:49Z",
@@ -11287,13 +11294,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-4a1a129c09874263ac2e03acc0269a61-47c028ac0ebb1df24a461d8b0300225f57d9672d-d22c8f1a4f9c.ipa",
           "size": 10827230
-        },
-        {
-          "version": "ec459af693ff01d386d444cb3460f7ff3d18e9c0",
-          "date": "2026-11-03T01:18:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-4a1a129c09874263ac2e03acc0269a61-ec459af693ff01d386d444cb3460f7ff3d18e9c0-79340a08ec82.ipa",
-          "size": 10827958
         }
       ]
     },
