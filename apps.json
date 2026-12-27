@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.1.0-60000025",
-      "versionDate": "2026-12-26T05:02:46Z",
-      "versionDescription": "紫序 LilaShift 6.1.0 正式版 · 60000025\n\n本版内容：网络环境检测与端点检查修复（不再无限转圈、上下文变化自动重试）；多任务小窗改为一键开启/还原的简洁页；主屏幕整理可从工具搜索「桌面」找到；新增「老机型 AI 实验开启」（老机型伪装 iPhone 15 Pro 强开苹果智能，实验功能）；强开苹果智能相关修复（完整美版型号改为独立开关默认关、设备身份页补 iMessage/FaceTime 风险提示、恢复改为按备份还原）；独立 5G 在读不到运营商配置时提前说明并置灰；虚拟定位页 VPN 卡片重排（状态置顶、提供方一屏选择）。\n\n说明：本版未经真机验证即按要求转正式版，老机型 AI 等新功能属实验性质，请按页面提示谨慎使用。如遇问题，可回退上一正式版 6.0.0 / 60000014。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.0-60000025/LilaShift_Full_6.1.0_60000025_resign.ipa",
-      "size": 36768846,
+      "version": "6.1.1-60000026",
+      "versionDate": "2026-12-27T02:23:51Z",
+      "versionDescription": "# 紫序 LilaShift 6.1.1 正式版 · 60000026\n\n6.1.1 是稳定性修复版，集中修复 6.1.0 之后反馈与三轮审计确认的问题。本版已通过全部 2115 项自动化测试；需要真机长时间使用才能确认的项目（VPN 长连接、Face ID、独立 5G 驻留、玻璃实际界面效果）尚未完成真机验证，升级后如遇异常请保留日志并反馈，可随时回退 6.1.0（60000025）。\n\n## VPN 稳定性（本版重点）\n- 修复挂后台十几分钟后自动断开的一组根因：切换 Wi-Fi 时网络变化检测失效导致核心抱着失效会话假连；断网后遗留的延迟重置在网络恢复后误触发；旧连接的结束回调误杀新连接；手动断开后迟到的「已连接」回调把按需连接重新拉起。四处均已修复。\n- 新增本地连接诊断时间轴（只存本机、条数与体积有上限、不记录 IP、域名与密钥），断线后可在 App 内查看断开前后发生了什么。\n- 节点与订阅：测速与排序口径修正，订阅刷新状态如实显示。\n\n## 独立 5G\n- 改为正向识别：只有确切识别为中国移动的卡才推荐对应的解锁文件；联通、电信、广电、境外卡或读取失败时如实说明「暂不推荐」，不再误推荐。\n- 每张卡单独显示识别依据与当前状态，不再一键批量误改。\n\n## 应用玻璃\n- 17 个应用的玻璃开关状态改为如实读取：读不到就显示「未知」，不再误报已开启或已关闭；抖音的三处误判已修复。\n- 写入后的状态统一标注「已写入 · 待验证」，实际界面效果以真机显示为准。\n\n## AI 与设备身份\n- 修复设置暂存假成功、实际未写入的问题，这是部分 AI 设置无效果的原因之一。\n- 旧版本留下的未完成记录新增处置流程：已生效的接回恢复入口，未生效的可经确认删除，不可读的提供只读诊断，不再卡住。\n- 身份备份改为三态如实报告（已应用／已一致／待处理），损坏或他人的恢复日志不会被误消耗。\n- 变更身份后 Face ID 可能不可用的风险提示与恢复路径已完善；区域自动化与 OTA 拦截页的同类假暂存问题一并修复。\n\n## iMessage / FaceTime\n- 身份伪装三项的风险提示齐全，恢复陷阱已修复，恢复按备份执行。\n\n## 其他修复\n- 导出数据脱敏加强：改为白名单导出，分享前再独立复核一遍。\n- 录音导出改为结构化导出并回读验证，部分成功时如实报告哪些成功、哪些失败。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.1-60000026/LilaShift_Full_6.1.1_60000026_resign.ipa",
+      "size": 36970871,
       "versions": [
+        {
+          "version": "6.1.1-60000026",
+          "date": "2026-12-27T02:23:51Z",
+          "localizedDescription": "# 紫序 LilaShift 6.1.1 正式版 · 60000026\n\n6.1.1 是稳定性修复版，集中修复 6.1.0 之后反馈与三轮审计确认的问题。本版已通过全部 2115 项自动化测试；需要真机长时间使用才能确认的项目（VPN 长连接、Face ID、独立 5G 驻留、玻璃实际界面效果）尚未完成真机验证，升级后如遇异常请保留日志并反馈，可随时回退 6.1.0（60000025）。\n\n## VPN 稳定性（本版重点）\n- 修复挂后台十几分钟后自动断开的一组根因：切换 Wi-Fi 时网络变化检测失效导致核心抱着失效会话假连；断网后遗留的延迟重置在网络恢复后误触发；旧连接的结束回调误杀新连接；手动断开后迟到的「已连接」回调把按需连接重新拉起。四处均已修复。\n- 新增本地连接诊断时间轴（只存本机、条数与体积有上限、不记录 IP、域名与密钥），断线后可在 App 内查看断开前后发生了什么。\n- 节点与订阅：测速与排序口径修正，订阅刷新状态如实显示。\n\n## 独立 5G\n- 改为正向识别：只有确切识别为中国移动的卡才推荐对应的解锁文件；联通、电信、广电、境外卡或读取失败时如实说明「暂不推荐」，不再误推荐。\n- 每张卡单独显示识别依据与当前状态，不再一键批量误改。\n\n## 应用玻璃\n- 17 个应用的玻璃开关状态改为如实读取：读不到就显示「未知」，不再误报已开启或已关闭；抖音的三处误判已修复。\n- 写入后的状态统一标注「已写入 · 待验证」，实际界面效果以真机显示为准。\n\n## AI 与设备身份\n- 修复设置暂存假成功、实际未写入的问题，这是部分 AI 设置无效果的原因之一。\n- 旧版本留下的未完成记录新增处置流程：已生效的接回恢复入口，未生效的可经确认删除，不可读的提供只读诊断，不再卡住。\n- 身份备份改为三态如实报告（已应用／已一致／待处理），损坏或他人的恢复日志不会被误消耗。\n- 变更身份后 Face ID 可能不可用的风险提示与恢复路径已完善；区域自动化与 OTA 拦截页的同类假暂存问题一并修复。\n\n## iMessage / FaceTime\n- 身份伪装三项的风险提示齐全，恢复陷阱已修复，恢复按备份执行。\n\n## 其他修复\n- 导出数据脱敏加强：改为白名单导出，分享前再独立复核一遍。\n- 录音导出改为结构化导出并回读验证，部分成功时如实报告哪些成功、哪些失败。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.1-60000026/LilaShift_Full_6.1.1_60000026_resign.ipa",
+          "size": 36970871
+        },
         {
           "version": "6.1.0-60000025",
           "date": "2026-12-26T05:02:46Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "# 紫序 LilaShift 6.0.0（Build 60000006）正式版\n\n## 本版变更\n- **令牌分档**：绑定包名证书、通配证书、免费签本来就不需要令牌，首页令牌行改为灰字「当前签名无需令牌」，不再红点误报；只有随机包名证书才需要令牌助手。\n- **令牌失败不落锁**：令牌验证失败不再毒化本进程会话，回到首页自动重试，不用杀 App 重开。\n- **随机包名一键重生成引导**：令牌失效时首页直接给出去向——打开令牌助手 1.0.5 自动生成，点「复制令牌并回到紫序」即可自动导入（重启后令牌失效属系统机制，照此一分钟恢复）。\n- **Facet 写入加固**：多处写入增加写前校验、逐字节回读与失败回滚，降低写坏风险。\n- **上游访问层补齐**：补齐 iOS 26 legacy 查询标志回退等上游最新修复，访问层与上游保持一致。\n- **文案清理**：App 内用户可见文案已移除第三方开源项目名称与作者署名，许可证全文保留。\n- **助手下载换官网链**：App 内令牌助手下载指向官网自托管地址（1.0.4）；助手 1.0.5 已同步上架官网下载页。\n\n## 验收状态（如实标注）\n- **本版未经真机实测**：按发布决定直接转正式，核心读写、令牌新流程与各机型表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群；iOS 27.4 写入待复测。\n- 上一正式版 6.0.0（60000005）保留可回滚。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000006/LilaShift_Full_6.0.0_60000006_resign.ipa",
           "size": 34139539
-        },
-        {
-          "version": "6.0.0-60000005",
-          "date": "2026-12-23T02:39:41Z",
-          "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000005）正式版。\n\n本次更新（获取层路线修复）：\n- iOS 27.3 及以上：获取设备访问改为直达 mgcache 路线，不再先走 legacy 老路线\n- iOS 27.2 及以下：新增实测覆盖校验，授权句柄当场验真，杜绝「假成功」句柄\n- 解决多台 iPhone Duo 与 iOS 27.3 设备读取失败、写入被 cachesWritable=false 拦截的问题（已在 iPhone Duo / iOS 27.3 真机实测读写通过）\n- 包含 60000004 全部修复：首页检测卡死、写入单一租约与验真可写、地区两档（仅改区域 LL 默认 / 完整美版 LL + LL/A）\n\n已知问题：\n- 钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群\n- 其余机型持续收集反馈中\n\n上一正式版 6.0.0（60000004）与 6.0.0（60000002）保留可回滚。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000005/LilaShift_Full_6.0.0_60000005_resign.ipa",
-          "size": 34124181
         }
       ]
     },
@@ -6971,12 +6971,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "4c9700e67fb5f73d0c08c5692aa31897761f6152",
-      "versionDate": "2026-12-27T01:56:54Z",
+      "version": "4f28ce40a761902a017c289ef1648a2eb7ddeaf9",
+      "versionDate": "2026-12-27T02:21:06Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4c9700e67fb5f73d0c08c5692aa31897761f6152-9d430e2dff54.ipa",
-      "size": 5476868,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4f28ce40a761902a017c289ef1648a2eb7ddeaf9-c614ca7bfec3.ipa",
+      "size": 5481759,
       "versions": [
+        {
+          "version": "4f28ce40a761902a017c289ef1648a2eb7ddeaf9",
+          "date": "2026-12-27T02:21:06Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4f28ce40a761902a017c289ef1648a2eb7ddeaf9-c614ca7bfec3.ipa",
+          "size": 5481759
+        },
         {
           "version": "4c9700e67fb5f73d0c08c5692aa31897761f6152",
           "date": "2026-12-27T01:56:54Z",
@@ -7039,13 +7046,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-bf0e453a01787711d4c372199215a7b7ce277265-c38bc0a02294.ipa",
           "size": 5455624
-        },
-        {
-          "version": "f64e6e061c32c54dec5fe95517bbbc91ad2740d1",
-          "date": "2026-12-26T22:40:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f64e6e061c32c54dec5fe95517bbbc91ad2740d1-63a9c336a89c.ipa",
-          "size": 5454905
         }
       ]
     },
