@@ -171,8 +171,8 @@
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
-      "subtitle": "By 81199000",
-      "localizedDescription": "# 果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n## 详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n## 弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n## 修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+      "subtitle": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
+      "localizedDescription": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/81199000-guoduo.png",
       "tintColor": "#007AFF",
       "version": "2.3",
@@ -6964,12 +6964,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "e99ae54b51fc8e5c11e3b59928d4c36954be90d1",
-      "versionDate": "2026-12-27T08:42:20Z",
+      "version": "d154eabf845f055504b52e2cf40e3e4a5072fcc6",
+      "versionDate": "2026-12-27T09:05:13Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e99ae54b51fc8e5c11e3b59928d4c36954be90d1-7e5d587d6571.ipa",
-      "size": 5522602,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d154eabf845f055504b52e2cf40e3e4a5072fcc6-72a4cb6a22ed.ipa",
+      "size": 5522604,
       "versions": [
+        {
+          "version": "d154eabf845f055504b52e2cf40e3e4a5072fcc6",
+          "date": "2026-12-27T09:05:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d154eabf845f055504b52e2cf40e3e4a5072fcc6-72a4cb6a22ed.ipa",
+          "size": 5522604
+        },
         {
           "version": "e99ae54b51fc8e5c11e3b59928d4c36954be90d1",
           "date": "2026-12-27T08:42:20Z",
@@ -7032,13 +7039,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-1e3a68e206e38c79a2e3dee8b29318db496cbf0c-8d00b9334f1d.ipa",
           "size": 5504302
-        },
-        {
-          "version": "f3e9bf1fec80c534419fd3576270816fa76aef1c",
-          "date": "2026-12-27T05:12:47Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f3e9bf1fec80c534419fd3576270816fa76aef1c-a20165350bbe.ipa",
-          "size": 5500076
         }
       ]
     },
