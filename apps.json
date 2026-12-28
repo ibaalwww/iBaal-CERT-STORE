@@ -1970,12 +1970,19 @@
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/kolbicz-wqfiles.png",
       "tintColor": "#007AFF",
-      "version": "0.9.94",
-      "versionDate": "2026-12-27T15:44:10Z",
-      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.94\n\nYour photo, music and ringtone folders are better protected. You can delete photos and videos through the Photos library, so no thumbnail stays behind. Videos open without controls over them, and hotd0g Local Setup is now a simple check.\n\n## New\n\n- **Delete from Photos (#149):** when you delete photos or videos in `DCIM`, you can now choose **Delet",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
-      "size": 4429123,
+      "version": "0.9.95",
+      "versionDate": "2026-12-28T20:18:21Z",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.95\n\nFavorites keep working when an app gets a new folder, the Cache Cleaner can leave out small apps, and WQ Files can open items that their own permissions lock.\n\n## New\n\n- **Minimum Size in the Cache Cleaner (#155):** **Select → Minimum Size** hides apps with less than 1, 10, 50, 100 or 500 MB to clean. Hidden apps are never cleaned from this screen.",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+      "size": 4448155,
       "versions": [
+        {
+          "version": "0.9.95",
+          "date": "2026-12-28T20:18:21Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.95\n\nFavorites keep working when an app gets a new folder, the Cache Cleaner can leave out small apps, and WQ Files can open items that their own permissions lock.\n\n## New\n\n- **Minimum Size in the Cache Cleaner (#155):** **Select → Minimum Size** hides apps with less than 1, 10, 50, 100 or 500 MB to clean. Hidden apps are never cleaned from this screen.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "size": 4448155
+        },
         {
           "version": "0.9.94",
           "date": "2026-12-27T15:44:10Z",
@@ -2038,13 +2045,6 @@
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\n## New\n\n- **Search Limit (#114):** the search screen's ••• menu offers **1,000** (as before), **10,000**, **100,000** o",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
           "size": 4056626
-        },
-        {
-          "version": "0.9.74",
-          "date": "2026-12-17T12:20:40Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.74\n\nSearch results now work like a folder, with details, sorting and the Icons view, and a folder's search field can search its subfolders. Go to Path suggests folders as you type. Several items can be copied at once, and sizes count the space a file really takes. On the iPhone Duo, WQ Files fills the whole open screen.\n\n## New\n\n- **Search subfolders from the search field (#112):** tap a ",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-          "size": 4032978
         }
       ]
     },
@@ -7068,12 +7068,26 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "57781800f8bbf4ef8dd959c264477b231246c711",
-      "versionDate": "2026-12-28T19:51:22Z",
+      "version": "0.3.25",
+      "versionDate": "2026-12-28T20:11:06Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-57781800f8bbf4ef8dd959c264477b231246c711-cfd6e023db04.ipa",
-      "size": 5410167,
+      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.25/DroidDeck.ipa",
+      "size": 5410266,
       "versions": [
+        {
+          "version": "0.3.25",
+          "date": "2026-12-28T20:11:06Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.25/DroidDeck.ipa",
+          "size": 5410266
+        },
+        {
+          "version": "8cc65b6436128cb294a0dddf2e2992f8cf1b67f3",
+          "date": "2026-12-28T19:59:57Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8cc65b6436128cb294a0dddf2e2992f8cf1b67f3-0f53fef061d7.ipa",
+          "size": 5410263
+        },
         {
           "version": "57781800f8bbf4ef8dd959c264477b231246c711",
           "date": "2026-12-28T19:51:22Z",
@@ -7129,20 +7143,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-806f7636bf63e1c36a6863d5304360a1fe38772a-978415eae9df.ipa",
           "size": 5409421
-        },
-        {
-          "version": "7a28e474b0b8224070cc92e0625a218d42d0a18e",
-          "date": "2026-12-28T15:46:34Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-7a28e474b0b8224070cc92e0625a218d42d0a18e-1aa2d2909e66.ipa",
-          "size": 5407508
-        },
-        {
-          "version": "d5dacc96161d7a7651bd756a82319b85165e70b1",
-          "date": "2026-12-28T15:16:28Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d5dacc96161d7a7651bd756a82319b85165e70b1-fcaff9227977.ipa",
-          "size": 5407115
         }
       ]
     },
