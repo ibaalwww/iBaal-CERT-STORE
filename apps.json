@@ -6978,12 +6978,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "8a24f26fd2d535a7286d42947bb03a7d3d65613c",
-      "versionDate": "2026-12-27T22:19:54Z",
+      "version": "d0882fb9ad92280d5458683fb3c745cd0ab1e716",
+      "versionDate": "2026-12-28T06:41:41Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8a24f26fd2d535a7286d42947bb03a7d3d65613c-326c791a2681.ipa",
-      "size": 5394011,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d0882fb9ad92280d5458683fb3c745cd0ab1e716-ae62b3cdd48f.ipa",
+      "size": 5400126,
       "versions": [
+        {
+          "version": "d0882fb9ad92280d5458683fb3c745cd0ab1e716",
+          "date": "2026-12-28T06:41:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d0882fb9ad92280d5458683fb3c745cd0ab1e716-ae62b3cdd48f.ipa",
+          "size": 5400126
+        },
         {
           "version": "8a24f26fd2d535a7286d42947bb03a7d3d65613c",
           "date": "2026-12-27T22:19:54Z",
@@ -7046,13 +7053,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d257bfff6524c9380db0d721fc2136bfbf6bea46-e63e6013b47d.ipa",
           "size": 5394008
-        },
-        {
-          "version": "16c63d50fceff9d2afaf8569b383a4eab1b547ab",
-          "date": "2026-12-27T20:23:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-16c63d50fceff9d2afaf8569b383a4eab1b547ab-a9cfd5a69ab6.ipa",
-          "size": 5394011
         }
       ]
     },
@@ -7332,12 +7332,19 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "2b396adac09b14aa505a2dd3caaf620f6d714567",
-      "versionDate": "2026-12-28T06:10:21Z",
+      "version": "1.0.8",
+      "versionDate": "2026-12-28T06:36:44Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-2b396adac09b14aa505a2dd3caaf620f6d714567-0b6d08e36b53.ipa",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
       "size": 10494332,
       "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-28T06:36:44Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
+          "size": 10494332
+        },
         {
           "version": "2b396adac09b14aa505a2dd3caaf620f6d714567",
           "date": "2026-12-28T06:10:21Z",
@@ -7400,13 +7407,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-534db9ed9f98c31525a912b77de0a6e27979b899-37c37fc968bb.ipa",
           "size": 10457594
-        },
-        {
-          "version": "fa48a1980acd0fc30a47c84dbfa94be5b4169aa4",
-          "date": "2026-12-27T21:26:49Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-fa48a1980acd0fc30a47c84dbfa94be5b4169aa4-94caf44e8aca.ipa",
-          "size": 10448625
         }
       ]
     },
