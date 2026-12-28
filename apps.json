@@ -7068,12 +7068,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "0.3.25",
-      "versionDate": "2026-12-28T20:11:06Z",
+      "version": "4d5bdece177668dba9ada90bc7234bbf6dfe7f0c",
+      "versionDate": "2026-12-28T20:27:09Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.25/DroidDeck.ipa",
-      "size": 5410266,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4d5bdece177668dba9ada90bc7234bbf6dfe7f0c-09d6cf1780fd.ipa",
+      "size": 5410962,
       "versions": [
+        {
+          "version": "4d5bdece177668dba9ada90bc7234bbf6dfe7f0c",
+          "date": "2026-12-28T20:27:09Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4d5bdece177668dba9ada90bc7234bbf6dfe7f0c-09d6cf1780fd.ipa",
+          "size": 5410962
+        },
         {
           "version": "0.3.25",
           "date": "2026-12-28T20:11:06Z",
@@ -7136,13 +7143,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-0260454fa0ac2449d8853689bd52631d9d5f25f1-b4cbc6066086.ipa",
           "size": 5409420
-        },
-        {
-          "version": "806f7636bf63e1c36a6863d5304360a1fe38772a",
-          "date": "2026-12-28T15:57:01Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-806f7636bf63e1c36a6863d5304360a1fe38772a-978415eae9df.ipa",
-          "size": 5409421
         }
       ]
     },
@@ -14850,12 +14850,19 @@
       "localizedDescription": "Factorio by MyNameIsArko",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/pl.adrian.FactorioPad-f1da14c96d0e.png",
       "tintColor": "#007AFF",
-      "version": "2.4.0",
-      "versionDate": "2026-12-19T18:29:48Z",
+      "version": "2.4.1",
+      "versionDate": "2026-12-28T20:39:03Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.0/FactorioPad-template.ipa",
-      "size": 3338639,
+      "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.1/FactorioPad-template.ipa",
+      "size": 3338688,
       "versions": [
+        {
+          "version": "2.4.1",
+          "date": "2026-12-28T20:39:03Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.1/FactorioPad-template.ipa",
+          "size": 3338688
+        },
         {
           "version": "2.4.0",
           "date": "2026-12-19T18:29:48Z",
@@ -14918,13 +14925,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1.2/FactorioPad-template.ipa",
           "size": 2884088
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-10-06T16:36:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.1.1/FactorioPad-template.ipa",
-          "size": 2884063
         }
       ]
     },
