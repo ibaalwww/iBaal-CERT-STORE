@@ -737,12 +737,19 @@
       "localizedDescription": "An iOS port of iLoader, but fully on-device on iOS 27",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/frizzlem-sideinstaller.png",
       "tintColor": "#007AFF",
-      "version": "2.7.2",
-      "versionDate": "2026-12-27T01:17:13Z",
-      "versionDescription": "## v2.7.2: What siboot had, and a faster refresh\n\n### Added\n- **Tools › Developer portal** shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n- **JIT for the apps inside LiveContainer**, also from a new Shortcuts action, Open App with JIT.\n- **Sources** offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached.\n- **Settings › Anisette Server › Client config**, which reads and writes SideStore's file.\n\n### Changed\n- **A refresh renews an app with a new provisioning profile, without signing it again.** It takes seconds and almost no free space. It's on unless you had turned it off yourself.\n- **Sources offers an update when only the build or the marketing version is newer** (#266).\n\n### Fixed\n- **An install is no longer cancelled while it waits for the 2FA code.**\n- **Refresh all does SideInstaller's own copy last**, so the apps after it are refreshed too (#268).\n- ",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
-      "size": 14057392,
+      "version": "2.7.3",
+      "versionDate": "2026-12-28T11:36:44Z",
+      "versionDescription": "## v2.7.3: Sign-in gets past error -29004\n\n### Fixed\n- **Sign-in no longer stops at error -29004**, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.\n- **A new SideStore installed by SideInstaller gets the same serial number**, so its own sign-in shouldn't stop there either. A SideStore you've already opened is left as it is: the [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has the steps for it.\n\n### Can't sign in to update?\nIn 2.7.2, go to **Settings › Anisette Server › Client config**, enter `C02000000000` (C02 and nine zeros) as the serial number, save, and sign in again.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+      "size": 14065473,
       "versions": [
+        {
+          "version": "2.7.3",
+          "date": "2026-12-28T11:36:44Z",
+          "localizedDescription": "## v2.7.3: Sign-in gets past error -29004\n\n### Fixed\n- **Sign-in no longer stops at error -29004**, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.\n- **A new SideStore installed by SideInstaller gets the same serial number**, so its own sign-in shouldn't stop there either. A SideStore you've already opened is left as it is: the [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has the steps for it.\n\n### Can't sign in to update?\nIn 2.7.2, go to **Settings › Anisette Server › Client config**, enter `C02000000000` (C02 and nine zeros) as the serial number, save, and sign in again.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
+          "size": 14065473
+        },
         {
           "version": "2.7.2",
           "date": "2026-12-27T01:17:13Z",
@@ -805,13 +812,6 @@
           "localizedDescription": "# Added\n\n* Mobile Data Mode (beta). On mobile data without Wi-Fi, SideInstaller can still reach the iPhone through Airplane Mode: it tells you when to turn it on and off, and keeps the connection it opened. Wi-Fi stays the stable way.\n* Release notes in the app, under About and on the update banner (#173).\n* Routes from KML, GeoJSON, JSON, CSV and plain text files, not only GPX.\n* Pairing compatibility with Ksign, StosDebug and Auto Capture\n\n\n# Changed\n\n* From iOS 26.4, the developer disk image goes on as a cryptex, as StikDebug does, so Location spoofing and JIT work on newer iPhones.\n\n\n# Fixed\n\n* Connections on iOS 27.2 no longer cut each other off.\n* A steadier tunnel (jktcp 0.1.8).\n* Sideloaded StikDebug gets the pairing file where it reads it.\n* An install that has to pair no longer waits for Wi-Fi.",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.3.0/SideInstaller.ipa",
           "size": 11924303
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-11-24T07:55:43Z",
-          "localizedDescription": "# Added\n\n* JIT. Please keep SideInstaller in the background to keep JIT running\n* Sources. Add an AltStore-format source as an https link, an altstore:// or sidestore:// link, or a .json file. Thanks to @TinusTK (#143).\n* Shortcuts actions, such as location spoofing, app installing and app refreshing.\n* Pairing compatibility with ARMSX3\n\n\n# Fixed\n\n* Sign-in reports a current Mac again. 2.1.1 signed in as a Mac on macOS 10.15.7. Apple sometimes answers that Mac with a text-message code it never sends, or with -22410 or -23782. SideInstaller now signs in as the macOS 26.6 Mac it used up to 2.1.0, spelled \\\"Mac OS X\\\", and that Mac gets the code on trusted devices. The first sign-in with a password makes a new anisette identity, so Apple may ask for a code one more time.\n* SideStore gets client info Apple lets through. Since 20 November Apple has answered SideStore's default client info with HTTP 503 (SideStore #1745). After installing SideStore, SideInstaller now sets it to the same Mac,",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.2.0/SideInstaller.ipa",
-          "size": 11642855
         }
       ]
     },
@@ -7031,12 +7031,26 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "65593a41e84bafa2bef987bbf0fa8718749ab888",
-      "versionDate": "2026-12-28T11:08:10Z",
+      "version": "27088ca9a8410900be59c58f856b72bbdb7c7a5a",
+      "versionDate": "2026-12-28T11:35:43Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-65593a41e84bafa2bef987bbf0fa8718749ab888-97244df43af8.ipa",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-27088ca9a8410900be59c58f856b72bbdb7c7a5a-4664da06b51f.ipa",
       "size": 5400127,
       "versions": [
+        {
+          "version": "27088ca9a8410900be59c58f856b72bbdb7c7a5a",
+          "date": "2026-12-28T11:35:43Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-27088ca9a8410900be59c58f856b72bbdb7c7a5a-4664da06b51f.ipa",
+          "size": 5400127
+        },
+        {
+          "version": "bd84f82a892291d9c9ef13d792daa77ac3c76a26",
+          "date": "2026-12-28T11:21:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-bd84f82a892291d9c9ef13d792daa77ac3c76a26-eee8612109e0.ipa",
+          "size": 5400283
+        },
         {
           "version": "65593a41e84bafa2bef987bbf0fa8718749ab888",
           "date": "2026-12-28T11:08:10Z",
@@ -7092,20 +7106,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-77c5f0b34ea1cb08935cbb62a658cf7657193c4b-d3986de9d821.ipa",
           "size": 5394007
-        },
-        {
-          "version": "3d1eddd26e4e3b15f2efcbfb89c2078f99738c84",
-          "date": "2026-12-27T21:36:54Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-3d1eddd26e4e3b15f2efcbfb89c2078f99738c84-f1d4bae9fe06.ipa",
-          "size": 5394011
-        },
-        {
-          "version": "58e075d1520173b26c60022e1846b9b157b32c0c",
-          "date": "2026-12-27T21:32:02Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-58e075d1520173b26c60022e1846b9b157b32c0c-93347ca529a7.ipa",
-          "size": 5394705
         }
       ]
     },
@@ -11857,12 +11857,19 @@
       "localizedDescription": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
       "iconURL": "https://repo.getzeus.app/assets/apps/zeus/icon.png",
       "tintColor": "#007AFF",
-      "version": "3.7.8",
+      "version": "3.7.9",
       "versionDate": "2026-12-28T00:00:00Z",
       "versionDescription": "",
-      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.8-37.ipa",
-      "size": 36494882,
+      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.9-38.ipa",
+      "size": 36517375,
       "versions": [
+        {
+          "version": "3.7.9",
+          "date": "2026-12-28T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.9-38.ipa",
+          "size": 36517375
+        },
         {
           "version": "3.7.8",
           "date": "2026-12-28T00:00:00Z",
@@ -11925,13 +11932,6 @@
           "localizedDescription": "",
           "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7-29.ipa",
           "size": 35103435
-        },
-        {
-          "version": "3.6.3",
-          "date": "2026-12-05T00:00:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.3-28.ipa",
-          "size": 33011429
         }
       ]
     },
