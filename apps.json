@@ -6978,12 +6978,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "d0882fb9ad92280d5458683fb3c745cd0ab1e716",
-      "versionDate": "2026-12-28T06:41:41Z",
+      "version": "0.3.23",
+      "versionDate": "2026-12-28T07:02:01Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d0882fb9ad92280d5458683fb3c745cd0ab1e716-ae62b3cdd48f.ipa",
-      "size": 5400126,
+      "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.23/DroidDeck.ipa",
+      "size": 5400131,
       "versions": [
+        {
+          "version": "0.3.23",
+          "date": "2026-12-28T07:02:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.23/DroidDeck.ipa",
+          "size": 5400131
+        },
         {
           "version": "d0882fb9ad92280d5458683fb3c745cd0ab1e716",
           "date": "2026-12-28T06:41:41Z",
@@ -7046,13 +7053,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-86d5373ea8a06cbabbf90d238a0fa05ebd2f5d38-101463bd1d77.ipa",
           "size": 5394595
-        },
-        {
-          "version": "d257bfff6524c9380db0d721fc2136bfbf6bea46",
-          "date": "2026-12-27T20:30:58Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d257bfff6524c9380db0d721fc2136bfbf6bea46-e63e6013b47d.ipa",
-          "size": 5394008
         }
       ]
     },
@@ -7332,12 +7332,19 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "1.0.8",
-      "versionDate": "2026-12-28T06:36:44Z",
+      "version": "17874bfdd74cc802035f8fcebfd76b4c654ae5b6",
+      "versionDate": "2026-12-28T07:07:04Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
-      "size": 10494332,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-17874bfdd74cc802035f8fcebfd76b4c654ae5b6-98718fbea667.ipa",
+      "size": 10494329,
       "versions": [
+        {
+          "version": "17874bfdd74cc802035f8fcebfd76b4c654ae5b6",
+          "date": "2026-12-28T07:07:04Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-17874bfdd74cc802035f8fcebfd76b4c654ae5b6-98718fbea667.ipa",
+          "size": 10494329
+        },
         {
           "version": "1.0.8",
           "date": "2026-12-28T06:36:44Z",
@@ -7400,13 +7407,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-3f31af34900ea3ea703cfa60d63cf7899631ff16-450657af236b.ipa",
           "size": 10461682
-        },
-        {
-          "version": "534db9ed9f98c31525a912b77de0a6e27979b899",
-          "date": "2026-12-27T21:43:28Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-534db9ed9f98c31525a912b77de0a6e27979b899-37c37fc968bb.ipa",
-          "size": 10457594
         }
       ]
     },
