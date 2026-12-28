@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.7.3",
-      "versionDate": "2026-12-28T03:53:50Z",
-      "versionDescription": "**Safety fix**\n- The restart in #124 is understood: on some devices the kernel write used for app bundles passes through a garbage intermediate value, and the kernel read it. Writing into app bundles (`/var/containers/Bundle/Application/...`) is now only enabled where the write is known to be safe (6e57586):\n  - **Enabled:** A15 and newer on iOS 27.0 – 27.0.x.\n  - **Off for now:** every device on iOS 27.2 – 27.2.1, and all A13/A14 devices. Filza shows a message instead of trying.\n- Nothing else changes: other folders, ownership changes and the sandbox escape work as in 3.7.2.\n\nIf you are on 27.2.x and used 3.7 / 3.7.1 to write into an app bundle, update to this version.",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
-      "size": 21333602,
+      "version": "3.8",
+      "versionDate": "2026-12-28T12:06:57Z",
+      "versionDescription": "**New kernel engine**\n- The iOS 27.0 – 27.2.1 path now uses the Terminus engine as published upstream on 2026-12-27 (814da9c). It works out the kernel and model layout on the device instead of from a table of devices, has models for more Neural Engine generations (A14 among them), and on iPhones with A13 – A18 it switches to a socket-based read/write after set-up, which does not need the Neural Engine for each operation.\n- A kernelcache that an earlier version downloaded is reused; nothing is downloaded again.\n\n**App bundles**\n- Writing into `/var/containers/Bundle/Application/...` is enabled on every device where the new engine writes in one step or through zero only. That now includes A13 – A18 on all supported versions (they were off in 3.7.3). It is still refused, with a message, where the write is not known to be clean.\n\n**Tested**\n- iPad Pro M5, iOS 27.0: sandbox tokens, ownership of root-owned folders (and handing them back), paste and move into an app bundle, the name window cl",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
+      "size": 21285184,
       "versions": [
+        {
+          "version": "3.8",
+          "date": "2026-12-28T12:06:57Z",
+          "localizedDescription": "**New kernel engine**\n- The iOS 27.0 – 27.2.1 path now uses the Terminus engine as published upstream on 2026-12-27 (814da9c). It works out the kernel and model layout on the device instead of from a table of devices, has models for more Neural Engine generations (A14 among them), and on iPhones with A13 – A18 it switches to a socket-based read/write after set-up, which does not need the Neural Engine for each operation.\n- A kernelcache that an earlier version downloaded is reused; nothing is downloaded again.\n\n**App bundles**\n- Writing into `/var/containers/Bundle/Application/...` is enabled on every device where the new engine writes in one step or through zero only. That now includes A13 – A18 on all supported versions (they were off in 3.7.3). It is still refused, with a message, where the write is not known to be clean.\n\n**Tested**\n- iPad Pro M5, iOS 27.0: sandbox tokens, ownership of root-owned folders (and handing them back), paste and move into an app bundle, the name window cl",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
+          "size": 21285184
+        },
         {
           "version": "3.7.3",
           "date": "2026-12-28T03:53:50Z",
@@ -106,13 +113,6 @@
           "localizedDescription": "Release 3.2",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.2/FilzaJailed27.ipa",
           "size": 21246807
-        },
-        {
-          "version": "3.1",
-          "date": "2026-12-26T08:35:55Z",
-          "localizedDescription": "fix bug A16, 27.0.1",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.1/FilzaJailed27.ipa",
-          "size": 21237010
         }
       ]
     },
@@ -6956,17 +6956,24 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.forcequit.demo-d71971e30365.png",
       "tintColor": "#007AFF",
       "version": "main-latest",
-      "versionDate": "2026-12-28T07:46:41Z",
+      "versionDate": "2026-12-28T12:15:00Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-      "size": 2614919,
+      "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+      "size": 1334588,
       "versions": [
         {
           "version": "main-latest",
-          "date": "2026-12-28T07:46:41Z",
+          "date": "2026-12-28T12:15:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+          "size": 1334588
+        },
+        {
+          "version": "main-latest",
+          "date": "2026-12-28T12:15:00Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "size": 2614919
+          "size": 2617432
         },
         {
           "version": "1.0",
