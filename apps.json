@@ -14292,12 +14292,19 @@
       "localizedDescription": "GitHub project request: chrissotraidis/kartpad.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.kartpad.app-bba58a5a579c.png",
       "tintColor": "#007AFF",
-      "version": "0.8.16",
-      "versionDate": "2026-12-25T05:21:17Z",
+      "version": "0.8.17",
+      "versionDate": "2026-12-28T22:05:45Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.16/KartPad-v0.8.16-ios-for-padmint.ipa",
-      "size": 9633086,
+      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.17/KartPad-v0.8.17-ios-for-padmint.ipa",
+      "size": 9633092,
       "versions": [
+        {
+          "version": "0.8.17",
+          "date": "2026-12-28T22:05:45Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.17/KartPad-v0.8.17-ios-for-padmint.ipa",
+          "size": 9633092
+        },
         {
           "version": "0.8.16",
           "date": "2026-12-25T05:21:17Z",
@@ -14360,13 +14367,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.8/KartPad-v0.8.8-ios-for-padmint.ipa",
           "size": 9444878
-        },
-        {
-          "version": "0.8.7",
-          "date": "2026-11-01T02:01:40Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.7/KartPad-v0.8.7-ios-for-padmint.ipa",
-          "size": 9444166
         }
       ]
     },
