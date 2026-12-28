@@ -7068,12 +7068,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "231d38f40bd08b545fdfd80e1a30635f0f0a8dc0",
-      "versionDate": "2026-12-28T18:32:49Z",
+      "version": "57781800f8bbf4ef8dd959c264477b231246c711",
+      "versionDate": "2026-12-28T19:51:22Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-231d38f40bd08b545fdfd80e1a30635f0f0a8dc0-0aeccf9d8191.ipa",
-      "size": 5410168,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-57781800f8bbf4ef8dd959c264477b231246c711-cfd6e023db04.ipa",
+      "size": 5410167,
       "versions": [
+        {
+          "version": "57781800f8bbf4ef8dd959c264477b231246c711",
+          "date": "2026-12-28T19:51:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-57781800f8bbf4ef8dd959c264477b231246c711-cfd6e023db04.ipa",
+          "size": 5410167
+        },
         {
           "version": "231d38f40bd08b545fdfd80e1a30635f0f0a8dc0",
           "date": "2026-12-28T18:32:49Z",
@@ -7135,13 +7142,6 @@
           "date": "2026-12-28T15:16:28Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d5dacc96161d7a7651bd756a82319b85165e70b1-fcaff9227977.ipa",
-          "size": 5407115
-        },
-        {
-          "version": "90cc68fe2cb838d2f5672f1e394f6febfd7c5ba4",
-          "date": "2026-12-28T15:10:26Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-90cc68fe2cb838d2f5672f1e394f6febfd7c5ba4-c9b49f03fc47.ipa",
           "size": 5407115
         }
       ]
