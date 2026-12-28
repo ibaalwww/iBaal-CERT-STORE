@@ -995,12 +995,19 @@
       "localizedDescription": "Unlock the fullest potential of your device, without PC. Powered by simpleidevice",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/goldenshq-goldennugget-mobile.png",
       "tintColor": "#007AFF",
-      "version": "10.1.1",
-      "versionDate": "2026-12-21T22:50:26Z",
-      "versionDescription": "# GoldenNugget Mobile 10.1.1\r\n## General\r\n- Update simpleidevice\r\n- Move to blobswap for hotd0g\r\n## Bug Fixes\r\n- Videos imported are being black.",
-      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.1.1/GoldenNuggetMobile.ipa",
-      "size": 10095765,
+      "version": "10.2",
+      "versionDate": "2026-12-28T23:24:59Z",
+      "versionDescription": "# GoldenNugget Mobile 10.2\r\n## General\r\n- Add more daemons\r\n- Unlock GIF preview limits on wallpaper downloader page\r\n## Fixes\r\n- Prevet possible segfault crashes on home page\r\n- Fix PHPhotosErroDomain -1",
+      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
+      "size": 10914474,
       "versions": [
+        {
+          "version": "10.2",
+          "date": "2026-12-28T23:24:59Z",
+          "localizedDescription": "# GoldenNugget Mobile 10.2\r\n## General\r\n- Add more daemons\r\n- Unlock GIF preview limits on wallpaper downloader page\r\n## Fixes\r\n- Prevet possible segfault crashes on home page\r\n- Fix PHPhotosErroDomain -1",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
+          "size": 10914474
+        },
         {
           "version": "10.1.1",
           "date": "2026-12-21T22:50:26Z",
@@ -1063,13 +1070,6 @@
           "localizedDescription": "# GoldenNugget Mobile 9.7.3\n\n## HotLoad and updates\n\n- Fixed the installed app version showing 9.7.0 in Settings after updating. The bundled version now correctly reports 9.7.3 (build 6), preventing repeated update prompts for the installed release.\n\n**Full Changelog**: https://github.com/GoldenNugget-Team/GoldenNugget-mobile/compare/9.7.2...9.7.3",
           "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.3/GoldenNuggetMobile.ipa",
           "size": 15413244
-        },
-        {
-          "version": "9.7.2",
-          "date": "2026-10-26T22:00:44Z",
-          "localizedDescription": "# GoldenNugget Mobile 9.7.2\r\n\r\n## HotLoad and updates\r\n\r\n- Ported the desktop HotLoad safety rules to Swift: remote rules are cached offline and scoped by app version, iOS version and device model. They can warn on or block flagged tweaks, hide a whole feature, force-disable specific daemons, warn about risks on the apply sheet, require an update (badNews) or act as a kill switch.\r\n- GoldenNugget Mobile now checks its own GitHub releases automatically and from Settings, showing release notes with IPA download links. Installation stays in the existing sideloading workflow.\r\n\r\n## General\r\n\r\n- Preference catalog regenerated to desktop 9.7.2 parity: 258 tweaks and 53 daemon groups. Adds the experimental Limit Frame Rate to 60 FPS (ProMotion) and the replacement Hide Home Screen Search Button setting for iOS 27.1+ (the old key stays for earlier versions).\r\n- Removed the obsolete Disable Apple Watch Face Sync, Disable Apple Watch Connection Helpers, Disable Translation Helper, Disable App De",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.2/GoldenNuggetMobile.ipa",
-          "size": 15413242
         }
       ]
     },
@@ -15557,12 +15557,19 @@
       "localizedDescription": "Xenios XBOX360 emulator port for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
       "tintColor": "#FF5733",
-      "version": "release-v2.4.9-build-12718",
-      "versionDate": "2026-12-27T03:53:54Z",
+      "version": "release-v2.4.10-build-12751",
+      "versionDate": "2026-12-28T22:58:49Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.9-build-12718-e30551593c1e.ipa",
-      "size": 54092252,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.10-build-12751-7e30608e6f7f.ipa",
+      "size": 54205986,
       "versions": [
+        {
+          "version": "release-v2.4.10-build-12751",
+          "date": "2026-12-28T22:58:49Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.10-build-12751-7e30608e6f7f.ipa",
+          "size": 54205986
+        },
         {
           "version": "release-v2.4.9-build-12718",
           "date": "2026-12-27T03:53:54Z",
@@ -15625,13 +15632,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.2-build-12542-0bce818378d0.ipa",
           "size": 46409091
-        },
-        {
-          "version": "release-v2.4.1-build-12502",
-          "date": "2026-12-18T13:12:50Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.1-build-12502-82df54a4e47a.ipa",
-          "size": 46291771
         }
       ]
     },
