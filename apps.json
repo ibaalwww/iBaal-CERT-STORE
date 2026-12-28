@@ -3317,12 +3317,19 @@
       "localizedDescription": "A container environment and Ghostty-based terminal for iOS.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
-      "version": "0.2.2",
-      "versionDate": "2026-12-27T14:15:22Z",
-      "versionDescription": "* Add Xcode account support\n* Fixes and improvements",
-      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.2/Swipterm.ipa",
-      "size": 45367246,
+      "version": "nightly",
+      "versionDate": "2026-12-28T00:29:02Z",
+      "versionDescription": "* Fix developer certificate validation for macOS containers\n* Fix macOS container support for custom App Groups",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
+      "size": 46064880,
       "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-28T00:29:02Z",
+          "localizedDescription": "* Fix developer certificate validation for macOS containers\n* Fix macOS container support for custom App Groups",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
+          "size": 46064880
+        },
         {
           "version": "0.2.2",
           "date": "2026-12-27T14:15:22Z",
@@ -3336,13 +3343,6 @@
           "localizedDescription": "* Fixes and improvements",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.1/Swipterm.ipa",
           "size": 51605680
-        },
-        {
-          "version": "nightly",
-          "date": "2026-12-27T16:24:49Z",
-          "localizedDescription": "* Fix developer certificate validation for macOS containers\n* Fix macOS container support for custom App Groups",
-          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 46068225
         },
         {
           "version": "0.2.0",
