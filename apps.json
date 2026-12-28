@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.6",
-      "versionDate": "2026-12-27T14:01:13Z",
-      "versionDescription": "**Fixed**\n- iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1: changing a file's owner failed with `pid N is not on allproc` (#114). On these phones a kernel read takes about two seconds, so the process list could change while it was being walked. The walk now recovers from that (564b4ab).\n\n**Notes**\n- This fix was checked on an iPad M5 only; I have no A13 device. On A13 the first permission change after opening the app can still take a few minutes, and the app does not respond during that time. Please wait for it.\n- Not fixed yet: iPhone 11 / 11 Pro / SE 2 on 27.0 and 27.0.1 (#110).",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
-      "size": 21304979,
+      "version": "3.7",
+      "versionDate": "2026-12-28T02:57:19Z",
+      "versionDescription": "**New**\n- Writing into app bundles (`/var/containers/Bundle/Application/...`): paste, overwrite, edit and delete now work (#120) (579a33f).\n- iPhone 11 / 11 Pro / SE 2 / iPhone 12 / iPad Air 4 on 27.0 – 27.0.1: the exploit now loads its files through a different route on A13 and A14, the one these chips already used on 27.2.1 (#96, #110, #119, #121, #123) (e37c6df).\n- Files owned by other system users (for example `/var/wireless/Library/Preferences/*.plist`) can be opened, copied and exported (#117) (579a33f).\n- iPhone 11 on 24B120: the kernelcache is now found (#122) (e264186).\n\n**Please read**\n- While Filza is writing into an app bundle, and for about one second after, other apps cannot be launched. If Filza is killed or crashes in exactly that moment, apps keep failing to open: **reboot the device** and everything is back to normal. Avoid closing Filza in the middle of a copy into an app bundle.\n- The A13/A14 change was checked on an iPad M5 only; I have no A13/A14 device. If it sti",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7/FilzaJailed27.ipa",
+      "size": 21325678,
       "versions": [
+        {
+          "version": "3.7",
+          "date": "2026-12-28T02:57:19Z",
+          "localizedDescription": "**New**\n- Writing into app bundles (`/var/containers/Bundle/Application/...`): paste, overwrite, edit and delete now work (#120) (579a33f).\n- iPhone 11 / 11 Pro / SE 2 / iPhone 12 / iPad Air 4 on 27.0 – 27.0.1: the exploit now loads its files through a different route on A13 and A14, the one these chips already used on 27.2.1 (#96, #110, #119, #121, #123) (e37c6df).\n- Files owned by other system users (for example `/var/wireless/Library/Preferences/*.plist`) can be opened, copied and exported (#117) (579a33f).\n- iPhone 11 on 24B120: the kernelcache is now found (#122) (e264186).\n\n**Please read**\n- While Filza is writing into an app bundle, and for about one second after, other apps cannot be launched. If Filza is killed or crashes in exactly that moment, apps keep failing to open: **reboot the device** and everything is back to normal. Avoid closing Filza in the middle of a copy into an app bundle.\n- The A13/A14 change was checked on an iPad M5 only; I have no A13/A14 device. If it sti",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7/FilzaJailed27.ipa",
+          "size": 21325678
+        },
         {
           "version": "3.6",
           "date": "2026-12-27T14:01:13Z",
@@ -106,13 +113,6 @@
           "localizedDescription": "- Fix for M series device (especially for M4 devices)\r\n- Bundle application owned by _installd now can be edited/replaced/modified (`/var/containers/Bundle/Application`)\r\nNote: Just don't touch any mach-o binary otherwise your app will crashed due to codesign\r\n\r\n\r\n_______\r\nMy initial plan was edit entire `/var/` to mobile owned but i got some issues on install overwrite application so set mobile to `/var/` is kinda risk, i think i only set it on `/Application` is fine, if you need any folder owned by higher mobile permission, please check source code to edit it, i assume a lot of people will want to edit to remove blacklist cert, please check the source code and DIY.",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/2.1/FilzaJailed.ipa",
           "size": 14070975
-        },
-        {
-          "version": "2.0",
-          "date": "2026-04-06T06:35:44Z",
-          "localizedDescription": "FIX:\r\n- A18 Pro (iPhone 16 Pro/Pro Max), M1-M4 device is now able to use (thanks to @rooootdev), you should wait at least 1 minutes on these device to make sure it's running, then pull down to refresh. It should work.\r\n- Apps Manager is now able to use.\r\nKnow issue:\r\n- Does not show app's size on disk in Apps Manager, still a WIP.",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/2.0/FilzaJailed.ipa",
-          "size": 14203949
         }
       ]
     },
@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.1.8-60000033",
-      "versionDate": "2026-12-27T21:31:41Z",
-      "versionDescription": "# 紫序 LilaShift v6.1.8（构建 60000033）\n\n基于 v6.1.5（60000030）的合并正式版，含三处改动：\n\n## 本版改动\n- **淘宝角标改用单键组合**：60000030 的角标修复在两颗布局键上脱离上游写法，本版收窄为一颗——保留容器键关闭（60000031 单键包已隔离确认角标修复由它决定），叠层布局恢复上游原值（两颗都改时，选中态的首页图标不显示）。\n- **SpringBoard 调整页中文化补全**：该页此前有 100 条文字（46 条开关标题、46 条说明、8 个分组名）从未收进翻译目录、只能显示英文，现已全部补齐（含简体/繁体中文及全部发行语言）。\n- **抖音玻璃标注为不可用**：多台设备实测证明抖音 41.6.0 的底栏玻璃由抖音服务端按账号下发，本地写入无法生效（断网冷启动亦然）。卡片已改为不可用说明、不再提供开关，批量检查/恢复自动跳过；待抖音改版后重新评估。\n\n## 验证状态\n- 云端完整验证（构建 #97，提交 e5a9f362）：XCTest 2115 项全过（逻辑 2099 + 界面 16），0 失败。仅最后的签名候选导出步骤因未配置苹果签名材料失败（长期已知缺口，与历次正式版相同）。\n- 淘宝角标修复本体已在 60000030 真机验证；本版的单键组合与调整页中文化随本版推送，待真机复核。\n- 其余功能沿用 v6.1.2 / v6.1.5 的验证状态。\n\n## 已知事项\n- 抖音底栏玻璃不可用（服务端按账号下发，见上）。\n- 系统字体替换在 iOS 26/27 不可行，字体安装器页已如实说明（系统级注册需要苹果单独审批的字体安装权限，当前签名不具备）。\n\n## 回滚\n- 上一正式版 v6.1.5 / 60000030（OTA sequence 28）。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.8-60000033/LilaShift_Full_6.1.8_60000033_resign.ipa",
-      "size": 37070764,
+      "version": "6.2.0-60000034",
+      "versionDate": "2026-12-28T02:59:27Z",
+      "versionDescription": "## LilaShift 6.2.0（60000034）\n\n基于 6.1.8（60000033）正式线。完整验证：Codemagic lilashift-ios #104，XCTest 2120 条全过（逻辑 2104 + UI 16）；打包 lilashift-ios-package #43 成功。\n\n### 新功能\n- 应用源首启内置六个官方源（AltStore / SideStore 官方、SideStore 精选、UTM、Provenance、DolphiniOS），用户删除后不复活\n- 伪装三模式自选（完整 / 轻伪装 / 仅能力保面容）+ 按真实机型自动推荐\n- 一键解锁小白清单：逐项开关、人话说明、推荐标签，支持子集暂存\n- 解锁向导第二、三步：同卡连接 VPN（AI 下载专用分流规则）下载模型\n- 钥匙串设备锚点：删 App 重装后识别设备、找回伪装身份备份\n- 一键还原补齐：UIKit 偏好键补原值记录并纳入；锁屏/动态壁纸、屏幕使用时间纳入；其余如实披露\n- Live Update 资源热更新引擎（首期内容随后经 beta 通道验证后推送）\n\n### 说明\n- 本版未经逐项真机验证，问题请在官方群反馈\n- Live Update 的玻璃键集热更新尚未包含在内，玻璃配置仍随版本内置",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.2.0-60000034/LilaShift_Full_6.2.0_60000034_resign.ipa",
+      "size": 37515342,
       "versions": [
+        {
+          "version": "6.2.0-60000034",
+          "date": "2026-12-28T02:59:27Z",
+          "localizedDescription": "## LilaShift 6.2.0（60000034）\n\n基于 6.1.8（60000033）正式线。完整验证：Codemagic lilashift-ios #104，XCTest 2120 条全过（逻辑 2104 + UI 16）；打包 lilashift-ios-package #43 成功。\n\n### 新功能\n- 应用源首启内置六个官方源（AltStore / SideStore 官方、SideStore 精选、UTM、Provenance、DolphiniOS），用户删除后不复活\n- 伪装三模式自选（完整 / 轻伪装 / 仅能力保面容）+ 按真实机型自动推荐\n- 一键解锁小白清单：逐项开关、人话说明、推荐标签，支持子集暂存\n- 解锁向导第二、三步：同卡连接 VPN（AI 下载专用分流规则）下载模型\n- 钥匙串设备锚点：删 App 重装后识别设备、找回伪装身份备份\n- 一键还原补齐：UIKit 偏好键补原值记录并纳入；锁屏/动态壁纸、屏幕使用时间纳入；其余如实披露\n- Live Update 资源热更新引擎（首期内容随后经 beta 通道验证后推送）\n\n### 说明\n- 本版未经逐项真机验证，问题请在官方群反馈\n- Live Update 的玻璃键集热更新尚未包含在内，玻璃配置仍随版本内置",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.2.0-60000034/LilaShift_Full_6.2.0_60000034_resign.ipa",
+          "size": 37515342
+        },
         {
           "version": "6.1.8-60000033",
           "date": "2026-12-27T21:31:41Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000011）正式版\n\n## 本版变更\n\n- **修复美化目录误报「系统封堵」**：目录页的探针测了一条没有任何功能实际会走的路径，它在 iOS 27.3.1 上失败，就把微信液态玻璃、液态玻璃定制、Duo 全屏适配、状态栏、自定义图标、应用角标、桌面预设、在线图标主题一并标成已封堵——实际上点进去能正常修改。本版改为各功能按自己的通道分别实测（玻璃与 Facet 类走授权实测、容器类走容器实测），测到可用就放行；首页检测卡的「容器」标记也改读容器通道的实测结果。\n- **修复应用声音库入口被假门禁用**：入口原先只看系统构建号就置灰并显示封堵指引，但声音库实际走核心通道分发、与构建号无关，页面自身会逐个应用测可用性；假门已拆除。\n- **修复系统设置页（锁屏文字）永远不可用**：该页的访问层原先没有接通真实通道，任何系统上都读不到、写不了；本版接回核心通道的真实获取路径。\n- **修复 VPN 约 20 分钟自动断开**：隧道核心的内存预算贴得太近扩展的系统上限，活跃使用一段时间后进程被系统杀掉、VPN 开关随之关闭且不自恢复；本版把堆上限由 42MB 收紧到 32MB、回收更积极，给运行时与缓冲留足余量。\n- **测试**：全量自动化测试通过（单元 1884 项、界面 16 项，0 失败），本地守护套件全绿；打包产物经拆包复验（版本、包名、系统组与 mach-lookup 声明、隧道扩展、HealthKit 均在包内）。\n\n## 如实说明\n\n- 本版**未经真机实测**，美化各功能、VPN 长时连接、锁屏文字与核心读写的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000009）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000011)\n\n- Fixed false \"system blocked\" verdicts in the beautify catalog: the catalog probed a path no feature actually opens, and its failure on iOS 27.3.1 stamped WeChat liquid glass",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000011/LilaShift_Full_6.0.0_60000011_resign.ipa",
           "size": 34966280
-        },
-        {
-          "version": "6.0.0-60000009",
-          "date": "2026-12-23T10:07:28Z",
-          "localizedDescription": "紫序 LilaShift 6.0.0（Build 60000009）正式版\n\n## 本版变更\n\n- **全源码严格审计一轮**：逐模块与上游原版对照，共修复 60 多项差异；新增守护测试与本地全量检查均已通过，审计报告随项目档案留存。\n- **应用容器管理改走正确路线**：此前容器根目录能列出 368 个条目、却进不去每个容器读元数据，名单最终只剩紫序自己——根因是令牌只覆盖根目录这一层。本版名单以系统应用清单为准，再用核心通道逐个容器授权访问、逐个回读验证，失败原因具名显示；真清缓存与开屏广告名单同源受益。\n- **核心读写与上游对齐 8 项**：获取路径恢复上游分发、沙盒令牌改走上游消费方式、写租约拆分并同租约提交、可写判定改文件级试开仲裁等，逐项与 GestaltX 原版比对后修正。\n- **Facet 修复 22 项**：删除两处假授权、钱包不再写坏文件、角标回读校验后才删快照、提示音回滚名单修正、符号链接只解除链接本体、逐工具独立探针等。\n- **网络修复 11 项**：EMP 校验和与重放窗口、VMess 参数消费、Clash 转换补齐、Hysteria v1 具名提示、订阅校验修正、配额提醒计数持久化等。\n- **美化恢复**：玻璃材质与透明度、背景三层恢复到此前实测通过版本的数值，并去掉逐卡合成开销（同为卡顿嫌疑之一）。\n- **接线修复**：健康后台同步的假开关改为失败回滚开关与界面状态、壁纸目录开关改为即时落盘；纯说明小字按口径清理，风险警告与功能性披露保留。\n\n## 如实说明\n\n- 本版**未经真机实测**，容器枚举、核心读写、冷重启持久性与 Facet 各工具的实际表现待真机反馈确认。\n- 已知问题：钱包点卡闪退仍在定位，遇到的请把 .ips 崩溃日志发官方群。\n- 上一正式版 6.0.0（60000008）保留可回滚。\n\n## Stable update: 6.0.0 (Build 60000009)\n\n- Full-source strict audit: every module compared line by line against its upstream original, with 60+ discrepancies fixed; new guard tests and the local full check suite ",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.0.0-60000009/LilaShift_Full_6.0.0_60000009_resign.ipa",
-          "size": 34642343
         }
       ]
     },
