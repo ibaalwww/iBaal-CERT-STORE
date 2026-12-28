@@ -6986,24 +6986,24 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.forcequit.demo-d71971e30365.png",
       "tintColor": "#007AFF",
       "version": "main-latest",
-      "versionDate": "2026-12-28T12:15:00Z",
+      "versionDate": "2026-12-28T19:16:03Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
-      "size": 1334588,
+      "size": 1334910,
       "versions": [
         {
           "version": "main-latest",
-          "date": "2026-12-28T12:15:00Z",
+          "date": "2026-12-28T19:16:03Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
-          "size": 1334588
+          "size": 1334910
         },
         {
           "version": "main-latest",
-          "date": "2026-12-28T12:15:00Z",
+          "date": "2026-12-28T19:16:03Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "size": 2617432
+          "size": 2617708
         },
         {
           "version": "1.0",
