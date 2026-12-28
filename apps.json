@@ -11864,12 +11864,19 @@
       "localizedDescription": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
       "iconURL": "https://repo.getzeus.app/assets/apps/zeus/icon.png",
       "tintColor": "#007AFF",
-      "version": "3.7.9",
+      "version": "3.7.10",
       "versionDate": "2026-12-28T00:00:00Z",
       "versionDescription": "",
-      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.9-38.ipa",
-      "size": 36517375,
+      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.10-39.ipa",
+      "size": 36520055,
       "versions": [
+        {
+          "version": "3.7.10",
+          "date": "2026-12-28T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.10-39.ipa",
+          "size": 36520055
+        },
         {
           "version": "3.7.9",
           "date": "2026-12-28T00:00:00Z",
@@ -11932,13 +11939,6 @@
           "localizedDescription": "",
           "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.1-30.ipa",
           "size": 35180620
-        },
-        {
-          "version": "3.7",
-          "date": "2026-12-10T00:00:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7-29.ipa",
-          "size": 35103435
         }
       ]
     },
