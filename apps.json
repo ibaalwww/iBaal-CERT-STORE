@@ -38,12 +38,26 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.7.1",
-      "versionDate": "2026-12-28T03:19:44Z",
-      "versionDescription": "**Fixed**\n- Paste and move into app bundles and other folders that are not yours failed with \"Permission denied\" although creating and renaming worked (#120). Filza checks the destination folder for write access before it starts, and that check was not covered (50d1f7c).\n\nEverything else is as in [3.7](https://github.com/34306/FilzaJailed27/releases/tag/3.7), including its notes: while Filza writes into an app bundle other apps cannot be launched for about a second, and if Filza is killed in that moment a reboot is needed.",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.1/FilzaJailed27.ipa",
-      "size": 21333003,
+      "version": "3.7.3",
+      "versionDate": "2026-12-28T03:53:50Z",
+      "versionDescription": "**Safety fix**\n- The restart in #124 is understood: on some devices the kernel write used for app bundles passes through a garbage intermediate value, and the kernel read it. Writing into app bundles (`/var/containers/Bundle/Application/...`) is now only enabled where the write is known to be safe (6e57586):\n  - **Enabled:** A15 and newer on iOS 27.0 – 27.0.x.\n  - **Off for now:** every device on iOS 27.2 – 27.2.1, and all A13/A14 devices. Filza shows a message instead of trying.\n- Nothing else changes: other folders, ownership changes and the sandbox escape work as in 3.7.2.\n\nIf you are on 27.2.x and used 3.7 / 3.7.1 to write into an app bundle, update to this version.",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
+      "size": 21333602,
       "versions": [
+        {
+          "version": "3.7.3",
+          "date": "2026-12-28T03:53:50Z",
+          "localizedDescription": "**Safety fix**\n- The restart in #124 is understood: on some devices the kernel write used for app bundles passes through a garbage intermediate value, and the kernel read it. Writing into app bundles (`/var/containers/Bundle/Application/...`) is now only enabled where the write is known to be safe (6e57586):\n  - **Enabled:** A15 and newer on iOS 27.0 – 27.0.x.\n  - **Off for now:** every device on iOS 27.2 – 27.2.1, and all A13/A14 devices. Filza shows a message instead of trying.\n- Nothing else changes: other folders, ownership changes and the sandbox escape work as in 3.7.2.\n\nIf you are on 27.2.x and used 3.7 / 3.7.1 to write into an app bundle, update to this version.",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
+          "size": 21333602
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-12-28T03:30:45Z",
+          "localizedDescription": "**Changed**\n- iPhone 11 / 11 Pro / SE 2 / iPhone 12 / iPad Air 4 and other A13/A14 devices: writing into app bundles (`/var/containers/Bundle/Application/...`) is turned off for now. It restarted an iPhone 11 (#124) and I don't know why yet. Filza shows a message instead. Everything else on these devices works as in 3.7.1 (7eb04c0).\n\nNewer devices are not affected and keep the app bundle support from 3.7 / 3.7.1.",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.2/FilzaJailed27.ipa",
+          "size": 21333504
+        },
         {
           "version": "3.7.1",
           "date": "2026-12-28T03:19:44Z",
@@ -99,20 +113,6 @@
           "localizedDescription": "fix bug A16, 27.0.1",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.1/FilzaJailed27.ipa",
           "size": 21237010
-        },
-        {
-          "version": "3.0",
-          "date": "2026-12-26T05:33:31Z",
-          "localizedDescription": "initial support iOS 27.0-27.2.1",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.0/FilzaJailed27.ipa",
-          "size": 21231598
-        },
-        {
-          "version": "2.2",
-          "date": "2026-04-25T00:21:29Z",
-          "localizedDescription": "Fixed for M1-M4 finally? (not tested, just a new version after the latest pull request from @Kinue72)",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/2.2/Filza.ipa",
-          "size": 14213420
         }
       ]
     },
@@ -3231,12 +3231,19 @@
       "localizedDescription": "iOS 27+ 本机虚拟定位与步行路线测试工具",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/suversal-wrappin.png",
       "tintColor": "#007AFF",
-      "version": "1.0.29",
-      "versionDate": "2026-11-30T13:16:28Z",
-      "versionDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`Wr",
-      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
-      "size": 7310602,
+      "version": "1.0.30",
+      "versionDate": "2026-12-28T03:48:04Z",
+      "versionDescription": "## WrapPin 1.0.30（Build 123）\n\n### 更新内容\n\n- 修复 [#79](https://github.com/suversal/WrapPin/issues/79) 中配对握手提前断开时误报「iPhone 拒绝了已保存的配对会话」的问题。首次握手意外断开时，WrapPin 会新建连接重试一次。\n- 连接检测收到有效的配对握手响应后才显示可达。开始定位时，iPhone 仍会验证已保存的配对。\n- 选择 Shadowrocket 时，WrapPin 固定通过 `10.7.0.1` 连接本机，避免误连同网段的其他地址。\n\n如果仍遇到 `UnexpectedEof`，请保留配对文件，确认 Shadowrocket「设置 → 其它」中的「包含路由 10.7.0.1/32」已开启，在 Wi-Fi 下重连 VPN 后重试。也可以用同一份配对文件切换到 LocalDevVPN 对比。[排查步骤](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/ShadowrocketIntegration.zh-CN.md)\n\n两版均为 iOS/iPadOS 18.0+ 未签名 IPA。使用 SideStore 请选择 Standard。Tunnel 的主 App 和内置扩展都需要匹配的 Packet Tunnel 签名配置。覆盖升级时沿用原版本类型和签名身份。[安装说明](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/Installation.zh-CN.md)\n\n### What's new\n\n- Fix a misleading pairing rejection message when the connection closes during the initial handshake ([#79](https://github.com/suversal/WrapPin/issues/79)). WrapPin retries an early disconnect once on a new connection.\n- Connection checks now require a valid pai",
+      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.30/WrapPin-Standard-1.0.30-build123-unsigned.ipa",
+      "size": 7318542,
       "versions": [
+        {
+          "version": "1.0.30",
+          "date": "2026-12-28T03:48:04Z",
+          "localizedDescription": "## WrapPin 1.0.30（Build 123）\n\n### 更新内容\n\n- 修复 [#79](https://github.com/suversal/WrapPin/issues/79) 中配对握手提前断开时误报「iPhone 拒绝了已保存的配对会话」的问题。首次握手意外断开时，WrapPin 会新建连接重试一次。\n- 连接检测收到有效的配对握手响应后才显示可达。开始定位时，iPhone 仍会验证已保存的配对。\n- 选择 Shadowrocket 时，WrapPin 固定通过 `10.7.0.1` 连接本机，避免误连同网段的其他地址。\n\n如果仍遇到 `UnexpectedEof`，请保留配对文件，确认 Shadowrocket「设置 → 其它」中的「包含路由 10.7.0.1/32」已开启，在 Wi-Fi 下重连 VPN 后重试。也可以用同一份配对文件切换到 LocalDevVPN 对比。[排查步骤](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/ShadowrocketIntegration.zh-CN.md)\n\n两版均为 iOS/iPadOS 18.0+ 未签名 IPA。使用 SideStore 请选择 Standard。Tunnel 的主 App 和内置扩展都需要匹配的 Packet Tunnel 签名配置。覆盖升级时沿用原版本类型和签名身份。[安装说明](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/Installation.zh-CN.md)\n\n### What's new\n\n- Fix a misleading pairing rejection message when the connection closes during the initial handshake ([#79](https://github.com/suversal/WrapPin/issues/79)). WrapPin retries an early disconnect once on a new connection.\n- Connection checks now require a valid pai",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.30/WrapPin-Standard-1.0.30-build123-unsigned.ipa",
+          "size": 7318542
+        },
         {
           "version": "1.0.29",
           "date": "2026-11-30T13:16:28Z",
@@ -3299,13 +3306,6 @@
           "localizedDescription": "## 主要变化\n\n本版增加 iOS 18–26 的电脑配对流程和 iPad 支持，并优化地图面板，让横竖屏都能留出更多地图空间。\n\n- **iOS 18 起的兼容适配**：最低系统调整为 iOS/iPadOS 18.0，兼容旧系统的地图、地址解析和快捷指令接口。标准版与隧道版各一个包，无需按系统版本另选安装包。\n- **电脑配对导入**：iOS 18–26 先在电脑 idevice_pair 中生成 Remote pairing 文件，再导入 WrapPin；也支持粘贴配对 XML。导入会检查记录类型、设备身份与密钥，导入失败会保留原有有效记录。iOS 27 继续使用开发者设置中的六位码本机配对。\n- **iPad 横屏**：支持双向横屏。宽窗口使用左侧操作区与右侧地图；点击操作区顶部的按钮或向左滑动标题区可隐藏侧栏，左上角“显示控制面板”可恢复。\n- **竖屏与窄窗口**：操作卡片贴在底部安全区上方，内容宽度限制为 420 pt。iPad 默认紧凑显示，展开内容较多或字号较大时可在卡片内滚动。\n- **面板交互**：固定定位与路线共用展开／收起状态；收起后保留主要操作，定位中可停止并恢复，路线中可暂停／继续及停止。拖动手势仅在卡片顶部生效，避免干扰滚动、坐标切换和速度滑块。\n- **地图提示**：提示条按当前卡片高度和侧栏位置避让，减少遮挡。\n\n## 配对与安装\n\n- 标准版：`WrapPin-Standard-1.0.21-build71-unsigned.ipa`，供 SideStore 等自签方式使用，需要 LocalDevVPN 等外部设备隧道。\n- 隧道版：`WrapPin-Tunnel-1.0.21-build71-unsigned.ipa`，内置设备隧道；签名需同时覆盖主 App 和 Packet Tunnel 扩展，并具备对应权限。免费 Apple 账号和 SideStore 请使用标准版。\n- 两个包均为未签名 IPA。沿用当前签名身份覆盖安装对应版本，通常无需重置配对；两个版本分别保存配对记录。\n- iOS 18–26：在 idevice_pair 选择 **Remote pairing → Create**，成功后点 **Validate**，显示 **Works** 后保存同一份文件并导入。不要选 Lockdown 文件。详细步骤见[电脑配",
           "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.21/WrapPin-Standard-1.0.21-build71-unsigned.ipa",
           "size": 6914083
-        },
-        {
-          "version": "1.0.20",
-          "date": "2026-10-28T15:34:05Z",
-          "localizedDescription": "## 主要变化\n\n本版新增海外地点搜索，支持更多坐标粘贴格式，并在定位会话失败时记录更具体的原因。\n\n- **海外搜索**：国内 iPhone 上的 Apple 地图数据缺少海外地点，搜“东京塔”“埃菲尔铁塔”会找到国内的同名地点。轻点搜索框末尾的“国内”切换为“海外”，即可通过 Geoapify（OpenStreetMap 数据）搜索。结果最多显示 5 个候选，每个都标注精度，橙色标签表示只找到大致位置。查询以中文国名开头（如“法国巴黎”）时只在该国家内查找；带门牌号的查询，只有落在门牌上的结果才显示为精确。\n- **粘贴坐标**：除了 `35.6586, 139.7454`，搜索框还能识别中文逗号、空格、带 N/S/E/W 的度数、“北纬/东经”和度分秒格式，国内和海外模式都可用。搜不到地点时会提示可以直接粘贴坐标。\n- **地图提示**：地图上的错误提示几秒后自动消失，也可轻点关闭，出现和消失都有动画，不再一直停留在界面上。\n- **诊断信息**：定位会话失败时，“复制诊断信息”会包含底层错误类型和错误码（不含设备文字或位置），便于排查配对校验失败等问题。连接检测不再声称配对记录“有效”，配对会在开始定位时由 iPhone 校验。\n\n## 海外搜索的限制\n\n- 在中国大陆不开代理可能无法连接 Geoapify，连接失败时会提示开启代理或粘贴坐标。\n- 结果来自 OpenStreetMap。地标通常能找到，很多门牌地址查不到，日本尤其明显。橙色结果请核对后再模拟，或直接粘贴坐标。\n- 只有轻点“搜索”时才会请求。每台 iPhone 每天可进行 50 次海外搜索，7 天内重复搜索直接使用保存在本机的结果。所有安装共享同一份 Geoapify 免费额度；若额度被暂停，海外搜索会提示暂时不可用，粘贴坐标仍然可用。\n- 只有在海外模式下，搜索内容才会发送给 Geoapify。详见 [隐私说明](Privacy.zh-CN.md)。\n\n## 下载与安装\n\n- 标准版：`WrapPin-Standard-1.0.20-build66-unsigned.ipa`，供 SideStore 或其他自签方式使用。\n- 隧道版：`WrapPin-Tunnel-1.0.20-build66-unsigned.ipa`，需要带 Packet Tunnel 权限的签名证书及描述文件。\n- ",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.20/WrapPin-Standard-1.0.20-build66-unsigned.ipa",
-          "size": 4964556
         }
       ]
     },
