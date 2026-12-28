@@ -6925,6 +6925,59 @@
       ]
     },
     {
+      "name": "Bootstrap",
+      "bundleIdentifier": "com.roothide.Bootstrap",
+      "developerName": "roothide",
+      "subtitle": "GitHub project request: roothide/Bootstrap.",
+      "localizedDescription": "GitHub project request: roothide/Bootstrap.",
+      "iconURL": "https://raw.githubusercontent.com/roothide/Bootstrap/main/Bootstrap/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#007AFF",
+      "version": "2.2.1",
+      "versionDate": "2026-06-12T23:11:31Z",
+      "versionDescription": "1: add procursus(alt) repo by default",
+      "downloadURL": "https://github.com/roothide/Bootstrap/releases/download/2.2.1/Bootstrap.tipa",
+      "size": 55704386,
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-06-12T23:11:31Z",
+          "localizedDescription": "1: add procursus(alt) repo by default",
+          "downloadURL": "https://github.com/roothide/Bootstrap/releases/download/2.2.1/Bootstrap.tipa",
+          "size": 55704386
+        }
+      ]
+    },
+    {
+      "name": "Terminus",
+      "bundleIdentifier": "com.forcequit.demo",
+      "developerName": "Revealer-team",
+      "subtitle": "Terminus by Revealer-team",
+      "localizedDescription": "Terminus by Revealer-team",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.forcequit.demo-d71971e30365.png",
+      "tintColor": "#007AFF",
+      "version": "main-latest",
+      "versionDate": "2026-12-28T07:46:41Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+      "size": 2614919,
+      "versions": [
+        {
+          "version": "main-latest",
+          "date": "2026-12-28T07:46:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+          "size": 2614919
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-28T07:46:41Z",
+          "localizedDescription": "Unsigned IPAs built from main commit [223661df778baf1f8b995f0c67c3eb53cfe3c239](https://github.com/Revealer-team/Terminus/commit/223661df778baf1f8b995f0c67c3eb53cfe3c239).",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+          "size": 1324885
+        }
+      ]
+    },
+    {
       "name": "HotCards",
       "bundleIdentifier": "cn.naivetomcat.hotcards",
       "developerName": "NaiveTomcat",
@@ -11804,12 +11857,19 @@
       "localizedDescription": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
       "iconURL": "https://repo.getzeus.app/assets/apps/zeus/icon.png",
       "tintColor": "#007AFF",
-      "version": "3.7.6",
-      "versionDate": "2026-12-27T00:00:00Z",
+      "version": "3.7.7",
+      "versionDate": "2026-12-28T00:00:00Z",
       "versionDescription": "",
-      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.6-35.ipa",
-      "size": 36009820,
+      "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.7-36.ipa",
+      "size": 36250921,
       "versions": [
+        {
+          "version": "3.7.7",
+          "date": "2026-12-28T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.7-36.ipa",
+          "size": 36250921
+        },
         {
           "version": "3.7.6",
           "date": "2026-12-27T00:00:00Z",
@@ -11872,13 +11932,6 @@
           "localizedDescription": "",
           "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.2-27.ipa",
           "size": 33016165
-        },
-        {
-          "version": "3.6.1",
-          "date": "2026-12-05T00:00:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.1-26.ipa",
-          "size": 33010870
         }
       ]
     },
