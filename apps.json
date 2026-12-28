@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.7",
-      "versionDate": "2026-12-28T02:57:19Z",
-      "versionDescription": "**New**\n- Writing into app bundles (`/var/containers/Bundle/Application/...`): paste, overwrite, edit and delete now work (#120) (579a33f).\n- iPhone 11 / 11 Pro / SE 2 / iPhone 12 / iPad Air 4 on 27.0 – 27.0.1: the exploit now loads its files through a different route on A13 and A14, the one these chips already used on 27.2.1 (#96, #110, #119, #121, #123) (e37c6df).\n- Files owned by other system users (for example `/var/wireless/Library/Preferences/*.plist`) can be opened, copied and exported (#117) (579a33f).\n- iPhone 11 on 24B120: the kernelcache is now found (#122) (e264186).\n\n**Please read**\n- While Filza is writing into an app bundle, and for about one second after, other apps cannot be launched. If Filza is killed or crashes in exactly that moment, apps keep failing to open: **reboot the device** and everything is back to normal. Avoid closing Filza in the middle of a copy into an app bundle.\n- The A13/A14 change was checked on an iPad M5 only; I have no A13/A14 device. If it sti",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7/FilzaJailed27.ipa",
-      "size": 21325678,
+      "version": "3.7.1",
+      "versionDate": "2026-12-28T03:19:44Z",
+      "versionDescription": "**Fixed**\n- Paste and move into app bundles and other folders that are not yours failed with \"Permission denied\" although creating and renaming worked (#120). Filza checks the destination folder for write access before it starts, and that check was not covered (50d1f7c).\n\nEverything else is as in [3.7](https://github.com/34306/FilzaJailed27/releases/tag/3.7), including its notes: while Filza writes into an app bundle other apps cannot be launched for about a second, and if Filza is killed in that moment a reboot is needed.",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.1/FilzaJailed27.ipa",
+      "size": 21333003,
       "versions": [
+        {
+          "version": "3.7.1",
+          "date": "2026-12-28T03:19:44Z",
+          "localizedDescription": "**Fixed**\n- Paste and move into app bundles and other folders that are not yours failed with \"Permission denied\" although creating and renaming worked (#120). Filza checks the destination folder for write access before it starts, and that check was not covered (50d1f7c).\n\nEverything else is as in [3.7](https://github.com/34306/FilzaJailed27/releases/tag/3.7), including its notes: while Filza writes into an app bundle other apps cannot be launched for about a second, and if Filza is killed in that moment a reboot is needed.",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.1/FilzaJailed27.ipa",
+          "size": 21333003
+        },
         {
           "version": "3.7",
           "date": "2026-12-28T02:57:19Z",
@@ -106,13 +113,6 @@
           "localizedDescription": "Fixed for M1-M4 finally? (not tested, just a new version after the latest pull request from @Kinue72)",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/2.2/Filza.ipa",
           "size": 14213420
-        },
-        {
-          "version": "2.1",
-          "date": "2026-04-18T09:55:42Z",
-          "localizedDescription": "- Fix for M series device (especially for M4 devices)\r\n- Bundle application owned by _installd now can be edited/replaced/modified (`/var/containers/Bundle/Application`)\r\nNote: Just don't touch any mach-o binary otherwise your app will crashed due to codesign\r\n\r\n\r\n_______\r\nMy initial plan was edit entire `/var/` to mobile owned but i got some issues on install overwrite application so set mobile to `/var/` is kinda risk, i think i only set it on `/Application` is fine, if you need any folder owned by higher mobile permission, please check source code to edit it, i assume a lot of people will want to edit to remove blacklist cert, please check the source code and DIY.",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/2.1/FilzaJailed.ipa",
-          "size": 14070975
         }
       ]
     },
