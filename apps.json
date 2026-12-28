@@ -7068,12 +7068,19 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "1570c5dea50017e518e6d81d9428aec9c0052d01",
-      "versionDate": "2026-12-28T17:46:36Z",
+      "version": "231d38f40bd08b545fdfd80e1a30635f0f0a8dc0",
+      "versionDate": "2026-12-28T18:32:49Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-1570c5dea50017e518e6d81d9428aec9c0052d01-f7428e0bde56.ipa",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-231d38f40bd08b545fdfd80e1a30635f0f0a8dc0-0aeccf9d8191.ipa",
       "size": 5410168,
       "versions": [
+        {
+          "version": "231d38f40bd08b545fdfd80e1a30635f0f0a8dc0",
+          "date": "2026-12-28T18:32:49Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-231d38f40bd08b545fdfd80e1a30635f0f0a8dc0-0aeccf9d8191.ipa",
+          "size": 5410168
+        },
         {
           "version": "1570c5dea50017e518e6d81d9428aec9c0052d01",
           "date": "2026-12-28T17:46:36Z",
@@ -7135,13 +7142,6 @@
           "date": "2026-12-28T15:10:26Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-90cc68fe2cb838d2f5672f1e394f6febfd7c5ba4-c9b49f03fc47.ipa",
-          "size": 5407115
-        },
-        {
-          "version": "c7d8b174e66b2c72dd7ce2f747d399466bbbae3f",
-          "date": "2026-12-28T15:10:20Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-c7d8b174e66b2c72dd7ce2f747d399466bbbae3f-6826b0ec5b13.ipa",
           "size": 5407115
         }
       ]
