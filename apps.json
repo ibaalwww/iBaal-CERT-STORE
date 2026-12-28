@@ -2718,12 +2718,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.3.5",
-      "versionDate": "2026-12-28T04:15:36Z",
-      "versionDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
-      "size": 69128217,
+      "version": "3.3.6",
+      "versionDate": "2026-12-28T14:57:59Z",
+      "versionDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+      "size": 69202119,
       "versions": [
+        {
+          "version": "3.3.6",
+          "date": "2026-12-28T14:57:59Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+          "size": 69202119
+        },
         {
           "version": "3.3.5",
           "date": "2026-12-28T04:15:36Z",
@@ -2786,13 +2793,6 @@
           "localizedDescription": "```js\r\n\r\n1.修改：改动一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/67fc2085-ddc3-4c2c-b2a0-f20bea0d2e6b\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
           "size": 70386762
-        },
-        {
-          "version": "3.2.6",
-          "date": "2026-12-20T14:50:23Z",
-          "localizedDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n2.新增：TF页-更多“历史版本” 【使用IDA pro 分析了一下 Mac版的TestFlight，找了找需要的东西。初步实现功能，功能还需要完善】\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/efc2dad1-3986-40ce-b1fd-9ab0003da886\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5c67a4a2-b625-4d68-9eb5-cfbb3db4c90e\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/19937666-849c-4aa1-9013-e626bd7941a8\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
-          "size": 70396121
         }
       ]
     },
@@ -7061,12 +7061,26 @@
       "localizedDescription": "DroidDeck-iOS by Droid-Deck",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "tintColor": "#007AFF",
-      "version": "5f914c79b712c447254cd9457b52c7efafe188a2",
-      "versionDate": "2026-12-28T14:17:11Z",
+      "version": "6990aa372f2ed24887f8af730fda4012c3f0c6ee",
+      "versionDate": "2026-12-28T14:47:02Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5f914c79b712c447254cd9457b52c7efafe188a2-3bf9a01caa8d.ipa",
-      "size": 5405103,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6990aa372f2ed24887f8af730fda4012c3f0c6ee-29ce5f8a68de.ipa",
+      "size": 5406450,
       "versions": [
+        {
+          "version": "6990aa372f2ed24887f8af730fda4012c3f0c6ee",
+          "date": "2026-12-28T14:47:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6990aa372f2ed24887f8af730fda4012c3f0c6ee-29ce5f8a68de.ipa",
+          "size": 5406450
+        },
+        {
+          "version": "37dbdadbef160ef01fa6af8077362526fb774a4b",
+          "date": "2026-12-28T14:42:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-37dbdadbef160ef01fa6af8077362526fb774a4b-c9dc99e2fce2.ipa",
+          "size": 5405161
+        },
         {
           "version": "5f914c79b712c447254cd9457b52c7efafe188a2",
           "date": "2026-12-28T14:17:11Z",
@@ -7121,20 +7135,6 @@
           "date": "2026-12-28T11:08:10Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-65593a41e84bafa2bef987bbf0fa8718749ab888-97244df43af8.ipa",
-          "size": 5400127
-        },
-        {
-          "version": "9da0a1c117145a5636410dbc047c519d46867bee",
-          "date": "2026-12-28T11:07:26Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-9da0a1c117145a5636410dbc047c519d46867bee-9dde40179aba.ipa",
-          "size": 5400145
-        },
-        {
-          "version": "27b5030736a075b1c01ed407f1e40262b1c287a4",
-          "date": "2026-12-28T11:01:31Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-27b5030736a075b1c01ed407f1e40262b1c287a4-f519536d8f90.ipa",
           "size": 5400127
         }
       ]
