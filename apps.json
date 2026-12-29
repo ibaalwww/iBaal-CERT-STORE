@@ -1197,12 +1197,19 @@
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-facet.png",
       "tintColor": "#007AFF",
-      "version": "0.4.4",
-      "versionDate": "2026-12-29T13:35:18Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.4/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n- Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\n### Changed\n\n- App icon changes now batch — change several apps, then refresh the Home Screen once.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-      "size": 4107636,
+      "version": "0.4.5",
+      "versionDate": "2026-12-29T18:09:42Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+      "size": 4176267,
       "versions": [
+        {
+          "version": "0.4.5",
+          "date": "2026-12-29T18:09:42Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "size": 4176267
+        },
         {
           "version": "0.4.4",
           "date": "2026-12-29T13:35:18Z",
@@ -1265,13 +1272,6 @@
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Disp",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
           "size": 1597951
-        },
-        {
-          "version": "0.2.2",
-          "date": "2026-12-14T10:12:54Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
-          "size": 1549340
         }
       ]
     },
@@ -7161,12 +7161,33 @@
       "localizedDescription": "Xenith by ibuhs",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.xenith.app-35d4e4087aad.png",
       "tintColor": "#007AFF",
-      "version": "emulators-v0.3.8",
-      "versionDate": "2026-12-29T04:30:25Z",
+      "version": "emulators-v0.3.9",
+      "versionDate": "2026-12-29T18:00:21Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.8/Xenith-Emulators-Only.ipa",
-      "size": 403511421,
+      "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.9/Xenith-Emulators-Only.ipa",
+      "size": 403514333,
       "versions": [
+        {
+          "version": "emulators-v0.3.9",
+          "date": "2026-12-29T18:00:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.9/Xenith-Emulators-Only.ipa",
+          "size": 403514333
+        },
+        {
+          "version": "emulators-v0.3.9",
+          "date": "2026-12-29T18:00:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.9/Xenith-WiiU-Emulators-Only.ipa",
+          "size": 123842301
+        },
+        {
+          "version": "emulators-v0.3.9",
+          "date": "2026-12-29T18:00:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.9/Xenith-Xbox-Emulators-Only.ipa",
+          "size": 82223560
+        },
         {
           "version": "emulators-v0.3.8",
           "date": "2026-12-29T04:30:25Z",
@@ -7215,27 +7236,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-Emulators-Only.ipa",
           "size": 403490288
-        },
-        {
-          "version": "emulators-v0.3.6",
-          "date": "2026-12-29T02:46:48Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-WiiU-Emulators-Only.ipa",
-          "size": 123819572
-        },
-        {
-          "version": "emulators-v0.3.6",
-          "date": "2026-12-29T02:46:48Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-Xbox-Emulators-Only.ipa",
-          "size": 82200848
-        },
-        {
-          "version": "emulators-v0.3.5",
-          "date": "2026-12-29T01:06:59Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.5/Xenith-Emulators-Only.ipa",
-          "size": 403337691
         }
       ]
     },
@@ -11098,12 +11098,19 @@
       "localizedDescription": "AltLoad by mirazbakis",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
-      "version": "3.2.0",
-      "versionDate": "2026-12-28T15:32:26Z",
+      "version": "3.3.0",
+      "versionDate": "2026-12-29T18:24:22Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.2.0/AltLoad.ipa",
-      "size": 20386124,
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
+      "size": 25553481,
       "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-29T18:24:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
+          "size": 25553481
+        },
         {
           "version": "3.2.0",
           "date": "2026-12-28T15:32:26Z",
@@ -11166,13 +11173,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
           "size": 13624072
-        },
-        {
-          "version": "2.5.0",
-          "date": "2026-12-18T05:28:34Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.5.0/AltLoad.ipa",
-          "size": 13204286
         }
       ]
     },
