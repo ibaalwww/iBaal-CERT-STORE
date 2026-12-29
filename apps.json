@@ -1197,12 +1197,19 @@
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-facet.png",
       "tintColor": "#007AFF",
-      "version": "0.4.3",
-      "versionDate": "2026-12-29T10:08:10Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.3/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization, file access, and \"Apply\" failing/crashing on more device models, so applying changes now works on those devices.\n- Fixed importing fonts from files other apps provide.\n- Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n- Various stability fixes.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-      "size": 4102909,
+      "version": "0.4.4",
+      "versionDate": "2026-12-29T13:35:18Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.4/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n- Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\n### Changed\n\n- App icon changes now batch — change several apps, then refresh the Home Screen once.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+      "size": 4107636,
       "versions": [
+        {
+          "version": "0.4.4",
+          "date": "2026-12-29T13:35:18Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.4/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n- Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\n### Changed\n\n- App icon changes now batch — change several apps, then refresh the Home Screen once.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+          "size": 4107636
+        },
         {
           "version": "0.4.3",
           "date": "2026-12-29T10:08:10Z",
@@ -1265,13 +1272,6 @@
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.2/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
           "size": 1549340
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-14T05:15:38Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
-          "size": 1545858
         }
       ]
     },
@@ -7436,12 +7436,33 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "1.1.0",
-      "versionDate": "2026-12-29T09:43:47Z",
+      "version": "1.1.0-build3",
+      "versionDate": "2026-12-29T13:49:58Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
-      "size": 9889565,
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
+      "size": 9889751,
       "versions": [
+        {
+          "version": "1.1.0-build3",
+          "date": "2026-12-29T13:49:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
+          "size": 9889751
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-29T13:40:09Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
+          "size": 9889751
+        },
+        {
+          "version": "4590e23e1f4c76bc5e9c33232600b33b57e1f46d",
+          "date": "2026-12-29T13:30:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-4590e23e1f4c76bc5e9c33232600b33b57e1f46d-dfb0ac6ac175.ipa",
+          "size": 9889751
+        },
         {
           "version": "1.1.0",
           "date": "2026-12-29T09:43:47Z",
@@ -7490,27 +7511,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-6c0cc7f2ee5b45c27b054bdd3421a1caa27fe256-43ecff3cd813.ipa",
           "size": 10526926
-        },
-        {
-          "version": "64f20d26ca5282e8e2ddbe9eec00e12190231372",
-          "date": "2026-12-28T16:05:47Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-64f20d26ca5282e8e2ddbe9eec00e12190231372-0ba8a1dfc4d2.ipa",
-          "size": 10526982
-        },
-        {
-          "version": "d9c1dbc9d24224b2fcbdaf3b59fb7786108d74f6",
-          "date": "2026-12-28T15:50:24Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-d9c1dbc9d24224b2fcbdaf3b59fb7786108d74f6-68ad8035bf25.ipa",
-          "size": 10514479
-        },
-        {
-          "version": "8b5463f2ef9e7ffa4fe1e09ad58440d6aa5d02f2",
-          "date": "2026-12-28T15:38:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-8b5463f2ef9e7ffa4fe1e09ad58440d6aa5d02f2-24e07f65088d.ipa",
-          "size": 10499142
         }
       ]
     },
