@@ -2337,12 +2337,26 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "3.1",
-      "versionDate": "2026-12-29T06:55:45Z",
-      "versionDescription": "# Samae 3.1\r\n\r\nBlock OS updates with an Apple TV profile, a new Control Center tool, Home Screen layout sorting with real icons, a System Caches cleaner, and WebClips fixes — plus a reliability pass so every change applies live, full localization across all 14 languages, and a reworked Terminus engine.\r\n\r\n## Software Updates\r\n- **Block updates with an Apple TV profile** — the OTA tool can point MobileAsset at a tvOS seed catalog (with the matching seed and audience keys) so iOS finds no applicable update.\r\n- Every key in the profile — MobileAsset audience, the four asset server URLs, seed group, seed program and the Feedback Assistant flag — is now individually editable in the Software Updates section.\r\n\r\n## Control Center\r\n- New **Control Center** tool: arrange controls, try presets, and adjust module options, with a live layout preview and the legacy module list.\r\n\r\n## Home Screen\r\n- New **Layout & Sorting**: sort and preview your Home Screen pages. The preview now shows **real app i",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
-      "size": 19092895,
+      "version": "3.2.1",
+      "versionDate": "2026-12-29T15:25:18Z",
+      "versionDescription": "# Samae 3.2.1\n\nFixes a regression in 3.2 where changing the resolution rebooted the device instead of applying the new size.\n\n## Change Resolution\n\n- **Resolution changes no longer reboot the device.** Samae now releases the Terminus kernel/ANE session and restores its socket carrier before starting the NeoSpring respring. iOS can no longer tear the app down with the modified socket still open, so the resolution persists and is applied after SpringBoard restarts.\n- **Custom dimensions work again.** Enter any width from 320–4096 and height from 480–4096; values above the current device's native resolution (for example, larger than an iPhone Pro Max preset) produce smaller UI elements. The existing device presets are unchanged.\n\n## Respring safety\n\n- Every respring request now stops the active Duo/A13 SpringBoard session and runs Cyanide's terminal kernel cleanup before the respring begins. A “Refreshing SpringBoard…” overlay is shown while cleanup finishes, which can take a few seconds.",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.2.1/Samae_3.2.1.ipa",
+      "size": 19484564,
       "versions": [
+        {
+          "version": "3.2.1",
+          "date": "2026-12-29T15:25:18Z",
+          "localizedDescription": "# Samae 3.2.1\n\nFixes a regression in 3.2 where changing the resolution rebooted the device instead of applying the new size.\n\n## Change Resolution\n\n- **Resolution changes no longer reboot the device.** Samae now releases the Terminus kernel/ANE session and restores its socket carrier before starting the NeoSpring respring. iOS can no longer tear the app down with the modified socket still open, so the resolution persists and is applied after SpringBoard restarts.\n- **Custom dimensions work again.** Enter any width from 320–4096 and height from 480–4096; values above the current device's native resolution (for example, larger than an iPhone Pro Max preset) produce smaller UI elements. The existing device presets are unchanged.\n\n## Respring safety\n\n- Every respring request now stops the active Duo/A13 SpringBoard session and runs Cyanide's terminal kernel cleanup before the respring begins. A “Refreshing SpringBoard…” overlay is shown while cleanup finishes, which can take a few seconds.",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.2.1/Samae_3.2.1.ipa",
+          "size": 19484564
+        },
+        {
+          "version": "3.2",
+          "date": "2026-12-29T14:57:21Z",
+          "localizedDescription": "# Samae 3.2\n\nA Terminus reliability release: Cyanide's Test 2 engine, SpringBoard tweaks that hand SpringBoard back as soon as they finish, and kernel-access cleanup before the app leaves the foreground.\n\n## Terminus engine\n\n- Synced with Cyanide **test/beta-6-test2** (commit `599427b`, including **test/beta-6-test1** at `8fc7264`): full exploit entry point, persistence, device prober, live PID-hash process lookup, RemoteCall and A13 session code, all 108 exact target rows and 13 sealed HWX templates.\n- **iPhone 16 / 16 Plus / 16e** KASLR memory holds are capped at 2560 MB, memory is released faster under pressure, and iPhone 16 on iOS 27.2.1 uses the corrected two-map zero carrier.\n- **iPhone 15 Pro on iOS 27.2.1** offsets and **iPad Air 5 / M1** Terminus and RemoteCall support, including the iPadOS 27.0 `24A437` profile.\n- iOS 27.0–27.2 **beta iPhones** get kernel access and file tools only; SpringBoard tweaks remain unavailable and say why.\n- **Run Terminus** on A18, A18 Pro and M4 ",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.2/Samae_3.2.ipa",
+          "size": 19490174
+        },
         {
           "version": "3.1",
           "date": "2026-12-29T06:55:45Z",
@@ -2391,13 +2405,6 @@
           "localizedDescription": "# ✨ Samae 2.6\r\n\r\n## 🧩 New tool — UIKit\r\n- Private UIKit preference keys, writable per-app or globally, with an app picker that shows real app icons.\r\n- Liquid Glass / Solarium tuning: background fills, specular-highlight and unfocused-border opacity, override sliders and min/max transform thresholds.\r\n- Human-readable names for every key (no raw key strings), fully localized.\r\n\r\n## 🔄 New tool — Software Updates\r\n- softwareupdateservicesd keys grouped into Auto Update, Install & Delay, Version & MDM, Battery & Power, Space & Reserve, Splat & Rollback, SSO & Personalization and Advanced & Testing — with clear named options, fully localized.\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New groups: Display, Device, Intelligence, Dynamic Island, Always-On Display (flipbook + vibrancy), Action Button, Camera Control, HDR Photo Display, Pulse Width Modulation, DisplayPort Output, Audio Mix, Apple Pencil, Advanced.\r\n- Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6/Samae-v2.6.ipa",
           "size": 8113947
-        },
-        {
-          "version": "2.5",
-          "date": "2026-12-18T08:35:49Z",
-          "localizedDescription": "# Samae 2.5 🎉\r\n\r\n## 🧠 MobileGestalt — major expansion\r\n- New **Display**, **Device**, **Intelligence**, **iPadOS** and **Advanced** groups with **35 capability flags**\r\n- 🏝️ Dynamic Island, 🌙 Always-On Display (incl. flipbook + high-luminance), 🔋 Charge Limit, 🔔 Boot Chime, 🚨 Crash Detection, 📸 Camera Control, 🔘 Action Button, 🖼️ HDR Photo Display, PWM, 🔌 DisplayPort, 💧 Liquid Glass low-power rendering, 🎚️ Audio Mix, 🎧 Spatial FaceTime Audio\r\n- ✨ Apple Intelligence, Siri AI Mode, On-Device Siri, Audio Intelligence, Personal Translator, Photos Clean Up, Handwriting Synthesis, Always-Listening Hey Siri\r\n- ✏️ Apple Pencil, 🪟 Stage Manager, 📱 iPad App Compatibility, **Enable iPadOS UI** (Medusa capabilities)\r\n- 🏗 Apple Internal Features, Internal Build, SRD, Internal Settings Bundle, 🏬 **Store Demo Mode**\r\n- 🔑 Routed through **MCMExploit**'s class-7 token for reliable access on supported iOS\r\n\r\n## 💾 MobileGestalt — Backup & Restore\r\n- Automatic snapshot of your original `CacheExtra` before",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.5/Samae-v2.5.ipa",
-          "size": 7212513
         }
       ]
     },
@@ -2820,12 +2827,19 @@
       "localizedDescription": "Telegram-iOS",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/regramdev-regram-ios.png",
       "tintColor": "#007AFF",
-      "version": "13.5-b34674",
-      "versionDate": "2026-12-27T16:08:44Z",
-      "versionDescription": "## 更新内容\n\n### 问题修复与体验改进\n\n- **共享 App Group 与钥匙串安全清理（PR #56，感谢 @Ron-1337）**：\n  - 停止 `performAppGroupUpgrades` 在启动时删除共享 App Group 容器根目录下的同证书其他应用（如 Surge 等）数据目录，并将 `telegram-data` 创建改为同步执行避免首次启动竞态。\n  - 基于代码签名 `application-identifier`、`keychain-access-groups` 与 `application-groups` 精确判断数据容器与钥匙串独占所有权；在共享容器或通配钥匙串组环境下，本地重置（`rgEraseAllLocalData`）仅定向清理 `telegram-data`、35 项 Reza 共享 `UserDefaults` 键与 Telegram / Reza 已知钥匙串条目（含 TON Wallet、TMASecureStorage、BuildConfig / LocalAuth 硬件 EC 密钥），Debug 存储统计同步限定至 `telegram-data`。\n- **本地会员「全部对话」分组顺序持久化（#65）**：\n  - 为本地会员按账号持久化「全部对话」分组位置，修复重启应用或远端同步后「全部对话」跳回首位的问题；真实会员同步合并（含多端调整与远端删除）保持以服务端顺序为准，关闭本地会员后在聊天列表与「设置 → 聊天文件夹」中自动复位到首位并保持自定义分组拖动排序可用。\n- **受保护机器人消息多选底栏强制转发（#66）**：\n  - 修复开启「允许保存受保护内容」后，多选带 `protect_content` 标记的机器人消息（或普通 / 受保护混选）时底栏转发、隐藏发送者与保存到收藏夹未走强制转发的问题；在 `chatAvailableMessageActionsImpl` 保留原始 `MessageFlags.CopyProtected` 判定并通过 Postbox 校验路由避免异步状态过期，同时保持分享按钮可用并继续排除私密聊天、阅后即焚与系统服务消息。\n- **聊天输入框输入 Emoji 出现多余边框（#68）**：\n  - 移除 `textInputContextPanel()` 中上游 13.5 ",
-      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34674/Reza-13.5-b34674.ipa",
-      "size": 133481554,
+      "version": "13.5-b34675",
+      "versionDate": "2026-12-29T15:14:47Z",
+      "versionDescription": "## 更新内容\n\n### 问题修复与体验改进\n\n- **「全部对话」重排后点击跳回首个自定义分组（#74）**：\n  - 修复将「全部对话」分组拖动到非首位后，从其他分组点击「全部」标签被误判回退到首个自定义分组（而非切换至「全部对话」）的问题；抽取共享的 `rgResolvedSelectedChatListFilterId` 统一解析 ChatList v2（`ChatListV2ScreenFolders`）与传统聊天列表（`ChatListController`）的标签选择，在「全部对话」可见时始终保留显式 `.all` 切换，仅在隐藏「全部对话」或目标分组已被删除时回退至首个可见分组。\n- **从聊天列表搜索进入会话返回后自动退出搜索（#73）**：\n  - 修复在聊天列表搜索结果中点进任意会话、消息、话题、频道 / 小程序标签或搜索链接后，返回聊天列表仍停留在搜索界面且底栏保持隐藏的问题；统一在 ChatList v2 与传统聊天列表的 `viewDidDisappear` 中执行无动画即时退出（跳过并清空 0.6 秒切换防抖、同步移除无占位节点时的 `SearchBarNode` 并即时恢复底栏），同时保持搜索内切换标签、筛选条件、预览弹窗与相册 / 动态浮层不误关搜索。\n\n## 从旧版升级\n\n- `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34675.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34675.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM，构建",
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
+      "size": 133482049,
       "versions": [
+        {
+          "version": "13.5-b34675",
+          "date": "2026-12-29T15:14:47Z",
+          "localizedDescription": "## 更新内容\n\n### 问题修复与体验改进\n\n- **「全部对话」重排后点击跳回首个自定义分组（#74）**：\n  - 修复将「全部对话」分组拖动到非首位后，从其他分组点击「全部」标签被误判回退到首个自定义分组（而非切换至「全部对话」）的问题；抽取共享的 `rgResolvedSelectedChatListFilterId` 统一解析 ChatList v2（`ChatListV2ScreenFolders`）与传统聊天列表（`ChatListController`）的标签选择，在「全部对话」可见时始终保留显式 `.all` 切换，仅在隐藏「全部对话」或目标分组已被删除时回退至首个可见分组。\n- **从聊天列表搜索进入会话返回后自动退出搜索（#73）**：\n  - 修复在聊天列表搜索结果中点进任意会话、消息、话题、频道 / 小程序标签或搜索链接后，返回聊天列表仍停留在搜索界面且底栏保持隐藏的问题；统一在 ChatList v2 与传统聊天列表的 `viewDidDisappear` 中执行无动画即时退出（跳过并清空 0.6 秒切换防抖、同步移除无占位节点时的 `SearchBarNode` 并即时恢复底栏），同时保持搜索内切换标签、筛选条件、预览弹窗与相册 / 动态浮层不误关搜索。\n\n## 从旧版升级\n\n- `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34675.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34675.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM，构建",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
+          "size": 133482049
+        },
         {
           "version": "13.5-b34674",
           "date": "2026-12-27T16:08:44Z",
@@ -2888,13 +2902,6 @@
           "localizedDescription": "## 更新内容\n\n- Regram 更名为 Reza。已有设置、过滤规则和旧版设置链接可继续使用。\n- 橘猫成为默认图标。在「设置 → 外观」可以选择三花猫、暹罗猫、黑白猫，以及原有的 11 款图标。升级会沿用已选的备用图标。新的截图标记是一只从边缘探头的橘猫，适配浅色和深色主题。\n- 从频道或群聊资料页打开「ReSieve 过滤记录」，可以查看本账号在当前会话被过滤的原文、纠正误判或删除记录。暂停该会话的过滤后，仍可查看已有记录。\n\n## 从旧版升级\n\nb34665 及更早版本的更新器只识别旧包名。首次升级到 Reza，请下载下方的 `Reza-13.2-b34666.ipa`，沿用原安装方式覆盖安装。使用证书签名的用户请沿用原签名身份。\n\n## 构建与验证\n\n- Xcode 27.1 已完成 `//Telegram:Reza` 的 arm64 Release 构建。86 项项目回归检查和 82 项 ReSieve 单元测试通过。\n- iOS 模拟器通过了 13 项过滤记录界面检查和 34 项截图标记与图标预览检查。安装包内已核对 iPhone 和 iPad 的 15 款图标。\n- 主应用和 6 个扩展通过签名校验，12 份 dSYM 与对应二进制文件匹配。安装标识、钥匙串组及共享数据组与 b34665 一致。使用 b34665 写入的测试数据验证了旧图标选择和两个账号各自的会话记录。\n\nIPA 的构建源码为 `6600bde38aa62ad93e777c2f6a954ec21e9acc73`。发布标签在此提交上补充了版本说明及下载链接。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | ---: | --- |\n| `Reza-13.2-b34666.ipa` | 107007723 | `5f715dc18af67c2bf88da4917716459a87dc5072d9e2787544958009b94221c3` |",
           "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34666/Reza-13.2-b34666.ipa",
           "size": 107007723
-        },
-        {
-          "version": "13.2-b34665",
-          "date": "2026-11-19T14:39:35Z",
-          "localizedDescription": "## 更新内容\n\n- ReSieve 更新为 1.3.0 模型，判定阈值调整为 0.9835；构建与解码过滤输入时把消息实体范围对齐到字符边界。\n- 通知扩展每次推送重新读取设置：置顶、提及／回复通知策略和消息过滤在 App 内修改后立即生效。\n- 「忽略阅后即焚计时」同时保留普通聊天里的一次性／阅后即焚媒体；「截图时不通知对方」覆盖私聊一次性媒体的预览页。\n- 「允许保存受保护内容」覆盖私聊的「禁止分享」，聊天、相册、资料页和音乐播放器的保存与截图限制一致放开；服务端拒绝的转发仍保持限制。\n- 幽灵模式切换「不发送在线状态」后立即重新上报在线状态。\n- 移除已失效的 Google CN 与 Microsoft 翻译服务，原选择和旧备份自动迁移到 Google。\n- 链接预览修复的默认 Instagram 服务改为 instagramfix.com（原 ddinstagram.com 已停止服务），补充 www.tiktok.com 与 reddit.com，远程规则缺少的域名保留内置规则。\n\n## 构建与验证\n\n- Xcode 27.1 本地 arm64 Release 构建通过，目标为 `//Telegram:Regram`。86 项项目检查和 ReSieve 桥接、列表、延迟、重启检查通过。\n- 主应用和六个扩展通过严格 ad-hoc 签名与 12 份匹配 dSYM 校验。七个 Bundle 的安装身份与 entitlements 和 b34663 一致。\n- 本版未进行真机、真实账号或覆盖升级验证。\n\n应用构建提交为 `34161c93b134657ac943ad7fadfbe9ac6bb96c5e`。发布标签指向包含发布文档的提交，IPA 沿用已验证的构建产物。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | ---: | --- |\n| `Regram-13.2-b34665.ipa` | 103777910 | `ddaf003758cc4220a8482154ee1d6df91298198ad3e0ed543ecf9c9c0d0107e2` |",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34665/Regram-13.2-b34665.ipa",
-          "size": 103777910
         }
       ]
     },
