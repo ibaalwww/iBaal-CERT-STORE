@@ -1197,12 +1197,19 @@
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-facet.png",
       "tintColor": "#007AFF",
-      "version": "0.4.0",
-      "versionDate": "2026-12-29T05:34:22Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.0/CHANGELOG_ZH-CN.md)\n\n## [0.4.0] - 2026-12-29\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Real App Icon** (Tools → Real App Icon): replace an app's actual Home Screen icon, with separate **light and dark** icons — set a dark icon even for apps that don't ship one. Automatic backup and one-tap restore. Apps that use the new iOS 26 layered icon are detected and flagged as possibly unsupported.\n- **WeType (微信输入法) Skin** (Tools → WeType Input Method Skin): recolor the keyboard and replace its key and toolbar icons, import `.zip` skin packs, separate light/dark configs, automatic backup and one-tap restore.\n- **System Font replacement**: replace the system font (iOS 27 compatible).\n- **SpringBoard tweaks**: status-bar time format, hide icon labels, Dock columns, Home Screen grid, grid App Switcher, upside-down mode and UIKit debug overlays, plus SpringBoard preferences / hidden settings.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
-      "size": 3953348,
+      "version": "0.4.1",
+      "versionDate": "2026-12-29T08:39:36Z",
+      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.1/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed known issues.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.1/Facet_0.4.1.ipa",
+      "size": 3954234,
       "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-29T08:39:36Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.1/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed known issues.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.1/Facet_0.4.1.ipa",
+          "size": 3954234
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-29T05:34:22Z",
@@ -1265,13 +1272,6 @@
           "localizedDescription": "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)（`hotd0g` 激活助手）导出的沙盒扩展 Token，单显式 App ID 证书下可任意修改 Bundle ID 与其他 `hotd0g` 工具共存。\n- 在「鸣谢与开源许可」及 README 中补充致谢 [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap)。",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
           "size": 980404
-        },
-        {
-          "version": "0.1.9",
-          "date": "2026-12-13T10:22:09Z",
-          "localizedDescription": "## What's New in v0.1.9\n\n- **Control Center Widgets (iOS 18+)**: added **Clear Badges & Respring** (configurable for all apps or a single app), **Clear All App Badges**, and **Refresh SpringBoard** buttons.\n- **Shortcuts (App Intents)**: added **Clear Badges & Respring**, **Clear All App Badges**, **Clear App Badge** (pick any single app), and **Refresh SpringBoard** actions.\n- **System Tweaks**: moved **Show seconds in system time (`HH:mm:ss`)** into its own **Date & Time** section and clarified it does not affect the status bar.\n\n### 更新内容\n- **控制中心小组件（iOS 18+）**：新增「清空角标并注销」（支持留空清全部或单独指定单个 App）、「一键清除全部红点角标」与「刷新 SpringBoard」三个按钮。\n- **快捷指令（App Intents）**：新增「清空角标并注销」（支持单个或全部）、「一键清除全部红点角标」、「清除单个应用红点角标」与「刷新 SpringBoard」动作。\n- **系统调整**：将「系统时间显示秒数（`HH:mm:ss`）」移入独立「日期与时间」分组，并注明不含状态栏。",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.9/Facet_0.1.9.ipa",
-          "size": 966982
         }
       ]
     },
@@ -3332,10 +3332,10 @@
         },
         {
           "version": "nightly",
-          "date": "2026-12-29T07:11:20Z",
-          "localizedDescription": "* Use APFS for macOS containers and migrate existing data",
+          "date": "2026-12-29T08:50:06Z",
+          "localizedDescription": "* Update SwipDebugKit to 0.1.4\n* Share Xcode compilation cache across worktrees\n* Add native APFS support for macOS containers",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 55092392
+          "size": 55117417
         },
         {
           "version": "0.2.4",
