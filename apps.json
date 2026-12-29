@@ -449,12 +449,26 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.82.3",
-      "versionDate": "2026-12-29T15:50:41Z",
-      "versionDescription": "astral 0.82.3 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- devices: fetch the iOS SDK beside its destination (#2170)\n- core: keep the side padding of astral's pages on Discord's new settings (#2168)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.3/astral-0.82.3-slim.ipa",
-      "size": 84143201,
+      "version": "0.82.5",
+      "versionDate": "2026-12-29T22:00:25Z",
+      "versionDescription": "astral 0.82.5 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto: recognise tables with one comparison (#2176)",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.5/astral-0.82.5-slim.ipa",
+      "size": 84142719,
       "versions": [
+        {
+          "version": "0.82.5",
+          "date": "2026-12-29T22:00:25Z",
+          "localizedDescription": "astral 0.82.5 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto: recognise tables with one comparison (#2176)",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.5/astral-0.82.5-slim.ipa",
+          "size": 84142719
+        },
+        {
+          "version": "0.82.4",
+          "date": "2026-12-29T21:37:48Z",
+          "localizedDescription": "astral 0.82.4 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto: keep sums of whole and decimal numbers on the fast path (#2175)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.4/astral-0.82.4-slim.ipa",
+          "size": 84143448
+        },
         {
           "version": "0.82.3",
           "date": "2026-12-29T15:50:41Z",
@@ -510,20 +524,6 @@
           "localizedDescription": "astral 0.78.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- hook: refuse to move an address form iced-x86 cannot encode (#2139)\n- core: stop name labels from vanishing and redraws from repeating (#2138)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.78.1/astral-0.78.1-slim.ipa",
           "size": 83876732
-        },
-        {
-          "version": "0.78.0",
-          "date": "2026-12-26T19:03:57Z",
-          "localizedDescription": "astral 0.78.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: polls, voice messages, bot buttons and events checked against a real phone (#2137)\n- studio: long chats that load as you scroll, and addon jobs beside the phone (#2136)\n- studio: update the simulated screen the way Discord does (#2135)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.78.0/astral-0.78.0-slim.ipa",
-          "size": 83577508
-        },
-        {
-          "version": "0.77.0",
-          "date": "2026-12-26T17:18:25Z",
-          "localizedDescription": "astral 0.77.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: answer voice and member requests to the gateway (#2132)\n- tools: look for steps that repeat a reported addon crash (#2130)\n\n8 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.77.0/astral-0.77.0-slim.ipa",
-          "size": 83574411
         }
       ]
     },
@@ -7774,12 +7774,19 @@
       "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.4.6-build348",
-      "versionDate": "2026-12-29T01:10:35Z",
+      "version": "1.4.7-build358",
+      "versionDate": "2026-12-29T21:31:05Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.6-build348/ALink-Apps-Plus-1.4.6-build348.ipa",
-      "size": 580293844,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.7-build358/ALink-Apps-Plus-1.4.7-build358.ipa",
+      "size": 580351931,
       "versions": [
+        {
+          "version": "1.4.7-build358",
+          "date": "2026-12-29T21:31:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.7-build358/ALink-Apps-Plus-1.4.7-build358.ipa",
+          "size": 580351931
+        },
         {
           "version": "1.4.6-build348",
           "date": "2026-12-29T01:10:35Z",
@@ -7842,13 +7849,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.4-build305/ALink-Apps-Plus-1.3.4-build305.ipa",
           "size": 579578267
-        },
-        {
-          "version": "1.3.3-build296",
-          "date": "2026-12-23T23:55:05Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.3.3-build296/ALink-Apps-Plus-1.3.3-build296.ipa",
-          "size": 579383981
         }
       ]
     },
@@ -10121,12 +10121,19 @@
       "localizedDescription": "ryP0 by ry0",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ry0.ryP0-2780c7523e90.png",
       "tintColor": "#007AFF",
-      "version": "2.3.2",
-      "versionDate": "2026-11-12T18:39:43Z",
+      "version": "2.4",
+      "versionDate": "2026-12-29T21:49:53Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
-      "size": 16554800,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.4/ryP0-2.4.ipa",
+      "size": 16648722,
       "versions": [
+        {
+          "version": "2.4",
+          "date": "2026-12-29T21:49:53Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.4/ryP0-2.4.ipa",
+          "size": 16648722
+        },
         {
           "version": "2.3.2",
           "date": "2026-11-12T18:39:43Z",
