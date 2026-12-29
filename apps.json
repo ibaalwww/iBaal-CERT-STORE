@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.82.2",
-      "versionDate": "2026-12-29T14:22:33Z",
-      "versionDescription": "astral 0.82.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: put astral back on top of Discord's new settings and stop dropping calls (#2167)\n\n8 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.2/astral-0.82.2-slim.ipa",
-      "size": 84147579,
+      "version": "0.82.3",
+      "versionDate": "2026-12-29T15:50:41Z",
+      "versionDescription": "astral 0.82.3 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- devices: fetch the iOS SDK beside its destination (#2170)\n- core: keep the side padding of astral's pages on Discord's new settings (#2168)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.3/astral-0.82.3-slim.ipa",
+      "size": 84143201,
       "versions": [
+        {
+          "version": "0.82.3",
+          "date": "2026-12-29T15:50:41Z",
+          "localizedDescription": "astral 0.82.3 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- devices: fetch the iOS SDK beside its destination (#2170)\n- core: keep the side padding of astral's pages on Discord's new settings (#2168)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.3/astral-0.82.3-slim.ipa",
+          "size": 84143201
+        },
         {
           "version": "0.82.2",
           "date": "2026-12-29T14:22:33Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.77.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: answer voice and member requests to the gateway (#2132)\n- tools: look for steps that repeat a reported addon crash (#2130)\n\n8 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.77.0/astral-0.77.0-slim.ipa",
           "size": 83574411
-        },
-        {
-          "version": "0.76.0",
-          "date": "2026-12-26T15:27:31Z",
-          "localizedDescription": "astral 0.76.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: refresh one element, and have the studio say when that would do (#2124)\n- api: names that carry values, and failures an addon can tell apart (#2122)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.76.0/astral-0.76.0-slim.ipa",
-          "size": 83587801
         }
       ]
     },
