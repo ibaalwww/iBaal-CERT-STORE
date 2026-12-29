@@ -2337,12 +2337,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "3.0.2",
-      "versionDate": "2026-12-27T13:17:34Z",
-      "versionDescription": "## What’s changed in 3.0.2\n\n- **Automatic Terminus fallback.** On **iOS 27.0–27.2.1 (builds 24A/24B)**, if Terminus fails to open, Samae now switches to **hotd0g/blobswap file access** and **Splork’s legacy MobileGestalt cache token** automatically in the same process. A fresh launch tries Terminus again. No relaunch or reinstall is required to use the fallback.\n- **One effective route everywhere.** File grants, direct I/O, UIKit/CSStore, MobileGestalt, TwitterGlass, Settings, and Test Access now all follow the active route instead of retrying Terminus on every operation.\n- **Better diagnostics.** A failed Terminus run is recorded in Session Log with the automatic switch to hotd0g/Splork. **Settings → Access → Test Access** retries Terminus, then probes the hotd0g carrier, XPC connection, Splork token, and representative system paths.\n- **Carrier fallback.** If automatic hotd0g carrier discovery also fails, Settings → Access falls back to the **On My iPhone** folder picker instead of s",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
-      "size": 17634007,
+      "version": "3.1",
+      "versionDate": "2026-12-29T06:55:45Z",
+      "versionDescription": "# Samae 3.1\r\n\r\nBlock OS updates with an Apple TV profile, a new Control Center tool, Home Screen layout sorting with real icons, a System Caches cleaner, and WebClips fixes — plus a reliability pass so every change applies live, full localization across all 14 languages, and a reworked Terminus engine.\r\n\r\n## Software Updates\r\n- **Block updates with an Apple TV profile** — the OTA tool can point MobileAsset at a tvOS seed catalog (with the matching seed and audience keys) so iOS finds no applicable update.\r\n- Every key in the profile — MobileAsset audience, the four asset server URLs, seed group, seed program and the Feedback Assistant flag — is now individually editable in the Software Updates section.\r\n\r\n## Control Center\r\n- New **Control Center** tool: arrange controls, try presets, and adjust module options, with a live layout preview and the legacy module list.\r\n\r\n## Home Screen\r\n- New **Layout & Sorting**: sort and preview your Home Screen pages. The preview now shows **real app i",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+      "size": 19092895,
       "versions": [
+        {
+          "version": "3.1",
+          "date": "2026-12-29T06:55:45Z",
+          "localizedDescription": "# Samae 3.1\r\n\r\nBlock OS updates with an Apple TV profile, a new Control Center tool, Home Screen layout sorting with real icons, a System Caches cleaner, and WebClips fixes — plus a reliability pass so every change applies live, full localization across all 14 languages, and a reworked Terminus engine.\r\n\r\n## Software Updates\r\n- **Block updates with an Apple TV profile** — the OTA tool can point MobileAsset at a tvOS seed catalog (with the matching seed and audience keys) so iOS finds no applicable update.\r\n- Every key in the profile — MobileAsset audience, the four asset server URLs, seed group, seed program and the Feedback Assistant flag — is now individually editable in the Software Updates section.\r\n\r\n## Control Center\r\n- New **Control Center** tool: arrange controls, try presets, and adjust module options, with a live layout preview and the legacy module list.\r\n\r\n## Home Screen\r\n- New **Layout & Sorting**: sort and preview your Home Screen pages. The preview now shows **real app i",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+          "size": 19092895
+        },
         {
           "version": "3.0.2",
           "date": "2026-12-27T13:17:34Z",
@@ -2398,13 +2405,6 @@
           "localizedDescription": "## 🪩 Samae 2.4\r\n\r\nEverything since 2.0 — reliable app names on iOS 27, full app theming, new Control Center controls, and a status-bar fix.\r\n\r\n### 📱 App names & icons\r\n- App names now come from the LaunchServices store (CSStore) instead of `LSApplicationWorkspace`, so **App Badges** and the **Cleaner** show correct names on iOS 27.\r\n- App Badges and App Caches now show each app's real icon (letter avatar for sideloaded apps).\r\n\r\n### 🎨 App themes (new)\r\n- Theme picker with accent presets matched to the app icon.\r\n- **Light / Dark / Automatic** override for Samae only.\r\n- **Custom card color** + a **card transparency** slider.\r\n- **Photo background** from your library (readability scrim); removable.\r\n\r\n### 🧊 Liquid Glass\r\n- Rebuilt around **X (Twitter)** — the heavy WeChat/QQ/Weibo/Taobao/RED engine was removed; X's redesign is now lean Swift.\r\n- Native glass switches + the X redesign on one page.\r\n- New **Floating tab bar** toggle; Icon visibility override moved to System Tweaks.\r\n\r\n###",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.4/Samae-v2.4.ipa",
           "size": 6963445
-        },
-        {
-          "version": "2.0",
-          "date": "2026-12-16T18:27:19Z",
-          "localizedDescription": "# Samae 2.0\r\n\r\n## ✨ New: Video wallpapers\r\n- Import a short video (up to 12s) and turn it into a PosterBoard wallpaper, with an optional back-and-forth loop. (Ported from Pocket Poster.)\r\n\r\n## 🖼️ PosterBoard wallpapers — fixes & management\r\n- **Fixed:** imported wallpapers silently not appearing — descriptor folders now use valid UUID names so PosterBoard registers them.\r\n- Applying the same pack two or three times **no longer creates duplicates** (descriptors keyed by content).\r\n- New **Installed wallpapers** list: swipe to delete a single wallpaper, or **Remove all** at once.\r\n- **Fixed:** \"Remove all\" previously didn't delete anything — removal now uses real file-system deletion.\r\n\r\n## 📶 Status bar\r\n- New **Reset status bar** — fully deletes the override file so iOS falls back to the real status bar.\r\n- New keys: **Show recording status bar override**, **Hide screen-sharing status bar override**, **Show build number**.\r\n\r\n## 📺 Change Resolution\r\n- New **Reset resolution** — deletes ",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.0/Samae-v2.0.1.ipa",
-          "size": 6736817
         }
       ]
     },
@@ -2718,12 +2718,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.3.6",
-      "versionDate": "2026-12-28T14:57:59Z",
-      "versionDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"398\" alt=\"image\" src=\"https://github.com/user-attachments/assets/db537fdf-c34b-4545-8d6d-ccc8c9fe949b\" />",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
-      "size": 69202119,
+      "version": "3.3.7",
+      "versionDate": "2026-12-29T06:59:28Z",
+      "versionDescription": "```js\r\n\r\n1.改进：“玻璃”的效果\r\n\r\n```\r\n\r\n<img width=\"358\" height=\"237\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f73d153a-0f87-410f-a2cc-3bfd983beedf\" />\r\n<img width=\"414\" height=\"734\" alt=\"image\" src=\"https://github.com/user-attachments/assets/28f5848d-73b9-4298-86f7-48a36f49480a\" />",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+      "size": 69202904,
       "versions": [
+        {
+          "version": "3.3.7",
+          "date": "2026-12-29T06:59:28Z",
+          "localizedDescription": "```js\r\n\r\n1.改进：“玻璃”的效果\r\n\r\n```\r\n\r\n<img width=\"358\" height=\"237\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f73d153a-0f87-410f-a2cc-3bfd983beedf\" />\r\n<img width=\"414\" height=\"734\" alt=\"image\" src=\"https://github.com/user-attachments/assets/28f5848d-73b9-4298-86f7-48a36f49480a\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+          "size": 69202904
+        },
         {
           "version": "3.3.6",
           "date": "2026-12-28T14:57:59Z",
@@ -2786,13 +2793,6 @@
           "localizedDescription": "```js\r\n\r\n1.修改：修复已知问题\r\n1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；\r\n1.2 一个导致崩溃问题的低级错误；\r\n1.3 清理几个“残留无用的语言字符串”；\r\n\r\n```",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
           "size": 70067686
-        },
-        {
-          "version": "3.2.7",
-          "date": "2026-12-21T03:26:03Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：改动一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/67fc2085-ddc3-4c2c-b2a0-f20bea0d2e6b\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
-          "size": 70386762
         }
       ]
     },
