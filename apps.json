@@ -7068,12 +7068,19 @@
       "localizedDescription": "GitHub project request: 34306/jinsb.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "1.0.9",
-      "versionDate": "2026-12-30T22:04:41Z",
+      "version": "1.0.10",
+      "versionDate": "2026-12-30T22:46:39Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.9/jinsb.ipa",
-      "size": 2930505,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.10/jinsb.ipa",
+      "size": 2931514,
       "versions": [
+        {
+          "version": "1.0.10",
+          "date": "2026-12-30T22:46:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.10/jinsb.ipa",
+          "size": 2931514
+        },
         {
           "version": "1.0.9",
           "date": "2026-12-30T22:04:41Z",
