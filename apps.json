@@ -2337,12 +2337,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "3.3",
-      "versionDate": "2026-12-29T16:38:53Z",
-      "versionDescription": "# Samae 3.3\n\nA major Terminus update with more confirmed devices, Experimental device support, and a new set of one-shot SpringBoard tweaks.\n\n## Terminus Beta 6 engine\n\n- Synced the bundled Terminus integration to upstream Beta 6 (main at `620b70d`), including **560 exact device/build profiles** and a kernel manifest. The default allowlist admits 151 pairs; 21 more can be tried through Experimental; beta builds get kernel access and file tools only.\n- **iPhone 16, 16 Plus and 16 Pro Max** on iOS 27.2.1 get the new write method and lower memory use while getting kernel access.\n- **iPhone 15 Pro and 15 Pro Max** on 27.2 and 27.2.1 can reach the Home Screen again; the engine finds the required value on the phone itself.\n- **iPhone 11 on 27.2** (build `24B120`) uses the `24B119` kernelcache and offsets. **iPhone 16 Pro Max** on 27.2 beta 2 (`24B5089g`) now has a runtime-validated RemoteCall target and supports tweaks.\n- **iPhone 13** models resolve their live process list again, iPhone 17 ",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-      "size": 19581879,
+      "version": "3.7.1",
+      "versionDate": "2026-12-30T13:25:12Z",
+      "versionDescription": "# Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n## 3.7.1\n\nSpringBoard key cleanup.\n\n- Removed nine duplicate quick switches from **Hidden SpringBoard Settings** that already exist in **System Tweaks**: Show Touches, Show Build Version, Metal HUD in All Apps, Disable Low Battery Alerts, Disable Breadcrumbs, Disable Lock After Respring, Play Sound on Paste, System Paste Notifications and App Store Debug Gesture. Notes Debug Mode and Reduce Motion remain on that page because they aren't in the central catalog.\n- Gave the Feedback Assistant and Performance Trace visibility switches unique internal IDs while preserving their real `SBIconVisibility` preference key and domains. This removes the duplicate SpringBoard catalog identifier without changing what is written to disk.\n- Added regression coverage for duplicate SpringBoard identifiers and for accidental overlap between the hidden quick switches and the central c",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+      "size": 20912520,
       "versions": [
+        {
+          "version": "3.7.1",
+          "date": "2026-12-30T13:25:12Z",
+          "localizedDescription": "# Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n## 3.7.1\n\nSpringBoard key cleanup.\n\n- Removed nine duplicate quick switches from **Hidden SpringBoard Settings** that already exist in **System Tweaks**: Show Touches, Show Build Version, Metal HUD in All Apps, Disable Low Battery Alerts, Disable Breadcrumbs, Disable Lock After Respring, Play Sound on Paste, System Paste Notifications and App Store Debug Gesture. Notes Debug Mode and Reduce Motion remain on that page because they aren't in the central catalog.\n- Gave the Feedback Assistant and Performance Trace visibility switches unique internal IDs while preserving their real `SBIconVisibility` preference key and domains. This removes the duplicate SpringBoard catalog identifier without changing what is written to disk.\n- Added regression coverage for duplicate SpringBoard identifiers and for accidental overlap between the hidden quick switches and the central c",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+          "size": 20912520
+        },
         {
           "version": "3.3",
           "date": "2026-12-29T16:38:53Z",
@@ -3317,25 +3324,25 @@
       "localizedDescription": "A container environment and Ghostty-based terminal for iOS.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
-      "version": "0.2.5",
-      "versionDate": "2026-12-29T01:44:48Z",
-      "versionDescription": "* Fixes and improvements",
-      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.5/Swipterm.ipa",
-      "size": 46131914,
+      "version": "nightly",
+      "versionDate": "2026-12-30T13:20:32Z",
+      "versionDescription": "* Fix make fmt breaking actor isolation in nonisolated extensions\n* Remove iOS Simulator support\n* Remove App Store screenshot generation\n* Update localizations\n* Add a Mac command line tool for controlling Swipterm remotely\n* Add Apple device pairing and management\n* Install Xcode in the background and manage Xcode teams and profiles through app operations\n* Support managing JIT, developer certificates, and tools from the command line\n* Share files and run commands through app operations\n* Manage USB devices and host mounts through app operations\n* Support managing terminal sessions without visible terminals\n* Manage fonts, themes, and Ghostty configuration through app operations\n* Manage ports, power usage, and location through app operations\n* Manage containers through app operations and report their failures\n* Unify command line commands and interface actions as app operations\n* Add structured errors, traces, and background tasks for app operations\n* Fix terminals taking keyboard f",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
+      "size": 80287971,
       "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-30T13:20:32Z",
+          "localizedDescription": "* Fix make fmt breaking actor isolation in nonisolated extensions\n* Remove iOS Simulator support\n* Remove App Store screenshot generation\n* Update localizations\n* Add a Mac command line tool for controlling Swipterm remotely\n* Add Apple device pairing and management\n* Install Xcode in the background and manage Xcode teams and profiles through app operations\n* Support managing JIT, developer certificates, and tools from the command line\n* Share files and run commands through app operations\n* Manage USB devices and host mounts through app operations\n* Support managing terminal sessions without visible terminals\n* Manage fonts, themes, and Ghostty configuration through app operations\n* Manage ports, power usage, and location through app operations\n* Manage containers through app operations and report their failures\n* Unify command line commands and interface actions as app operations\n* Add structured errors, traces, and background tasks for app operations\n* Fix terminals taking keyboard f",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
+          "size": 80287971
+        },
         {
           "version": "0.2.5",
           "date": "2026-12-29T01:44:48Z",
           "localizedDescription": "* Fixes and improvements",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.5/Swipterm.ipa",
           "size": 46131914
-        },
-        {
-          "version": "nightly",
-          "date": "2026-12-29T08:50:06Z",
-          "localizedDescription": "* Update SwipDebugKit to 0.1.4\n* Share Xcode compilation cache across worktrees\n* Add native APFS support for macOS containers",
-          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 55117417
         },
         {
           "version": "0.2.4",
