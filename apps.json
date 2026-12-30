@@ -6962,6 +6962,29 @@
       ]
     },
     {
+      "name": "JoJoEoH-iOS",
+      "bundleIdentifier": "com.devz.jojoeoh",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "First public build of JoJo's Bizarre Adventure: Eyes of Heaven for iOS: the PS3 game's PPU",
+      "localizedDescription": "First public build of JoJo's Bizarre Adventure: Eyes of Heaven for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.devz.jojoeoh-183315788f08.png",
+      "tintColor": "#007AFF",
+      "version": "0.1.0",
+      "versionDate": "2026-12-27T15:39:27Z",
+      "versionDescription": "First public build of JoJo's Bizarre Adventure: Eyes of Heaven for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.",
+      "downloadURL": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+      "size": 141070354,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-27T15:39:27Z",
+          "localizedDescription": "First public build of JoJo's Bizarre Adventure: Eyes of Heaven for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.",
+          "downloadURL": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+          "size": 141070354
+        }
+      ]
+    },
+    {
       "name": "decryptonite",
       "bundleIdentifier": "com.mikevillarroel.decryptonite",
       "developerName": "mikevillarroel",
@@ -7015,12 +7038,19 @@
       "localizedDescription": "GitHub project request: Provenance-Emu/iCube.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "1.0.0",
-      "versionDate": "2026-12-30T05:47:19Z",
-      "versionDescription": "Unsigned iOS nightly (`bc4b6bc`). [Latest nightly and store sources](https://icube-emu.com/downloads/).",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1806/Non-Jailbroken.ipa",
-      "size": 146075518,
+      "version": "alpha-1834",
+      "versionDate": "2026-12-30T07:39:23Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1834/Non-Jailbroken.ipa",
+      "size": 146092996,
       "versions": [
+        {
+          "version": "alpha-1834",
+          "date": "2026-12-30T07:39:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1834/Non-Jailbroken.ipa",
+          "size": 146092996
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-30T05:47:19Z",
