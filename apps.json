@@ -9368,12 +9368,19 @@
       "localizedDescription": "GitHub project request: ITZproVenom/Gamestream.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.gamestream.app-608e7f3ddb54.png",
       "tintColor": "#007AFF",
-      "version": "ios-beta-20261226-1652-9a27dbf",
-      "versionDate": "2026-12-26T16:54:26Z",
+      "version": "ios-beta-20261230-2105-b7a5db5",
+      "versionDate": "2026-12-30T21:06:22Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261226-1652-9a27dbf/Arcveil-unsigned.ipa",
-      "size": 35893797,
+      "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261230-2105-b7a5db5/Arcveil-unsigned.ipa",
+      "size": 35898596,
       "versions": [
+        {
+          "version": "ios-beta-20261230-2105-b7a5db5",
+          "date": "2026-12-30T21:06:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261230-2105-b7a5db5/Arcveil-unsigned.ipa",
+          "size": 35898596
+        },
         {
           "version": "ios-beta-20261226-1652-9a27dbf",
           "date": "2026-12-26T16:54:26Z",
@@ -9436,13 +9443,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261218-0023-e76da41/Arcveil-unsigned.ipa",
           "size": 25739968
-        },
-        {
-          "version": "ios-beta-20261217-2206-7d093fd",
-          "date": "2026-12-17T22:07:00Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2206-7d093fd/Arcveil-unsigned.ipa",
-          "size": 25629892
         }
       ]
     },
