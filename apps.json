@@ -2827,12 +2827,19 @@
       "localizedDescription": "Telegram-iOS",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/regramdev-regram-ios.png",
       "tintColor": "#007AFF",
-      "version": "13.5-b34675",
-      "versionDate": "2026-12-29T15:14:47Z",
-      "versionDescription": "## 更新内容\n\n### 问题修复与体验改进\n\n- **「全部对话」重排后点击跳回首个自定义分组（#74）**：\n  - 修复将「全部对话」分组拖动到非首位后，从其他分组点击「全部」标签被误判回退到首个自定义分组（而非切换至「全部对话」）的问题；抽取共享的 `rgResolvedSelectedChatListFilterId` 统一解析 ChatList v2（`ChatListV2ScreenFolders`）与传统聊天列表（`ChatListController`）的标签选择，在「全部对话」可见时始终保留显式 `.all` 切换，仅在隐藏「全部对话」或目标分组已被删除时回退至首个可见分组。\n- **从聊天列表搜索进入会话返回后自动退出搜索（#73）**：\n  - 修复在聊天列表搜索结果中点进任意会话、消息、话题、频道 / 小程序标签或搜索链接后，返回聊天列表仍停留在搜索界面且底栏保持隐藏的问题；统一在 ChatList v2 与传统聊天列表的 `viewDidDisappear` 中执行无动画即时退出（跳过并清空 0.6 秒切换防抖、同步移除无占位节点时的 `SearchBarNode` 并即时恢复底栏），同时保持搜索内切换标签、筛选条件、预览弹窗与相册 / 动态浮层不误关搜索。\n\n## 从旧版升级\n\n- `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34675.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34675.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM，构建",
-      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
-      "size": 133482049,
+      "version": "13.5-b34676",
+      "versionDate": "2026-12-30T10:00:49Z",
+      "versionDescription": "## 更新内容\n\n### 问题修复与变更说明\n\n- **回退 #73 聊天列表搜索返回自动退出改动（#76）**：\n  - 完整回退 b34675 中针对 #73 引入的提交 `0e0485d8d9`（将 `ChatListV2Screen`、`ChatListV2ScreenSearch`、`ChatListController`、`ChatListControllerNode`、`SearchDisplayController` 与 `SearchBarNode` 恢复至 `fe8847963f` 状态，并移除对应的离线回归脚本 `Reza/RGSimpleSettings/Tests/run-search-return-dismiss-checks.py` 及其在 `build-system/check-reza-features.py` 中的挂载项）。\n  - 完整保留 #74「全部对话」重排后点击跳回首个自定义分组修复（`rgResolvedSelectedChatListFilterId`）与 b34675 其余全部功能。\n\n## 从旧版升级\n\n- `b34675` / `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34676.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34676.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（15,157 actions，含 13 份匹配 dSYM，构建源码 `1a5da62717` / 代码回退 `ff7c21f9fa`）；`RGAdFilterTes",
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+      "size": 133481943,
       "versions": [
+        {
+          "version": "13.5-b34676",
+          "date": "2026-12-30T10:00:49Z",
+          "localizedDescription": "## 更新内容\n\n### 问题修复与变更说明\n\n- **回退 #73 聊天列表搜索返回自动退出改动（#76）**：\n  - 完整回退 b34675 中针对 #73 引入的提交 `0e0485d8d9`（将 `ChatListV2Screen`、`ChatListV2ScreenSearch`、`ChatListController`、`ChatListControllerNode`、`SearchDisplayController` 与 `SearchBarNode` 恢复至 `fe8847963f` 状态，并移除对应的离线回归脚本 `Reza/RGSimpleSettings/Tests/run-search-return-dismiss-checks.py` 及其在 `build-system/check-reza-features.py` 中的挂载项）。\n  - 完整保留 #74「全部对话」重排后点击跳回首个自定义分组修复（`rgResolvedSelectedChatListFilterId`）与 b34675 其余全部功能。\n\n## 从旧版升级\n\n- `b34675` / `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34676.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34676.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（15,157 actions，含 13 份匹配 dSYM，构建源码 `1a5da62717` / 代码回退 `ff7c21f9fa`）；`RGAdFilterTes",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+          "size": 133481943
+        },
         {
           "version": "13.5-b34675",
           "date": "2026-12-29T15:14:47Z",
@@ -2895,13 +2902,6 @@
           "localizedDescription": "## 更新内容\n\n### 上游同步与新版体验\n- **同步上游 Telegram 13.5**：接入 13.5 上游功能、新组件与安全改进（含 `WidgetRuntimeFramework`、新版资料页、新版设置页与内置钱包等更新）。\n- **默认启用新版资料页与新版设置页**：全面适配新版个人／群组／频道资料页（Profile v2）与新版设置页（Settings v2），保留并整合 Reza 专属功能区、资料页控制项与快捷入口。\n- **默认开启多项 13.5 流畅体验**：默认启用发送消息弹性动画、系统麦克风模式适配与压缩 Emoji 缓存（仍可在调试设置中手动开关）。\n\n### ReSieve 1.4.0 与广告过滤\n- **ReSieve 升级至 1.4.0**：优化过滤并发、缓存管理与已读状态收尾，减少跨会话与相册场景的异常。\n- **扩展广告过滤覆盖面**：同步支持新版聊天列表（ChatList v2）、动态信息流（Feed）及 Bot 场景赞助广告过滤，保留 13.5 新增的 `isSpam` 会话标记。\n- **修复聊天列表部分过滤消息闪烁**：\n  - 快速规则与语义模型确认相同裁剪结果时（含多分组切换），复用原有 `stableVersion` 并不再触发多余全局刷新；\n  - 首帧渲染前增加纯内存缓存与快速规则预处理（4ms 上限、不阻塞主线程、不跑模型、不读盘，完整保留原有温控与低电量节流策略）；\n  - 统一接入加载态防空白与跨更新去重，并在已渲染行原地文本更新时同步绘制，消除拉伸或白闪。\n\n### 外观、底栏与钱包修复\n- **新增 13 套猫咪桌面图标**：全部提供明暗双版本（累计 28 套明暗应用图标），并修复图标选择器显示问题。\n- **简化底栏布局设置**：精简为「联系人／通话」标签隐藏开关，以及「自动宽度」和 50%–100% 手动宽度调节。\n- **统一顶栏视觉**：移除新版聊天列表右上角「新消息」按钮的蓝色实心底色，与其他毛玻璃胶囊按钮保持一致。\n- **修复「我的钱包」入口与按钮不可点**：修复新版设置页点击「我的钱包」无响应，以及重签／侧载环境下 Keychain 访问组受限导致钱包无法激活、「充值」「发送」按钮无法点击的问题。\n\n### 性能与全模块修复\n- **120Hz ProMotion 性能优化**：消除聊",
           "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34667/Reza-13.5-b34667.ipa",
           "size": 133355158
-        },
-        {
-          "version": "13.2-b34666",
-          "date": "2026-11-22T09:07:16Z",
-          "localizedDescription": "## 更新内容\n\n- Regram 更名为 Reza。已有设置、过滤规则和旧版设置链接可继续使用。\n- 橘猫成为默认图标。在「设置 → 外观」可以选择三花猫、暹罗猫、黑白猫，以及原有的 11 款图标。升级会沿用已选的备用图标。新的截图标记是一只从边缘探头的橘猫，适配浅色和深色主题。\n- 从频道或群聊资料页打开「ReSieve 过滤记录」，可以查看本账号在当前会话被过滤的原文、纠正误判或删除记录。暂停该会话的过滤后，仍可查看已有记录。\n\n## 从旧版升级\n\nb34665 及更早版本的更新器只识别旧包名。首次升级到 Reza，请下载下方的 `Reza-13.2-b34666.ipa`，沿用原安装方式覆盖安装。使用证书签名的用户请沿用原签名身份。\n\n## 构建与验证\n\n- Xcode 27.1 已完成 `//Telegram:Reza` 的 arm64 Release 构建。86 项项目回归检查和 82 项 ReSieve 单元测试通过。\n- iOS 模拟器通过了 13 项过滤记录界面检查和 34 项截图标记与图标预览检查。安装包内已核对 iPhone 和 iPad 的 15 款图标。\n- 主应用和 6 个扩展通过签名校验，12 份 dSYM 与对应二进制文件匹配。安装标识、钥匙串组及共享数据组与 b34665 一致。使用 b34665 写入的测试数据验证了旧图标选择和两个账号各自的会话记录。\n\nIPA 的构建源码为 `6600bde38aa62ad93e777c2f6a954ec21e9acc73`。发布标签在此提交上补充了版本说明及下载链接。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | ---: | --- |\n| `Reza-13.2-b34666.ipa` | 107007723 | `5f715dc18af67c2bf88da4917716459a87dc5072d9e2787544958009b94221c3` |",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34666/Reza-13.2-b34666.ipa",
-          "size": 107007723
         }
       ]
     },
@@ -7038,12 +7038,19 @@
       "localizedDescription": "GitHub project request: Provenance-Emu/iCube.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1851",
-      "versionDate": "2026-12-30T09:22:45Z",
+      "version": "alpha-1855",
+      "versionDate": "2026-12-30T09:52:02Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1851/Non-Jailbroken.ipa",
-      "size": 146093034,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1855/Non-Jailbroken.ipa",
+      "size": 146095846,
       "versions": [
+        {
+          "version": "alpha-1855",
+          "date": "2026-12-30T09:52:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1855/Non-Jailbroken.ipa",
+          "size": 146095846
+        },
         {
           "version": "alpha-1851",
           "date": "2026-12-30T09:22:45Z",
