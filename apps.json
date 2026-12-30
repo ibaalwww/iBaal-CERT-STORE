@@ -7038,12 +7038,19 @@
       "localizedDescription": "GitHub project request: Provenance-Emu/iCube.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1855",
-      "versionDate": "2026-12-30T09:52:02Z",
+      "version": "alpha-1858",
+      "versionDate": "2026-12-30T10:19:50Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1855/Non-Jailbroken.ipa",
-      "size": 146095846,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1858/Non-Jailbroken.ipa",
+      "size": 146099530,
       "versions": [
+        {
+          "version": "alpha-1858",
+          "date": "2026-12-30T10:19:50Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1858/Non-Jailbroken.ipa",
+          "size": 146099530
+        },
         {
           "version": "alpha-1855",
           "date": "2026-12-30T09:52:02Z",
@@ -7189,24 +7196,24 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.forcequit.demo-d71971e30365.png",
       "tintColor": "#007AFF",
       "version": "main-latest",
-      "versionDate": "2026-12-28T19:16:03Z",
+      "versionDate": "2026-12-30T10:02:27Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
-      "size": 1334910,
+      "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+      "size": 1229451,
       "versions": [
+        {
+          "version": "main-latest",
+          "date": "2026-12-30T10:02:27Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+          "size": 1229451
+        },
         {
           "version": "main-latest",
           "date": "2026-12-28T19:16:03Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
           "size": 1334910
-        },
-        {
-          "version": "main-latest",
-          "date": "2026-12-28T19:16:03Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "size": 2617708
         },
         {
           "version": "1.0",
@@ -12429,12 +12436,19 @@
       "localizedDescription": "ico-pc by nathanialf",
       "iconURL": "https://avatars.githubusercontent.com/u/9949052?v=4",
       "tintColor": "#007AFF",
-      "version": "0.12.8",
-      "versionDate": "2026-12-26T01:47:34Z",
+      "version": "0.12.9",
+      "versionDate": "2026-12-30T09:59:38Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
-      "size": 11828653,
+      "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.9/ico-pc-v0.12.9-ios-unsigned.ipa",
+      "size": 11958792,
       "versions": [
+        {
+          "version": "0.12.9",
+          "date": "2026-12-30T09:59:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.9/ico-pc-v0.12.9-ios-unsigned.ipa",
+          "size": 11958792
+        },
         {
           "version": "0.12.8",
           "date": "2026-12-26T01:47:34Z",
@@ -12497,13 +12511,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-ios-unsigned.ipa",
           "size": 11483617
-        },
-        {
-          "version": "0.12.1",
-          "date": "2026-12-07T07:39:22Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
-          "size": 11349965
         }
       ]
     },
