@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.84.1",
-      "versionDate": "2026-12-30T14:42:03Z",
-      "versionDescription": "astral 0.84.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- plugins: arrange addon badges alongside Discord's own (#2189)\n\n### Faster\n\n- studio: redraw less while the phone scrolls, and time the finished site (#2196)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.1/astral-0.84.1-slim.ipa",
-      "size": 84420455,
+      "version": "0.84.2",
+      "versionDate": "2026-12-30T16:11:24Z",
+      "versionDescription": "astral 0.84.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- android: show what Discord was doing in freeze reports (#2197)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.2/astral-0.84.2-slim.ipa",
+      "size": 84420114,
       "versions": [
+        {
+          "version": "0.84.2",
+          "date": "2026-12-30T16:11:24Z",
+          "localizedDescription": "astral 0.84.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- android: show what Discord was doing in freeze reports (#2197)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.2/astral-0.84.2-slim.ipa",
+          "size": 84420114
+        },
         {
           "version": "0.84.1",
           "date": "2026-12-30T14:42:03Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.82.3 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- devices: fetch the iOS SDK beside its destination (#2170)\n- core: keep the side padding of astral's pages on Discord's new settings (#2168)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.3/astral-0.82.3-slim.ipa",
           "size": 84143201
-        },
-        {
-          "version": "0.82.2",
-          "date": "2026-12-29T14:22:33Z",
-          "localizedDescription": "astral 0.82.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: put astral back on top of Discord's new settings and stop dropping calls (#2167)\n\n8 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.2/astral-0.82.2-slim.ipa",
-          "size": 84147579
         }
       ]
     },
@@ -9123,12 +9123,19 @@
       "localizedDescription": "GitHub project request: DjangoCustard225/Vesper.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.vesper-1c86b7471c25.png",
       "tintColor": "#007AFF",
-      "version": "0.7",
-      "versionDate": "2026-12-23T15:46:44Z",
+      "version": "0.8",
+      "versionDate": "2026-12-30T16:24:39Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.7/Vesper.ipa",
-      "size": 18092871,
+      "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.8/Vesper.ipa",
+      "size": 18578313,
       "versions": [
+        {
+          "version": "0.8",
+          "date": "2026-12-30T16:24:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.8/Vesper.ipa",
+          "size": 18578313
+        },
         {
           "version": "0.7",
           "date": "2026-12-23T15:46:44Z",
