@@ -1201,14 +1201,14 @@
       "versionDate": "2026-12-30T15:48:10Z",
       "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\n### Added\n\n- System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n- System font: Japanese, Korean and Battery / Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n- Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n- Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n- Home Screen: opti",
       "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-      "size": 4236973,
+      "size": 4238354,
       "versions": [
         {
           "version": "0.4.6",
           "date": "2026-12-30T15:48:10Z",
           "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\n### Added\n\n- System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n- System font: Japanese, Korean and Battery / Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n- Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n- Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n- Home Screen: opti",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-          "size": 4236973
+          "size": 4238354
         },
         {
           "version": "0.4.5",
@@ -7011,6 +7011,121 @@
           "localizedDescription": "### 新增\n- 首页新增「真人剧」频道，发现页可左右滑动切换短剧、漫剧和 AI 剧。\n- 片单新增「概览」和「追更」，可查看连载更新、批量取消追更，并自定义四个频道的顺序。\n- 「我的」新增观看统计，可查看每日观看时长、连续观看天数和近 16 周热力图。\n- 播放器支持 0.5× 至 3× 无级调速，可按 0.01× 微调，并提供三种倍速面板。\n- 播放时可切换「原始比例」和「等比铺满」，下次播放沿用上次选择。\n- 支持境外手机号验证码登录，可直接粘贴带国际区号的号码。\n\n### 优化\n- 沉浸暗场首页可按观看进度续播，开启自动连播后可接着看下一集。推荐预加载可单独关闭。\n- 优化首页竖屏试看画幅。横屏时评论从右侧展开，按住亮度或音量按钮上下滑动即可调节。\n- 改进云端收藏和取消收藏，支持在预约榜直接预约或取消预约真人剧，也可从新剧日历、剧集详情和「我的预约」取消预约。\n- 提升深色模式下搜索框、上新日历和热门榜单的文字辨识度。\n\n### 修复\n- 修复部分分集因播放信息为空而无法开始播放的问题。\n- 修复部分剧集在首页试看和正片播放时声音偏小的问题。\n- 修复返回首页后试看进度丢失、顶部频道偶尔无法点击的问题。",
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
           "size": 4545893
+        }
+      ]
+    },
+    {
+      "name": "Xi Lite AI",
+      "bundleIdentifier": "com.xilite.ai",
+      "developerName": "Unknown Developer",
+      "subtitle": "AI API client",
+      "localizedDescription": "AI API client",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.xilite.ai-99a835b68308.png",
+      "tintColor": "#007AFF",
+      "version": "1.0b1",
+      "versionDate": "2026-12-30T17:00:40Z",
+      "versionDescription": "",
+      "downloadURL": "https://www.dropbox.com/scl/fi/jungq9awnz8j3p8ltzodx/Payload.ipa?rlkey=zgatmovpla09pilfukk2bnf1y&st=kkg6xxkh&dl=1",
+      "size": 24283947,
+      "versions": [
+        {
+          "version": "1.0b1",
+          "date": "2026-12-30T17:00:40Z",
+          "localizedDescription": "",
+          "downloadURL": "https://www.dropbox.com/scl/fi/jungq9awnz8j3p8ltzodx/Payload.ipa?rlkey=zgatmovpla09pilfukk2bnf1y&st=kkg6xxkh&dl=1",
+          "size": 24283947
+        }
+      ]
+    },
+    {
+      "name": "Votol Loli",
+      "bundleIdentifier": "com.example.votolloli",
+      "developerName": "lolikawai210",
+      "subtitle": "GitHub project request: lolikawai210/votolloli-release.",
+      "localizedDescription": "GitHub project request: lolikawai210/votolloli-release.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.votolloli-d31a1ae1f5a6.png",
+      "tintColor": "#007AFF",
+      "version": "1.0",
+      "versionDate": "2026-12-28T15:23:54Z",
+      "versionDescription": "fix lại giao diện",
+      "downloadURL": "https://github.com/lolikawai210/votolloli-release/releases/download/v1.2.0/VotolLoli.ipa",
+      "size": 1749845,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-28T15:23:54Z",
+          "localizedDescription": "fix lại giao diện",
+          "downloadURL": "https://github.com/lolikawai210/votolloli-release/releases/download/v1.2.0/VotolLoli.ipa",
+          "size": 1749845
+        }
+      ]
+    },
+    {
+      "name": "Driver-Parallel-Lines-for-iOS",
+      "bundleIdentifier": "com.bc.driverplios",
+      "developerName": "b4ttycre4se",
+      "subtitle": "GitHub project request: b4ttycre4se/Driver-Parallel-Lines-for-iOS.",
+      "localizedDescription": "GitHub project request: b4ttycre4se/Driver-Parallel-Lines-for-iOS.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bc.driverplios-b0c748829308.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.0",
+      "versionDate": "2026-12-28T15:53:31Z",
+      "versionDescription": "The first public release of **Driver: Parallel Lines for iOS**, an unofficial port of the PC game for iPhone and iPad.",
+      "downloadURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS/releases/download/v1.0/DriverParallelLines.ipa",
+      "size": 255159762,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28T15:53:31Z",
+          "localizedDescription": "The first public release of **Driver: Parallel Lines for iOS**, an unofficial port of the PC game for iPhone and iPad.",
+          "downloadURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS/releases/download/v1.0/DriverParallelLines.ipa",
+          "size": 255159762
+        }
+      ]
+    },
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "subtitle": "GitHub project request: 34306/jinsb.",
+      "localizedDescription": "GitHub project request: 34306/jinsb.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.6",
+      "versionDate": "2026-12-30T16:48:05Z",
+      "versionDescription": "iOS 27.0 - 27.2.1. One file for every device.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
+      "size": 2792905,
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-30T16:48:05Z",
+          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
+          "size": 2792905
+        }
+      ]
+    },
+    {
+      "name": "hitode",
+      "bundleIdentifier": "org.hitode.launcher",
+      "developerName": "hitode-project",
+      "subtitle": "## Changes since 0.3.4 / 相比 0.3.4 正式版",
+      "localizedDescription": "## Changes since 0.3.4 / 相比 0.3.4 正式版",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.hitode.launcher-7075691abee0.png",
+      "tintColor": "#007AFF",
+      "version": "0.3.6",
+      "versionDate": "2026-12-26T21:01:13Z",
+      "versionDescription": "## Changes since 0.3.4 / 相比 0.3.4 正式版",
+      "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
+      "size": 73711107,
+      "versions": [
+        {
+          "version": "0.3.6",
+          "date": "2026-12-26T21:01:13Z",
+          "localizedDescription": "## Changes since 0.3.4 / 相比 0.3.4 正式版",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
+          "size": 73711107
         }
       ]
     },
