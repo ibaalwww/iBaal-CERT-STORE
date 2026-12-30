@@ -2720,14 +2720,14 @@
       "tintColor": "#007AFF",
       "version": "3.3.8",
       "versionDate": "2026-12-30T12:09:07Z",
-      "versionDescription": "```js\r\n\r\n1.修改：修改已知问题\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/24b6ac27-a34d-4c75-aa11-8bb34af2933d\" />",
+      "versionDescription": "```js\r\n\r\n1.修改：修改已知问题\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10e32f51-ac2c-48ea-b3b4-86636f6fcdaf\" />",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
       "size": 69218408,
       "versions": [
         {
           "version": "3.3.8",
           "date": "2026-12-30T12:09:07Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：修改已知问题\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/24b6ac27-a34d-4c75-aa11-8bb34af2933d\" />",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改已知问题\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10e32f51-ac2c-48ea-b3b4-86636f6fcdaf\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
           "size": 69218408
         },
@@ -7092,16 +7092,37 @@
       "name": "Provenance",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
       "developerName": "Provenance-Emu",
-      "subtitle": "## Alpha Build `ad50498`",
-      "localizedDescription": "## Alpha Build `ad50498`",
+      "subtitle": "Provenance by Provenance-Emu",
+      "localizedDescription": "Provenance by Provenance-Emu",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.provenance-emu.provenance.alpha-3ae60bccb296.png",
       "tintColor": "#007AFF",
-      "version": "3.4.0",
-      "versionDate": "2026-12-30T04:10:25Z",
-      "versionDescription": "## Alpha Build `ad50498`",
+      "version": "alpha",
+      "versionDate": "2026-12-30T12:48:05Z",
+      "versionDescription": "",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 828091710,
+      "size": 828138587,
       "versions": [
+        {
+          "version": "alpha",
+          "date": "2026-12-30T12:48:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 828138587
+        },
+        {
+          "version": "alpha",
+          "date": "2026-12-30T12:48:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
+          "size": 1239720402
+        },
+        {
+          "version": "alpha",
+          "date": "2026-12-30T12:48:05Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
+          "size": 759138126
+        },
         {
           "version": "3.4.0",
           "date": "2026-12-30T04:10:25Z",
@@ -7646,12 +7667,26 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "1.1.0-build6",
-      "versionDate": "2026-12-30T10:59:48Z",
+      "version": "1.1.0-build7",
+      "versionDate": "2026-12-30T12:33:41Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build6/3uFPSync-iOS-1.1.0-build6-unsigned.ipa",
-      "size": 9891722,
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build7/3uFPSync-iOS-1.1.0-build7-unsigned.ipa",
+      "size": 9893886,
       "versions": [
+        {
+          "version": "1.1.0-build7",
+          "date": "2026-12-30T12:33:41Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build7/3uFPSync-iOS-1.1.0-build7-unsigned.ipa",
+          "size": 9893886
+        },
+        {
+          "version": "e5cca74875ca8ed0587b68ab621064c6c2fe82b1",
+          "date": "2026-12-30T12:25:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e5cca74875ca8ed0587b68ab621064c6c2fe82b1-cc6d747f14c9.ipa",
+          "size": 9893886
+        },
         {
           "version": "1.1.0-build6",
           "date": "2026-12-30T10:59:48Z",
@@ -7707,20 +7742,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
           "size": 9889751
-        },
-        {
-          "version": "4590e23e1f4c76bc5e9c33232600b33b57e1f46d",
-          "date": "2026-12-29T13:30:21Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-4590e23e1f4c76bc5e9c33232600b33b57e1f46d-dfb0ac6ac175.ipa",
-          "size": 9889751
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-12-29T09:43:47Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
-          "size": 9889565
         }
       ]
     },
@@ -9534,12 +9555,33 @@
       "localizedDescription": "Cartouche by clabeuhtegrite",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.clabeuhtegrite.cartouche-182a6211f1f4.png",
       "tintColor": "#007AFF",
-      "version": "0.25.0",
-      "versionDate": "2026-12-26T01:16:41Z",
+      "version": "0.26.0",
+      "versionDate": "2026-12-30T12:27:16Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.25.0/Cartouche-0.25.0.ipa",
-      "size": 32525189,
+      "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.26.0/Cartouche-0.26.0.ipa",
+      "size": 32671999,
       "versions": [
+        {
+          "version": "0.26.0",
+          "date": "2026-12-30T12:27:16Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.26.0/Cartouche-0.26.0.ipa",
+          "size": 32671999
+        },
+        {
+          "version": "0.26.0",
+          "date": "2026-12-30T12:27:16Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.26.0/Cartouche-0.26.0-SideStore.ipa",
+          "size": 32630328
+        },
+        {
+          "version": "0.26.0",
+          "date": "2026-12-30T12:27:16Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.26.0/Cartouche-0.26.0-Own-Certificate.ipa",
+          "size": 28926847
+        },
         {
           "version": "0.25.0",
           "date": "2026-12-26T01:16:41Z",
@@ -9588,27 +9630,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.23.0/Cartouche-0.23.0.ipa",
           "size": 32238082
-        },
-        {
-          "version": "0.23.0",
-          "date": "2026-12-17T12:41:46Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.23.0/Cartouche-0.23.0-SideStore.ipa",
-          "size": 32197546
-        },
-        {
-          "version": "0.23.0",
-          "date": "2026-12-17T12:41:46Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.23.0/Cartouche-0.23.0-Own-Certificate.ipa",
-          "size": 28494067
-        },
-        {
-          "version": "0.22.0",
-          "date": "2026-12-13T12:22:53Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.22.0/Cartouche-0.22.0.ipa",
-          "size": 32160440
         }
       ]
     },
