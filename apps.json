@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.82.7",
-      "versionDate": "2026-12-30T01:21:38Z",
-      "versionDescription": "astral 0.82.7 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: let addons read the gateway on a cold launch, and add Fake Nitro (#2177)\n\n4 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.7/astral-0.82.7-slim.ipa",
-      "size": 84142659,
+      "version": "0.83.0",
+      "versionDate": "2026-12-30T02:24:55Z",
+      "versionDescription": "astral 0.83.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ios: Liquid Glass versions of astral's app icons (#2179)",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.83.0/astral-0.83.0-slim.ipa",
+      "size": 84361458,
       "versions": [
+        {
+          "version": "0.83.0",
+          "date": "2026-12-30T02:24:55Z",
+          "localizedDescription": "astral 0.83.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ios: Liquid Glass versions of astral's app icons (#2179)",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.83.0/astral-0.83.0-slim.ipa",
+          "size": 84361458
+        },
         {
           "version": "0.82.7",
           "date": "2026-12-30T01:21:38Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.81.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: gateway handlers by event, named routes, mentions and ID lists (#2149)\n- lsp: show problems in the addon's files that aren't open (#2150)\n- lua: write a choice without its enum, and shorter code by command (#2151)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.81.0/astral-0.81.0-slim.ipa",
           "size": 83894579
-        },
-        {
-          "version": "0.80.0",
-          "date": "2026-12-26T23:39:14Z",
-          "localizedDescription": "astral 0.80.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: record holding, sliding, typing and other people in scenarios (#2147)\n\n### Faster\n\n- lua: shorter holds while addons read answers and start (#2148)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.80.0/astral-0.80.0-slim.ipa",
-          "size": 83884770
         }
       ]
     },
@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.4-60000037",
-      "versionDate": "2026-12-30T01:02:11Z",
-      "versionDescription": "紫序 LilaShift 6.4 正式版 · 60000037\n\n主要更新：\n- 台前调度：关闭与还原的问题修好了，改完能正常关、还原也回得来。\n- 新增 TikTok 玻璃效果。\n- QQ、小红书、企业微信的玻璃效果改为精确还原，和原版对得上。\n- 新增云备份：重要数据可以备份到云端，换机、重装不怕丢。\n- 换了新图标。\n\n质量：本版已通过全部 2261 项自动化测试（XCTest 2261/2261 全绿）。\n\n已知事项：本版尚未完成真机逐项验收，真机验收还在进行中；如遇异常请反馈功能名与现象，可回退 6.3（60000036）。\n\n下载：LilaShift_Full_6.4_60000037_resign.ipa（40,867,004 字节）\nSHA-256：faf3fe09219fb9637984eb31ab90f80d5d6ea3d3c5971fb108b28e5443fdfb5a",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4-60000037/LilaShift_Full_6.4_60000037_resign.ipa",
-      "size": 40867004,
+      "version": "6.4.1-60000038",
+      "versionDate": "2026-12-30T02:05:54Z",
+      "versionDescription": "紫序 LilaShift 6.4.1 · 60000038 小修复\n\n主要更新：\n- 钱包卡面：修复扫描可能认错目录层、明明有卡却报「没有卡」的问题，报错标题改为按真实原因显示。\n- 字体安装器：与系统同名的字体改为明确提示无法重复注册预览，不再误报失败。\n\n已知事项：本版尚未完成真机逐项验收；从旧版在 App 内更新仍可能遇到「导入更新包」失败（修复已在路上），可改走官网下载或直装站重装，不受影响。\n\n下载：LilaShift_Full_6.4.1_60000038_resign.ipa（40,873,699 字节）\nSHA-256：d39a23e21c1914791d76942c2b4dea601fb19459f7ef7220bc30219a15edc4dd\n\n---\n\nLilaShift 6.4.1 · 60000038 — minor fixes\n\nHighlights:\n- Wallet Cards: fixed a scan issue that could look in the wrong directory level and report \"no cards\" when cards exist; error headings now reflect the actual cause.\n- Font Installer: fonts whose names duplicate system fonts now get a clear notice that preview registration is not possible, instead of a misleading failure.\n\nKnown issues: this build has not yet completed on-device item-by-item acceptance; updating in-app from an older version may still hit the \"import update package\" failure (a fix is on the way) — downloading from the official site or reinstalling via the direct-install site is unaf",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.1-60000038/LilaShift_Full_6.4.1_60000038_resign.ipa",
+      "size": 40873699,
       "versions": [
+        {
+          "version": "6.4.1-60000038",
+          "date": "2026-12-30T02:05:54Z",
+          "localizedDescription": "紫序 LilaShift 6.4.1 · 60000038 小修复\n\n主要更新：\n- 钱包卡面：修复扫描可能认错目录层、明明有卡却报「没有卡」的问题，报错标题改为按真实原因显示。\n- 字体安装器：与系统同名的字体改为明确提示无法重复注册预览，不再误报失败。\n\n已知事项：本版尚未完成真机逐项验收；从旧版在 App 内更新仍可能遇到「导入更新包」失败（修复已在路上），可改走官网下载或直装站重装，不受影响。\n\n下载：LilaShift_Full_6.4.1_60000038_resign.ipa（40,873,699 字节）\nSHA-256：d39a23e21c1914791d76942c2b4dea601fb19459f7ef7220bc30219a15edc4dd\n\n---\n\nLilaShift 6.4.1 · 60000038 — minor fixes\n\nHighlights:\n- Wallet Cards: fixed a scan issue that could look in the wrong directory level and report \"no cards\" when cards exist; error headings now reflect the actual cause.\n- Font Installer: fonts whose names duplicate system fonts now get a clear notice that preview registration is not possible, instead of a misleading failure.\n\nKnown issues: this build has not yet completed on-device item-by-item acceptance; updating in-app from an older version may still hit the \"import update package\" failure (a fix is on the way) — downloading from the official site or reinstalling via the direct-install site is unaf",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.1-60000038/LilaShift_Full_6.4.1_60000038_resign.ipa",
+          "size": 40873699
+        },
         {
           "version": "6.4-60000037",
           "date": "2026-12-30T01:02:11Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "# 紫序 LilaShift 6.1.2 正式版 · 60000027\n\n6.1.2 是应用玻璃的通道修复版，集中修复 6.1.1 之后真机反馈的「玻璃很多应用不能使用」。本版已通过全部 2115 项自动化测试；各应用玻璃的实际界面效果需要真机逐个点验，本版发布时尚未完成真机验证，升级后如遇异常请保留现象并反馈，可随时回退 6.1.1（60000026）。\n\n## 应用玻璃（本版重点）\n\n- 京东、QQ、TikTok、小红书：这四个应用的玻璃此前只走老式令牌授权，容器靠系统代理或遍历容器根目录定位；在 iOS 27.0.1 绑定包名签名下两条路都被系统拒绝，表现为「未取得文件访问权限」或直接无反应。本版改为优先走与微信、淘宝等应用相同的 GX 租约通道，容器先经通用解析（启动缓存／清单提示／inode 扫描，均带身份核对）定位，再回落旧路线。\n- 抖音：容器定位在清单未命中之后补上同一道通用解析，不再直接撞根目录的权限拒绝。\n- Facebook、Instagram、Messenger：此前把「授权并遍历共享容器根目录」当主路定位分组容器，该遍历在真机上被拒；现改走已验的分组容器解析，根扫描降为兜底。\n- 大众点评、YouTube：经复查入口本来就经共享的容器包装层授权，该层现已随本次迁移走新通道，无需单独改动。\n- 其余应用（微信、淘宝、哔哩哔哩、哔哩哔哩国际、微博、X、企业微信）走的通道本来就是可用的，本版未动；淘宝已在真机写入成功。\n- 17 个应用已逐个全链路审计（写入器、容器定位、授权通道、目标文件）。部分应用有正常前提（先打开目标应用生成缓存、先登录），属预期行为。\n\n## 其他\n\n- 修复一个重复文件扫描测试的偶发竞速（仅测试代码，产品行为不变；删文件前的哈希复核不受影响）。\n- 版本号与更新日志、README 标注已全仓对齐（6.1.2 / 60000027）。\n\n## 已知事项\n\n- 各应用玻璃的实际界面效果仍需真机逐个确认；第三方应用改版后目标文件可能漂移，如某个应用仍不可用请反馈应用名与现象。\n- 6.1.1 遗留的真机验证项（VPN 长连接、Face ID、独立 5G 驻留）仍未完成，本版未改变其状态。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.2-60000027/LilaShift_Full_6.1.2_60000027_resign.ipa",
           "size": 36970922
-        },
-        {
-          "version": "6.1.1-60000026",
-          "date": "2026-12-27T02:23:51Z",
-          "localizedDescription": "# 紫序 LilaShift 6.1.1 正式版 · 60000026\n\n6.1.1 是稳定性修复版，集中修复 6.1.0 之后反馈与三轮审计确认的问题。本版已通过全部 2115 项自动化测试；需要真机长时间使用才能确认的项目（VPN 长连接、Face ID、独立 5G 驻留、玻璃实际界面效果）尚未完成真机验证，升级后如遇异常请保留日志并反馈，可随时回退 6.1.0（60000025）。\n\n## VPN 稳定性（本版重点）\n- 修复挂后台十几分钟后自动断开的一组根因：切换 Wi-Fi 时网络变化检测失效导致核心抱着失效会话假连；断网后遗留的延迟重置在网络恢复后误触发；旧连接的结束回调误杀新连接；手动断开后迟到的「已连接」回调把按需连接重新拉起。四处均已修复。\n- 新增本地连接诊断时间轴（只存本机、条数与体积有上限、不记录 IP、域名与密钥），断线后可在 App 内查看断开前后发生了什么。\n- 节点与订阅：测速与排序口径修正，订阅刷新状态如实显示。\n\n## 独立 5G\n- 改为正向识别：只有确切识别为中国移动的卡才推荐对应的解锁文件；联通、电信、广电、境外卡或读取失败时如实说明「暂不推荐」，不再误推荐。\n- 每张卡单独显示识别依据与当前状态，不再一键批量误改。\n\n## 应用玻璃\n- 17 个应用的玻璃开关状态改为如实读取：读不到就显示「未知」，不再误报已开启或已关闭；抖音的三处误判已修复。\n- 写入后的状态统一标注「已写入 · 待验证」，实际界面效果以真机显示为准。\n\n## AI 与设备身份\n- 修复设置暂存假成功、实际未写入的问题，这是部分 AI 设置无效果的原因之一。\n- 旧版本留下的未完成记录新增处置流程：已生效的接回恢复入口，未生效的可经确认删除，不可读的提供只读诊断，不再卡住。\n- 身份备份改为三态如实报告（已应用／已一致／待处理），损坏或他人的恢复日志不会被误消耗。\n- 变更身份后 Face ID 可能不可用的风险提示与恢复路径已完善；区域自动化与 OTA 拦截页的同类假暂存问题一并修复。\n\n## iMessage / FaceTime\n- 身份伪装三项的风险提示齐全，恢复陷阱已修复，恢复按备份执行。\n\n## 其他修复\n- 导出数据脱敏加强：改为白名单导出，分享前再独立复核一遍。\n- 录音导出改为结构化导出并回读验证，部分成功时如实报告哪些成功、哪些失败。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.1-60000026/LilaShift_Full_6.1.1_60000026_resign.ipa",
-          "size": 36970871
         }
       ]
     },
@@ -2913,12 +2913,19 @@
       "localizedDescription": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/resistanceto-miniwatts.png",
       "tintColor": "#007AFF",
-      "version": "1.8.0",
-      "versionDate": "2026-12-25T03:29:55Z",
-      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **电池档案。** 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（`Analytics-…`），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。\n- **识别 AVS 可调电压。** 适配器页能认出 SPR AVS 档位，显示为范围（如 9–20 V × 3.00 A）并标明是推断；正在使用时，还会显示当前实际协商的电压和电流。iOS 没有给出电压的档位（多半是 PPS）现在也会列出来，不再隐藏。感谢 @JieHou3 提供 iPhone 18 Pro 的数据和实现。(#35, #36, #38)\n- **适配 iPhone Duo。** 内屏分成两栏，热力图画的是折叠屏的轮廓，灵动岛里的数值不再被截断。感谢 @rogercheng3 实现并在真机上测试。(#39)\n\n## 改进\n\n- 适配器页新增\"协议\"一行；\"协商档位\"改为显示实际协商的电压和电流，而不是菜单上限。\n- 设置 → 电池能量 可以采用根据最新日志满充容量估算的数值，不会自动修改。\n\n## 注意\n\n- 电池档案目前只用一台 iPhone Air（iOS 27）的真实日志验证过。其他机型如果导入失败，或者数值、日期看起来不对，请反馈。\n- 档案按日志覆盖的那一天记录，通常比文件名里的日期早一天。系统分享菜单每次只会传来一份日志，多份请用页面里的“导入日志”。\n- AVS 的界面在合并时做过调整，调整后只在模拟器里看过。如果你有支持 AVS 的手机和充电器，欢迎确认显示是否正确。\n- iPhone Duo 有两块电池。有用户实测，传感器只覆盖其中一块，所以显示的充电功率会明显低于实际值，这一版还没有处理。\n\n---\n\n## New\n\n- **Battery arc",
-      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
-      "size": 3533319,
+      "version": "1.9.0",
+      "versionDate": "2026-12-30T02:11:25Z",
+      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **精确电池读数（可选，默认关闭）。** 在 设置 → 精确电池读数 导入 [idevice_pair](https://github.com/jkcoxson/idevice_pair) 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n  - **Lockdown 文件**：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n  - **Remote Pairing 文件**：需要回环 VPN 或局域网网关，端口会自动查找。\n- **充电时在后台保持运行（可选，默认关闭）。** 在 设置 → 记录 打开后，MiniWatts 会播放静音，让读数和充电记录在后台或锁屏时继续。连接充电器后需要打开一次 MiniWatts 才会开始，拔下充电器后自动停止。\n\n## 改进\n\n- 在 Raw data 里复制的内容会隐藏电池和充电器的序列号，方便贴到公开的反馈里。\n\n## 注意\n\n- 配对文件相当于这台手机的钥匙，请不要分享给别人。它只保存在本机，不参与备份；读到的数据也不会上传。\n- Lockdown 直连只在 iPhone Air（iOS 27.3.1）上验证过，其他系统版本可能会拒绝连接。连接失败时，常规读数不受影响。\n- 在后台时，实时活动仍可能显示为已暂停：iOS 会拒绝只在播放音频的 App 更新它。需要在后台看到会动的数字，请用“悬浮读数”。\n- 如果锁屏一段时间后读数中断，请带上机型和系统版本反馈。\n\n---\n\n## New\n\n- **Precise battery readings (optional, off by default).** Import this device's pairi",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+      "size": 5053770,
       "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-12-30T02:11:25Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **精确电池读数（可选，默认关闭）。** 在 设置 → 精确电池读数 导入 [idevice_pair](https://github.com/jkcoxson/idevice_pair) 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n  - **Lockdown 文件**：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n  - **Remote Pairing 文件**：需要回环 VPN 或局域网网关，端口会自动查找。\n- **充电时在后台保持运行（可选，默认关闭）。** 在 设置 → 记录 打开后，MiniWatts 会播放静音，让读数和充电记录在后台或锁屏时继续。连接充电器后需要打开一次 MiniWatts 才会开始，拔下充电器后自动停止。\n\n## 改进\n\n- 在 Raw data 里复制的内容会隐藏电池和充电器的序列号，方便贴到公开的反馈里。\n\n## 注意\n\n- 配对文件相当于这台手机的钥匙，请不要分享给别人。它只保存在本机，不参与备份；读到的数据也不会上传。\n- Lockdown 直连只在 iPhone Air（iOS 27.3.1）上验证过，其他系统版本可能会拒绝连接。连接失败时，常规读数不受影响。\n- 在后台时，实时活动仍可能显示为已暂停：iOS 会拒绝只在播放音频的 App 更新它。需要在后台看到会动的数字，请用“悬浮读数”。\n- 如果锁屏一段时间后读数中断，请带上机型和系统版本反馈。\n\n---\n\n## New\n\n- **Precise battery readings (optional, off by default).** Import this device's pairi",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+          "size": 5053770
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-25T03:29:55Z",
@@ -2981,13 +2988,6 @@
           "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.2.0...v1.3.0",
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.3.0/MiniWatts-unsigned.ipa",
           "size": 3253927
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-09-15T15:16:32Z",
-          "localizedDescription": "## 新功能\r\n\r\n- **悬浮读数可以自定义内容**：可以只显示充电功率、只显示部件温度，或两者都显示；温度可以四项一起显示（SoC、电池、充电器、最高温度），也可以只显示其中一项。两者都显示时，可以同屏排列，或每 4 秒轮流切换。画面底部会显示 iOS 系统发热状态。设置页里有实时预览。感谢 @EASU555（#5）。\r\n- **实时活动可以选择主读数**：灵动岛紧凑状态可以显示充电功率、SoC 温度、电池温度或最高部件温度，在设置里选择。锁屏和展开的灵动岛会同时显示这四项读数。感谢 @EASU555（#6）。\r\n- **实时活动加入\"结束\"按钮**：锁屏和展开的灵动岛上都有。MiniWatts 被挂起或被划掉时，也能直接把实时活动关掉。\r\n\r\n## 修复\r\n\r\n- 锁屏上的实时活动重新排版，不再因为内容过高被系统裁掉上下边距。\r\n- 悬浮读数在没有充电时，不再把放电功率标成\"充电功率\"。\r\n- 更正设置页的说明：只有在 MiniWatts 运行时拔下充电器，实时活动才会在两分钟后自动结束。\r\n\r\n## 说明\r\n\r\n- 实时活动只能由运行中的 MiniWatts 更新和结束。App 被挂起时拔下充电器，灵动岛会变灰、锁屏显示\"已暂停\"，直到下次打开 MiniWatts，或者点实时活动上的\"结束\"。\r\n- 这个版本在 iPhone Air 上开发和验证。传感器的名称和换算因机型而异，其他机型可能有读数不准，欢迎带上机型标识反馈。\r\n\r\n---\r\n\r\n## New\r\n\r\n- **Configurable floating meter**: show charging power, component temperatures, or both. Temperatures can be all four at once (SoC, battery, charger, hottest) or a single one. With both selected, lay them out side by side or alternate every four seconds. The bottom of the window shows iOS's system thermal state, and Settings has a live preview. Thanks ",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.2.0/MiniWatts-unsigned.ipa",
-          "size": 3168189
         }
       ]
     },
