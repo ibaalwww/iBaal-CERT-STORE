@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.4.1-60000038",
-      "versionDate": "2026-12-30T02:05:54Z",
-      "versionDescription": "紫序 LilaShift 6.4.1 · 60000038 小修复\n\n主要更新：\n- 钱包卡面：修复扫描可能认错目录层、明明有卡却报「没有卡」的问题，报错标题改为按真实原因显示。\n- 字体安装器：与系统同名的字体改为明确提示无法重复注册预览，不再误报失败。\n\n已知事项：本版尚未完成真机逐项验收；从旧版在 App 内更新仍可能遇到「导入更新包」失败（修复已在路上），可改走官网下载或直装站重装，不受影响。\n\n下载：LilaShift_Full_6.4.1_60000038_resign.ipa（40,873,699 字节）\nSHA-256：d39a23e21c1914791d76942c2b4dea601fb19459f7ef7220bc30219a15edc4dd\n\n---\n\nLilaShift 6.4.1 · 60000038 — minor fixes\n\nHighlights:\n- Wallet Cards: fixed a scan issue that could look in the wrong directory level and report \"no cards\" when cards exist; error headings now reflect the actual cause.\n- Font Installer: fonts whose names duplicate system fonts now get a clear notice that preview registration is not possible, instead of a misleading failure.\n\nKnown issues: this build has not yet completed on-device item-by-item acceptance; updating in-app from an older version may still hit the \"import update package\" failure (a fix is on the way) — downloading from the official site or reinstalling via the direct-install site is unaf",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.1-60000038/LilaShift_Full_6.4.1_60000038_resign.ipa",
-      "size": 40873699,
+      "version": "6.4.2-60000039",
+      "versionDate": "2026-12-30T02:55:57Z",
+      "versionDescription": "紫序 LilaShift 6.4.2 · 60000039 小修复\n\n主要更新：\n- 更新导入：加固『导入更新包』环节——个别设备上导入被系统拒绝（错误码 1）的情况已做多重兜底处理，失败时也会明确显示卡在哪一步。\n- 字体导入：压缩包（.zip）现在可以选中，选中后会提示先解压再导入里面的字体文件。\n\n已知事项：本版尚未完成真机逐项验收。\n\n下载：LilaShift_Full_6.4.2_60000039_resign.ipa（40,874,600 字节）\nSHA-256：1a777ad341e73b71abaa6638377bc43fd31da72e7489853c18628e390677d5ac\n\n---\n\nLilaShift 6.4.2 · 60000039 — minor fixes\n\nHighlights:\n- Update import: the \"import update package\" step has been hardened — cases where the import was rejected by the system on some devices (error code 1) now have multiple fallbacks, and failures now clearly show which step they stopped at.\n- Font import: zip archives (.zip) can now be selected; after selecting one, you will be prompted to unzip it first and import the font files inside.\n\nKnown issues: this build has not yet completed on-device item-by-item acceptance.\n\nDownload: LilaShift_Full_6.4.2_60000039_resign.ipa (40,874,600 bytes)\nSHA-256: 1a777ad341e73b71abaa6638377bc43fd31da72e7489853c18628e390677d5ac",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.2-60000039/LilaShift_Full_6.4.2_60000039_resign.ipa",
+      "size": 40874600,
       "versions": [
+        {
+          "version": "6.4.2-60000039",
+          "date": "2026-12-30T02:55:57Z",
+          "localizedDescription": "紫序 LilaShift 6.4.2 · 60000039 小修复\n\n主要更新：\n- 更新导入：加固『导入更新包』环节——个别设备上导入被系统拒绝（错误码 1）的情况已做多重兜底处理，失败时也会明确显示卡在哪一步。\n- 字体导入：压缩包（.zip）现在可以选中，选中后会提示先解压再导入里面的字体文件。\n\n已知事项：本版尚未完成真机逐项验收。\n\n下载：LilaShift_Full_6.4.2_60000039_resign.ipa（40,874,600 字节）\nSHA-256：1a777ad341e73b71abaa6638377bc43fd31da72e7489853c18628e390677d5ac\n\n---\n\nLilaShift 6.4.2 · 60000039 — minor fixes\n\nHighlights:\n- Update import: the \"import update package\" step has been hardened — cases where the import was rejected by the system on some devices (error code 1) now have multiple fallbacks, and failures now clearly show which step they stopped at.\n- Font import: zip archives (.zip) can now be selected; after selecting one, you will be prompted to unzip it first and import the font files inside.\n\nKnown issues: this build has not yet completed on-device item-by-item acceptance.\n\nDownload: LilaShift_Full_6.4.2_60000039_resign.ipa (40,874,600 bytes)\nSHA-256: 1a777ad341e73b71abaa6638377bc43fd31da72e7489853c18628e390677d5ac",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.2-60000039/LilaShift_Full_6.4.2_60000039_resign.ipa",
+          "size": 40874600
+        },
         {
           "version": "6.4.1-60000038",
           "date": "2026-12-30T02:05:54Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "# 紫序 LilaShift 6.1.5 正式版 · 60000030\n\n6.1.5 是淘宝应用玻璃的角标修复版，只改这一处，其余内容与 6.1.2 完全相同。本版已通过全部 2115 项自动化测试，本版改动已在真机验证通过（iPhone Air）。\n\n## 本版修复\n\n- 淘宝：消息角标此前渲染异常，只显示为一个空白的白色圆点，位置还偏离了消息图标。本版调整了淘宝玻璃启用键集中的两颗布局键，角标恢复正常显示（橙色数字、位置归位）。真机验证：角标显示正常，底栏其余图标与点按不受影响。\n\n## 已知事项\n\n- 淘宝玻璃：停在「首页」时，底栏第一个图标暂不显示（图标位置可正常点按，功能不受影响）。该现象自淘宝玻璃移植以来一直存在，与本版改动无关，正在继续排查；其余图标显示正常。\n- 抖音玻璃：经多台设备实测，抖音 41.6.0 的底栏玻璃由抖音服务端按账号下发，本地写入无法使其生效，目前不可用；待抖音改版后重新评估。紫序内的抖音写入代码保留，开关打开不会影响抖音正常使用。\n- 6.1.2 的其余应用玻璃效果与遗留真机验证项（VPN 长连接、Face ID、独立 5G 驻留）状态不变，仍在逐项点验中；如遇异常请反馈应用名与现象，可随时回退 6.1.2（60000027）。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.5-60000030/LilaShift_Full_6.1.5_60000030_resign.ipa",
           "size": 36971055
-        },
-        {
-          "version": "6.1.2-60000027",
-          "date": "2026-12-27T11:42:44Z",
-          "localizedDescription": "# 紫序 LilaShift 6.1.2 正式版 · 60000027\n\n6.1.2 是应用玻璃的通道修复版，集中修复 6.1.1 之后真机反馈的「玻璃很多应用不能使用」。本版已通过全部 2115 项自动化测试；各应用玻璃的实际界面效果需要真机逐个点验，本版发布时尚未完成真机验证，升级后如遇异常请保留现象并反馈，可随时回退 6.1.1（60000026）。\n\n## 应用玻璃（本版重点）\n\n- 京东、QQ、TikTok、小红书：这四个应用的玻璃此前只走老式令牌授权，容器靠系统代理或遍历容器根目录定位；在 iOS 27.0.1 绑定包名签名下两条路都被系统拒绝，表现为「未取得文件访问权限」或直接无反应。本版改为优先走与微信、淘宝等应用相同的 GX 租约通道，容器先经通用解析（启动缓存／清单提示／inode 扫描，均带身份核对）定位，再回落旧路线。\n- 抖音：容器定位在清单未命中之后补上同一道通用解析，不再直接撞根目录的权限拒绝。\n- Facebook、Instagram、Messenger：此前把「授权并遍历共享容器根目录」当主路定位分组容器，该遍历在真机上被拒；现改走已验的分组容器解析，根扫描降为兜底。\n- 大众点评、YouTube：经复查入口本来就经共享的容器包装层授权，该层现已随本次迁移走新通道，无需单独改动。\n- 其余应用（微信、淘宝、哔哩哔哩、哔哩哔哩国际、微博、X、企业微信）走的通道本来就是可用的，本版未动；淘宝已在真机写入成功。\n- 17 个应用已逐个全链路审计（写入器、容器定位、授权通道、目标文件）。部分应用有正常前提（先打开目标应用生成缓存、先登录），属预期行为。\n\n## 其他\n\n- 修复一个重复文件扫描测试的偶发竞速（仅测试代码，产品行为不变；删文件前的哈希复核不受影响）。\n- 版本号与更新日志、README 标注已全仓对齐（6.1.2 / 60000027）。\n\n## 已知事项\n\n- 各应用玻璃的实际界面效果仍需真机逐个确认；第三方应用改版后目标文件可能漂移，如某个应用仍不可用请反馈应用名与现象。\n- 6.1.1 遗留的真机验证项（VPN 长连接、Face ID、独立 5G 驻留）仍未完成，本版未改变其状态。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.2-60000027/LilaShift_Full_6.1.2_60000027_resign.ipa",
-          "size": 36970922
         }
       ]
     },
