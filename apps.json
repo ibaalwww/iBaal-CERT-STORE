@@ -7204,12 +7204,19 @@
       "localizedDescription": "GitHub project request: Provenance-Emu/iCube.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1862",
-      "versionDate": "2026-12-30T17:55:45Z",
+      "version": "alpha-1865",
+      "versionDate": "2026-12-30T18:17:59Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1862/Non-Jailbroken.ipa",
-      "size": 146101082,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1865/Non-Jailbroken.ipa",
+      "size": 146107629,
       "versions": [
+        {
+          "version": "alpha-1865",
+          "date": "2026-12-30T18:17:59Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1865/Non-Jailbroken.ipa",
+          "size": 146107629
+        },
         {
           "version": "alpha-1862",
           "date": "2026-12-30T17:55:45Z",
