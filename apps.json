@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.9",
-      "versionDate": "2026-12-30T00:54:10Z",
-      "versionDescription": "**Fixes for devices that 3.8 broke** (4b21a0e)\n\n3.8 moved to a new kernel engine, and on several chips it chose different models from the ones 3.7.3 used. This release puts the 3.7.3 choices back where reports showed 3.8 failing:\n\n- **A13 on iOS 27.0 – 27.0.1** (iPhone 11 / 11 Pro / SE 2, iPad 9): `ANE subtype 3 has no confirmed plan for redirect geometry`. Fixed. These devices also try the faster socket-based read/write now, and continue the old way if that set-up does not succeed.\n- **A16 on iOS 27.0 – 27.0.1** (iPhone 14 Pro / 14 Pro Max): `observed write timed out` while getting the sandbox tokens. Fixed.\n- **A14 / M1 on iOS 27.1 and later**: `Program load failed — operation not permitted` (error 57). Fixed; any other device that gets error 57 now retries through the other loading route by itself.\n- **Kernelcache download**: tried twice, and the log says why it failed.\n- **App Manager**: the data path of an app pointed to its bundle on some devices; it is now looked up among the da",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
-      "size": 21287835,
+      "version": "3.9.1",
+      "versionDate": "2026-12-30T03:04:22Z",
+      "versionDescription": "**Safety fix** (cf81911)\n- If Filza was closed or removed from memory while it was working on the kernel, opening it again could restart the device (#146). Filza now notices that the last kernel session was cut off and asks for a restart of the device instead of starting a new one. After the restart everything works as before.\n\nEverything else is 3.9. If you run Filza inside LiveContainer, please install it on its own instead: the container can end Filza in the middle of its work.\n\n**Tested:** iPhone Duo, iOS 27.1 — the sandbox escape runs and finishes cleanly. The refusal after a cut-off session was not provoked on a device. The devices fixed in 3.9 (A13 and A16 on 27.0.x, A14/M1 on 27.1+) are still unconfirmed; reports are welcome.",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+      "size": 21291580,
       "versions": [
+        {
+          "version": "3.9.1",
+          "date": "2026-12-30T03:04:22Z",
+          "localizedDescription": "**Safety fix** (cf81911)\n- If Filza was closed or removed from memory while it was working on the kernel, opening it again could restart the device (#146). Filza now notices that the last kernel session was cut off and asks for a restart of the device instead of starting a new one. After the restart everything works as before.\n\nEverything else is 3.9. If you run Filza inside LiveContainer, please install it on its own instead: the container can end Filza in the middle of its work.\n\n**Tested:** iPhone Duo, iOS 27.1 — the sandbox escape runs and finishes cleanly. The refusal after a cut-off session was not provoked on a device. The devices fixed in 3.9 (A13 and A16 on 27.0.x, A14/M1 on 27.1+) are still unconfirmed; reports are welcome.",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+          "size": 21291580
+        },
         {
           "version": "3.9",
           "date": "2026-12-30T00:54:10Z",
@@ -106,13 +113,6 @@
           "localizedDescription": "hopefully fixed:\r\n- permission on file\r\n- stuff for stable\r\n- (i dont have se on 27.0.1 so idk why did it not work)",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
           "size": 21282612
-        },
-        {
-          "version": "3.3",
-          "date": "2026-12-26T12:36:13Z",
-          "localizedDescription": "fix:\r\n- iPhone SE2, iPhone 11 series\r\n- iPhone Duo on pre-install build\r\n- iPhone 17 Pro Max\r\n- iPads",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.3/FilzaJailed27.ipa",
-          "size": 21255578
         }
       ]
     },
