@@ -1197,12 +1197,19 @@
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/huami1314-facet.png",
       "tintColor": "#007AFF",
-      "version": "0.4.5",
-      "versionDate": "2026-12-29T18:09:42Z",
-      "versionDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-      "size": 4176267,
+      "version": "0.4.6",
+      "versionDate": "2026-12-30T15:48:10Z",
+      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\n### Added\n\n- System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n- System font: Japanese, Korean and Battery / Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n- Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n- Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n- Home Screen: opti",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+      "size": 4236973,
       "versions": [
+        {
+          "version": "0.4.6",
+          "date": "2026-12-30T15:48:10Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\n### Added\n\n- System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n- System font: Japanese, Korean and Battery / Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n- Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n- Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n- Home Screen: opti",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+          "size": 4236973
+        },
         {
           "version": "0.4.5",
           "date": "2026-12-29T18:09:42Z",
@@ -1265,13 +1272,6 @@
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.4/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **Built-in Activation Helper (Generate & Copy Sandbox Token)**: Facet can now grant and issue transferable read-write sandbox-extension tokens (`Containers/Data/Application`, `Media`, `Library`) directly from **About → Sandbox Token (blobswap)** and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\n### Improved\n\n- Clearer XPC / Bundle ID mismatch error message guiding users to match the Bundle ID to the signing certificate's App ID or sign via SideStore / AltStore / LiveContainer / a wildcard certificate.\n- Fixed `isUnsandboxed` detection so importing a `/private/var/mobile/Media` sandbox token can no longer falsely classify a sandboxed build as TrollStore unsandboxed.",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
           "size": 1620319
-        },
-        {
-          "version": "0.2.3",
-          "date": "2026-12-14T12:46:40Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.3/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Disp",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-          "size": 1597951
         }
       ]
     },
@@ -7720,12 +7720,26 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "1.1.0-build7",
-      "versionDate": "2026-12-30T12:33:41Z",
+      "version": "1.1.0-build8",
+      "versionDate": "2026-12-30T15:48:22Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build7/3uFPSync-iOS-1.1.0-build7-unsigned.ipa",
-      "size": 9893886,
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
+      "size": 9883945,
       "versions": [
+        {
+          "version": "1.1.0-build8",
+          "date": "2026-12-30T15:48:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
+          "size": 9883945
+        },
+        {
+          "version": "5270732268839aac562a6b95a6d829a9c72e3487",
+          "date": "2026-12-30T15:37:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-5270732268839aac562a6b95a6d829a9c72e3487-ccb62a90323d.ipa",
+          "size": 9883945
+        },
         {
           "version": "1.1.0-build7",
           "date": "2026-12-30T12:33:41Z",
@@ -7781,20 +7795,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-85c2db9ebf878d93736c19d89686708ebc5cd29c-3e5d1d91fe41.ipa",
           "size": 9889961
-        },
-        {
-          "version": "1.1.0-build3",
-          "date": "2026-12-29T13:49:58Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
-          "size": 9889751
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-12-29T13:40:09Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
-          "size": 9889751
         }
       ]
     },
@@ -15869,12 +15869,19 @@
       "localizedDescription": "Xenios XBOX360 emulator port for iOS.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/XeniOS-icon.png",
       "tintColor": "#FF5733",
-      "version": "release-v2.4.11-build-12759",
-      "versionDate": "2026-12-29T17:04:53Z",
+      "version": "release-v2.4.12-build-12763",
+      "versionDate": "2026-12-30T15:29:38Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.11-build-12759-74685aaa488d.ipa",
-      "size": 54201854,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.12-build-12763-5d40d72c3e9d.ipa",
+      "size": 54221174,
       "versions": [
+        {
+          "version": "release-v2.4.12-build-12763",
+          "date": "2026-12-30T15:29:38Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.12-build-12763-5d40d72c3e9d.ipa",
+          "size": 54221174
+        },
         {
           "version": "release-v2.4.11-build-12759",
           "date": "2026-12-29T17:04:53Z",
@@ -15937,13 +15944,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.4-build-12561-e6b9b3782f3a.ipa",
           "size": 46424308
-        },
-        {
-          "version": "release-v2.4.3-build-12550",
-          "date": "2026-12-20T04:11:11Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.3-build-12550-c95550d240c4.ipa",
-          "size": 46417616
         }
       ]
     },
