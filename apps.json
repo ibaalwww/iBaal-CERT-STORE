@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.4.2-60000039",
-      "versionDate": "2026-12-30T02:55:57Z",
-      "versionDescription": "紫序 LilaShift 6.4.2 · 60000039 小修复\n\n主要更新：\n- 更新导入：加固『导入更新包』环节——个别设备上导入被系统拒绝（错误码 1）的情况已做多重兜底处理，失败时也会明确显示卡在哪一步。\n- 字体导入：压缩包（.zip）现在可以选中，选中后会提示先解压再导入里面的字体文件。\n\n已知事项：本版尚未完成真机逐项验收。\n\n下载：LilaShift_Full_6.4.2_60000039_resign.ipa（40,874,600 字节）\nSHA-256：1a777ad341e73b71abaa6638377bc43fd31da72e7489853c18628e390677d5ac\n\n---\n\nLilaShift 6.4.2 · 60000039 — minor fixes\n\nHighlights:\n- Update import: the \"import update package\" step has been hardened — cases where the import was rejected by the system on some devices (error code 1) now have multiple fallbacks, and failures now clearly show which step they stopped at.\n- Font import: zip archives (.zip) can now be selected; after selecting one, you will be prompted to unzip it first and import the font files inside.\n\nKnown issues: this build has not yet completed on-device item-by-item acceptance.\n\nDownload: LilaShift_Full_6.4.2_60000039_resign.ipa (40,874,600 bytes)\nSHA-256: 1a777ad341e73b71abaa6638377bc43fd31da72e7489853c18628e390677d5ac",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.2-60000039/LilaShift_Full_6.4.2_60000039_resign.ipa",
-      "size": 40874600,
+      "version": "6.4.3-60000040",
+      "versionDate": "2026-12-30T06:42:42Z",
+      "versionDescription": "紫序 LilaShift 6.4.3 · 60000040 小修复\n\n① 虚拟定位：Full 版新装默认改用紫序内置回环通道，不再默认指向已下架的 LocalDevVPN，内置回环在通道列表排第一位；自己选过的通道不会被改动；Free 版默认改走小火箭路线。\n② 云备份：绑定码输入会自动去掉连字符并统一大写，还差几位会直接提示，满 8 位才能点绑定，失败会说清是过期还是输错，绑定请求 20 秒超时不再整页卡住。\n③ 绑定码有效期统一为 30 分钟（App 与发码页口径已对齐）。\n\n已知事项：本版尚未完成真机逐项验证。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.3-60000040/LilaShift_Full_6.4.3_60000040_resign.ipa",
+      "size": 40882813,
       "versions": [
+        {
+          "version": "6.4.3-60000040",
+          "date": "2026-12-30T06:42:42Z",
+          "localizedDescription": "紫序 LilaShift 6.4.3 · 60000040 小修复\n\n① 虚拟定位：Full 版新装默认改用紫序内置回环通道，不再默认指向已下架的 LocalDevVPN，内置回环在通道列表排第一位；自己选过的通道不会被改动；Free 版默认改走小火箭路线。\n② 云备份：绑定码输入会自动去掉连字符并统一大写，还差几位会直接提示，满 8 位才能点绑定，失败会说清是过期还是输错，绑定请求 20 秒超时不再整页卡住。\n③ 绑定码有效期统一为 30 分钟（App 与发码页口径已对齐）。\n\n已知事项：本版尚未完成真机逐项验证。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.3-60000040/LilaShift_Full_6.4.3_60000040_resign.ipa",
+          "size": 40882813
+        },
         {
           "version": "6.4.2-60000039",
           "date": "2026-12-30T02:55:57Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "# 紫序 LilaShift 6.1.5 正式版 · 60000030\n\n6.1.5 是淘宝应用玻璃的角标修复版，只改这一处，其余内容与 6.1.2 完全相同。本版已通过全部 2115 项自动化测试，本版改动已在真机验证通过（iPhone Air）。\n\n## 本版修复\n\n- 淘宝：消息角标此前渲染异常，只显示为一个空白的白色圆点，位置还偏离了消息图标。本版调整了淘宝玻璃启用键集中的两颗布局键，角标恢复正常显示（橙色数字、位置归位）。真机验证：角标显示正常，底栏其余图标与点按不受影响。\n\n## 已知事项\n\n- 淘宝玻璃：停在「首页」时，底栏第一个图标暂不显示（图标位置可正常点按，功能不受影响）。该现象自淘宝玻璃移植以来一直存在，与本版改动无关，正在继续排查；其余图标显示正常。\n- 抖音玻璃：经多台设备实测，抖音 41.6.0 的底栏玻璃由抖音服务端按账号下发，本地写入无法使其生效，目前不可用；待抖音改版后重新评估。紫序内的抖音写入代码保留，开关打开不会影响抖音正常使用。\n- 6.1.2 的其余应用玻璃效果与遗留真机验证项（VPN 长连接、Face ID、独立 5G 驻留）状态不变，仍在逐项点验中；如遇异常请反馈应用名与现象，可随时回退 6.1.2（60000027）。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.5-60000030/LilaShift_Full_6.1.5_60000030_resign.ipa",
           "size": 36971055
-        },
-        {
-          "version": "6.1.2-60000027",
-          "date": "2026-12-27T11:42:44Z",
-          "localizedDescription": "# 紫序 LilaShift 6.1.2 正式版 · 60000027\n\n6.1.2 是应用玻璃的通道修复版，集中修复 6.1.1 之后真机反馈的「玻璃很多应用不能使用」。本版已通过全部 2115 项自动化测试；各应用玻璃的实际界面效果需要真机逐个点验，本版发布时尚未完成真机验证，升级后如遇异常请保留现象并反馈，可随时回退 6.1.1（60000026）。\n\n## 应用玻璃（本版重点）\n\n- 京东、QQ、TikTok、小红书：这四个应用的玻璃此前只走老式令牌授权，容器靠系统代理或遍历容器根目录定位；在 iOS 27.0.1 绑定包名签名下两条路都被系统拒绝，表现为「未取得文件访问权限」或直接无反应。本版改为优先走与微信、淘宝等应用相同的 GX 租约通道，容器先经通用解析（启动缓存／清单提示／inode 扫描，均带身份核对）定位，再回落旧路线。\n- 抖音：容器定位在清单未命中之后补上同一道通用解析，不再直接撞根目录的权限拒绝。\n- Facebook、Instagram、Messenger：此前把「授权并遍历共享容器根目录」当主路定位分组容器，该遍历在真机上被拒；现改走已验的分组容器解析，根扫描降为兜底。\n- 大众点评、YouTube：经复查入口本来就经共享的容器包装层授权，该层现已随本次迁移走新通道，无需单独改动。\n- 其余应用（微信、淘宝、哔哩哔哩、哔哩哔哩国际、微博、X、企业微信）走的通道本来就是可用的，本版未动；淘宝已在真机写入成功。\n- 17 个应用已逐个全链路审计（写入器、容器定位、授权通道、目标文件）。部分应用有正常前提（先打开目标应用生成缓存、先登录），属预期行为。\n\n## 其他\n\n- 修复一个重复文件扫描测试的偶发竞速（仅测试代码，产品行为不变；删文件前的哈希复核不受影响）。\n- 版本号与更新日志、README 标注已全仓对齐（6.1.2 / 60000027）。\n\n## 已知事项\n\n- 各应用玻璃的实际界面效果仍需真机逐个确认；第三方应用改版后目标文件可能漂移，如某个应用仍不可用请反馈应用名与现象。\n- 6.1.1 遗留的真机验证项（VPN 长连接、Face ID、独立 5G 驻留）仍未完成，本版未改变其状态。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.2-60000027/LilaShift_Full_6.1.2_60000027_resign.ipa",
-          "size": 36970922
         }
       ]
     },
@@ -6962,6 +6962,98 @@
       ]
     },
     {
+      "name": "ARMSX2 Nightly",
+      "bundleIdentifier": "com.armsx2.ios.nightly",
+      "developerName": "ARMSX2",
+      "subtitle": "The newest ARMSX2 features, built from the latest code most days. Less tested than a release, so expect the odd bug. Most builds run fine. Now and then one carries a bug a release would have caught, or does not start. If you would rather play than test, install ARMSX2 iOS. Nightly installs as its own app, next to the stable release rather than over it. Save states, memory cards and settings stay separate, so trying a nightly cannot disturb a working stable install. Nothing is shared between them either, so anything you save in one stays there. Requirements The same as the stable release: iPhone or iPad on iOS 17 or later, a JIT-capable setup, and your own PS2 BIOS and game files. Links Website: https://armsx2.net Compatibility: https://armsx2.net/compatibility Docs and FAQ: https://armsx2.net/docs Discord: https://discord.gg/S7VxwfS8w9 Source code: https://github.com/ARMSX2/ARMSX2 Support development Patreon: https://www.patreon.com/cw/ARMSX2 Ko-fi: https://ko-fi.com/armsx2 Credits ARMSX2 is open source under GPL-3.0 and builds on PCSX2. Started by MoonPower with support from jpolo1224, forked from PCSX2_ARM64 by Pontos. App icon by fffathur, logo by Vivimagic. The icon artwork is MIT licensed: https://github.com/ARMSX2/Save-Tower ARMSX2 does not include games or BIOS files. Donations are voluntary and the project seeks no commercial return. It is not officially associated with PCSX2 or with any other fork of it, and not affiliated with Sony Interactive Entertainment or PlayStation.",
+      "localizedDescription": "The newest ARMSX2 features, built from the latest code most days. Less tested than a release, so expect the odd bug. Most builds run fine. Now and then one carries a bug a release would have caught, or does not start. If you would rather play than test, install ARMSX2 iOS. Nightly installs as its own app, next to the stable release rather than over it. Save states, memory cards and settings stay separate, so trying a nightly cannot disturb a working stable install. Nothing is shared between them either, so anything you save in one stays there. Requirements The same as the stable release: iPhone or iPad on iOS 17 or later, a JIT-capable setup, and your own PS2 BIOS and game files. Links Website: https://armsx2.net Compatibility: https://armsx2.net/compatibility Docs and FAQ: https://armsx2.net/docs Discord: https://discord.gg/S7VxwfS8w9 Source code: https://github.com/ARMSX2/ARMSX2 Support development Patreon: https://www.patreon.com/cw/ARMSX2 Ko-fi: https://ko-fi.com/armsx2 Credits ARMSX2 is open source under GPL-3.0 and builds on PCSX2. Started by MoonPower with support from jpolo1224, forked from PCSX2_ARM64 by Pontos. App icon by fffathur, logo by Vivimagic. The icon artwork is MIT licensed: https://github.com/ARMSX2/Save-Tower ARMSX2 does not include games or BIOS files. Donations are voluntary and the project seeks no commercial return. It is not officially associated with PCSX2 or with any other fork of it, and not affiliated with Sony Interactive Entertainment or PlayStation.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.armsx2.ios.nightly-db72f457a267.png",
+      "tintColor": "#007AFF",
+      "version": "2.5.3-nightly.20260928.1716",
+      "versionDate": "2026-09-28",
+      "versionDescription": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20260928 - Include <cstring> where our code calls it - GS: fuse the UV-addressed packed triple for triangle strips - GS: SetTag names the UV-addressed packed triple - tests: pin that a wider GS->GS move into a small target stays on the GPU - GS/TC: let a move grow its destination target's width, not only its height - GS: don't log hardware GS->GS moves in the transfer list - Counters/ADPF: report one work period per frame across the split frame limiter - microVU/arm64: ignore the MAC flag instance under the flag hack, not the status one - GS/Vulkan: make the first reader of each pass change the loop-enable value - gsrunner: -readback-kick-passes, the readback-frame submit spacing for an A/B - GS: drop the readback-source hint the Vulkan kick no longer reads - GS/Vulkan: let the readback-frame kick fire where a draw switches target - Android: ask AI agents to leave the anti-resale notice in place - Audio/Oboe: read at the device's burst size instead of 2048 frames - GS/Vulkan: present the image when acquire returns SUBOPTIMAL - Audio/Oboe: open the stream with the expansion mode's channel count - Debugger: Fix unsaved debugger breakpoints not being removed when loaded from settings. - GS/HW: convert lines to pixel runs in one walk, without per-pixel divides - GS: let a line walk's caller fix the major axis at compile time - tests: pin GSLineRuns::Convert byte for byte against the original - GS/HW: move the line pixel-run conversion into GSLineRuns - gsrunner: switches to size the Vulkan vertex ring for an A/B - GS/Vulkan: grow the vertex ring instead of draining the GPU - GS: decide how far a full stream ring grows instead of waiting - Qt: Update Base Translation. - GS:HW: Denormalize RT color when shuffling while blending. - GHActions: Disable LTO on debug builds - GHActions: Generate debug caches in release builds - GHActions: Separate debug from release caches - GHActions: Clean old stuff out of ccache - GS/Shaders: Fix up types mismatch. - GS/GL: Drop requirement for GL_ARB_gpu_shader5. - GS:Vk: Use feedback loop layout when fbfetch is disabled - GS/DX11: Fix null texture related crashes when device creation fails. - GS: Switch CAS from compute shader type to pixel shader type. - Qt: Update Base Translation. - GS:HW: Remove integer bitcast version of GSVector4::cxpr(). - Qt: Add Controller Tester button - Qt: Use QHeaderView::Stretch for the game list title columns - GS:MTL: Mention OCLP in the no-metal-devices error - GS:MTL: Don't crash if no Metal device - GS:MTL: Bitcast float to uint before casting to uchar4. - Qt: Update Base Translation. - Qt/VMManager: Add -gamecfg command-line arg - Qt: Update Base Translation. - Deps/gha: Bump baptiste0928/cargo-install in the ci-deps group - GS: Bump shader cache version. - GS: Add missing config elements and formatting fixes. - EE Rec: Remove memcheck code that got the current pc op and did nothing with it - Imgui: remove unused functions - GS: Fix Wmissing-braces - GS:MTL: Fix gXbY shuffle bitshift in shader. - Qt: Update Base Translation. - GS/GL: Rework logging for supported extensions/features. - GS/GL: Expand conservative depth to the same extension variants. - GS: Fix some path names in baked shaders. - CMake: Fix WoA check for building renderers - Misc: Fix deprecation warnings - 3rdparty: Update fmt to 12.2.0 - 3rdparty: Update rcheevos to v12.5.0 - 3rdparty: Update xbyak to v7.41.1 - 3rdparty: Update googletest to v1.18.0 - 3rdparty: Update Vulkan-Headers to v1.4.362 - 3rdparty: Update LZMA/7zipSDK to 26.03 - Deps: Update plutosvg to v0.0.8 - Deps: Update plutovg to v1.3.3 - Deps: Update DirectX-Headers to 1.619.5 - Deps: Update agilitysdk to 1.619.5 - Redump: Update Redump Database to use one from the new site - GS/GSCapture: Flush stale GSCapture audio buffer during state load - Qt: Various other translation fixes - Qt: Move MemoryCardListItem into MemoryCardListWidget - Qt: Translate release date to system locale",
+      "downloadURL": "https://ios.armsx2.net/ipas/nightly/ARMSX2-Nightly-20260928-75e095e82b.ipa",
+      "size": 30514213,
+      "versions": [
+        {
+          "version": "2.5.3-nightly.20260928.1716",
+          "date": "2026-09-28",
+          "localizedDescription": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20260928 - Include <cstring> where our code calls it - GS: fuse the UV-addressed packed triple for triangle strips - GS: SetTag names the UV-addressed packed triple - tests: pin that a wider GS->GS move into a small target stays on the GPU - GS/TC: let a move grow its destination target's width, not only its height - GS: don't log hardware GS->GS moves in the transfer list - Counters/ADPF: report one work period per frame across the split frame limiter - microVU/arm64: ignore the MAC flag instance under the flag hack, not the status one - GS/Vulkan: make the first reader of each pass change the loop-enable value - gsrunner: -readback-kick-passes, the readback-frame submit spacing for an A/B - GS: drop the readback-source hint the Vulkan kick no longer reads - GS/Vulkan: let the readback-frame kick fire where a draw switches target - Android: ask AI agents to leave the anti-resale notice in place - Audio/Oboe: read at the device's burst size instead of 2048 frames - GS/Vulkan: present the image when acquire returns SUBOPTIMAL - Audio/Oboe: open the stream with the expansion mode's channel count - Debugger: Fix unsaved debugger breakpoints not being removed when loaded from settings. - GS/HW: convert lines to pixel runs in one walk, without per-pixel divides - GS: let a line walk's caller fix the major axis at compile time - tests: pin GSLineRuns::Convert byte for byte against the original - GS/HW: move the line pixel-run conversion into GSLineRuns - gsrunner: switches to size the Vulkan vertex ring for an A/B - GS/Vulkan: grow the vertex ring instead of draining the GPU - GS: decide how far a full stream ring grows instead of waiting - Qt: Update Base Translation. - GS:HW: Denormalize RT color when shuffling while blending. - GHActions: Disable LTO on debug builds - GHActions: Generate debug caches in release builds - GHActions: Separate debug from release caches - GHActions: Clean old stuff out of ccache - GS/Shaders: Fix up types mismatch. - GS/GL: Drop requirement for GL_ARB_gpu_shader5. - GS:Vk: Use feedback loop layout when fbfetch is disabled - GS/DX11: Fix null texture related crashes when device creation fails. - GS: Switch CAS from compute shader type to pixel shader type. - Qt: Update Base Translation. - GS:HW: Remove integer bitcast version of GSVector4::cxpr(). - Qt: Add Controller Tester button - Qt: Use QHeaderView::Stretch for the game list title columns - GS:MTL: Mention OCLP in the no-metal-devices error - GS:MTL: Don't crash if no Metal device - GS:MTL: Bitcast float to uint before casting to uchar4. - Qt: Update Base Translation. - Qt/VMManager: Add -gamecfg command-line arg - Qt: Update Base Translation. - Deps/gha: Bump baptiste0928/cargo-install in the ci-deps group - GS: Bump shader cache version. - GS: Add missing config elements and formatting fixes. - EE Rec: Remove memcheck code that got the current pc op and did nothing with it - Imgui: remove unused functions - GS: Fix Wmissing-braces - GS:MTL: Fix gXbY shuffle bitshift in shader. - Qt: Update Base Translation. - GS/GL: Rework logging for supported extensions/features. - GS/GL: Expand conservative depth to the same extension variants. - GS: Fix some path names in baked shaders. - CMake: Fix WoA check for building renderers - Misc: Fix deprecation warnings - 3rdparty: Update fmt to 12.2.0 - 3rdparty: Update rcheevos to v12.5.0 - 3rdparty: Update xbyak to v7.41.1 - 3rdparty: Update googletest to v1.18.0 - 3rdparty: Update Vulkan-Headers to v1.4.362 - 3rdparty: Update LZMA/7zipSDK to 26.03 - Deps: Update plutosvg to v0.0.8 - Deps: Update plutovg to v1.3.3 - Deps: Update DirectX-Headers to 1.619.5 - Deps: Update agilitysdk to 1.619.5 - Redump: Update Redump Database to use one from the new site - GS/GSCapture: Flush stale GSCapture audio buffer during state load - Qt: Various other translation fixes - Qt: Move MemoryCardListItem into MemoryCardListWidget - Qt: Translate release date to system locale",
+          "downloadURL": "https://ios.armsx2.net/ipas/nightly/ARMSX2-Nightly-20260928-75e095e82b.ipa",
+          "size": 30514213
+        }
+      ]
+    },
+    {
+      "name": "iCube",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance-Emu",
+      "subtitle": "GitHub project request: Provenance-Emu/iCube.",
+      "localizedDescription": "GitHub project request: Provenance-Emu/iCube.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.0",
+      "versionDate": "2026-12-30T05:47:19Z",
+      "versionDescription": "Unsigned iOS nightly (`bc4b6bc`). [Latest nightly and store sources](https://icube-emu.com/downloads/).",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1806/Non-Jailbroken.ipa",
+      "size": 146075518,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30T05:47:19Z",
+          "localizedDescription": "Unsigned iOS nightly (`bc4b6bc`). [Latest nightly and store sources](https://icube-emu.com/downloads/).",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1806/Non-Jailbroken.ipa",
+          "size": 146075518
+        }
+      ]
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-Emu",
+      "subtitle": "## Alpha Build `ad50498`",
+      "localizedDescription": "## Alpha Build `ad50498`",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.provenance-emu.provenance.alpha-3ae60bccb296.png",
+      "tintColor": "#007AFF",
+      "version": "3.4.0",
+      "versionDate": "2026-12-30T04:10:25Z",
+      "versionDescription": "## Alpha Build `ad50498`",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 828091710,
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-30T04:10:25Z",
+          "localizedDescription": "## Alpha Build `ad50498`",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 828091710
+        }
+      ]
+    },
+    {
+      "name": "iFly-releases",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "JoeMatt",
+      "subtitle": "## iFly EMU 1.0.0 (build 1798610433)",
+      "localizedDescription": "## iFly EMU 1.0.0 (build 1798610433)",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iFly-f855552661eb.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.0",
+      "versionDate": "2026-12-30T06:23:24Z",
+      "versionDescription": "## iFly EMU 1.0.0 (build 1798610433)",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798610433/iFly-1.0.0-1798610433.ipa",
+      "size": 111822469,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30T06:23:24Z",
+          "localizedDescription": "## iFly EMU 1.0.0 (build 1798610433)",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798610433/iFly-1.0.0-1798610433.ipa",
+          "size": 111822469
+        }
+      ]
+    },
+    {
       "name": "linuxios-Public",
       "bundleIdentifier": "org.linuxios.debian",
       "developerName": "mineek",
@@ -7459,12 +7551,26 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "1.1.0-build3",
-      "versionDate": "2026-12-29T13:49:58Z",
+      "version": "1.1.0-build4",
+      "versionDate": "2026-12-30T06:43:18Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
-      "size": 9889751,
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
+      "size": 9889961,
       "versions": [
+        {
+          "version": "1.1.0-build4",
+          "date": "2026-12-30T06:43:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
+          "size": 9889961
+        },
+        {
+          "version": "85c2db9ebf878d93736c19d89686708ebc5cd29c",
+          "date": "2026-12-30T06:29:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-85c2db9ebf878d93736c19d89686708ebc5cd29c-3e5d1d91fe41.ipa",
+          "size": 9889961
+        },
         {
           "version": "1.1.0-build3",
           "date": "2026-12-29T13:49:58Z",
@@ -7520,20 +7626,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.9/3uFPSync-iOS-1.0.9-unsigned.ipa",
           "size": 9883592
-        },
-        {
-          "version": "47f7efabd25cb9346eeb606c38c5dc859b184fd3",
-          "date": "2026-12-28T16:43:05Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-47f7efabd25cb9346eeb606c38c5dc859b184fd3-8cf0f7092988.ipa",
-          "size": 9883592
-        },
-        {
-          "version": "6c0cc7f2ee5b45c27b054bdd3421a1caa27fe256",
-          "date": "2026-12-28T16:13:37Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-6c0cc7f2ee5b45c27b054bdd3421a1caa27fe256-43ecff3cd813.ipa",
-          "size": 10526926
         }
       ]
     },
