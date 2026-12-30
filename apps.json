@@ -7015,29 +7015,6 @@
       ]
     },
     {
-      "name": "Xi Lite AI",
-      "bundleIdentifier": "com.xilite.ai",
-      "developerName": "Unknown Developer",
-      "subtitle": "AI API client",
-      "localizedDescription": "AI API client",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.xilite.ai-99a835b68308.png",
-      "tintColor": "#007AFF",
-      "version": "1.0b1",
-      "versionDate": "2026-12-30T17:00:40Z",
-      "versionDescription": "",
-      "downloadURL": "https://www.dropbox.com/scl/fi/jungq9awnz8j3p8ltzodx/Payload.ipa?rlkey=zgatmovpla09pilfukk2bnf1y&st=kkg6xxkh&dl=1",
-      "size": 24283947,
-      "versions": [
-        {
-          "version": "1.0b1",
-          "date": "2026-12-30T17:00:40Z",
-          "localizedDescription": "",
-          "downloadURL": "https://www.dropbox.com/scl/fi/jungq9awnz8j3p8ltzodx/Payload.ipa?rlkey=zgatmovpla09pilfukk2bnf1y&st=kkg6xxkh&dl=1",
-          "size": 24283947
-        }
-      ]
-    },
-    {
       "name": "Votol Loli",
       "bundleIdentifier": "com.example.votolloli",
       "developerName": "lolikawai210",
@@ -7091,12 +7068,26 @@
       "localizedDescription": "GitHub project request: 34306/jinsb.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "1.0.6",
-      "versionDate": "2026-12-30T16:48:05Z",
-      "versionDescription": "iOS 27.0 - 27.2.1. One file for every device.",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
-      "size": 2792905,
+      "version": "1.0.8",
+      "versionDate": "2026-12-30T17:18:37Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
+      "size": 2924640,
       "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-30T17:18:37Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
+          "size": 2924640
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-12-30T17:01:28Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
+          "size": 2805268
+        },
         {
           "version": "1.0.6",
           "date": "2026-12-30T16:48:05Z",
@@ -7110,16 +7101,23 @@
       "name": "hitode",
       "bundleIdentifier": "org.hitode.launcher",
       "developerName": "hitode-project",
-      "subtitle": "## Changes since 0.3.4 / 相比 0.3.4 正式版",
-      "localizedDescription": "## Changes since 0.3.4 / 相比 0.3.4 正式版",
+      "subtitle": "hitode by hitode-project",
+      "localizedDescription": "hitode by hitode-project",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.hitode.launcher-7075691abee0.png",
       "tintColor": "#007AFF",
       "version": "0.3.6",
       "versionDate": "2026-12-26T21:01:13Z",
-      "versionDescription": "## Changes since 0.3.4 / 相比 0.3.4 正式版",
-      "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
-      "size": 73711107,
+      "versionDescription": "",
+      "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios.ipa",
+      "size": 73711024,
       "versions": [
+        {
+          "version": "0.3.6",
+          "date": "2026-12-26T21:01:13Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios.ipa",
+          "size": 73711024
+        },
         {
           "version": "0.3.6",
           "date": "2026-12-26T21:01:13Z",
