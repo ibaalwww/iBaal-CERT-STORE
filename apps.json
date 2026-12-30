@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.84.2",
-      "versionDate": "2026-12-30T16:11:24Z",
-      "versionDescription": "astral 0.84.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- android: show what Discord was doing in freeze reports (#2197)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.2/astral-0.84.2-slim.ipa",
-      "size": 84420114,
+      "version": "0.85.0",
+      "versionDate": "2026-12-30T21:49:55Z",
+      "versionDescription": "astral 0.85.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: add Direct Messages, server and background options to Better You Bar (#2200)\n\n### Fixed\n\n- core: redraw addon parts when Discord switches to a gradient theme (#2215)\n- core: stop chat bubbles from cutting off messages while you scroll (#2205)\n- core: end a sound pack's sound when Discord stops the one it replaced (#2213)\n- studio: count the touch border around small buttons (#2203)\n- tools: stop repeating comments on crashes older than twenty versions (#2208)\n- plugins: stop telling the DeArrow server which videos you see (#2204)\n- plugins: stop the ban when its reason sheet is closed, and drop picks from another ban screen (#2202)\n\n8 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.85.0/astral-0.85.0-slim.ipa",
+      "size": 84497214,
       "versions": [
+        {
+          "version": "0.85.0",
+          "date": "2026-12-30T21:49:55Z",
+          "localizedDescription": "astral 0.85.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: add Direct Messages, server and background options to Better You Bar (#2200)\n\n### Fixed\n\n- core: redraw addon parts when Discord switches to a gradient theme (#2215)\n- core: stop chat bubbles from cutting off messages while you scroll (#2205)\n- core: end a sound pack's sound when Discord stops the one it replaced (#2213)\n- studio: count the touch border around small buttons (#2203)\n- tools: stop repeating comments on crashes older than twenty versions (#2208)\n- plugins: stop telling the DeArrow server which videos you see (#2204)\n- plugins: stop the ban when its reason sheet is closed, and drop picks from another ban screen (#2202)\n\n8 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.85.0/astral-0.85.0-slim.ipa",
+          "size": 84497214
+        },
         {
           "version": "0.84.2",
           "date": "2026-12-30T16:11:24Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.82.4 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto: keep sums of whole and decimal numbers on the fast path (#2175)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.4/astral-0.82.4-slim.ipa",
           "size": 84143448
-        },
-        {
-          "version": "0.82.3",
-          "date": "2026-12-29T15:50:41Z",
-          "localizedDescription": "astral 0.82.3 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- devices: fetch the iOS SDK beside its destination (#2170)\n- core: keep the side padding of astral's pages on Discord's new settings (#2168)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.3/astral-0.82.3-slim.ipa",
-          "size": 84143201
         }
       ]
     },
@@ -679,6 +679,13 @@
           "size": 40873699
         },
         {
+          "version": "bridge-60000041",
+          "date": "2026-12-30T21:58:28Z",
+          "localizedDescription": "6.2.1 过渡桥接包（6.4.4 / 60000041）\n\n仅供 6.2.1 用户在 App 内导入更新用。\n\n- 部件集为 {主应用, Share 扩展, PacketTunnel 扩展}，无 Widgets 小组件；\n- 装上后可在 App 内继续更新到完整包；\n- 本包经旧导入规则四项脚本验证全部通过（部件集、主二进制 LC_SYMTAB 清零、隧道二进制补零长度 33,637,600、Info.plist 版本 6.4.4/60000041）；\n- 未真机验收。\n\n大小：38,657,829 字节\nSHA-256：db89d4018ceb3b7dbe0418881d36777f2525ba7b3d846380f88cda5721606c91",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/bridge-60000041/LilaShift_Bridge_6.4.4_60000041_for-6.2.1.ipa",
+          "size": 38657829
+        },
+        {
           "version": "6.4-60000037",
           "date": "2026-12-30T01:02:11Z",
           "localizedDescription": "紫序 LilaShift 6.4 正式版 · 60000037\n\n主要更新：\n- 台前调度：关闭与还原的问题修好了，改完能正常关、还原也回得来。\n- 新增 TikTok 玻璃效果。\n- QQ、小红书、企业微信的玻璃效果改为精确还原，和原版对得上。\n- 新增云备份：重要数据可以备份到云端，换机、重装不怕丢。\n- 换了新图标。\n\n质量：本版已通过全部 2261 项自动化测试（XCTest 2261/2261 全绿）。\n\n已知事项：本版尚未完成真机逐项验收，真机验收还在进行中；如遇异常请反馈功能名与现象，可回退 6.3（60000036）。\n\n下载：LilaShift_Full_6.4_60000037_resign.ipa（40,867,004 字节）\nSHA-256：faf3fe09219fb9637984eb31ab90f80d5d6ea3d3c5971fb108b28e5443fdfb5a",
@@ -719,13 +726,6 @@
           "localizedDescription": "# 紫序 LilaShift v6.1.8（构建 60000033）\n\n基于 v6.1.5（60000030）的合并正式版，含三处改动：\n\n## 本版改动\n- **淘宝角标改用单键组合**：60000030 的角标修复在两颗布局键上脱离上游写法，本版收窄为一颗——保留容器键关闭（60000031 单键包已隔离确认角标修复由它决定），叠层布局恢复上游原值（两颗都改时，选中态的首页图标不显示）。\n- **SpringBoard 调整页中文化补全**：该页此前有 100 条文字（46 条开关标题、46 条说明、8 个分组名）从未收进翻译目录、只能显示英文，现已全部补齐（含简体/繁体中文及全部发行语言）。\n- **抖音玻璃标注为不可用**：多台设备实测证明抖音 41.6.0 的底栏玻璃由抖音服务端按账号下发，本地写入无法生效（断网冷启动亦然）。卡片已改为不可用说明、不再提供开关，批量检查/恢复自动跳过；待抖音改版后重新评估。\n\n## 验证状态\n- 云端完整验证（构建 #97，提交 e5a9f362）：XCTest 2115 项全过（逻辑 2099 + 界面 16），0 失败。仅最后的签名候选导出步骤因未配置苹果签名材料失败（长期已知缺口，与历次正式版相同）。\n- 淘宝角标修复本体已在 60000030 真机验证；本版的单键组合与调整页中文化随本版推送，待真机复核。\n- 其余功能沿用 v6.1.2 / v6.1.5 的验证状态。\n\n## 已知事项\n- 抖音底栏玻璃不可用（服务端按账号下发，见上）。\n- 系统字体替换在 iOS 26/27 不可行，字体安装器页已如实说明（系统级注册需要苹果单独审批的字体安装权限，当前签名不具备）。\n\n## 回滚\n- 上一正式版 v6.1.5 / 60000030（OTA sequence 28）。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.8-60000033/LilaShift_Full_6.1.8_60000033_resign.ipa",
           "size": 37070764
-        },
-        {
-          "version": "6.1.5-60000030",
-          "date": "2026-12-27T19:07:25Z",
-          "localizedDescription": "# 紫序 LilaShift 6.1.5 正式版 · 60000030\n\n6.1.5 是淘宝应用玻璃的角标修复版，只改这一处，其余内容与 6.1.2 完全相同。本版已通过全部 2115 项自动化测试，本版改动已在真机验证通过（iPhone Air）。\n\n## 本版修复\n\n- 淘宝：消息角标此前渲染异常，只显示为一个空白的白色圆点，位置还偏离了消息图标。本版调整了淘宝玻璃启用键集中的两颗布局键，角标恢复正常显示（橙色数字、位置归位）。真机验证：角标显示正常，底栏其余图标与点按不受影响。\n\n## 已知事项\n\n- 淘宝玻璃：停在「首页」时，底栏第一个图标暂不显示（图标位置可正常点按，功能不受影响）。该现象自淘宝玻璃移植以来一直存在，与本版改动无关，正在继续排查；其余图标显示正常。\n- 抖音玻璃：经多台设备实测，抖音 41.6.0 的底栏玻璃由抖音服务端按账号下发，本地写入无法使其生效，目前不可用；待抖音改版后重新评估。紫序内的抖音写入代码保留，开关打开不会影响抖音正常使用。\n- 6.1.2 的其余应用玻璃效果与遗留真机验证项（VPN 长连接、Face ID、独立 5G 驻留）状态不变，仍在逐项点验中；如遇异常请反馈应用名与现象，可随时回退 6.1.2（60000027）。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.5-60000030/LilaShift_Full_6.1.5_60000030_resign.ipa",
-          "size": 36971055
         }
       ]
     },
