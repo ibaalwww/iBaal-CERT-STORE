@@ -7404,17 +7404,17 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.forcequit.demo-d71971e30365.png",
       "tintColor": "#007AFF",
       "version": "main-latest",
-      "versionDate": "2026-12-30T10:40:38Z",
+      "versionDate": "2026-12-30T19:41:05Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-      "size": 1231317,
+      "size": 1231257,
       "versions": [
         {
           "version": "main-latest",
-          "date": "2026-12-30T10:40:38Z",
+          "date": "2026-12-30T19:41:05Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "size": 1231317
+          "size": 1231257
         },
         {
           "version": "main-latest",
@@ -12491,12 +12491,19 @@
       "localizedDescription": "Nintendo Switch emulation for iPhone and iPad. Requires JIT and your own game dumps, keys, and firmware.",
       "iconURL": "https://ltchipotle.codeberg.page/LemoNX.Binaries/assets/icon.png",
       "tintColor": "#007AFF",
-      "version": "2026.12.8",
-      "versionDate": "2026-12-08T20:48:12Z",
+      "version": "2026.12.30",
+      "versionDate": "2026-12-30T19:12:42Z",
       "versionDescription": "",
-      "downloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.06-284/LemoNX-20261208-0823-mods316.ipa",
-      "size": 110457692,
+      "downloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.30-465/LemoNX-2026.12.30-465.ipa",
+      "size": 139978228,
       "versions": [
+        {
+          "version": "2026.12.30",
+          "date": "2026-12-30T19:12:42Z",
+          "localizedDescription": "",
+          "downloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.30-465/LemoNX-2026.12.30-465.ipa",
+          "size": 139978228
+        },
         {
           "version": "2026.12.8",
           "date": "2026-12-08T20:48:12Z",
