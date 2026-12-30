@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.82.6",
-      "versionDate": "2026-12-29T23:28:19Z",
-      "versionDescription": "astral 0.82.6 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- studio: keep scrolling smooth with snow and videos on the page (#2172)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.6/astral-0.82.6-slim.ipa",
-      "size": 84142828,
+      "version": "0.82.7",
+      "versionDate": "2026-12-30T01:21:38Z",
+      "versionDescription": "astral 0.82.7 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: let addons read the gateway on a cold launch, and add Fake Nitro (#2177)\n\n4 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.7/astral-0.82.7-slim.ipa",
+      "size": 84142659,
       "versions": [
+        {
+          "version": "0.82.7",
+          "date": "2026-12-30T01:21:38Z",
+          "localizedDescription": "astral 0.82.7 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: let addons read the gateway on a cold launch, and add Fake Nitro (#2177)\n\n4 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.7/astral-0.82.7-slim.ipa",
+          "size": 84142659
+        },
         {
           "version": "0.82.6",
           "date": "2026-12-29T23:28:19Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.80.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: record holding, sliding, typing and other people in scenarios (#2147)\n\n### Faster\n\n- lua: shorter holds while addons read answers and start (#2148)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.80.0/astral-0.80.0-slim.ipa",
           "size": 83884770
-        },
-        {
-          "version": "0.79.0",
-          "date": "2026-12-26T22:17:25Z",
-          "localizedDescription": "astral 0.79.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- api: tell addons when Discord never answered, and fix twelve addons (#2145)\n\n### Fixed\n\n- core: keep settings, saved files and addons that could get lost (#2143)\n- studio: survive outages while syncing and editing together (#2144)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.79.0/astral-0.79.0-slim.ipa",
-          "size": 83883510
         }
       ]
     },
@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.3-60000036",
-      "versionDate": "2026-12-29T14:59:26Z",
-      "versionDescription": "# 紫序 LilaShift 6.3 测试版（60000036）\n\n**未真机验收**：本包通过云端全量测试（XCTest 2224/2224 全绿、Python 仓库套件 973 全绿），全部新功能待真机逐项验收后再转正式版。\n\n## 本期内容（全量集成）\n- 工具箱差距审计约 130 项主题逐项销账：14 条施工线全部合入（键批目录扩至 227 键、美化全集、文件管理、Watch 配对、APFS 暂存舱、载体四件、签名多身份重试、重启持久性三件等）\n- VPN 自动重连修复：连接意图改为持久化存储（App 重启后可复装按需连接规则），保存失败有界重试，断睡不拆隧道，单节点健康检查\n- OTA 交接变体判定与现行组件集对齐（旧组合继续失败关闭）\n- Lara 谱系对账 28 项（新做 4 项，其余为已有或附硬证据排除）\n- 版本号校验对两段版本号（6.3）的适配\n\n## 包信息\n- 版本 6.3 / 构建 60000036，Full 包（主 App + 分享扩展 + 隧道扩展 + Widgets 扩展）\n- SHA-256：8eace7cbea9bba87e5e7ecf4d010b56c5676719ee44eb1779fe85b481993aff0\n- 云端构建：验证 #136 全绿 + 打包 #49 验包通过；源码提交 76a89053\n\n## 已知口径\n- 全部功能未真机验收，问题请附机型与 iOS 版本反馈\n- 本测试版不替换正式版 6.2.1（60000035）",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.3-60000036/LilaShift_Full_6.3_60000036_resign.ipa",
-      "size": 42355185,
+      "version": "6.4-60000037",
+      "versionDate": "2026-12-30T01:02:11Z",
+      "versionDescription": "紫序 LilaShift 6.4 正式版 · 60000037\n\n主要更新：\n- 台前调度：关闭与还原的问题修好了，改完能正常关、还原也回得来。\n- 新增 TikTok 玻璃效果。\n- QQ、小红书、企业微信的玻璃效果改为精确还原，和原版对得上。\n- 新增云备份：重要数据可以备份到云端，换机、重装不怕丢。\n- 换了新图标。\n\n质量：本版已通过全部 2261 项自动化测试（XCTest 2261/2261 全绿）。\n\n已知事项：本版尚未完成真机逐项验收，真机验收还在进行中；如遇异常请反馈功能名与现象，可回退 6.3（60000036）。\n\n下载：LilaShift_Full_6.4_60000037_resign.ipa（40,867,004 字节）\nSHA-256：faf3fe09219fb9637984eb31ab90f80d5d6ea3d3c5971fb108b28e5443fdfb5a",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4-60000037/LilaShift_Full_6.4_60000037_resign.ipa",
+      "size": 40867004,
       "versions": [
+        {
+          "version": "6.4-60000037",
+          "date": "2026-12-30T01:02:11Z",
+          "localizedDescription": "紫序 LilaShift 6.4 正式版 · 60000037\n\n主要更新：\n- 台前调度：关闭与还原的问题修好了，改完能正常关、还原也回得来。\n- 新增 TikTok 玻璃效果。\n- QQ、小红书、企业微信的玻璃效果改为精确还原，和原版对得上。\n- 新增云备份：重要数据可以备份到云端，换机、重装不怕丢。\n- 换了新图标。\n\n质量：本版已通过全部 2261 项自动化测试（XCTest 2261/2261 全绿）。\n\n已知事项：本版尚未完成真机逐项验收，真机验收还在进行中；如遇异常请反馈功能名与现象，可回退 6.3（60000036）。\n\n下载：LilaShift_Full_6.4_60000037_resign.ipa（40,867,004 字节）\nSHA-256：faf3fe09219fb9637984eb31ab90f80d5d6ea3d3c5971fb108b28e5443fdfb5a",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4-60000037/LilaShift_Full_6.4_60000037_resign.ipa",
+          "size": 40867004
+        },
         {
           "version": "6.3-60000036",
           "date": "2026-12-29T14:59:26Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "# 紫序 LilaShift 6.1.1 正式版 · 60000026\n\n6.1.1 是稳定性修复版，集中修复 6.1.0 之后反馈与三轮审计确认的问题。本版已通过全部 2115 项自动化测试；需要真机长时间使用才能确认的项目（VPN 长连接、Face ID、独立 5G 驻留、玻璃实际界面效果）尚未完成真机验证，升级后如遇异常请保留日志并反馈，可随时回退 6.1.0（60000025）。\n\n## VPN 稳定性（本版重点）\n- 修复挂后台十几分钟后自动断开的一组根因：切换 Wi-Fi 时网络变化检测失效导致核心抱着失效会话假连；断网后遗留的延迟重置在网络恢复后误触发；旧连接的结束回调误杀新连接；手动断开后迟到的「已连接」回调把按需连接重新拉起。四处均已修复。\n- 新增本地连接诊断时间轴（只存本机、条数与体积有上限、不记录 IP、域名与密钥），断线后可在 App 内查看断开前后发生了什么。\n- 节点与订阅：测速与排序口径修正，订阅刷新状态如实显示。\n\n## 独立 5G\n- 改为正向识别：只有确切识别为中国移动的卡才推荐对应的解锁文件；联通、电信、广电、境外卡或读取失败时如实说明「暂不推荐」，不再误推荐。\n- 每张卡单独显示识别依据与当前状态，不再一键批量误改。\n\n## 应用玻璃\n- 17 个应用的玻璃开关状态改为如实读取：读不到就显示「未知」，不再误报已开启或已关闭；抖音的三处误判已修复。\n- 写入后的状态统一标注「已写入 · 待验证」，实际界面效果以真机显示为准。\n\n## AI 与设备身份\n- 修复设置暂存假成功、实际未写入的问题，这是部分 AI 设置无效果的原因之一。\n- 旧版本留下的未完成记录新增处置流程：已生效的接回恢复入口，未生效的可经确认删除，不可读的提供只读诊断，不再卡住。\n- 身份备份改为三态如实报告（已应用／已一致／待处理），损坏或他人的恢复日志不会被误消耗。\n- 变更身份后 Face ID 可能不可用的风险提示与恢复路径已完善；区域自动化与 OTA 拦截页的同类假暂存问题一并修复。\n\n## iMessage / FaceTime\n- 身份伪装三项的风险提示齐全，恢复陷阱已修复，恢复按备份执行。\n\n## 其他修复\n- 导出数据脱敏加强：改为白名单导出，分享前再独立复核一遍。\n- 录音导出改为结构化导出并回读验证，部分成功时如实报告哪些成功、哪些失败。",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.1-60000026/LilaShift_Full_6.1.1_60000026_resign.ipa",
           "size": 36970871
-        },
-        {
-          "version": "6.1.0-60000025",
-          "date": "2026-12-26T05:02:46Z",
-          "localizedDescription": "紫序 LilaShift 6.1.0 正式版 · 60000025\n\n本版内容：网络环境检测与端点检查修复（不再无限转圈、上下文变化自动重试）；多任务小窗改为一键开启/还原的简洁页；主屏幕整理可从工具搜索「桌面」找到；新增「老机型 AI 实验开启」（老机型伪装 iPhone 15 Pro 强开苹果智能，实验功能）；强开苹果智能相关修复（完整美版型号改为独立开关默认关、设备身份页补 iMessage/FaceTime 风险提示、恢复改为按备份还原）；独立 5G 在读不到运营商配置时提前说明并置灰；虚拟定位页 VPN 卡片重排（状态置顶、提供方一屏选择）。\n\n说明：本版未经真机验证即按要求转正式版，老机型 AI 等新功能属实验性质，请按页面提示谨慎使用。如遇问题，可回退上一正式版 6.0.0 / 60000014。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.0-60000025/LilaShift_Full_6.1.0_60000025_resign.ipa",
-          "size": 36768846
         }
       ]
     },
@@ -1392,12 +1392,19 @@
       "localizedDescription": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/ichitaso-regitela.png",
       "tintColor": "#007AFF",
-      "version": "1.1.1",
-      "versionDate": "2026-12-19T14:19:51Z",
-      "versionDescription": "- Mach-O viewer: CPU, platform and minimum OS, code signature, entitlements, linked libraries and segments for executables and dylibs\r\n- Extract tar, gz, bz2, xz, deb and other archives, not just zip\r\n- Minor fixes",
-      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
-      "size": 4147230,
+      "version": "1.2.0",
+      "versionDate": "2026-12-30T01:15:35Z",
+      "versionDescription": "- **Supervised Mode without the Unlock**: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\r\n- **iOS 27.3 - 27.4 beta 1**: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\r\n- **Call Recording Tone**: now also on iOS 27.4 beta 1\r\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\r\n- How to Use and the README are updated for the new support range\r\n\r\nInstall the IPA with iLoader or AltStore Classic.",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
+      "size": 4153776,
       "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-30T01:15:35Z",
+          "localizedDescription": "- **Supervised Mode without the Unlock**: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\r\n- **iOS 27.3 - 27.4 beta 1**: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\r\n- **Call Recording Tone**: now also on iOS 27.4 beta 1\r\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\r\n- How to Use and the README are updated for the new support range\r\n\r\nInstall the IPA with iLoader or AltStore Classic.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
+          "size": 4153776
+        },
         {
           "version": "1.1.1",
           "date": "2026-12-19T14:19:51Z",
@@ -1460,13 +1467,6 @@
           "localizedDescription": "Regitela v1.0.3\r\n\r\nKernel access for iOS 26.0.x - Supervised Mode and Region now work without iOS 27 or a jailbreak.\r\n\r\nWhat's new\r\n\r\n- Kernel access backend. On iOS 26.0.x, Supervised Mode, Region, and the MobileGestalt tweaks (Charge Limit, Always On Display, Tap to Wake) now work through a one-time kernel unlock. Previously these needed iOS 27 or a jailbreak. Built on darksword-kexploit-fun (https://github.com/wh1te4ever/darksword-kexploit-fun) by wh1te4ever, used with permission.\r\n- Unlock screen. A dedicated screen runs the exploit up front with a live log, so tapping a tweak no longer triggers it silently. Unlock once per launch; the tweaks then apply instantly.\r\n- UI. Larger, rounded icons in the container list; Return now dismisses the keyboard in the Target Path field.\r\n- Localization. The Unlock screen and How to Use are translated into all 17 languages.\r\n\r\nSupported\r\n\r\n- iOS 27: Tweaks and Browse (worse_query).\r\n- iOS 26.0.x: Tweaks after Unlock (kernel). Not on A18 / A18 Pr",
           "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.3/Regitela_1.0.3.ipa",
           "size": 3777792
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-11-13T12:09:20Z",
-          "localizedDescription": "## What's New\r\n\r\n### Browse\r\n- Long-press a file or folder to rename, copy, move, compress or share it. Zip files can be extracted.\r\n- Paste a copied or moved item from the ••• menu (within the same container).\r\n- Search bar at the top of folders and Containers.\r\n- App containers show the app's icon.\r\n\r\n### Tweaks\r\n- **Charge Limit**, **Always On Display** and **Tap to Wake**: add the option to Settings on devices that don't have it. Reboot to apply. A tweak is hidden when the device already has the feature.\r\n- Region: added Vietnam (VN/A).\r\n\r\n### Fixes\r\n- Advanced: a newline or space at the end of the Target Path no longer breaks it.\r\n\r\n> [!NOTE]\r\n> The new tweaks were tested on iOS 26. On iOS 27, whether they stay after a reboot on a device without the feature hasn't been confirmed yet.",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.2/Regitela_1.0.2.ipa",
-          "size": 3584428
         }
       ]
     },
