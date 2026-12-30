@@ -6962,6 +6962,29 @@
       ]
     },
     {
+      "name": "linuxios-Public",
+      "bundleIdentifier": "org.linuxios.debian",
+      "developerName": "mineek",
+      "subtitle": "Download `Linuxios-1.0.0.ipa` and install it with a tool that signs it with your",
+      "localizedDescription": "Download `Linuxios-1.0.0.ipa` and install it with a tool that signs it with your",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.linuxios.debian-137a0e06df8e.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.0",
+      "versionDate": "2026-12-27T09:33:33Z",
+      "versionDescription": "Download `Linuxios-1.0.0.ipa` and install it with a tool that signs it with your",
+      "downloadURL": "https://github.com/mineek/linuxios-Public/releases/download/v1.0.0/Linuxios-1.0.0.ipa",
+      "size": 1133078405,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-27T09:33:33Z",
+          "localizedDescription": "Download `Linuxios-1.0.0.ipa` and install it with a tool that signs it with your",
+          "downloadURL": "https://github.com/mineek/linuxios-Public/releases/download/v1.0.0/Linuxios-1.0.0.ipa",
+          "size": 1133078405
+        }
+      ]
+    },
+    {
       "name": "Bootstrap",
       "bundleIdentifier": "com.roothide.Bootstrap",
       "developerName": "roothide",
