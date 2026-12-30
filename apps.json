@@ -38,12 +38,19 @@
       "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/34306-filzajailedds.png",
       "tintColor": "#007AFF",
-      "version": "3.8",
-      "versionDate": "2026-12-28T12:06:57Z",
-      "versionDescription": "**New kernel engine**\n- The iOS 27.0 – 27.2.1 path now uses the Terminus engine as published upstream on 2026-12-27 (814da9c). It works out the kernel and model layout on the device instead of from a table of devices, has models for more Neural Engine generations (A14 among them), and on iPhones with A13 – A18 it switches to a socket-based read/write after set-up, which does not need the Neural Engine for each operation.\n- A kernelcache that an earlier version downloaded is reused; nothing is downloaded again.\n\n**App bundles**\n- Writing into `/var/containers/Bundle/Application/...` is enabled on every device where the new engine writes in one step or through zero only. That now includes A13 – A18 on all supported versions (they were off in 3.7.3). It is still refused, with a message, where the write is not known to be clean.\n\n**Tested**\n- iPad Pro M5, iOS 27.0: sandbox tokens, ownership of root-owned folders (and handing them back), paste and move into an app bundle, the name window cl",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
-      "size": 21285184,
+      "version": "3.9",
+      "versionDate": "2026-12-30T00:54:10Z",
+      "versionDescription": "**Fixes for devices that 3.8 broke** (4b21a0e)\n\n3.8 moved to a new kernel engine, and on several chips it chose different models from the ones 3.7.3 used. This release puts the 3.7.3 choices back where reports showed 3.8 failing:\n\n- **A13 on iOS 27.0 – 27.0.1** (iPhone 11 / 11 Pro / SE 2, iPad 9): `ANE subtype 3 has no confirmed plan for redirect geometry`. Fixed. These devices also try the faster socket-based read/write now, and continue the old way if that set-up does not succeed.\n- **A16 on iOS 27.0 – 27.0.1** (iPhone 14 Pro / 14 Pro Max): `observed write timed out` while getting the sandbox tokens. Fixed.\n- **A14 / M1 on iOS 27.1 and later**: `Program load failed — operation not permitted` (error 57). Fixed; any other device that gets error 57 now retries through the other loading route by itself.\n- **Kernelcache download**: tried twice, and the log says why it failed.\n- **App Manager**: the data path of an app pointed to its bundle on some devices; it is now looked up among the da",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
+      "size": 21287835,
       "versions": [
+        {
+          "version": "3.9",
+          "date": "2026-12-30T00:54:10Z",
+          "localizedDescription": "**Fixes for devices that 3.8 broke** (4b21a0e)\n\n3.8 moved to a new kernel engine, and on several chips it chose different models from the ones 3.7.3 used. This release puts the 3.7.3 choices back where reports showed 3.8 failing:\n\n- **A13 on iOS 27.0 – 27.0.1** (iPhone 11 / 11 Pro / SE 2, iPad 9): `ANE subtype 3 has no confirmed plan for redirect geometry`. Fixed. These devices also try the faster socket-based read/write now, and continue the old way if that set-up does not succeed.\n- **A16 on iOS 27.0 – 27.0.1** (iPhone 14 Pro / 14 Pro Max): `observed write timed out` while getting the sandbox tokens. Fixed.\n- **A14 / M1 on iOS 27.1 and later**: `Program load failed — operation not permitted` (error 57). Fixed; any other device that gets error 57 now retries through the other loading route by itself.\n- **Kernelcache download**: tried twice, and the log says why it failed.\n- **App Manager**: the data path of an app pointed to its bundle on some devices; it is now looked up among the da",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9/FilzaJailed27.ipa",
+          "size": 21287835
+        },
         {
           "version": "3.8",
           "date": "2026-12-28T12:06:57Z",
@@ -106,13 +113,6 @@
           "localizedDescription": "fix:\r\n- iPhone SE2, iPhone 11 series\r\n- iPhone Duo on pre-install build\r\n- iPhone 17 Pro Max\r\n- iPads",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.3/FilzaJailed27.ipa",
           "size": 21255578
-        },
-        {
-          "version": "3.2",
-          "date": "2026-12-26T10:01:21Z",
-          "localizedDescription": "Release 3.2",
-          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.2/FilzaJailed27.ipa",
-          "size": 21246807
         }
       ]
     },
