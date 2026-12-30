@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.83.1",
-      "versionDate": "2026-12-30T05:04:31Z",
-      "versionDescription": "astral 0.83.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- service: refresh fewer linked accounts per run so none is skipped (#2188)\n- core: install shaders that are not part of a bundle (#2181)\n- service: keep the Addon Developer role after a change to astral itself (#2182)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.83.1/astral-0.83.1-slim.ipa",
-      "size": 84362112,
+      "version": "0.84.0",
+      "versionDate": "2026-12-30T10:46:40Z",
+      "versionDescription": "astral 0.84.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: show Platform Indicators as icons in direct messages (#2190)\n- plugins: add Chatbox Avatar, Quick Delete and Show Image Links (#2183)\n- plugins: add a custom chat input placeholder to Declutter (#2186)\n\n### Fixed\n\n- ios: show display name fonts on installs outside the App Store (#2187)\n- core: keep a relabelled composer placeholder when the channel changes (#2185)\n- plugins: hide Declutter's profile decorations everywhere (#2184)\n\n7 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.0/astral-0.84.0-slim.ipa",
+      "size": 84413089,
       "versions": [
+        {
+          "version": "0.84.0",
+          "date": "2026-12-30T10:46:40Z",
+          "localizedDescription": "astral 0.84.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: show Platform Indicators as icons in direct messages (#2190)\n- plugins: add Chatbox Avatar, Quick Delete and Show Image Links (#2183)\n- plugins: add a custom chat input placeholder to Declutter (#2186)\n\n### Fixed\n\n- ios: show display name fonts on installs outside the App Store (#2187)\n- core: keep a relabelled composer placeholder when the channel changes (#2185)\n- plugins: hide Declutter's profile decorations everywhere (#2184)\n\n7 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.0/astral-0.84.0-slim.ipa",
+          "size": 84413089
+        },
         {
           "version": "0.83.1",
           "date": "2026-12-30T05:04:31Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.82.1 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- studio: redraw a scrolled chat only when its rows change (#2157)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.1/astral-0.82.1-slim.ipa",
           "size": 83987653
-        },
-        {
-          "version": "0.82.0",
-          "date": "2026-12-27T15:35:58Z",
-          "localizedDescription": "astral 0.82.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: run the real Discord app against the studio's server (#2156)\n\n7 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.0/astral-0.82.0-slim.ipa",
-          "size": 83987799
         }
       ]
     },
@@ -7196,17 +7196,17 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.forcequit.demo-d71971e30365.png",
       "tintColor": "#007AFF",
       "version": "main-latest",
-      "versionDate": "2026-12-30T10:02:27Z",
+      "versionDate": "2026-12-30T10:40:38Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-      "size": 1229451,
+      "size": 1231317,
       "versions": [
         {
           "version": "main-latest",
-          "date": "2026-12-30T10:02:27Z",
+          "date": "2026-12-30T10:40:38Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "size": 1229451
+          "size": 1231317
         },
         {
           "version": "main-latest",
@@ -7639,12 +7639,19 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "1.1.0-build5",
-      "versionDate": "2026-12-30T08:56:48Z",
+      "version": "baf6823dcc466b4d8389f5698c633396fc244674",
+      "versionDate": "2026-12-30T10:47:53Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build5/3uFPSync-iOS-1.1.0-build5-unsigned.ipa",
-      "size": 9889964,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-baf6823dcc466b4d8389f5698c633396fc244674-5322b618906d.ipa",
+      "size": 9891722,
       "versions": [
+        {
+          "version": "baf6823dcc466b4d8389f5698c633396fc244674",
+          "date": "2026-12-30T10:47:53Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-baf6823dcc466b4d8389f5698c633396fc244674-5322b618906d.ipa",
+          "size": 9891722
+        },
         {
           "version": "1.1.0-build5",
           "date": "2026-12-30T08:56:48Z",
@@ -7707,13 +7714,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-a4da9887cfee6731525633ef53fdf15d8d654cd2-541a2833b5d2.ipa",
           "size": 9889565
-        },
-        {
-          "version": "dedc61be2ed4fed5de30712ea5bcb3040fb6b437",
-          "date": "2026-12-29T07:16:56Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-dedc61be2ed4fed5de30712ea5bcb3040fb6b437-1e08d716aafb.ipa",
-          "size": 9888593
         }
       ]
     },
