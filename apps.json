@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.94.0",
-      "versionDate": "2026-12-31T17:21:08Z",
-      "versionDescription": "astral 0.94.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: find old information on the screen (#2364)\n- studio: show where a word on the phone came from (#2362)\n\n### Fixed\n\n- pluto-vm: keep the marks of private text that a replacement hands back (#2365)\n- ios: restyle the icons that only Phoenix's own bundle has (#2361)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.0/astral-0.94.0-slim.ipa",
-      "size": 84303901,
+      "version": "0.94.1",
+      "versionDate": "2026-12-31T20:38:48Z",
+      "versionDescription": "astral 0.94.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: let an addon keep its own code while an update replaces its files (#2380)\n- ci: build with a compiler that follows every pointer to a stack slot (#2363)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.1/astral-0.94.1-slim.ipa",
+      "size": 84324709,
       "versions": [
+        {
+          "version": "0.94.1",
+          "date": "2026-12-31T20:38:48Z",
+          "localizedDescription": "astral 0.94.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: let an addon keep its own code while an update replaces its files (#2380)\n- ci: build with a compiler that follows every pointer to a stack slot (#2363)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.1/astral-0.94.1-slim.ipa",
+          "size": 84324709
+        },
         {
           "version": "0.94.0",
           "date": "2026-12-31T17:21:08Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.86.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: go back to an earlier beta and find the one that broke something (#2244)\n- core: prepare Android releases for a replacement signing key (#2239)\n- core: read and write each Discord answer once for all addons (#2232)\n- core: keep private text private after an addon saves it (#2231)\n- core: give every sound and spoken text an owner (#2230)\n- sdk: start and stop everything behind a switch with settings.while_on (#2229)\n- core: tell addons which addon sent an event (#2228)\n- core: stop an addon task as soon as its group is cancelled (#2227)\n- sdk: let addons write an empty JSON value with astral.json.null (#2226)\n- sdk: open website links in LiveContainer (#2238)\n- api: let addons decide when a held request runs out of time (#2206)\n\n### Fixed\n\n- ios: translate what an installer removed and update the sideloading advice (#2236)\n- plugins: keep Platform Indicators in the DM header and beside DM names (#22",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.86.0/astral-0.86.0-slim.ipa",
           "size": 84584676
-        },
-        {
-          "version": "0.85.0",
-          "date": "2026-12-30T21:49:55Z",
-          "localizedDescription": "astral 0.85.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: add Direct Messages, server and background options to Better You Bar (#2200)\n\n### Fixed\n\n- core: redraw addon parts when Discord switches to a gradient theme (#2215)\n- core: stop chat bubbles from cutting off messages while you scroll (#2205)\n- core: end a sound pack's sound when Discord stops the one it replaced (#2213)\n- studio: count the touch border around small buttons (#2203)\n- tools: stop repeating comments on crashes older than twenty versions (#2208)\n- plugins: stop telling the DeArrow server which videos you see (#2204)\n- plugins: stop the ban when its reason sheet is closed, and drop picks from another ban screen (#2202)\n\n8 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.85.0/astral-0.85.0-slim.ipa",
-          "size": 84497214
         }
       ]
     },
@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.4.3-60000040",
-      "versionDate": "2026-12-30T06:42:42Z",
-      "versionDescription": "紫序 LilaShift 6.4.3 · 60000040 小修复\n\n① 虚拟定位：Full 版新装默认改用紫序内置回环通道，不再默认指向已下架的 LocalDevVPN，内置回环在通道列表排第一位；自己选过的通道不会被改动；Free 版默认改走小火箭路线。\n② 云备份：绑定码输入会自动去掉连字符并统一大写，还差几位会直接提示，满 8 位才能点绑定，失败会说清是过期还是输错，绑定请求 20 秒超时不再整页卡住。\n③ 绑定码有效期统一为 30 分钟（App 与发码页口径已对齐）。\n\n已知事项：本版尚未完成真机逐项验证。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.3-60000040/LilaShift_Full_6.4.3_60000040_resign.ipa",
-      "size": 40882813,
+      "version": "6.4.9-60000046",
+      "versionDate": "2026-12-31T20:50:55Z",
+      "versionDescription": "6.4.9 测试版（60000046）：全量工具集成与全面修复合并版。主页改为五大功能（国行强开 AI、eSIM 写卡、虚拟定位、ID 签名、设备美化）加紫序特点区，工具页 15 个分组全展开；云备份自动绑定（仅限使用紫序证书签名的设备）；内置默认分流规则（开箱即用，内置份不可导出修改，自己导入的配置照常可用）；GX SystemGroup 路线接入；Bark 推送；主线程卡顿监控；Facet 字体引擎升至 0.4.12。本版经源码全面审计与本地回归，未经真机验收，仅通过 OTA beta 通道推送，不转正式版。\n\nBeta build 60000046: full tool-integration and fix merge. Not device-verified yet; distributed via the OTA beta channel only.",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.9-60000046/LilaShift_Full_6.4.9_60000046_resign.ipa",
+      "size": 42984526,
       "versions": [
+        {
+          "version": "6.4.9-60000046",
+          "date": "2026-12-31T20:50:55Z",
+          "localizedDescription": "6.4.9 测试版（60000046）：全量工具集成与全面修复合并版。主页改为五大功能（国行强开 AI、eSIM 写卡、虚拟定位、ID 签名、设备美化）加紫序特点区，工具页 15 个分组全展开；云备份自动绑定（仅限使用紫序证书签名的设备）；内置默认分流规则（开箱即用，内置份不可导出修改，自己导入的配置照常可用）；GX SystemGroup 路线接入；Bark 推送；主线程卡顿监控；Facet 字体引擎升至 0.4.12。本版经源码全面审计与本地回归，未经真机验收，仅通过 OTA beta 通道推送，不转正式版。\n\nBeta build 60000046: full tool-integration and fix merge. Not device-verified yet; distributed via the OTA beta channel only.",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.9-60000046/LilaShift_Full_6.4.9_60000046_resign.ipa",
+          "size": 42984526
+        },
         {
           "version": "6.4.3-60000040",
           "date": "2026-12-30T06:42:42Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "# 紫序 LilaShift 6.3 测试版（60000036）\n\n**未真机验收**：本包通过云端全量测试（XCTest 2224/2224 全绿、Python 仓库套件 973 全绿），全部新功能待真机逐项验收后再转正式版。\n\n## 本期内容（全量集成）\n- 工具箱差距审计约 130 项主题逐项销账：14 条施工线全部合入（键批目录扩至 227 键、美化全集、文件管理、Watch 配对、APFS 暂存舱、载体四件、签名多身份重试、重启持久性三件等）\n- VPN 自动重连修复：连接意图改为持久化存储（App 重启后可复装按需连接规则），保存失败有界重试，断睡不拆隧道，单节点健康检查\n- OTA 交接变体判定与现行组件集对齐（旧组合继续失败关闭）\n- Lara 谱系对账 28 项（新做 4 项，其余为已有或附硬证据排除）\n- 版本号校验对两段版本号（6.3）的适配\n\n## 包信息\n- 版本 6.3 / 构建 60000036，Full 包（主 App + 分享扩展 + 隧道扩展 + Widgets 扩展）\n- SHA-256：8eace7cbea9bba87e5e7ecf4d010b56c5676719ee44eb1779fe85b481993aff0\n- 云端构建：验证 #136 全绿 + 打包 #49 验包通过；源码提交 76a89053\n\n## 已知口径\n- 全部功能未真机验收，问题请附机型与 iOS 版本反馈\n- 本测试版不替换正式版 6.2.1（60000035）",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.3-beta-60000036/LilaShift_Full_6.3_60000036_resign.ipa",
           "size": 42355185
-        },
-        {
-          "version": "6.1.8-60000033",
-          "date": "2026-12-27T21:31:41Z",
-          "localizedDescription": "# 紫序 LilaShift v6.1.8（构建 60000033）\n\n基于 v6.1.5（60000030）的合并正式版，含三处改动：\n\n## 本版改动\n- **淘宝角标改用单键组合**：60000030 的角标修复在两颗布局键上脱离上游写法，本版收窄为一颗——保留容器键关闭（60000031 单键包已隔离确认角标修复由它决定），叠层布局恢复上游原值（两颗都改时，选中态的首页图标不显示）。\n- **SpringBoard 调整页中文化补全**：该页此前有 100 条文字（46 条开关标题、46 条说明、8 个分组名）从未收进翻译目录、只能显示英文，现已全部补齐（含简体/繁体中文及全部发行语言）。\n- **抖音玻璃标注为不可用**：多台设备实测证明抖音 41.6.0 的底栏玻璃由抖音服务端按账号下发，本地写入无法生效（断网冷启动亦然）。卡片已改为不可用说明、不再提供开关，批量检查/恢复自动跳过；待抖音改版后重新评估。\n\n## 验证状态\n- 云端完整验证（构建 #97，提交 e5a9f362）：XCTest 2115 项全过（逻辑 2099 + 界面 16），0 失败。仅最后的签名候选导出步骤因未配置苹果签名材料失败（长期已知缺口，与历次正式版相同）。\n- 淘宝角标修复本体已在 60000030 真机验证；本版的单键组合与调整页中文化随本版推送，待真机复核。\n- 其余功能沿用 v6.1.2 / v6.1.5 的验证状态。\n\n## 已知事项\n- 抖音底栏玻璃不可用（服务端按账号下发，见上）。\n- 系统字体替换在 iOS 26/27 不可行，字体安装器页已如实说明（系统级注册需要苹果单独审批的字体安装权限，当前签名不具备）。\n\n## 回滚\n- 上一正式版 v6.1.5 / 60000030（OTA sequence 28）。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.1.8-60000033/LilaShift_Full_6.1.8_60000033_resign.ipa",
-          "size": 37070764
         }
       ]
     },
