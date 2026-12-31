@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.86.0",
-      "versionDate": "2026-12-31T00:14:54Z",
-      "versionDescription": "astral 0.86.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: go back to an earlier beta and find the one that broke something (#2244)\n- core: prepare Android releases for a replacement signing key (#2239)\n- core: read and write each Discord answer once for all addons (#2232)\n- core: keep private text private after an addon saves it (#2231)\n- core: give every sound and spoken text an owner (#2230)\n- sdk: start and stop everything behind a switch with settings.while_on (#2229)\n- core: tell addons which addon sent an event (#2228)\n- core: stop an addon task as soon as its group is cancelled (#2227)\n- sdk: let addons write an empty JSON value with astral.json.null (#2226)\n- sdk: open website links in LiveContainer (#2238)\n- api: let addons decide when a held request runs out of time (#2206)\n\n### Fixed\n\n- ios: translate what an installer removed and update the sideloading advice (#2236)\n- plugins: keep Platform Indicators in the DM header and beside DM names (#22",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.86.0/astral-0.86.0-slim.ipa",
-      "size": 84584676,
+      "version": "0.87.0",
+      "versionDate": "2026-12-31T04:08:20Z",
+      "versionDescription": "astral 0.87.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let Discord open without astral when astral keeps crashing it (#2266)\n- shaders: let shaders follow the chat and rest until a message arrives (#2278)\n- studio: simulate Discord and phones more truly (#2237)\n- marketplace: warn about addons that copy a trusted name (#2253)\n- plugins: keep mentions, emoji, code and fixed words whole in Translate (#2249)\n- addons: put saved data back when a crash takes an update back (#2254)\n- core: turn off only the part of astral that breaks a screen (#2251)\n- core: tell whether a signed iPhone app is really astral (#2243)\n- core: open astral.llc addon pages in the patched Android app (#2242)\n\n### Fixed\n\n- tests: give the same results on a busy machine (#2283)\n- studio: keep the simulated phone when only astral's version changed (#2260)\n- ios: ship the on-device AI in released builds (#2258)\n- core: leave out only the property a Discord update renamed (#2252)\n- core",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.87.0/astral-0.87.0-slim.ipa",
+      "size": 83864663,
       "versions": [
+        {
+          "version": "0.87.0",
+          "date": "2026-12-31T04:08:20Z",
+          "localizedDescription": "astral 0.87.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let Discord open without astral when astral keeps crashing it (#2266)\n- shaders: let shaders follow the chat and rest until a message arrives (#2278)\n- studio: simulate Discord and phones more truly (#2237)\n- marketplace: warn about addons that copy a trusted name (#2253)\n- plugins: keep mentions, emoji, code and fixed words whole in Translate (#2249)\n- addons: put saved data back when a crash takes an update back (#2254)\n- core: turn off only the part of astral that breaks a screen (#2251)\n- core: tell whether a signed iPhone app is really astral (#2243)\n- core: open astral.llc addon pages in the patched Android app (#2242)\n\n### Fixed\n\n- tests: give the same results on a busy machine (#2283)\n- studio: keep the simulated phone when only astral's version changed (#2260)\n- ios: ship the on-device AI in released builds (#2258)\n- core: leave out only the property a Discord update renamed (#2252)\n- core",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.87.0/astral-0.87.0-slim.ipa",
+          "size": 83864663
+        },
         {
           "version": "0.86.0",
           "date": "2026-12-31T00:14:54Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.82.6 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- studio: keep scrolling smooth with snow and videos on the page (#2172)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.6/astral-0.82.6-slim.ipa",
           "size": 84142828
-        },
-        {
-          "version": "0.82.5",
-          "date": "2026-12-29T22:00:25Z",
-          "localizedDescription": "astral 0.82.5 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto: recognise tables with one comparison (#2176)",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.5/astral-0.82.5-slim.ipa",
-          "size": 84142719
         }
       ]
     },
@@ -7903,12 +7903,19 @@
       "localizedDescription": "3uFPSync-iOS by soci-art",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "tintColor": "#007AFF",
-      "version": "1.1.0-build8",
-      "versionDate": "2026-12-30T15:48:22Z",
+      "version": "1.1.0-build9",
+      "versionDate": "2026-12-31T03:53:30Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
-      "size": 9883945,
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build9/3uFPSync-iOS-1.1.0-build9-unsigned.ipa",
+      "size": 9890598,
       "versions": [
+        {
+          "version": "1.1.0-build9",
+          "date": "2026-12-31T03:53:30Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build9/3uFPSync-iOS-1.1.0-build9-unsigned.ipa",
+          "size": 9890598
+        },
         {
           "version": "1.1.0-build8",
           "date": "2026-12-30T15:48:22Z",
@@ -7970,13 +7977,6 @@
           "date": "2026-12-30T06:43:18Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
-          "size": 9889961
-        },
-        {
-          "version": "85c2db9ebf878d93736c19d89686708ebc5cd29c",
-          "date": "2026-12-30T06:29:01Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-85c2db9ebf878d93736c19d89686708ebc5cd29c-3e5d1d91fe41.ipa",
           "size": 9889961
         }
       ]
