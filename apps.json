@@ -2337,12 +2337,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "3.7.1",
-      "versionDate": "2026-12-30T13:25:12Z",
-      "versionDescription": "# Samae 3.7.1\n\nThis release collects the changelogs from 3.4 through 3.7.1 because the previous published release was 3.3.\n\n## 3.7.1\n\nSpringBoard key cleanup.\n\n- Removed nine duplicate quick switches from **Hidden SpringBoard Settings** that already exist in **System Tweaks**: Show Touches, Show Build Version, Metal HUD in All Apps, Disable Low Battery Alerts, Disable Breadcrumbs, Disable Lock After Respring, Play Sound on Paste, System Paste Notifications and App Store Debug Gesture. Notes Debug Mode and Reduce Motion remain on that page because they aren't in the central catalog.\n- Gave the Feedback Assistant and Performance Trace visibility switches unique internal IDs while preserving their real `SBIconVisibility` preference key and domains. This removes the duplicate SpringBoard catalog identifier without changing what is written to disk.\n- Added regression coverage for duplicate SpringBoard identifiers and for accidental overlap between the hidden quick switches and the central c",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-      "size": 20912520,
+      "version": "3.8.8",
+      "versionDate": "2026-12-31T03:47:04Z",
+      "versionDescription": "# Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n## 3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime.\n\n- Pulled JinSB tag 1.0.14 (`4c60d89`) into the Samae Native Runtime's `Hook.m` and `Inject.m`. If Samae is closed while SpringBoard is inside a hook, the dead-man switch now completes the held exception and SpringBoard runs on instead of waiting for the app. Hook returns go through a per-depth gate so a late return reaches the hooked method's caller.\n- The injector holds its helper lock for less time: lock polling drops from 50 ms to 3 ms, the previous stack slot is reused for later injections, and candidate threads are limited from seven to three.\n- Hook-name storage grows from 128 to 768 bytes, with gate generation tracking and a lost-thread path.\n- JinSB 1.0.14 changes only the hook/injector layer. Samae's single Terminus engine, Samae naming, native source system and credits are",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
+      "size": 21326140,
       "versions": [
+        {
+          "version": "3.8.8",
+          "date": "2026-12-31T03:47:04Z",
+          "localizedDescription": "# Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n## 3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime.\n\n- Pulled JinSB tag 1.0.14 (`4c60d89`) into the Samae Native Runtime's `Hook.m` and `Inject.m`. If Samae is closed while SpringBoard is inside a hook, the dead-man switch now completes the held exception and SpringBoard runs on instead of waiting for the app. Hook returns go through a per-depth gate so a late return reaches the hooked method's caller.\n- The injector holds its helper lock for less time: lock polling drops from 50 ms to 3 ms, the previous stack slot is reused for later injections, and candidate threads are limited from seven to three.\n- Hook-name storage grows from 128 to 768 bytes, with gate generation tracking and a lost-thread path.\n- JinSB 1.0.14 changes only the hook/injector layer. Samae's single Terminus engine, Samae naming, native source system and credits are",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
+          "size": 21326140
+        },
         {
           "version": "3.7.1",
           "date": "2026-12-30T13:25:12Z",
@@ -2405,13 +2412,6 @@
           "localizedDescription": "Release 2.7",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
           "size": 8624989
-        },
-        {
-          "version": "2.6.2",
-          "date": "2026-12-20T16:20:07Z",
-          "localizedDescription": "# 🩹 Samae 2.6.2\r\n\r\n## 🖼️ PosterBoard — stuck-on-apply fixed\r\n- Applying a wallpaper no longer freezes PosterBoard or stops it from opening. Collections wallpapers now install to a **single** provider — the active one (the extension that has `ProviderInfo.plist`) — instead of being written to both the legacy and the modern Posters extension. The duplicate UUID across both folders was making PosterBoard trap in `+[PFPosterCollection postersByUUID:]`.\r\n- Falls back to the modern `Posters.CollectionsPosterApp` provider when the legacy one isn't active, creating its `ProviderInfo.plist` if needed.\r\n\r\n## 🧠 MobileGestalt — Device artwork (Subtype)\r\n- New **Subtype** spoof: write `ArtworkDeviceSubType` into the `ArtworkTraits` dictionary to relocate the Dynamic Island or mimic another device's artwork — iPhone 14 Pro, 14 Pro Max, 15 Pro Max, 16 Pro / Pro Max, iPhone Air, 18 Pro Max. iPhone only, version-aware, with the usual automatic backup and Restore.",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
-          "size": 8206274
         }
       ]
     },
@@ -7068,12 +7068,19 @@
       "localizedDescription": "GitHub project request: 34306/jinsb.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "1.0.14",
-      "versionDate": "2026-12-31T03:10:45Z",
+      "version": "2.0",
+      "versionDate": "2026-12-31T03:48:21Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
-      "size": 2936892,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+      "size": 3742502,
       "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-31T03:48:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+          "size": 3742502
+        },
         {
           "version": "1.0.14",
           "date": "2026-12-31T03:10:45Z",
@@ -7246,12 +7253,19 @@
       "localizedDescription": "GitHub project request: Provenance-Emu/iCube.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1865",
-      "versionDate": "2026-12-30T18:17:59Z",
+      "version": "alpha-1866",
+      "versionDate": "2026-12-31T03:43:52Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1865/Non-Jailbroken.ipa",
-      "size": 146107629,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1866/Non-Jailbroken.ipa",
+      "size": 146123349,
       "versions": [
+        {
+          "version": "alpha-1866",
+          "date": "2026-12-31T03:43:52Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1866/Non-Jailbroken.ipa",
+          "size": 146123349
+        },
         {
           "version": "alpha-1865",
           "date": "2026-12-30T18:17:59Z",
