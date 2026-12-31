@@ -13,9 +13,15 @@ from pathlib import Path
 
 SOURCES_FILE = "sources.json"
 OUTPUT_FILE = "apps.json"
+DESC_CACHE_FILE = Path("repo_desc_cache.json")
 ICONS_DIR = Path("icons")
 MAX_RELEASES_PER_REPO = 10
+MAX_DESC_LOOKUPS_PER_RUN = 30
 PNG_SIG = b"\x89PNG\r\n\x1a\n"
+
+REPO_REQ_RE = re.compile(
+    r"github project request:\s*([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", re.I
+)
 
 FOOTER_PROMO = (
     "\n\nNeed a certificate? \U0001f510\n"
@@ -32,6 +38,70 @@ def append_footer(text: str | None) -> str:
     if "ibaal.my.id" in base:
         return base
     return f"{base}{FOOTER_PROMO}" if base else FOOTER_PROMO.lstrip("\n")
+
+
+def load_desc_cache() -> dict[str, str]:
+    if not DESC_CACHE_FILE.exists():
+        return {}
+    try:
+        data = json.loads(DESC_CACHE_FILE.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def save_desc_cache(cache: dict[str, str]) -> None:
+    try:
+        DESC_CACHE_FILE.write_text(
+            json.dumps(cache, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+    except Exception as e:
+        print(f"[WARN] Gagal simpan {DESC_CACHE_FILE}: {e}")
+
+
+def fetch_repo_description(
+    owner_repo: str,
+    token: str | None,
+    cache: dict[str, str],
+    budget: list[int],
+) -> str:
+    key = owner_repo.strip().rstrip(".").lower()
+    if key in cache:
+        return cache[key]
+    if budget[0] <= 0:
+        return ""
+    budget[0] -= 1
+    try:
+        info = gh_api(f"https://api.github.com/repos/{owner_repo.rstrip('.')}", token)
+        desc = (info.get("description") or "").strip()
+    except Exception:
+        desc = ""
+    cache[key] = desc
+    return desc
+
+
+def resolve_original_description(
+    item: dict,
+    token: str | None,
+    cache: dict[str, str],
+    budget: list[int],
+) -> str:
+    desc = (item.get("localizedDescription") or item.get("description") or "").strip()
+    match = REPO_REQ_RE.search(desc)
+    if match:
+        repo_desc = fetch_repo_description(match.group(1), token, cache, budget)
+        if repo_desc:
+            return repo_desc
+    if desc:
+        return desc
+    dev = (item.get("developerName") or "").strip()
+    name = (item.get("name") or "").strip()
+    if "/" in dev and len(dev.split("/")) == 2:
+        repo_desc = fetch_repo_description(dev, token, cache, budget)
+        if repo_desc:
+            return repo_desc
+    return f"{name} by {dev}".strip()
 
 
 def gh_api(url: str, token: str | None):
@@ -499,7 +569,12 @@ def build_app_entry(
     }
 
 
-def fetch_external_json_source(url: str) -> list[dict]:
+def fetch_external_json_source(
+    url: str,
+    token: str | None,
+    desc_cache: dict[str, str],
+    budget: list[int],
+) -> list[dict]:
     """Tarik daftar aplikasi langsung dari JSON AltSource eksternal."""
     data = fetch_json(url)
     raw_apps = data.get("apps")
@@ -559,8 +634,11 @@ def fetch_external_json_source(url: str) -> list[dict]:
             ]
 
         dev = (item.get("developerName") or source_name).strip()
-        bundle_id = (item.get("bundleIdentifier") or f"com.external.{sanitize_id(dev)}.{sanitize_id(name)}").strip()
-        raw_desc = (item.get("localizedDescription") or version_desc or f"{name} by {dev}").strip()
+        bundle_id = (
+            item.get("bundleIdentifier")
+            or f"com.external.{sanitize_id(dev)}.{sanitize_id(name)}"
+        ).strip()
+        raw_desc = resolve_original_description(item, token, desc_cache, budget)
         desc = append_footer(raw_desc)
         subtitle = (item.get("subtitle") or raw_desc[:90]).strip()
         icon_url = (item.get("iconURL") or "").strip()
@@ -593,6 +671,8 @@ def main():
     ICONS_DIR.mkdir(parents=True, exist_ok=True)
 
     existing_cache = load_existing_cache()
+    desc_cache = load_desc_cache()
+    desc_budget = [MAX_DESC_LOOKUPS_PER_RUN]
 
     with open(SOURCES_FILE, "r", encoding="utf-8") as f:
         sources = json.load(f)
@@ -607,7 +687,7 @@ def main():
 
         if entry_str.startswith(("http://", "https://")):
             try:
-                ext_apps = fetch_external_json_source(entry_str)
+                ext_apps = fetch_external_json_source(entry_str, token, desc_cache, desc_budget)
                 for app in ext_apps:
                     bid = app["bundleIdentifier"].lower()
                     if bid not in seen_bundle_ids:
@@ -634,6 +714,8 @@ def main():
     for app in apps:
         if isinstance(app, dict):
             app["localizedDescription"] = append_footer(app.get("localizedDescription"))
+
+    save_desc_cache(desc_cache)
 
     owner_name = own_repo.split("/")[0]
     store_icon_url = f"https://github.com/{owner_name}.png"
