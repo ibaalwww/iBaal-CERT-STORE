@@ -7406,12 +7406,19 @@
       "localizedDescription": "iFly-releases by JoeMatt\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iFly-f855552661eb.png",
       "tintColor": "#007AFF",
-      "version": "1.0.0+1798708775",
-      "versionDate": "2026-12-31T09:31:24Z",
+      "version": "1.0.0+1798738036",
+      "versionDate": "2026-12-31T17:43:23Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798708775/iFly-1.0.0-1798708775.ipa",
-      "size": 111844468,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798738036/iFly-1.0.0-1798738036.ipa",
+      "size": 111829715,
       "versions": [
+        {
+          "version": "1.0.0+1798738036",
+          "date": "2026-12-31T17:43:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798738036/iFly-1.0.0-1798738036.ipa",
+          "size": 111829715
+        },
         {
           "version": "1.0.0+1798708775",
           "date": "2026-12-31T09:31:24Z",
