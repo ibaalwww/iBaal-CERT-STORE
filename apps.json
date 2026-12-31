@@ -7091,12 +7091,19 @@
       "localizedDescription": "a random injection tool for sb and apps\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "2.2.2",
-      "versionDate": "2026-12-31T17:07:03Z",
+      "version": "2.3.0",
+      "versionDate": "2026-12-31T18:06:30Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
-      "size": 3722018,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
+      "size": 3764248,
       "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-31T18:06:30Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
+          "size": 3764248
+        },
         {
           "version": "2.2.2",
           "date": "2026-12-31T17:07:03Z",
@@ -7159,13 +7166,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.4/jinsb.ipa",
           "size": 3759769
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-12-31T08:16:31Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.3/jinsb.ipa",
-          "size": 3759777
         }
       ]
     },
@@ -7276,12 +7276,19 @@
       "localizedDescription": "iCube • Dolphin for iOS, iPadOS and tvOS. Nightly builds, previous IPAs and AltStore / SideStore sources ↓\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1905",
-      "versionDate": "2026-12-31T13:27:40Z",
+      "version": "alpha-1912",
+      "versionDate": "2026-12-31T17:56:09Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1905/Non-Jailbroken.ipa",
-      "size": 146189450,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1912/Non-Jailbroken.ipa",
+      "size": 146235452,
       "versions": [
+        {
+          "version": "alpha-1912",
+          "date": "2026-12-31T17:56:09Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1912/Non-Jailbroken.ipa",
+          "size": 146235452
+        },
         {
           "version": "alpha-1905",
           "date": "2026-12-31T13:27:40Z",
@@ -7344,13 +7351,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1851/Non-Jailbroken.ipa",
           "size": 146093034
-        },
-        {
-          "version": "alpha-1844",
-          "date": "2026-12-30T08:26:10Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1844/Non-Jailbroken.ipa",
-          "size": 146080628
         }
       ]
     },
@@ -7406,12 +7406,19 @@
       "localizedDescription": "iFly-releases by JoeMatt\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iFly-f855552661eb.png",
       "tintColor": "#007AFF",
-      "version": "1.0.0+1798738036",
-      "versionDate": "2026-12-31T17:43:23Z",
+      "version": "1.0.0+1798740819",
+      "versionDate": "2026-12-31T18:25:46Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798738036/iFly-1.0.0-1798738036.ipa",
-      "size": 111829715,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
+      "size": 111831173,
       "versions": [
+        {
+          "version": "1.0.0+1798740819",
+          "date": "2026-12-31T18:25:46Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
+          "size": 111831173
+        },
         {
           "version": "1.0.0+1798738036",
           "date": "2026-12-31T17:43:23Z",
