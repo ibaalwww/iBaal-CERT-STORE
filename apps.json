@@ -7068,12 +7068,19 @@
       "localizedDescription": "GitHub project request: 34306/jinsb.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "2.0.5",
-      "versionDate": "2026-12-31T08:47:06Z",
+      "version": "2.0.6",
+      "versionDate": "2026-12-31T09:28:25Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.5/jinsb.ipa",
-      "size": 3759493,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.6/jinsb.ipa",
+      "size": 3770707,
       "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-31T09:28:25Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.6/jinsb.ipa",
+          "size": 3770707
+        },
         {
           "version": "2.0.5",
           "date": "2026-12-31T08:47:06Z",
@@ -7136,13 +7143,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.12/jinsb.ipa",
           "size": 2936067
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-12-30T23:26:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.11/jinsb.ipa",
-          "size": 2933478
         }
       ]
     },
@@ -7383,12 +7383,19 @@
       "localizedDescription": "iFly-releases by JoeMatt",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iFly-f855552661eb.png",
       "tintColor": "#007AFF",
-      "version": "1.0.0+1798693185",
-      "versionDate": "2026-12-31T05:14:04Z",
+      "version": "1.0.0+1798708775",
+      "versionDate": "2026-12-31T09:31:24Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798693185/iFly-1.0.0-1798693185.ipa",
-      "size": 111834772,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798708775/iFly-1.0.0-1798708775.ipa",
+      "size": 111844468,
       "versions": [
+        {
+          "version": "1.0.0+1798708775",
+          "date": "2026-12-31T09:31:24Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798708775/iFly-1.0.0-1798708775.ipa",
+          "size": 111844468
+        },
         {
           "version": "1.0.0+1798693185",
           "date": "2026-12-31T05:14:04Z",
@@ -13781,12 +13788,19 @@
       "localizedDescription": "使用 SwiftUI 构建的 Hanime1 客户端，面向 iOS、iPadOS 与 macOS。",
       "iconURL": "https://sideload.celia.sh/assets/apps/hana.png",
       "tintColor": "#007AFF",
-      "version": "1.1.0",
-      "versionDate": "2026-08-27T09:13:24Z",
+      "version": "1.1.1",
+      "versionDate": "2026-12-31T09:40:01Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
-      "size": 5181163,
+      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
+      "size": 5196659,
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-31T09:40:01Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
+          "size": 5196659
+        },
         {
           "version": "1.1.0",
           "date": "2026-08-27T09:13:24Z",
