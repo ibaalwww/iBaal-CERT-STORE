@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.92.0",
-      "versionDate": "2026-12-31T14:23:33Z",
-      "versionDescription": "astral 0.92.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: try texts that really match an addon's search patterns (#2357)\n- core: play sound, vibration and motion as one score (#2350)\n- studio: show every icon and emoji of a pack as you scroll (#2355)\n- studio: draw your own font by hand (#2349)\n- studio: make a pinned call again after every edit (#2345)\n\n### Fixed\n\n- ios: keep Discord's own icons where an icon pack has none (#2356)\n- ci: pass when a change only touches crates without tests (#2358)\n- core: stop chat bubbles from cutting off link previews (#2352)\n- studio: build again without Discord's decoders (#2354)\n- studio: list the shader file its tests read (#2344)\n- android: stop emptying the index of Discord's database while Discord uses it (#2346)\n- addons: wait for a control before pressing it (#2351)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.92.0/astral-0.92.0-slim.ipa",
-      "size": 84331621,
+      "version": "0.93.0",
+      "versionDate": "2026-12-31T15:59:15Z",
+      "versionDescription": "astral 0.93.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- icons: restyle Discord's icons with a recipe (#2353)\n- studio: look for bugs quietly while you think (#2359)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.93.0/astral-0.93.0-slim.ipa",
+      "size": 84309473,
       "versions": [
+        {
+          "version": "0.93.0",
+          "date": "2026-12-31T15:59:15Z",
+          "localizedDescription": "astral 0.93.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- icons: restyle Discord's icons with a recipe (#2353)\n- studio: look for bugs quietly while you think (#2359)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.93.0/astral-0.93.0-slim.ipa",
+          "size": 84309473
+        },
         {
           "version": "0.92.0",
           "date": "2026-12-31T14:23:33Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.84.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- android: show what Discord was doing in freeze reports (#2197)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.2/astral-0.84.2-slim.ipa",
           "size": 84420114
-        },
-        {
-          "version": "0.84.1",
-          "date": "2026-12-30T14:42:03Z",
-          "localizedDescription": "astral 0.84.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- plugins: arrange addon badges alongside Discord's own (#2189)\n\n### Faster\n\n- studio: redraw less while the phone scrolls, and time the finished site (#2196)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.1/astral-0.84.1-slim.ipa",
-          "size": 84420455
         }
       ]
     },
@@ -1647,12 +1647,19 @@
       "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/k007-k-bitchord.png",
       "tintColor": "#007AFF",
-      "version": "1.8.1",
-      "versionDate": "2026-12-26T08:46:04Z",
-      "versionDescription": "## What's new\n\n- On supported iPhones with iOS 18 or later, BitChord now works with **Music Haptics**. Enable it in iOS Settings → Accessibility. Availability depends on the recording and its identifier.\n- Long-press a downloaded song or album to select it without starting playback. BitChord keeps the selection in view and asks before removing an imported file.\n\n## Playback and stability\n\n- Fixed a gapless playback path where the timer could advance without sound. Quality upgrades now keep the original playing until the replacement is ready and preserve the position while paused.\n- Improved language matching and stopped reusing older, unverified substitute tracks. BitChord respects add-on rate limits and reports playback refusals more clearly.\n- Both music players keep video local during AirPlay. Dolby Atmos playback prepares the audio route earlier and keeps a stereo fallback.\n- Four-stem Karaoke uses less memory and can switch to Vocals Only when resources are limited.\n\n## Accounts a",
-      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.8.1/BitChord-v1.8.1.ipa",
-      "size": 63550725,
+      "version": "1.9.0",
+      "versionDate": "2026-12-31T15:40:53Z",
+      "versionDescription": "**BitChord 1.9.0 · Build 29** is the standard iPhone and iPad release.\n\n## Playlists and add-ons\n\n- Saving one song to a YouTube Music playlist can proceed while the full song list is unavailable. The picker shows progress and waits for YouTube Music to confirm the save. A slow refresh keeps recently confirmed songs visible.\n- Add-ons that require verification now show clearer guidance, including when the server offers several sign-in methods. Providers that require a signed Android app still need to offer iOS access. Lossless Bridge compatibility remains open in #39.\n\n## Playback\n\n- Playback can start while slower sources keep looking for a higher-quality stream. BitChord also checks for a verified Dolby Atmos stream after lossless playback starts.\n- Choose quality and Dolby Atmos preferences for each add-on. Availability depends on the recording and provider.\n- Improved rapid skips, seeking, gapless transitions and playback startup when you lock your phone.\n- Music Haptics follows pl",
+      "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.9.0/BitChord-v1.9.0.ipa",
+      "size": 63987352,
       "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-12-31T15:40:53Z",
+          "localizedDescription": "**BitChord 1.9.0 · Build 29** is the standard iPhone and iPad release.\n\n## Playlists and add-ons\n\n- Saving one song to a YouTube Music playlist can proceed while the full song list is unavailable. The picker shows progress and waits for YouTube Music to confirm the save. A slow refresh keeps recently confirmed songs visible.\n- Add-ons that require verification now show clearer guidance, including when the server offers several sign-in methods. Providers that require a signed Android app still need to offer iOS access. Lossless Bridge compatibility remains open in #39.\n\n## Playback\n\n- Playback can start while slower sources keep looking for a higher-quality stream. BitChord also checks for a verified Dolby Atmos stream after lossless playback starts.\n- Choose quality and Dolby Atmos preferences for each add-on. Availability depends on the recording and provider.\n- Improved rapid skips, seeking, gapless transitions and playback startup when you lock your phone.\n- Music Haptics follows pl",
+          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.9.0/BitChord-v1.9.0.ipa",
+          "size": 63987352
+        },
         {
           "version": "1.8.1",
           "date": "2026-12-26T08:46:04Z",
@@ -1715,13 +1722,6 @@
           "localizedDescription": "## Changes in v1.3.5 (Build 18)\n\n- **Third-Party Signer Widget Fix (`496cbac`):**\n  - Switched Home Screen and Lock Screen widgets from `AppIntentConfiguration` to `StaticConfiguration` so widgets render and load reliably across third-party signers (FlareStore, Feather, ESign, etc.), reading style settings automatically from **Settings → Widgets**.\n- **Explicit `[E]` Badge & Live Activity (`4d89308`):**\n  - Fixed Now Playing `[E]` placement so the badge sits cleanly beside short track titles instead of colliding with the Heart button.\n  - Added the `E` badge to Expanded Dynamic Island and Lock Screen Live Activity views, and populated `MPMediaItemPropertyIsExplicit` for system Now Playing surfaces.\n- **Lyrics Upgrades (`d94c1f5`, `22f64a7`):**\n  - Added **lrc.red** (`LrcRedProvider`) for direct syllable/word-synced Apple Music TTML lookups with shared per-lookup document fetching across `lrc.red` and `BiniLyrics`.\n  - Added **YouTube Music timed lyrics** (`ANDROID_MUSIC` `timedLyricsDa",
           "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.5/BitChord-v1.3.5.ipa",
           "size": 51276578
-        },
-        {
-          "version": "1.3.4",
-          "date": "2026-12-12T07:45:43Z",
-          "localizedDescription": "## Changes in v1.3.4 (Build 17)\n\n- **Local Music Auto-Sync & Apple Music Library (`abf7287`):**\n  - Added persistent Files folder linking (`Link folder`, `Rescan folder`, `Change folder`, `Unlink folder`) with incremental size/modification caching so newly added audio tracks import automatically.\n  - Added optional **Apple Music library** (`MPMediaLibrary`) sync in **Local Music** and **Settings → Storage**, wiring `ipod-library://` playback, quality inspection, Library Search, and CarPlay listing.\n- **Sideloader App Group Widget Resolution (`2385825`):**\n  - Updated `SharedConstants` to dynamically resolve shared App Group IDs across `ALTAppGroups`, `embedded.mobileprovision` entitlements, `group.<bundleID>`, and team-ID suffixes for broader sideloader/signer compatibility.\n- **Playback, Widgets & Sources Polish (`d36eab8`, `d94993f`, `0e19f1d`):**\n  - Skipped quality upgrade probes/UI and source read-ahead when all ranked sources are disabled for faster YouTube playback start.\n  - Re",
-          "downloadURL": "https://github.com/K007-K/BitChord/releases/download/v1.3.4/BitChord-v1.3.4.ipa",
-          "size": 51233832
         }
       ]
     },
