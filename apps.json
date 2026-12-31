@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.90.0",
-      "versionDate": "2026-12-31T10:36:57Z",
-      "versionDescription": "astral 0.90.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let settings have exceptions by place, time and phone state (#2310)\n- sdk: tell addons which messages are on screen (#2317)\n- sdk: follow relationships, servers and private channels as live rows (#2312)\n- studio: find lost text and dead buttons behind an addon's settings (#2313)\n- studio: load messages, profiles, pins and search results as they are opened (#2288)\n- studio: move the matrix's phones together and name where an addon differs (#2286)\n- sdk: let addons use Discord's buttons, menus and forms in chat (#2301)\n- studio: find dead buttons, hidden settings, lost drafts and floods (#2295)\n- sdk: read message formatting with astral.text.markdown (#2299)\n\n### Fixed\n\n- tools: import a constant from where it is defined now (#2315)\n- tools: show a new thread on the message it started from (#2290)\n- core: hide logins in recorded host calls (#2311)\n\n### Faster\n\n- tools: keep astral's texts and API des",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.90.0/astral-0.90.0-slim.ipa",
-      "size": 84098920,
+      "version": "0.91.0",
+      "versionDate": "2026-12-31T12:52:35Z",
+      "versionDescription": "astral 0.91.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: follow an event through the flow (#2339)\n- studio: show texts a search pattern catches and just misses (#2340)\n- studio: find a built-in function from an example (#2336)\n- studio: edit the data behind the simulated phone (#2337)\n- studio: wear a draft on the paired phone (#2335)\n- studio: try made-up web answers when looking for bugs (#2334)\n- studio: plugins carry pictures and sounds (#2332)\n- studio: undo in every builder and refuse shaders phones can't draw (#2330)\n\n### Fixed\n\n- function-finder: stop listing addons that its tests never read (#2347)\n- android: give addons Discord's context while the app still starts (#2333)\n- studio: repeat bugs that depend on random numbers (#2329)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.91.0/astral-0.91.0-slim.ipa",
+      "size": 84234395,
       "versions": [
+        {
+          "version": "0.91.0",
+          "date": "2026-12-31T12:52:35Z",
+          "localizedDescription": "astral 0.91.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: follow an event through the flow (#2339)\n- studio: show texts a search pattern catches and just misses (#2340)\n- studio: find a built-in function from an example (#2336)\n- studio: edit the data behind the simulated phone (#2337)\n- studio: wear a draft on the paired phone (#2335)\n- studio: try made-up web answers when looking for bugs (#2334)\n- studio: plugins carry pictures and sounds (#2332)\n- studio: undo in every builder and refuse shaders phones can't draw (#2330)\n\n### Fixed\n\n- function-finder: stop listing addons that its tests never read (#2347)\n- android: give addons Discord's context while the app still starts (#2333)\n- studio: repeat bugs that depend on random numbers (#2329)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.91.0/astral-0.91.0-slim.ipa",
+          "size": 84234395
+        },
         {
           "version": "0.90.0",
           "date": "2026-12-31T10:36:57Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.84.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: show Platform Indicators as icons in direct messages (#2190)\n- plugins: add Chatbox Avatar, Quick Delete and Show Image Links (#2183)\n- plugins: add a custom chat input placeholder to Declutter (#2186)\n\n### Fixed\n\n- ios: show display name fonts on installs outside the App Store (#2187)\n- core: keep a relabelled composer placeholder when the channel changes (#2185)\n- plugins: hide Declutter's profile decorations everywhere (#2184)\n\n7 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.0/astral-0.84.0-slim.ipa",
           "size": 84413089
-        },
-        {
-          "version": "0.83.1",
-          "date": "2026-12-30T05:04:31Z",
-          "localizedDescription": "astral 0.83.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- service: refresh fewer linked accounts per run so none is skipped (#2188)\n- core: install shaders that are not part of a bundle (#2181)\n- service: keep the Addon Developer role after a change to astral itself (#2182)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.83.1/astral-0.83.1-slim.ipa",
-          "size": 84362112
         }
       ]
     },
@@ -7253,12 +7253,19 @@
       "localizedDescription": "GitHub project request: Provenance-Emu/iCube.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1869",
-      "versionDate": "2026-12-31T08:46:33Z",
+      "version": "alpha-1903",
+      "versionDate": "2026-12-31T12:01:18Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1869/Non-Jailbroken.ipa",
-      "size": 146133083,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1903/Non-Jailbroken.ipa",
+      "size": 146181035,
       "versions": [
+        {
+          "version": "alpha-1903",
+          "date": "2026-12-31T12:01:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1903/Non-Jailbroken.ipa",
+          "size": 146181035
+        },
         {
           "version": "alpha-1869",
           "date": "2026-12-31T08:46:33Z",
@@ -7321,13 +7328,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1834/Non-Jailbroken.ipa",
           "size": 146092996
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-12-30T05:47:19Z",
-          "localizedDescription": "Unsigned iOS nightly (`bc4b6bc`). [Latest nightly and store sources](https://icube-emu.com/downloads/).",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1806/Non-Jailbroken.ipa",
-          "size": 146075518
         }
       ]
     },
@@ -7340,31 +7340,31 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.provenance-emu.provenance.alpha-3ae60bccb296.png",
       "tintColor": "#007AFF",
       "version": "alpha",
-      "versionDate": "2026-12-31T07:23:25Z",
+      "versionDate": "2026-12-31T11:59:36Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 828083125,
+      "size": 828130079,
       "versions": [
         {
           "version": "alpha",
-          "date": "2026-12-31T07:23:25Z",
+          "date": "2026-12-31T11:59:36Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828083125
+          "size": 828130079
         },
         {
           "version": "alpha",
-          "date": "2026-12-31T07:23:25Z",
+          "date": "2026-12-31T11:59:36Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-          "size": 1239664933
+          "size": 1239711886
         },
         {
           "version": "alpha",
-          "date": "2026-12-31T07:23:25Z",
+          "date": "2026-12-31T11:59:36Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
-          "size": 759153429
+          "size": 759152907
         },
         {
           "version": "3.4.0",
