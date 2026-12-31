@@ -7363,31 +7363,31 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.provenance-emu.provenance.alpha-3ae60bccb296.png",
       "tintColor": "#007AFF",
       "version": "alpha",
-      "versionDate": "2026-12-31T14:25:36Z",
+      "versionDate": "2026-12-31T19:21:27Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 828131208,
+      "size": 828130095,
       "versions": [
         {
           "version": "alpha",
-          "date": "2026-12-31T14:25:36Z",
+          "date": "2026-12-31T19:21:27Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828131208
+          "size": 828130095
         },
         {
           "version": "alpha",
-          "date": "2026-12-31T14:25:36Z",
+          "date": "2026-12-31T19:21:27Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-          "size": 1239713029
+          "size": 1239711909
         },
         {
           "version": "alpha",
-          "date": "2026-12-31T14:25:36Z",
+          "date": "2026-12-31T19:21:27Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
-          "size": 759161068
+          "size": 759199497
         },
         {
           "version": "3.4.0",
