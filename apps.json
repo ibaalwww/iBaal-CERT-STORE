@@ -2337,12 +2337,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "3.9.1",
-      "versionDate": "2026-12-31T06:51:02Z",
-      "versionDescription": "Samae 3.9.1\n# Samae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n## 3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.\n\n- **No duplicate Tools rows.** Tools rows used only their SF Symbol as the SwiftUI identity. In App Tweaks, \"Real App Icon\" and \"3 App Bypass\" both use `app.badge.checkmark`, so SwiftUI could draw Real App Icon twice and leave 3 App Bypass out. Row identity now includes icon, title and detail; all 39 tools across 10 sections appear once.\n- **Distinct credit rows.** Credits project rows now identify by name and URL. Contributors whose projects share one repository link (34306 and kolbicz) no longer share a row identity.\n- **Checks.** Added a catalog audit covering every Tools section, the seven App Tweaks rows and the credit-project identities. No runtime behavior changed in this patch.\n\n### Build\n\n- Version **3.9.1 (36)**, arm64e.\n\n## 3.9.0\n\nJinSB 2.0 native runtime with tweaks inside apps, ",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
-      "size": 21593961,
+      "version": "3.9.3",
+      "versionDate": "2026-12-31T15:19:43Z",
+      "versionDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n## 3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.\n\n- **New compiled tweaks.** Add **RealActionButton** (one and two Action-button presses, with separate app/shortcut targets), **ClipLog** (copied-text/image history opened from the keyboard or the Action button) and **Themes** (SnowBoard/Anemone icon themes from `Documents/Themes`). Add their schemas to the Tweaks tab and regenerate the app engines. ClipLog reads the pasteboard off SpringBoard's main thread, preserves picked images without a file address, and the new tweaks use the shared timer and preference runtime.\n- **Atria, 2nd and NetHUD.** Atria gets Home Screen/folder/App Library label switches plus welcome-text and weather-icon switches. Its App Library falls back to the stock layout provider when the tweak arrives late. 2nd leaves two-line clock text alone; Net",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+      "size": 21661201,
       "versions": [
+        {
+          "version": "3.9.3",
+          "date": "2026-12-31T15:19:43Z",
+          "localizedDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n## 3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.\n\n- **New compiled tweaks.** Add **RealActionButton** (one and two Action-button presses, with separate app/shortcut targets), **ClipLog** (copied-text/image history opened from the keyboard or the Action button) and **Themes** (SnowBoard/Anemone icon themes from `Documents/Themes`). Add their schemas to the Tweaks tab and regenerate the app engines. ClipLog reads the pasteboard off SpringBoard's main thread, preserves picked images without a file address, and the new tweaks use the shared timer and preference runtime.\n- **Atria, 2nd and NetHUD.** Atria gets Home Screen/folder/App Library label switches plus welcome-text and weather-icon switches. Its App Library falls back to the stock layout provider when the tweak arrives late. 2nd leaves two-line clock text alone; Net",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+          "size": 21661201
+        },
         {
           "version": "3.9.1",
           "date": "2026-12-31T06:51:02Z",
@@ -2405,13 +2412,6 @@
           "localizedDescription": "## What’s changed in 3.0.1\r\n\r\n- **Installed Wallpapers** now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\r\n- **App Caches** shows real app names and icons from the LaunchServices records instead of UUIDs.\r\n- **hotd0g** no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented.\r\n- The **Cloud** gallery’s Camlo Official channel loads from the public Camlo wallpaper repository again, alongside CAPlayground, Nugget, and the built-in landscapes.\r\n- The new **Wallpapers, Studio, Cloud, and Settings** screens are fully translated across all 13 languages.\r\n\r\n## Highlights from Samae 3.0\r\n\r\n- **Automatic access** — Terminus runs automatically on iOS 27.0–27.2.1 (24A/24B), including full file access and the MobileGestalt cache with no carrier folder. iOS 27.3–27.4 beta 1 uses hotd0g with an automatic carrier, while iOS 26 keeps hotd0g/blobswap and Splork.\r\n- **A rebuilt wallpaper suite** — Samae Studio’s new layout ",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
           "size": 17784926
-        },
-        {
-          "version": "2.7.1",
-          "date": "2026-12-22T15:27:07Z",
-          "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-          "size": 8638961
         }
       ]
     },
