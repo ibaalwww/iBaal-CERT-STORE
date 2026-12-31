@@ -7015,6 +7015,29 @@
       ]
     },
     {
+      "name": "nestvane",
+      "bundleIdentifier": "com.atomsprout.nestvane",
+      "developerName": "atomsprout",
+      "subtitle": "nestvane by atomsprout",
+      "localizedDescription": "nestvane by atomsprout\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.atomsprout.nestvane-8dde9e7a48c4.png",
+      "tintColor": "#007AFF",
+      "version": "2.8.8",
+      "versionDate": "2026-12-22T16:30:36Z",
+      "versionDescription": "Nestvane 2.8.8 fixes missing and displaced text in Luanti 5.18.1 and Minetest 5.9.0 menus on iPhone 14.",
+      "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.8.8/Nestvane-2.8.8.ipa",
+      "size": 1487797084,
+      "versions": [
+        {
+          "version": "2.8.8",
+          "date": "2026-12-22T16:30:36Z",
+          "localizedDescription": "Nestvane 2.8.8 fixes missing and displaced text in Luanti 5.18.1 and Minetest 5.9.0 menus on iPhone 14.",
+          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.8.8/Nestvane-2.8.8.ipa",
+          "size": 1487797084
+        }
+      ]
+    },
+    {
       "name": "Votol Loli",
       "bundleIdentifier": "com.example.votolloli",
       "developerName": "lolikawai210",
