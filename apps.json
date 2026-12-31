@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.88.0",
-      "versionDate": "2026-12-31T05:32:04Z",
-      "versionDescription": "astral 0.88.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: lock synced data with a key only the user has (#2271)\n- ios: leave Phoenix's tables open in test builds (#2273)\n- android: compare Phoenix's bridge with the network hooks (#2272)\n- android: update astral's own part of the app alone (#2270)\n- core: find the addon that crashes Discord by testing halves (#2269)\n- sdk: give inserted views the fingers on them (#2275)\n- sdk: play notes and chords without a sound file (#2268)\n- sdk: wait for an element or a condition with ui.wait_for (#2267)\n- sdk: let send and request hooks wait for an answer (#2265)\n- judge an addon by what people see, read and feel (#2217)\n\n### Fixed\n\n- sdk: count what 0.87.0 does not have as API 0.37.0 (#2294)\n- core: keep addons whole when Discord is killed during an install (#2274)\n- android: let addons see events that other addons dispatch (#2276)\n\n6 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.88.0/astral-0.88.0-slim.ipa",
-      "size": 83989714,
+      "version": "0.89.0",
+      "versionDate": "2026-12-31T07:43:51Z",
+      "versionDescription": "astral 0.89.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: let Cloudflare serve the website without a server (#2298)\n- studio: run an addon's phone tests on the phone, line by line (#2285)\n- core: let a held request go on without keeping a thread (#2282)\n- tools: give links in simulated chats a preview card (#2281)\n\n### Fixed\n\n- core: open settings links on slow phones (#2293)\n\n### Faster\n\n- tools: swap a phone's library without compiling the tool again (#2279)\n- ci: start builds from the target folder main saved (#2289)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.89.0/astral-0.89.0-slim.ipa",
+      "size": 84023870,
       "versions": [
+        {
+          "version": "0.89.0",
+          "date": "2026-12-31T07:43:51Z",
+          "localizedDescription": "astral 0.89.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: let Cloudflare serve the website without a server (#2298)\n- studio: run an addon's phone tests on the phone, line by line (#2285)\n- core: let a held request go on without keeping a thread (#2282)\n- tools: give links in simulated chats a preview card (#2281)\n\n### Fixed\n\n- core: open settings links on slow phones (#2293)\n\n### Faster\n\n- tools: swap a phone's library without compiling the tool again (#2279)\n- ci: start builds from the target folder main saved (#2289)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.89.0/astral-0.89.0-slim.ipa",
+          "size": 84023870
+        },
         {
           "version": "0.88.0",
           "date": "2026-12-31T05:32:04Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.83.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ios: Liquid Glass versions of astral's app icons (#2179)",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.83.0/astral-0.83.0-slim.ipa",
           "size": 84361458
-        },
-        {
-          "version": "0.82.7",
-          "date": "2026-12-30T01:21:38Z",
-          "localizedDescription": "astral 0.82.7 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: let addons read the gateway on a cold launch, and add Fake Nitro (#2177)\n\n4 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.7/astral-0.82.7-slim.ipa",
-          "size": 84142659
         }
       ]
     },
@@ -3325,17 +3325,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-31T04:37:37Z",
-      "versionDescription": "* Fix deadlocks and crashes when signal handlers interrupt the runtime in macOS containers\n* Fix direct system calls bypassing the macOS container runtime\n* Fix posix_spawn file actions and popen descriptors in macOS containers\n* Fix out-of-bounds writes and lost descriptors when receiving socket control messages in macOS containers\n* Fix broken pipe errors and named semaphores in macOS containers without jailbreak\n* Fix terminals received from other processes and UDP state lost across exec in macOS containers\n* Fix jailbreak trust failures missing from signature errors of cached Mach-O copies\n* Fix missed msync notifications for mapped files in macOS containers\n* Fix SQLite path truncation in macOS containers\n* Reject Linux image imports that would lose oversized extended attributes\n* Fix JIT detection on arm64 Dopamine jailbreaks and enable JIT without a child process\n* Enable ad-hoc signed code cache for jailbroken macOS containers\n* Avoid copying Mach-O data segments on writable AP",
+      "versionDate": "2026-12-31T07:46:24Z",
+      "versionDescription": "* Remove Homebrew-installable tools from the macOS base system\n* Fix errors that were only logged or shown inline instead of in alerts\n* Fix screen staying awake during unrelated background tasks\n* Show deletion, revocation, and sign-out confirmations as alerts\n* Fix Xcode installation log not updating and going blank after canceling\n* Stop asking for SwipDebug in Devices until connecting to this device\n* Fix device pairing reopening the code screen for each attempt\n* Remove Retry from the alert for ended terminal sessions\n* Remove edit mode and reordering from the shortcuts screen\n* Remove the option to delete the developer certificate\n* Add a command to build, install, and launch Swipterm on a device\n* Fix nightly releases failing on anonymous GitHub rate limits\n* Fix signal deadlocks, direct system calls, and descriptor handling in macOS containers\n* Fix JIT detection on arm64 Dopamine jailbreaks and enable JIT without a child process\n* Enable ad-hoc signed code cache for jailbroken",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 80228794,
+      "size": 59621175,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-31T04:37:37Z",
-          "localizedDescription": "* Fix deadlocks and crashes when signal handlers interrupt the runtime in macOS containers\n* Fix direct system calls bypassing the macOS container runtime\n* Fix posix_spawn file actions and popen descriptors in macOS containers\n* Fix out-of-bounds writes and lost descriptors when receiving socket control messages in macOS containers\n* Fix broken pipe errors and named semaphores in macOS containers without jailbreak\n* Fix terminals received from other processes and UDP state lost across exec in macOS containers\n* Fix jailbreak trust failures missing from signature errors of cached Mach-O copies\n* Fix missed msync notifications for mapped files in macOS containers\n* Fix SQLite path truncation in macOS containers\n* Reject Linux image imports that would lose oversized extended attributes\n* Fix JIT detection on arm64 Dopamine jailbreaks and enable JIT without a child process\n* Enable ad-hoc signed code cache for jailbroken macOS containers\n* Avoid copying Mach-O data segments on writable AP",
+          "date": "2026-12-31T07:46:24Z",
+          "localizedDescription": "* Remove Homebrew-installable tools from the macOS base system\n* Fix errors that were only logged or shown inline instead of in alerts\n* Fix screen staying awake during unrelated background tasks\n* Show deletion, revocation, and sign-out confirmations as alerts\n* Fix Xcode installation log not updating and going blank after canceling\n* Stop asking for SwipDebug in Devices until connecting to this device\n* Fix device pairing reopening the code screen for each attempt\n* Remove Retry from the alert for ended terminal sessions\n* Remove edit mode and reordering from the shortcuts screen\n* Remove the option to delete the developer certificate\n* Add a command to build, install, and launch Swipterm on a device\n* Fix nightly releases failing on anonymous GitHub rate limits\n* Fix signal deadlocks, direct system calls, and descriptor handling in macOS containers\n* Fix JIT detection on arm64 Dopamine jailbreaks and enable JIT without a child process\n* Enable ad-hoc signed code cache for jailbroken",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 80228794
+          "size": 59621175
         },
         {
           "version": "0.2.5",
@@ -7068,12 +7068,26 @@
       "localizedDescription": "GitHub project request: 34306/jinsb.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "2.0",
-      "versionDate": "2026-12-31T03:48:21Z",
+      "version": "2.0.2",
+      "versionDate": "2026-12-31T07:52:51Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
-      "size": 3742502,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.2/jinsb.ipa",
+      "size": 3755136,
       "versions": [
+        {
+          "version": "2.0.2",
+          "date": "2026-12-31T07:52:51Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.2/jinsb.ipa",
+          "size": 3755136
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-12-31T07:37:35Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.1/jinsb.ipa",
+          "size": 3753878
+        },
         {
           "version": "2.0",
           "date": "2026-12-31T03:48:21Z",
@@ -7129,20 +7143,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
           "size": 2924640
-        },
-        {
-          "version": "1.0.7",
-          "date": "2026-12-30T17:01:28Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
-          "size": 2805268
-        },
-        {
-          "version": "1.0.6",
-          "date": "2026-12-30T16:48:05Z",
-          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
-          "size": 2792905
         }
       ]
     },
@@ -7333,31 +7333,31 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.provenance-emu.provenance.alpha-3ae60bccb296.png",
       "tintColor": "#007AFF",
       "version": "alpha",
-      "versionDate": "2026-12-31T05:00:31Z",
+      "versionDate": "2026-12-31T07:23:25Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 828006391,
+      "size": 828083125,
       "versions": [
         {
           "version": "alpha",
-          "date": "2026-12-31T05:00:31Z",
+          "date": "2026-12-31T07:23:25Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828006391
+          "size": 828083125
         },
         {
           "version": "alpha",
-          "date": "2026-12-31T05:00:31Z",
+          "date": "2026-12-31T07:23:25Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-          "size": 1239588140
+          "size": 1239664933
         },
         {
           "version": "alpha",
-          "date": "2026-12-31T05:00:31Z",
+          "date": "2026-12-31T07:23:25Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
-          "size": 759138157
+          "size": 759153429
         },
         {
           "version": "3.4.0",
@@ -10869,12 +10869,19 @@
       "localizedDescription": "GitHub project request: leonardob8777-bit/Eagle.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.leonardobaptiste.laracustom-365719741e55.png",
       "tintColor": "#007AFF",
-      "version": "1.0.7",
-      "versionDate": "2026-11-02T04:15:54Z",
+      "version": "2.0",
+      "versionDate": "2026-12-31T07:33:33Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.7/Eagle-1.0.7-102.ipa",
-      "size": 14336488,
+      "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v2.0/Eagle-2.0-200.ipa",
+      "size": 22730376,
       "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-31T07:33:33Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v2.0/Eagle-2.0-200.ipa",
+          "size": 22730376
+        },
         {
           "version": "1.0.7",
           "date": "2026-11-02T04:15:54Z",
@@ -10937,13 +10944,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v0.3.0-beta.10/Eagle.ipa",
           "size": 12130557
-        },
-        {
-          "version": "0.3.0-beta.9",
-          "date": "2026-08-20T02:35:13Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v0.3.0-beta.9/Eagle.ipa",
-          "size": 11626935
         }
       ]
     },
