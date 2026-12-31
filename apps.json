@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.91.0",
-      "versionDate": "2026-12-31T12:52:35Z",
-      "versionDescription": "astral 0.91.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: follow an event through the flow (#2339)\n- studio: show texts a search pattern catches and just misses (#2340)\n- studio: find a built-in function from an example (#2336)\n- studio: edit the data behind the simulated phone (#2337)\n- studio: wear a draft on the paired phone (#2335)\n- studio: try made-up web answers when looking for bugs (#2334)\n- studio: plugins carry pictures and sounds (#2332)\n- studio: undo in every builder and refuse shaders phones can't draw (#2330)\n\n### Fixed\n\n- function-finder: stop listing addons that its tests never read (#2347)\n- android: give addons Discord's context while the app still starts (#2333)\n- studio: repeat bugs that depend on random numbers (#2329)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.91.0/astral-0.91.0-slim.ipa",
-      "size": 84234395,
+      "version": "0.92.0",
+      "versionDate": "2026-12-31T14:23:33Z",
+      "versionDescription": "astral 0.92.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: try texts that really match an addon's search patterns (#2357)\n- core: play sound, vibration and motion as one score (#2350)\n- studio: show every icon and emoji of a pack as you scroll (#2355)\n- studio: draw your own font by hand (#2349)\n- studio: make a pinned call again after every edit (#2345)\n\n### Fixed\n\n- ios: keep Discord's own icons where an icon pack has none (#2356)\n- ci: pass when a change only touches crates without tests (#2358)\n- core: stop chat bubbles from cutting off link previews (#2352)\n- studio: build again without Discord's decoders (#2354)\n- studio: list the shader file its tests read (#2344)\n- android: stop emptying the index of Discord's database while Discord uses it (#2346)\n- addons: wait for a control before pressing it (#2351)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.92.0/astral-0.92.0-slim.ipa",
+      "size": 84331621,
       "versions": [
+        {
+          "version": "0.92.0",
+          "date": "2026-12-31T14:23:33Z",
+          "localizedDescription": "astral 0.92.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: try texts that really match an addon's search patterns (#2357)\n- core: play sound, vibration and motion as one score (#2350)\n- studio: show every icon and emoji of a pack as you scroll (#2355)\n- studio: draw your own font by hand (#2349)\n- studio: make a pinned call again after every edit (#2345)\n\n### Fixed\n\n- ios: keep Discord's own icons where an icon pack has none (#2356)\n- ci: pass when a change only touches crates without tests (#2358)\n- core: stop chat bubbles from cutting off link previews (#2352)\n- studio: build again without Discord's decoders (#2354)\n- studio: list the shader file its tests read (#2344)\n- android: stop emptying the index of Discord's database while Discord uses it (#2346)\n- addons: wait for a control before pressing it (#2351)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.92.0/astral-0.92.0-slim.ipa",
+          "size": 84331621
+        },
         {
           "version": "0.91.0",
           "date": "2026-12-31T12:52:35Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.84.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- plugins: arrange addon badges alongside Discord's own (#2189)\n\n### Faster\n\n- studio: redraw less while the phone scrolls, and time the finished site (#2196)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.1/astral-0.84.1-slim.ipa",
           "size": 84420455
-        },
-        {
-          "version": "0.84.0",
-          "date": "2026-12-30T10:46:40Z",
-          "localizedDescription": "astral 0.84.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: show Platform Indicators as icons in direct messages (#2190)\n- plugins: add Chatbox Avatar, Quick Delete and Show Image Links (#2183)\n- plugins: add a custom chat input placeholder to Declutter (#2186)\n\n### Fixed\n\n- ios: show display name fonts on installs outside the App Store (#2187)\n- core: keep a relabelled composer placeholder when the channel changes (#2185)\n- plugins: hide Declutter's profile decorations everywhere (#2184)\n\n7 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.84.0/astral-0.84.0-slim.ipa",
-          "size": 84413089
         }
       ]
     },
