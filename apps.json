@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.85.0",
-      "versionDate": "2026-12-30T21:49:55Z",
-      "versionDescription": "astral 0.85.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: add Direct Messages, server and background options to Better You Bar (#2200)\n\n### Fixed\n\n- core: redraw addon parts when Discord switches to a gradient theme (#2215)\n- core: stop chat bubbles from cutting off messages while you scroll (#2205)\n- core: end a sound pack's sound when Discord stops the one it replaced (#2213)\n- studio: count the touch border around small buttons (#2203)\n- tools: stop repeating comments on crashes older than twenty versions (#2208)\n- plugins: stop telling the DeArrow server which videos you see (#2204)\n- plugins: stop the ban when its reason sheet is closed, and drop picks from another ban screen (#2202)\n\n8 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.85.0/astral-0.85.0-slim.ipa",
-      "size": 84497214,
+      "version": "0.86.0",
+      "versionDate": "2026-12-31T00:14:54Z",
+      "versionDescription": "astral 0.86.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: go back to an earlier beta and find the one that broke something (#2244)\n- core: prepare Android releases for a replacement signing key (#2239)\n- core: read and write each Discord answer once for all addons (#2232)\n- core: keep private text private after an addon saves it (#2231)\n- core: give every sound and spoken text an owner (#2230)\n- sdk: start and stop everything behind a switch with settings.while_on (#2229)\n- core: tell addons which addon sent an event (#2228)\n- core: stop an addon task as soon as its group is cancelled (#2227)\n- sdk: let addons write an empty JSON value with astral.json.null (#2226)\n- sdk: open website links in LiveContainer (#2238)\n- api: let addons decide when a held request runs out of time (#2206)\n\n### Fixed\n\n- ios: translate what an installer removed and update the sideloading advice (#2236)\n- plugins: keep Platform Indicators in the DM header and beside DM names (#22",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.86.0/astral-0.86.0-slim.ipa",
+      "size": 84584676,
       "versions": [
+        {
+          "version": "0.86.0",
+          "date": "2026-12-31T00:14:54Z",
+          "localizedDescription": "astral 0.86.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: go back to an earlier beta and find the one that broke something (#2244)\n- core: prepare Android releases for a replacement signing key (#2239)\n- core: read and write each Discord answer once for all addons (#2232)\n- core: keep private text private after an addon saves it (#2231)\n- core: give every sound and spoken text an owner (#2230)\n- sdk: start and stop everything behind a switch with settings.while_on (#2229)\n- core: tell addons which addon sent an event (#2228)\n- core: stop an addon task as soon as its group is cancelled (#2227)\n- sdk: let addons write an empty JSON value with astral.json.null (#2226)\n- sdk: open website links in LiveContainer (#2238)\n- api: let addons decide when a held request runs out of time (#2206)\n\n### Fixed\n\n- ios: translate what an installer removed and update the sideloading advice (#2236)\n- plugins: keep Platform Indicators in the DM header and beside DM names (#22",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.86.0/astral-0.86.0-slim.ipa",
+          "size": 84584676
+        },
         {
           "version": "0.85.0",
           "date": "2026-12-30T21:49:55Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.82.5 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto: recognise tables with one comparison (#2176)",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.5/astral-0.82.5-slim.ipa",
           "size": 84142719
-        },
-        {
-          "version": "0.82.4",
-          "date": "2026-12-29T21:37:48Z",
-          "localizedDescription": "astral 0.82.4 beta. astral is below 1.0, so every release is a beta.\n\n### Faster\n\n- pluto: keep sums of whole and decimal numbers on the fast path (#2175)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.82.4/astral-0.82.4-slim.ipa",
-          "size": 84143448
         }
       ]
     },
