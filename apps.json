@@ -7333,31 +7333,31 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.provenance-emu.provenance.alpha-3ae60bccb296.png",
       "tintColor": "#007AFF",
       "version": "alpha",
-      "versionDate": "2026-12-30T12:48:05Z",
+      "versionDate": "2026-12-31T05:00:31Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 828138587,
+      "size": 828006391,
       "versions": [
         {
           "version": "alpha",
-          "date": "2026-12-30T12:48:05Z",
+          "date": "2026-12-31T05:00:31Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828138587
+          "size": 828006391
         },
         {
           "version": "alpha",
-          "date": "2026-12-30T12:48:05Z",
+          "date": "2026-12-31T05:00:31Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-          "size": 1239720402
+          "size": 1239588140
         },
         {
           "version": "alpha",
-          "date": "2026-12-30T12:48:05Z",
+          "date": "2026-12-31T05:00:31Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
-          "size": 759138126
+          "size": 759138157
         },
         {
           "version": "3.4.0",
@@ -7376,12 +7376,19 @@
       "localizedDescription": "iFly-releases by JoeMatt",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iFly-f855552661eb.png",
       "tintColor": "#007AFF",
-      "version": "1.0.0+1798628220",
-      "versionDate": "2026-12-30T11:10:48Z",
+      "version": "1.0.0+1798693185",
+      "versionDate": "2026-12-31T05:14:04Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
-      "size": 111828768,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798693185/iFly-1.0.0-1798693185.ipa",
+      "size": 111834772,
       "versions": [
+        {
+          "version": "1.0.0+1798693185",
+          "date": "2026-12-31T05:14:04Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798693185/iFly-1.0.0-1798693185.ipa",
+          "size": 111834772
+        },
         {
           "version": "1.0.0+1798628220",
           "date": "2026-12-30T11:10:48Z",
