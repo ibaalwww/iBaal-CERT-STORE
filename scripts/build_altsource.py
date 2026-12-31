@@ -17,6 +17,22 @@ ICONS_DIR = Path("icons")
 MAX_RELEASES_PER_REPO = 10
 PNG_SIG = b"\x89PNG\r\n\x1a\n"
 
+FOOTER_PROMO = (
+    "\n\nNeed a certificate? \U0001f510\n"
+    "\U0001f310 ibaal.my.id\n"
+    "\U0001f4f1 WA: +62 853-5922-0642\n"
+    "\u2708\ufe0f TG: @meugom"
+)
+
+
+def append_footer(text: str | None) -> str:
+    base = (text or "").rstrip()
+    if "ibaal.my.id" in base and "@meugom" in base:
+        return base
+    if "ibaal.my.id" in base:
+        return base
+    return f"{base}{FOOTER_PROMO}" if base else FOOTER_PROMO.lstrip("\n")
+
 
 def gh_api(url: str, token: str | None):
     headers = {
@@ -146,18 +162,18 @@ def uncrush_cgbi_png(data: bytes) -> bytes:
         ftype = raw[offset]
         row = bytearray(raw[offset + 1 : offset + 1 + stride])
 
-        if ftype == 1:  # Sub
+        if ftype == 1:
             for i in range(bpp, stride):
                 row[i] = (row[i] + row[i - bpp]) & 0xFF
-        elif ftype == 2:  # Up
+        elif ftype == 2:
             for i in range(stride):
                 row[i] = (row[i] + prev[i]) & 0xFF
-        elif ftype == 3:  # Average
+        elif ftype == 3:
             for i in range(stride):
                 a = row[i - bpp] if i >= bpp else 0
                 b = prev[i]
                 row[i] = (row[i] + ((a + b) >> 1)) & 0xFF
-        elif ftype == 4:  # Paeth
+        elif ftype == 4:
             for i in range(stride):
                 a = row[i - bpp] if i >= bpp else 0
                 b = prev[i]
@@ -187,7 +203,7 @@ def uncrush_cgbi_png(data: bytes) -> bytes:
                 converted[x + 1] = row[x + 1]
                 converted[x + 2] = row[x]
 
-        out.append(0)  # Filter None
+        out.append(0)
         out.extend(converted)
 
     new_idat = zlib.compress(bytes(out), 6)
@@ -462,7 +478,8 @@ def build_app_entry(
     if not bundle_id:
         bundle_id = f"com.github.{sanitize_id(owner)}.{sanitize_id(repo_name)}"
 
-    full_desc = repo_desc or latest["localizedDescription"] or f"{display_name} by {owner}"
+    raw_desc = repo_desc or latest["localizedDescription"] or f"{display_name} by {owner}"
+    full_desc = append_footer(raw_desc)
     subtitle = repo_desc[:90] if repo_desc else f"By {owner}"
 
     return {
@@ -543,8 +560,9 @@ def fetch_external_json_source(url: str) -> list[dict]:
 
         dev = (item.get("developerName") or source_name).strip()
         bundle_id = (item.get("bundleIdentifier") or f"com.external.{sanitize_id(dev)}.{sanitize_id(name)}").strip()
-        desc = (item.get("localizedDescription") or version_desc or f"{name} by {dev}").strip()
-        subtitle = (item.get("subtitle") or desc[:90]).strip()
+        raw_desc = (item.get("localizedDescription") or version_desc or f"{name} by {dev}").strip()
+        desc = append_footer(raw_desc)
+        subtitle = (item.get("subtitle") or raw_desc[:90]).strip()
         icon_url = (item.get("iconURL") or "").strip()
 
         imported.append(
@@ -587,7 +605,6 @@ def main():
         if not entry_str:
             continue
 
-        # 1. Jika berupa URL JSON source eksternal (http:// atau https://)
         if entry_str.startswith(("http://", "https://")):
             try:
                 ext_apps = fetch_external_json_source(entry_str)
@@ -600,7 +617,6 @@ def main():
                 print(f"[SKIP-EXT] {entry_str}: {e}")
             continue
 
-        # 2. Jika berupa repo GitHub (owner/repo)
         if "/" not in entry_str:
             continue
         try:
@@ -615,7 +631,10 @@ def main():
         except Exception as e:
             print(f"[SKIP] {entry_str}: {e}")
 
-    # Download PP iBaal langsung ke folder icons/
+    for app in apps:
+        if isinstance(app, dict):
+            app["localizedDescription"] = append_footer(app.get("localizedDescription"))
+
     owner_name = own_repo.split("/")[0]
     store_icon_url = f"https://github.com/{owner_name}.png"
     try:
