@@ -9647,12 +9647,19 @@
       "localizedDescription": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/io.github.mikemikerson.sts2mobile-6fc44d97c183.png",
       "tintColor": "#007AFF",
-      "version": "1.6.1",
-      "versionDate": "2026-12-24T18:04:05Z",
+      "version": "1.7.0",
+      "versionDate": "2026-12-31T00:47:28Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.6.1/STS2Mobile-1.6.1.ipa",
-      "size": 130722397,
+      "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.7.0/STS2Mobile-1.7.0.ipa",
+      "size": 130726403,
       "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-31T00:47:28Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.7.0/STS2Mobile-1.7.0.ipa",
+          "size": 130726403
+        },
         {
           "version": "1.6.1",
           "date": "2026-12-24T18:04:05Z",
