@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.89.0",
-      "versionDate": "2026-12-31T07:43:51Z",
-      "versionDescription": "astral 0.89.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: let Cloudflare serve the website without a server (#2298)\n- studio: run an addon's phone tests on the phone, line by line (#2285)\n- core: let a held request go on without keeping a thread (#2282)\n- tools: give links in simulated chats a preview card (#2281)\n\n### Fixed\n\n- core: open settings links on slow phones (#2293)\n\n### Faster\n\n- tools: swap a phone's library without compiling the tool again (#2279)\n- ci: start builds from the target folder main saved (#2289)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.89.0/astral-0.89.0-slim.ipa",
-      "size": 84023870,
+      "version": "0.90.0",
+      "versionDate": "2026-12-31T10:36:57Z",
+      "versionDescription": "astral 0.90.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let settings have exceptions by place, time and phone state (#2310)\n- sdk: tell addons which messages are on screen (#2317)\n- sdk: follow relationships, servers and private channels as live rows (#2312)\n- studio: find lost text and dead buttons behind an addon's settings (#2313)\n- studio: load messages, profiles, pins and search results as they are opened (#2288)\n- studio: move the matrix's phones together and name where an addon differs (#2286)\n- sdk: let addons use Discord's buttons, menus and forms in chat (#2301)\n- studio: find dead buttons, hidden settings, lost drafts and floods (#2295)\n- sdk: read message formatting with astral.text.markdown (#2299)\n\n### Fixed\n\n- tools: import a constant from where it is defined now (#2315)\n- tools: show a new thread on the message it started from (#2290)\n- core: hide logins in recorded host calls (#2311)\n\n### Faster\n\n- tools: keep astral's texts and API des",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.90.0/astral-0.90.0-slim.ipa",
+      "size": 84098920,
       "versions": [
+        {
+          "version": "0.90.0",
+          "date": "2026-12-31T10:36:57Z",
+          "localizedDescription": "astral 0.90.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let settings have exceptions by place, time and phone state (#2310)\n- sdk: tell addons which messages are on screen (#2317)\n- sdk: follow relationships, servers and private channels as live rows (#2312)\n- studio: find lost text and dead buttons behind an addon's settings (#2313)\n- studio: load messages, profiles, pins and search results as they are opened (#2288)\n- studio: move the matrix's phones together and name where an addon differs (#2286)\n- sdk: let addons use Discord's buttons, menus and forms in chat (#2301)\n- studio: find dead buttons, hidden settings, lost drafts and floods (#2295)\n- sdk: read message formatting with astral.text.markdown (#2299)\n\n### Fixed\n\n- tools: import a constant from where it is defined now (#2315)\n- tools: show a new thread on the message it started from (#2290)\n- core: hide logins in recorded host calls (#2311)\n\n### Faster\n\n- tools: keep astral's texts and API des",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.90.0/astral-0.90.0-slim.ipa",
+          "size": 84098920
+        },
         {
           "version": "0.89.0",
           "date": "2026-12-31T07:43:51Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.83.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- service: refresh fewer linked accounts per run so none is skipped (#2188)\n- core: install shaders that are not part of a bundle (#2181)\n- service: keep the Addon Developer role after a change to astral itself (#2182)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.83.1/astral-0.83.1-slim.ipa",
           "size": 84362112
-        },
-        {
-          "version": "0.83.0",
-          "date": "2026-12-30T02:24:55Z",
-          "localizedDescription": "astral 0.83.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- ios: Liquid Glass versions of astral's app icons (#2179)",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.83.0/astral-0.83.0-slim.ipa",
-          "size": 84361458
         }
       ]
     },
@@ -7068,12 +7068,19 @@
       "localizedDescription": "GitHub project request: 34306/jinsb.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "2.1",
-      "versionDate": "2026-12-31T10:16:41Z",
+      "version": "2.1.1",
+      "versionDate": "2026-12-31T10:31:55Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1/jinsb.ipa",
-      "size": 3818325,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.1/jinsb.ipa",
+      "size": 3823799,
       "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-31T10:31:55Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.1/jinsb.ipa",
+          "size": 3823799
+        },
         {
           "version": "2.1",
           "date": "2026-12-31T10:16:41Z",
@@ -7136,13 +7143,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
           "size": 2936892
-        },
-        {
-          "version": "1.0.13",
-          "date": "2026-12-31T02:29:30Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.13/jinsb.ipa",
-          "size": 2936117
         }
       ]
     },
