@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.94.1",
-      "versionDate": "2026-12-31T20:38:48Z",
-      "versionDescription": "astral 0.94.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: let an addon keep its own code while an update replaces its files (#2380)\n- ci: build with a compiler that follows every pointer to a stack slot (#2363)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.1/astral-0.94.1-slim.ipa",
-      "size": 84324709,
+      "version": "0.94.2",
+      "versionDate": "2026-12-31T22:23:26Z",
+      "versionDescription": "astral 0.94.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: count the server Discord opens in among the others (#2381)\n\n### Faster\n\n- core: search messages for an emoji in the background (#2382)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.2/astral-0.94.2-slim.ipa",
+      "size": 84317590,
       "versions": [
+        {
+          "version": "0.94.2",
+          "date": "2026-12-31T22:23:26Z",
+          "localizedDescription": "astral 0.94.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: count the server Discord opens in among the others (#2381)\n\n### Faster\n\n- core: search messages for an emoji in the background (#2382)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.2/astral-0.94.2-slim.ipa",
+          "size": 84317590
+        },
         {
           "version": "0.94.1",
           "date": "2026-12-31T20:38:48Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.87.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let Discord open without astral when astral keeps crashing it (#2266)\n- shaders: let shaders follow the chat and rest until a message arrives (#2278)\n- studio: simulate Discord and phones more truly (#2237)\n- marketplace: warn about addons that copy a trusted name (#2253)\n- plugins: keep mentions, emoji, code and fixed words whole in Translate (#2249)\n- addons: put saved data back when a crash takes an update back (#2254)\n- core: turn off only the part of astral that breaks a screen (#2251)\n- core: tell whether a signed iPhone app is really astral (#2243)\n- core: open astral.llc addon pages in the patched Android app (#2242)\n\n### Fixed\n\n- tests: give the same results on a busy machine (#2283)\n- studio: keep the simulated phone when only astral's version changed (#2260)\n- ios: ship the on-device AI in released builds (#2258)\n- core: leave out only the property a Discord update renamed (#2252)\n- core",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.87.0/astral-0.87.0-slim.ipa",
           "size": 83864663
-        },
-        {
-          "version": "0.86.0",
-          "date": "2026-12-31T00:14:54Z",
-          "localizedDescription": "astral 0.86.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: go back to an earlier beta and find the one that broke something (#2244)\n- core: prepare Android releases for a replacement signing key (#2239)\n- core: read and write each Discord answer once for all addons (#2232)\n- core: keep private text private after an addon saves it (#2231)\n- core: give every sound and spoken text an owner (#2230)\n- sdk: start and stop everything behind a switch with settings.while_on (#2229)\n- core: tell addons which addon sent an event (#2228)\n- core: stop an addon task as soon as its group is cancelled (#2227)\n- sdk: let addons write an empty JSON value with astral.json.null (#2226)\n- sdk: open website links in LiveContainer (#2238)\n- api: let addons decide when a held request runs out of time (#2206)\n\n### Fixed\n\n- ios: translate what an installer removed and update the sideloading advice (#2236)\n- plugins: keep Platform Indicators in the DM header and beside DM names (#22",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.86.0/astral-0.86.0-slim.ipa",
-          "size": 84584676
         }
       ]
     },
@@ -7091,12 +7091,19 @@
       "localizedDescription": "a random injection tool for sb and apps\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "2.3.1",
-      "versionDate": "2026-12-31T21:05:12Z",
+      "version": "2.3.2",
+      "versionDate": "2026-12-31T22:20:58Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.1/jinsb.ipa",
-      "size": 3764559,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+      "size": 3764999,
       "versions": [
+        {
+          "version": "2.3.2",
+          "date": "2026-12-31T22:20:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+          "size": 3764999
+        },
         {
           "version": "2.3.1",
           "date": "2026-12-31T21:05:12Z",
@@ -7159,13 +7166,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.6/jinsb.ipa",
           "size": 3770707
-        },
-        {
-          "version": "2.0.5",
-          "date": "2026-12-31T08:47:06Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.5/jinsb.ipa",
-          "size": 3759493
         }
       ]
     },
@@ -7276,12 +7276,19 @@
       "localizedDescription": "iCube • Dolphin for iOS, iPadOS and tvOS. Nightly builds, previous IPAs and AltStore / SideStore sources ↓\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1912",
-      "versionDate": "2026-12-31T17:56:09Z",
+      "version": "alpha-1917",
+      "versionDate": "2026-12-31T22:16:21Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1912/Non-Jailbroken.ipa",
-      "size": 146235452,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1917/Non-Jailbroken.ipa",
+      "size": 146246814,
       "versions": [
+        {
+          "version": "alpha-1917",
+          "date": "2026-12-31T22:16:21Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1917/Non-Jailbroken.ipa",
+          "size": 146246814
+        },
         {
           "version": "alpha-1912",
           "date": "2026-12-31T17:56:09Z",
@@ -7344,13 +7351,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1855/Non-Jailbroken.ipa",
           "size": 146095846
-        },
-        {
-          "version": "alpha-1851",
-          "date": "2026-12-30T09:22:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1851/Non-Jailbroken.ipa",
-          "size": 146093034
         }
       ]
     },
