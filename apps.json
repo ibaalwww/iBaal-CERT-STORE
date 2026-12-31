@@ -2337,12 +2337,19 @@
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/mikasa-san-samae.png",
       "tintColor": "#007AFF",
-      "version": "3.8.8",
-      "versionDate": "2026-12-31T03:47:04Z",
-      "versionDescription": "# Samae 3.8.8\n\nThis release collects the changelogs from 3.7.2 through 3.8.8 because the previous published release was 3.7.1.\n\n## 3.8.8\n\nJinSB 1.0.14 runtime safety and speed fix for Samae Native Runtime.\n\n- Pulled JinSB tag 1.0.14 (`4c60d89`) into the Samae Native Runtime's `Hook.m` and `Inject.m`. If Samae is closed while SpringBoard is inside a hook, the dead-man switch now completes the held exception and SpringBoard runs on instead of waiting for the app. Hook returns go through a per-depth gate so a late return reaches the hooked method's caller.\n- The injector holds its helper lock for less time: lock polling drops from 50 ms to 3 ms, the previous stack slot is reused for later injections, and candidate threads are limited from seven to three.\n- Hook-name storage grows from 128 to 768 bytes, with gate generation tracking and a lost-thread path.\n- JinSB 1.0.14 changes only the hook/injector layer. Samae's single Terminus engine, Samae naming, native source system and credits are",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
-      "size": 21326140,
+      "version": "3.9.1",
+      "versionDate": "2026-12-31T06:51:02Z",
+      "versionDescription": "Samae 3.9.1\n# Samae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n## 3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.\n\n- **No duplicate Tools rows.** Tools rows used only their SF Symbol as the SwiftUI identity. In App Tweaks, \"Real App Icon\" and \"3 App Bypass\" both use `app.badge.checkmark`, so SwiftUI could draw Real App Icon twice and leave 3 App Bypass out. Row identity now includes icon, title and detail; all 39 tools across 10 sections appear once.\n- **Distinct credit rows.** Credits project rows now identify by name and URL. Contributors whose projects share one repository link (34306 and kolbicz) no longer share a row identity.\n- **Checks.** Added a catalog audit covering every Tools section, the seven App Tweaks rows and the credit-project identities. No runtime behavior changed in this patch.\n\n### Build\n\n- Version **3.9.1 (36)**, arm64e.\n\n## 3.9.0\n\nJinSB 2.0 native runtime with tweaks inside apps, ",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+      "size": 21593961,
       "versions": [
+        {
+          "version": "3.9.1",
+          "date": "2026-12-31T06:51:02Z",
+          "localizedDescription": "Samae 3.9.1\n# Samae 3.9.1\n\nThis release collects the changelogs from 3.8.9 through 3.9.1 because the previous published release was 3.8.8.\n\n## 3.9.1\n\nFix the duplicate Tools row reported on 3.8.8.\n\n- **No duplicate Tools rows.** Tools rows used only their SF Symbol as the SwiftUI identity. In App Tweaks, \"Real App Icon\" and \"3 App Bypass\" both use `app.badge.checkmark`, so SwiftUI could draw Real App Icon twice and leave 3 App Bypass out. Row identity now includes icon, title and detail; all 39 tools across 10 sections appear once.\n- **Distinct credit rows.** Credits project rows now identify by name and URL. Contributors whose projects share one repository link (34306 and kolbicz) no longer share a row identity.\n- **Checks.** Added a catalog audit covering every Tools section, the seven App Tweaks rows and the credit-project identities. No runtime behavior changed in this patch.\n\n### Build\n\n- Version **3.9.1 (36)**, arm64e.\n\n## 3.9.0\n\nJinSB 2.0 native runtime with tweaks inside apps, ",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+          "size": 21593961
+        },
         {
           "version": "3.8.8",
           "date": "2026-12-31T03:47:04Z",
@@ -2405,13 +2412,6 @@
           "localizedDescription": "Added Mobile Gestalt support for iOS 27.3-27.4 beta 1",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
           "size": 8638961
-        },
-        {
-          "version": "2.7",
-          "date": "2026-12-22T03:37:58Z",
-          "localizedDescription": "Release 2.7",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
-          "size": 8624989
         }
       ]
     },
