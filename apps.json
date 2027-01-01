@@ -7084,6 +7084,29 @@
       ]
     },
     {
+      "name": "F0nt",
+      "bundleIdentifier": "com.yangjiii.f0nt",
+      "developerName": "YangJiiii",
+      "subtitle": "F0nt by YangJiiii",
+      "localizedDescription": "F0nt by YangJiiii\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.yangjiii.f0nt-c8fd6bd84bdd.png",
+      "tintColor": "#007AFF",
+      "version": "1.0",
+      "versionDate": "2026-12-31T10:24:55Z",
+      "versionDescription": "First release of F0nt.",
+      "downloadURL": "https://github.com/YangJiiii/F0nt/releases/download/v1.0/F0nt-1.0-iOS27.ipa",
+      "size": 5849719,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-31T10:24:55Z",
+          "localizedDescription": "First release of F0nt.",
+          "downloadURL": "https://github.com/YangJiiii/F0nt/releases/download/v1.0/F0nt-1.0-iOS27.ipa",
+          "size": 5849719
+        }
+      ]
+    },
+    {
       "name": "nestvane",
       "bundleIdentifier": "com.atomsprout.nestvane",
       "developerName": "atomsprout",
