@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.95.0",
-      "versionDate": "2026-12-31T23:53:07Z",
-      "versionDescription": "astral 0.95.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: show what an addon does (#2383)\n\n### Fixed\n\n- see every shader that flashes, keep old addon data, stop late bans (#2385)\n- studio: play what an addon does in the open channel (#2384)\n\n1 internal change (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.0/astral-0.95.0-slim.ipa",
-      "size": 84314962,
+      "version": "0.95.1",
+      "versionDate": "2027-01-01T02:46:53Z",
+      "versionDescription": "astral 0.95.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- addons: keep Declutter from running out of memory on long answers (#2390)\n- studio: name the answered call when two phones differ (#2386)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.1/astral-0.95.1-slim.ipa",
+      "size": 84318264,
       "versions": [
+        {
+          "version": "0.95.1",
+          "date": "2027-01-01T02:46:53Z",
+          "localizedDescription": "astral 0.95.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- addons: keep Declutter from running out of memory on long answers (#2390)\n- studio: name the answered call when two phones differ (#2386)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.1/astral-0.95.1-slim.ipa",
+          "size": 84318264
+        },
         {
           "version": "0.95.0",
           "date": "2026-12-31T23:53:07Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.89.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: let Cloudflare serve the website without a server (#2298)\n- studio: run an addon's phone tests on the phone, line by line (#2285)\n- core: let a held request go on without keeping a thread (#2282)\n- tools: give links in simulated chats a preview card (#2281)\n\n### Fixed\n\n- core: open settings links on slow phones (#2293)\n\n### Faster\n\n- tools: swap a phone's library without compiling the tool again (#2279)\n- ci: start builds from the target folder main saved (#2289)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.89.0/astral-0.89.0-slim.ipa",
           "size": 84023870
-        },
-        {
-          "version": "0.88.0",
-          "date": "2026-12-31T05:32:04Z",
-          "localizedDescription": "astral 0.88.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: lock synced data with a key only the user has (#2271)\n- ios: leave Phoenix's tables open in test builds (#2273)\n- android: compare Phoenix's bridge with the network hooks (#2272)\n- android: update astral's own part of the app alone (#2270)\n- core: find the addon that crashes Discord by testing halves (#2269)\n- sdk: give inserted views the fingers on them (#2275)\n- sdk: play notes and chords without a sound file (#2268)\n- sdk: wait for an element or a condition with ui.wait_for (#2267)\n- sdk: let send and request hooks wait for an answer (#2265)\n- judge an addon by what people see, read and feel (#2217)\n\n### Fixed\n\n- sdk: count what 0.87.0 does not have as API 0.37.0 (#2294)\n- core: keep addons whole when Discord is killed during an install (#2274)\n- android: let addons see events that other addons dispatch (#2276)\n\n6 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.88.0/astral-0.88.0-slim.ipa",
-          "size": 83989714
         }
       ]
     },
