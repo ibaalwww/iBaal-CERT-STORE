@@ -7084,6 +7084,248 @@
       ]
     },
     {
+      "name": "MAME4iOS",
+      "bundleIdentifier": "com.example.mame4ios",
+      "developerName": "yoshisuga",
+      "subtitle": "MAME stands for Multi Arcade Machine Emulator. This app lets you play arcade games from the past 30+ years on your iPhone, iPad, macOS, or AppleTV. More than 2000 games are supported, and the currently supported romset version is MAME 0.139u1 (September 2010). Other nifty features include: * 64-bit binary to run on modern and future iOS devices * Supports modern device screen sizes, including iPhone X/XR/XS/XS Max and iPad Pro * A native iOS/iPadOS/tvOS frontend (by @ToddLa, new in 2020!) * A native Metal rendering engine (by @ToddLa, new in 2020!) * tvOS support (new in 2019!) * An in-app web server to transfer files from your computer (new in 2019!) * Transfer ROMs, Artwork, and ROMSETs via AirDrop or iOS File Sharing (new in 2020!) * Multiple MFI controllers (up to 4 with dual analog support - @DarrenBranford) * Supports using the touch screen as a lightgun * Turbo mode toggle for buttons * Touch analog for games like Arkanoid * Builds in Xcode 11.x/12.x and runs on latest iOS 13/14 versions",
+      "localizedDescription": "MAME stands for Multi Arcade Machine Emulator. This app lets you play arcade games from the past 30+ years on your iPhone, iPad, macOS, or AppleTV. More than 2000 games are supported, and the currently supported romset version is MAME 0.139u1 (September 2010). Other nifty features include: * 64-bit binary to run on modern and future iOS devices * Supports modern device screen sizes, including iPhone X/XR/XS/XS Max and iPad Pro * A native iOS/iPadOS/tvOS frontend (by @ToddLa, new in 2020!) * A native Metal rendering engine (by @ToddLa, new in 2020!) * tvOS support (new in 2019!) * An in-app web server to transfer files from your computer (new in 2019!) * Transfer ROMs, Artwork, and ROMSETs via AirDrop or iOS File Sharing (new in 2020!) * Multiple MFI controllers (up to 4 with dual analog support - @DarrenBranford) * Supports using the touch screen as a lightgun * Turbo mode toggle for buttons * Touch analog for games like Arkanoid * Builds in Xcode 11.x/12.x and runs on latest iOS 13/14 versions\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.mame4ios-c3c715c4d4ff.png",
+      "tintColor": "#007AFF",
+      "version": "2022.5",
+      "versionDate": "2022-12-12T02:16:35Z",
+      "versionDescription": "# 2022.5 * Updated to [MAME 250](https://www.mamedev.org/releases/whatsnew_0250.txt). * tvOS UX: use a Alert instead of a inline Segmented Control. * Show upload feedback in Web Server UX. * Added `Make First Favorite` to game context menu.",
+      "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+      "size": 52332306,
+      "versions": [
+        {
+          "version": "2022.5",
+          "date": "2022-12-12T02:16:35Z",
+          "localizedDescription": "# 2022.5 * Updated to [MAME 250](https://www.mamedev.org/releases/whatsnew_0250.txt). * tvOS UX: use a Alert instead of a inline Segmented Control. * Show upload feedback in Web Server UX. * Added `Make First Favorite` to game context menu.",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+          "size": 52332306
+        },
+        {
+          "version": "2022.3",
+          "date": "2022-09-17T02:33:58Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.3/MAME4tvOS-2022.3-139.ipa",
+          "size": 46033990
+        }
+      ]
+    },
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "Theodore Dubois and contributors",
+      "subtitle": "iSH is a project to get a Linux shell environment running locally on your iOS device, using a usermode x86 emulator.",
+      "localizedDescription": "iSH is a project to get a Linux shell environment running locally on your iOS device, using a usermode x86 emulator.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.ish.iSH-74b22a209340.png",
+      "tintColor": "#007AFF",
+      "version": "1.3.2",
+      "versionDate": "2023-04-23T04:37:22+00:00",
+      "versionDescription": "New stuff: - iSH now supports custom themes - Preferences are now exposed via procfs - Some more app icon choices - Hyperlinks created by OSC 8 are underlined instead of invisible Fixed bugs: - Forward SO_RCVTIMEO, SO_SNDTIMEO in setsockopts to support snac - Add about four dozen SIMD instructions to improve support for nodejs and Rust - Fix bottom keyboard inset for iPad, Stage Manager, and devices with no home button - Implement /proc/pid/task to fix recent versions of GDB - Fix VoiceOver focus stealing keyboard focus on iOS 15+ - Resolve an issue with xadd causing git clones to hang - Trigger segfault on unaligned cmpxchg8b, which iSH does not support - Fix a race condition that causes some output to be lost - Fix toolbar button sizing",
+      "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+      "size": 4232682,
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2023-04-23T04:37:22+00:00",
+          "localizedDescription": "New stuff: - iSH now supports custom themes - Preferences are now exposed via procfs - Some more app icon choices - Hyperlinks created by OSC 8 are underlined instead of invisible Fixed bugs: - Forward SO_RCVTIMEO, SO_SNDTIMEO in setsockopts to support snac - Add about four dozen SIMD instructions to improve support for nodejs and Rust - Fix bottom keyboard inset for iPad, Stage Manager, and devices with no home button - Implement /proc/pid/task to fix recent versions of GDB - Fix VoiceOver focus stealing keyboard focus on iOS 15+ - Resolve an issue with xadd causing git clones to hang - Trigger segfault on unaligned cmpxchg8b, which iSH does not support - Fix a race condition that causes some output to be lost - Fix toolbar button sizing",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+          "size": 4232682
+        }
+      ]
+    },
+    {
+      "name": "Ready",
+      "bundleIdentifier": "at.spiderlab.c64",
+      "developerName": "T-Pau",
+      "subtitle": "Ready is an open source emulator for the following 8 bit home computers: * Commodore 64 * Commodore VIC-20 * Commodore 16, Plus/4 * Sinclair ZX Spectrum (16k, 48k, Spectrum+, 128k, +2) With preliminary support for these computers: * Atari 600XL, 800XL * Commodore 128 * Commander X16 It is based on atari800, fuse, Vice, and x16-emulator, which provide accurate emulation of many hardware variants and peripherals. Ready requires at least iPadOS 13.5. Ready aims to approximate the feeling of using actual hardware. Rather than configuring abstract settings, you select hardware components. The software keyboard is a facsimile of the original, reflecting the different existing styles. Even the noise of the disk drive is emulated. The Library section offers a way to organize a large collection of games, demos and programs. The emulated hardware can be customized for each entry. The Inbox provides a place to quickly try new programs. You can easily move the ones you want to keep to the library. Tools mode allows attaching a cartridge like Action Replay or Final Cartridge and a collection of disks with your favorite tools, to help you dig into the programs, like back in the day.",
+      "localizedDescription": "Ready is an open source emulator for the following 8 bit home computers: * Commodore 64 * Commodore VIC-20 * Commodore 16, Plus/4 * Sinclair ZX Spectrum (16k, 48k, Spectrum+, 128k, +2) With preliminary support for these computers: * Atari 600XL, 800XL * Commodore 128 * Commander X16 It is based on atari800, fuse, Vice, and x16-emulator, which provide accurate emulation of many hardware variants and peripherals. Ready requires at least iPadOS 13.5. Ready aims to approximate the feeling of using actual hardware. Rather than configuring abstract settings, you select hardware components. The software keyboard is a facsimile of the original, reflecting the different existing styles. Even the noise of the disk drive is emulated. The Library section offers a way to organize a large collection of games, demos and programs. The emulated hardware can be customized for each entry. The Inbox provides a place to quickly try new programs. You can easily move the ones you want to keep to the library. Tools mode allows attaching a cartridge like Action Replay or Final Cartridge and a collection of disks with your favorite tools, to help you dig into the programs, like back in the day.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/at.spiderlab.c64-379a0006350f.png",
+      "tintColor": "#007AFF",
+      "version": "1.6",
+      "versionDate": "2020-07-08T15:55:00Z",
+      "versionDescription": "# Release 1.6 - Rename to Ready. - Add Commodore 16 and Plus/4 emulation. - Add ZX Spectrum emulation. Supported models are 16k, 48k, Specturm+, 128k, +2. - Add new app icons, one for each supported computer.",
+      "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6/Ready-1.6.ipa",
+      "size": 63972294,
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2020-07-08T15:55:00Z",
+          "localizedDescription": "# Release 1.6 - Rename to Ready. - Add Commodore 16 and Plus/4 emulation. - Add ZX Spectrum emulation. Supported models are 16k, 48k, Specturm+, 128k, +2. - Add new app icons, one for each supported computer.",
+          "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6/Ready-1.6.ipa",
+          "size": 63972294
+        }
+      ]
+    },
+    {
+      "name": "ScummVM",
+      "bundleIdentifier": "org.scummvm.scummvm",
+      "developerName": "ScummVM Team",
+      "subtitle": "ScummVM is a program which allows you to run certain classic graphical point-and-click adventure games and role-playing games, provided you already have their data files. The clever part about this: ScummVM just replaces the executables shipped with the games, allowing you to play them on systems for which they were never designed! ScummVM supports a huge library of adventures with over 250 games in total. It supports many classics published by legendary studios like LucasArts, Sierra On-Line, Revolution Software, Cyan, Inc. and Westwood Studios. Next to ground-breaking titles like the Monkey Island series, Broken Sword, Myst, Blade Runner and countless other games you will find some really obscure adventures and truly hidden gems to explore.",
+      "localizedDescription": "ScummVM is a program which allows you to run certain classic graphical point-and-click adventure games and role-playing games, provided you already have their data files. The clever part about this: ScummVM just replaces the executables shipped with the games, allowing you to play them on systems for which they were never designed! ScummVM supports a huge library of adventures with over 250 games in total. It supports many classics published by legendary studios like LucasArts, Sierra On-Line, Revolution Software, Cyan, Inc. and Westwood Studios. Next to ground-breaking titles like the Monkey Island series, Broken Sword, Myst, Blade Runner and countless other games you will find some really obscure adventures and truly hidden gems to explore.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.scummvm.scummvm-2d4a5cd37e20.png",
+      "tintColor": "#007AFF",
+      "version": "2.6.0",
+      "versionDate": "2022-07-25",
+      "versionDescription": "Bug fixes.",
+      "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa",
+      "size": 92033520,
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2022-07-25",
+          "localizedDescription": "Bug fixes.",
+          "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa",
+          "size": 92033520
+        },
+        {
+          "version": "2.2.0",
+          "date": "2020-09-13T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/ScummVM.ipa",
+          "size": 57222372
+        }
+      ]
+    },
+    {
+      "name": "3Speak.tv - Acela",
+      "bundleIdentifier": "com.example.acela",
+      "developerName": "sagarkothari88",
+      "subtitle": "The build which was also submitted to the Apple for TestFlight review",
+      "localizedDescription": "The build which was also submitted to the Apple for TestFlight review\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.acela-75952b8482bf.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.3",
+      "versionDate": "2022-12-08",
+      "versionDescription": "https://ecency.com/hive-181335/@sagarkothari88/3speak-development-update-from-sagarkothari88-7cd51a3b88448",
+      "downloadURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/Runner.ipa",
+      "size": 23266581,
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2022-12-08",
+          "localizedDescription": "https://ecency.com/hive-181335/@sagarkothari88/3speak-development-update-from-sagarkothari88-7cd51a3b88448",
+          "downloadURL": "https://github.com/spknetwork/Android-App/releases/download/v1.0.3_48/Runner.ipa",
+          "size": 23266581
+        }
+      ]
+    },
+    {
+      "name": "ActiveGS iOS",
+      "bundleIdentifier": "com.yoshisuga.activeGS",
+      "developerName": "yoshisuga & Olivier Goguel",
+      "subtitle": "An emulator for all things Apple.",
+      "localizedDescription": "An emulator for all things Apple.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.yoshisuga.activeGS-4ce99019167c.png",
+      "tintColor": "#007AFF",
+      "version": "2021.9",
+      "versionDate": "2021-09-23T09:28:59Z",
+      "versionDescription": "# 2021.9 This is a fork of Olivier Goguel's ActiveGS emulator for iOS. I've been tinkering it over the years and added some experimental features such as: - Support for iOS 15 - Remap keyboard to supported wireless controller buttons (mFi/PS4/PS5/XBox One) - Custom split keyboard usable in landscape mode (written in Swift) ![Simulator Screen Shot - iPhone 13 Pro Max - 2021-09-22 at 22 43 15](https://user-images.githubusercontent.com/564774/134484167-3c17c2a7-1d6a-467c-ac82-d7bfae7f281b.png) - A memory debugger/rudimentary memory-editing cheat engine (also written in Swift). Accessible via the \"D\" button in the right pane custom keyboard. Browse the memory map and change memory values. Not sure how the bank switching works and how it's mapped to memory but you get some representation of memory. ![Simulator Screen Shot - iPhone 13 Pro Max - 2021-09-22 at 23 25 55](https://user-images.githubusercontent.com/564774/134484125-b984318a-b089-4484-b306-b976521963c3.png)",
+      "downloadURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+      "size": 16593403,
+      "versions": [
+        {
+          "version": "2021.9",
+          "date": "2021-09-23T09:28:59Z",
+          "localizedDescription": "# 2021.9 This is a fork of Olivier Goguel's ActiveGS emulator for iOS. I've been tinkering it over the years and added some experimental features such as: - Support for iOS 15 - Remap keyboard to supported wireless controller buttons (mFi/PS4/PS5/XBox One) - Custom split keyboard usable in landscape mode (written in Swift) ![Simulator Screen Shot - iPhone 13 Pro Max - 2021-09-22 at 22 43 15](https://user-images.githubusercontent.com/564774/134484167-3c17c2a7-1d6a-467c-ac82-d7bfae7f281b.png) - A memory debugger/rudimentary memory-editing cheat engine (also written in Swift). Accessible via the \"D\" button in the right pane custom keyboard. Browse the memory map and change memory values. Not sure how the bank switching works and how it's mapped to memory but you get some representation of memory. ![Simulator Screen Shot - iPhone 13 Pro Max - 2021-09-22 at 23 25 55](https://user-images.githubusercontent.com/564774/134484125-b984318a-b089-4484-b306-b976521963c3.png)",
+          "downloadURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+          "size": 16593403
+        }
+      ]
+    },
+    {
+      "name": "StikNES",
+      "bundleIdentifier": "com.stik.StikNES",
+      "developerName": "StikNES Team",
+      "subtitle": "StikNES is a SwiftUI-based NES emulator designed for iOS devices. It leverages the power of SwiftUI to deliver a clean, modern interface while emulating the classic NES gaming experience using the nes-rust library.",
+      "localizedDescription": "StikNES is a SwiftUI-based NES emulator designed for iOS devices. It leverages the power of SwiftUI to deliver a clean, modern interface while emulating the classic NES gaming experience using the nes-rust library.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.stik.StikNES-8e5dd12d74fd.png",
+      "tintColor": "#007AFF",
+      "version": "5.2",
+      "versionDate": "2025-02-22T21:37:29-05:00",
+      "versionDescription": "StikNES Comes to Sidestore!",
+      "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+      "size": 7141231,
+      "versions": [
+        {
+          "version": "5.2",
+          "date": "2025-02-22T21:37:29-05:00",
+          "localizedDescription": "StikNES Comes to Sidestore!",
+          "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+          "size": 7141231
+        }
+      ]
+    },
+    {
+      "name": "blurt.blog",
+      "bundleIdentifier": "blog.blurt.blurt",
+      "developerName": "sagarkothari88",
+      "subtitle": "The build which was also submitted to the Apple for AppStore review",
+      "localizedDescription": "The build which was also submitted to the Apple for AppStore review\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/blog.blurt.blurt-97ee75f53714.png",
+      "tintColor": "#007AFF",
+      "version": "1.0.7",
+      "versionDate": "2023-01-01",
+      "versionDescription": "https://blurt.blog/blurt/@sagarkothari88/h350a80ssgii-ct0j-9x",
+      "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7(36)/Runner.ipa",
+      "size": 89872503,
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2023-01-01",
+          "localizedDescription": "https://blurt.blog/blurt/@sagarkothari88/h350a80ssgii-ct0j-9x",
+          "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7(36)/Runner.ipa",
+          "size": 89872503
+        },
+        {
+          "version": "1.0.6",
+          "date": "2020-11-20T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.6(35)/Runner.ipa",
+          "size": 857669
+        },
+        {
+          "version": "1.0.3",
+          "date": "2020-11-20T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://gitlab.com/blurt/openblurt/blurt-mobile-app/-/raw/main/ios/releases/1.0.3/app.ipa",
+          "size": 857669
+        }
+      ]
+    },
+    {
+      "name": "RetroArch",
+      "bundleIdentifier": "com.libretro.RetroArchiOS11",
+      "developerName": "libretro",
+      "subtitle": "RetroArch is a frontend for a plethora of emulators. Almost every Retro console can be run using one of RetroArch's downloadable cores. There are several ways to customize your experience by installing different themes, rearranging your touchscreen controls, and downloading game box art. RetroArch enables you to run classic games on a wide range of computers and consoles through its slick graphical interface. Settings are also unified so configuration is done once and for all. In addition to this, you will soon be able to run original game discs (CDs) from RetroArch. RetroArch has advanced features like shaders, netplay, rewinding, next-frame response times, runahead, machine translation, blind accessibility features, and more! Check out all of RetroArch's awesome features at our website: https://www.retroarch.com/",
+      "localizedDescription": "RetroArch is a frontend for a plethora of emulators. Almost every Retro console can be run using one of RetroArch's downloadable cores. There are several ways to customize your experience by installing different themes, rearranging your touchscreen controls, and downloading game box art. RetroArch enables you to run classic games on a wide range of computers and consoles through its slick graphical interface. Settings are also unified so configuration is done once and for all. In addition to this, you will soon be able to run original game discs (CDs) from RetroArch. RetroArch has advanced features like shaders, netplay, rewinding, next-frame response times, runahead, machine translation, blind accessibility features, and more! Check out all of RetroArch's awesome features at our website: https://www.retroarch.com/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.libretro.RetroArchiOS11-d790ce8ef9c2.png",
+      "tintColor": "#007AFF",
+      "version": "1.12.0",
+      "versionDate": "2022-10-18",
+      "versionDescription": "Many bug fixes and quality of life improvements. See full changelog for details: https://github.com/libretro/RetroArch/blob/master/CHANGES.md",
+      "downloadURL": "https://buildbot.libretro.com/stable/1.12.0/apple/ios-arm64/RetroArch.ipa",
+      "size": 435770036,
+      "versions": [
+        {
+          "version": "1.12.0",
+          "date": "2022-10-18",
+          "localizedDescription": "Many bug fixes and quality of life improvements. See full changelog for details: https://github.com/libretro/RetroArch/blob/master/CHANGES.md",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.12.0/apple/ios-arm64/RetroArch.ipa",
+          "size": 435770036
+        },
+        {
+          "version": "1.9.0",
+          "date": "2020-08-07T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/RetroArch.ipa",
+          "size": 255389680
+        }
+      ]
+    },
+    {
       "name": "Firebird Emu",
       "bundleIdentifier": "com.adriweb.firebird-emu",
       "developerName": "nspire-emus",
