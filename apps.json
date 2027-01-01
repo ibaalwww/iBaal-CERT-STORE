@@ -7276,12 +7276,19 @@
       "localizedDescription": "iCube • Dolphin for iOS, iPadOS and tvOS. Nightly builds, previous IPAs and AltStore / SideStore sources ↓\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1928",
-      "versionDate": "2027-01-01T01:02:31Z",
+      "version": "alpha-1931",
+      "versionDate": "2027-01-01T02:27:02Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1928/Non-Jailbroken.ipa",
-      "size": 146256252,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1931/Non-Jailbroken.ipa",
+      "size": 146253859,
       "versions": [
+        {
+          "version": "alpha-1931",
+          "date": "2027-01-01T02:27:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1931/Non-Jailbroken.ipa",
+          "size": 146253859
+        },
         {
           "version": "alpha-1928",
           "date": "2027-01-01T01:02:31Z",
@@ -7344,13 +7351,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1869/Non-Jailbroken.ipa",
           "size": 146133083
-        },
-        {
-          "version": "alpha-1866",
-          "date": "2026-12-31T03:43:52Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1866/Non-Jailbroken.ipa",
-          "size": 146123349
         }
       ]
     },
