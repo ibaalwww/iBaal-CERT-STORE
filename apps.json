@@ -8762,12 +8762,19 @@
       "localizedDescription": "GitHub project request: tikipro7/TikiDownload.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.tiki.TikiDownload-f1c53933f542.png",
       "tintColor": "#007AFF",
-      "version": "2.5.7",
-      "versionDate": "2026-12-07T20:57:29Z",
-      "versionDescription": "## TikiDownload v2.5.7 — Local Uploads",
-      "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikigood/TikiDownload_unsigned.ipa",
-      "size": 13088465,
+      "version": "tikinew",
+      "versionDate": "2027-01-01T03:42:19Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
+      "size": 13637823,
       "versions": [
+        {
+          "version": "tikinew",
+          "date": "2027-01-01T03:42:19Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
+          "size": 13637823
+        },
         {
           "version": "2.5.7",
           "date": "2026-12-07T20:57:29Z",
@@ -9218,12 +9225,19 @@
       "localizedDescription": "Neroli by JMillz269\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "d776ba6a48949e6fc7bd5485080219aaff350aad",
-      "versionDate": "2027-01-01T02:48:40Z",
+      "version": "6f2155e008b83bdd0072bd2327d9df4300e4a9ce",
+      "versionDate": "2027-01-01T03:24:31Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d776ba6a48949e6fc7bd5485080219aaff350aad-b512969a4790.ipa",
-      "size": 12693794,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-6f2155e008b83bdd0072bd2327d9df4300e4a9ce-e842b14c5693.ipa",
+      "size": 12696036,
       "versions": [
+        {
+          "version": "6f2155e008b83bdd0072bd2327d9df4300e4a9ce",
+          "date": "2027-01-01T03:24:31Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-6f2155e008b83bdd0072bd2327d9df4300e4a9ce-e842b14c5693.ipa",
+          "size": 12696036
+        },
         {
           "version": "d776ba6a48949e6fc7bd5485080219aaff350aad",
           "date": "2027-01-01T02:48:40Z",
@@ -9286,13 +9300,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-709bba2a0effbb2fb9f3220c29023f3eddc7da25-143d497c49cb.ipa",
           "size": 12550481
-        },
-        {
-          "version": "fd8d9cd27a3a34758b8be45f4fd69f72e920ccb5",
-          "date": "2026-12-19T23:26:08Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-fd8d9cd27a3a34758b8be45f4fd69f72e920ccb5-f83b470fdca8.ipa",
-          "size": 12544814
         }
       ]
     },
