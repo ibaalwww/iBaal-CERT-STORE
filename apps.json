@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.101.0",
-      "versionDate": "2027-01-01T22:07:20Z",
-      "versionDescription": "astral 0.101.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: ship the author tools for ARM Linux (#2449)\n- phone: look for bugs in every addon at night (#2445)\n- studio: a debugger that stops where you need it, kept web answers and redraw reasons (#2432)\n- api: draw a message again once Discord has stored it (#2434)\n- studio: one page that says whether an addon is ready to publish (#2443)\n- marketplace: a second address for the signed catalog (#2441)\n- sync: keep earlier versions of the cloud data and go back to one (#2435)\n- addons: keep files and databases through rollbacks, backups and damage (#2430)\n- studio: use the simulator with your own editor (#2440)\n- lint: follow values that may be missing into your own functions (#2436)\n- dev: keep the working version when a pushed one does not start (#2431)\n\n### Fixed\n\n- web: send the security headers from the website's own server (#2433)\n\n9 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.101.0/astral-0.101.0-slim.ipa",
-      "size": 84518130,
+      "version": "0.102.0",
+      "versionDate": "2027-01-01T23:36:19Z",
+      "versionDescription": "astral 0.102.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: run the Rust tests of unfinished work on the homelab (#2453)\n- diagnostics: count late frames while you scroll (#2451)\n- studio: find the edit that broke a test (#2444)\n- studio: cut a failing addon down to the lines that matter (#2447)\n\n### Fixed\n\n- settings: show every icon, and the earlier versions of a linked page (#2455)\n- studio: keep a find in place while the bug finder goes on (#2452)\n\n### Faster\n\n- settings: look up one addon without listing all of them (#2454)\n- wire: read a batch into values without writing its summary first (#2450)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.102.0/astral-0.102.0-slim.ipa",
+      "size": 84533507,
       "versions": [
+        {
+          "version": "0.102.0",
+          "date": "2027-01-01T23:36:19Z",
+          "localizedDescription": "astral 0.102.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: run the Rust tests of unfinished work on the homelab (#2453)\n- diagnostics: count late frames while you scroll (#2451)\n- studio: find the edit that broke a test (#2444)\n- studio: cut a failing addon down to the lines that matter (#2447)\n\n### Fixed\n\n- settings: show every icon, and the earlier versions of a linked page (#2455)\n- studio: keep a find in place while the bug finder goes on (#2452)\n\n### Faster\n\n- settings: look up one addon without listing all of them (#2454)\n- wire: read a batch into values without writing its summary first (#2450)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.102.0/astral-0.102.0-slim.ipa",
+          "size": 84533507
+        },
         {
           "version": "0.101.0",
           "date": "2027-01-01T22:07:20Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.96.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: add Pin DMs (#2327)\n- plugins: add Tap Tap (#2326)\n- plugins: add Picture Links (#2325)\n- core: let addons order the rows of Discord's lists (#2322)\n- core: let addons reply to and edit messages, and send events on iOS (#2320)\n- core: let addons follow a held node as it is dragged (#2323)\n- core: let menu rows follow one of Discord's rows (#2324)\n- core: let the input of an addon's sheet start with text (#2321)\n\n### Fixed\n\n- core: reach rows that Discord drew before the addon started (#2394)\n- core: open sheets from menu rows and finish loading swapped pictures on Android (#2392)\n- core: know which direct message is open or held (#2318)\n- core: keep an element's patches by path when it is also patched by id (#2319)\n- ios: deliver a press from astral.ui.press to Discord once (#2391)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.0/astral-0.96.0-slim.ipa",
           "size": 84358005
-        },
-        {
-          "version": "0.95.1",
-          "date": "2027-01-01T02:46:53Z",
-          "localizedDescription": "astral 0.95.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- addons: keep Declutter from running out of memory on long answers (#2390)\n- studio: name the answered call when two phones differ (#2386)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.1/astral-0.95.1-slim.ipa",
-          "size": 84318264
         }
       ]
     },
