@@ -11771,12 +11771,19 @@
       "localizedDescription": "AltLoad by mirazbakis\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.mirazbakis.altload-7c54488f125f.png",
       "tintColor": "#007AFF",
-      "version": "3.3.0",
-      "versionDate": "2026-12-29T18:24:22Z",
+      "version": "3.4.0",
+      "versionDate": "2027-01-01T15:31:57Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
-      "size": 25553481,
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.4.0/AltLoad.ipa",
+      "size": 25773356,
       "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2027-01-01T15:31:57Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.4.0/AltLoad.ipa",
+          "size": 25773356
+        },
         {
           "version": "3.3.0",
           "date": "2026-12-29T18:24:22Z",
@@ -11839,13 +11846,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.7.0/AltLoad.ipa",
           "size": 13782775
-        },
-        {
-          "version": "2.6.0",
-          "date": "2026-12-19T05:55:12Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.6.0/AltLoad.ipa",
-          "size": 13624072
         }
       ]
     },
