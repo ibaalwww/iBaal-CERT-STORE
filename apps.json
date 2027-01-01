@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.98.0",
-      "versionDate": "2027-01-01T13:49:39Z",
-      "versionDescription": "astral 0.98.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: shape an animation by hand (#2413)\n\n### Fixed\n\n- core: let addons wait and register while their element is drawn (#2418)\n- core: explain addons that stayed off after background starts (#2416)\n- core: write each log line once (#2414)\n\n3 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.98.0/astral-0.98.0-slim.ipa",
-      "size": 84414725,
+      "version": "0.99.0",
+      "versionDate": "2027-01-01T19:53:44Z",
+      "versionDescription": "astral 0.99.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: start and lint every addon type from the command line (#2424)\n- web: security headers, a sitemap and security.txt (#2423)\n\n### Fixed\n\n- ci: only warn in the nightly while the servers have no GitHub key (#2426)\n- plugins: keep Message Latency running when a message is not stored (#2421)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.99.0/astral-0.99.0-slim.ipa",
+      "size": 84483105,
       "versions": [
+        {
+          "version": "0.99.0",
+          "date": "2027-01-01T19:53:44Z",
+          "localizedDescription": "astral 0.99.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: start and lint every addon type from the command line (#2424)\n- web: security headers, a sitemap and security.txt (#2423)\n\n### Fixed\n\n- ci: only warn in the nightly while the servers have no GitHub key (#2426)\n- plugins: keep Message Latency running when a message is not stored (#2421)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.99.0/astral-0.99.0-slim.ipa",
+          "size": 84483105
+        },
         {
           "version": "0.98.0",
           "date": "2027-01-01T13:49:39Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.94.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: count the server Discord opens in among the others (#2381)\n\n### Faster\n\n- core: search messages for an emoji in the background (#2382)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.2/astral-0.94.2-slim.ipa",
           "size": 84317590
-        },
-        {
-          "version": "0.94.1",
-          "date": "2026-12-31T20:38:48Z",
-          "localizedDescription": "astral 0.94.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: let an addon keep its own code while an update replaces its files (#2380)\n- ci: build with a compiler that follows every pointer to a stack slot (#2363)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.1/astral-0.94.1-slim.ipa",
-          "size": 84324709
         }
       ]
     },
