@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.96.1",
-      "versionDate": "2027-01-01T05:38:14Z",
-      "versionDescription": "astral 0.96.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: make a sheet's input as wide as the sheet (#2393)\n\n### Faster\n\n- mirror: build the simulated Discord without the screen-reading code (#2395)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.1/astral-0.96.1-slim.ipa",
-      "size": 84381466,
+      "version": "0.96.2",
+      "versionDate": "2027-01-01T07:04:32Z",
+      "versionDescription": "astral 0.96.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- tools: read phone builds from the folder cargo builds into (#2398)\n- core: open astral's pages when Discord made its navigator before astral watched (#2397)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.2/astral-0.96.2-slim.ipa",
+      "size": 84371558,
       "versions": [
+        {
+          "version": "0.96.2",
+          "date": "2027-01-01T07:04:32Z",
+          "localizedDescription": "astral 0.96.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- tools: read phone builds from the folder cargo builds into (#2398)\n- core: open astral's pages when Discord made its navigator before astral watched (#2397)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.2/astral-0.96.2-slim.ipa",
+          "size": 84371558
+        },
         {
           "version": "0.96.1",
           "date": "2027-01-01T05:38:14Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.92.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: try texts that really match an addon's search patterns (#2357)\n- core: play sound, vibration and motion as one score (#2350)\n- studio: show every icon and emoji of a pack as you scroll (#2355)\n- studio: draw your own font by hand (#2349)\n- studio: make a pinned call again after every edit (#2345)\n\n### Fixed\n\n- ios: keep Discord's own icons where an icon pack has none (#2356)\n- ci: pass when a change only touches crates without tests (#2358)\n- core: stop chat bubbles from cutting off link previews (#2352)\n- studio: build again without Discord's decoders (#2354)\n- studio: list the shader file its tests read (#2344)\n- android: stop emptying the index of Discord's database while Discord uses it (#2346)\n- addons: wait for a control before pressing it (#2351)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.92.0/astral-0.92.0-slim.ipa",
           "size": 84331621
-        },
-        {
-          "version": "0.91.0",
-          "date": "2026-12-31T12:52:35Z",
-          "localizedDescription": "astral 0.91.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: follow an event through the flow (#2339)\n- studio: show texts a search pattern catches and just misses (#2340)\n- studio: find a built-in function from an example (#2336)\n- studio: edit the data behind the simulated phone (#2337)\n- studio: wear a draft on the paired phone (#2335)\n- studio: try made-up web answers when looking for bugs (#2334)\n- studio: plugins carry pictures and sounds (#2332)\n- studio: undo in every builder and refuse shaders phones can't draw (#2330)\n\n### Fixed\n\n- function-finder: stop listing addons that its tests never read (#2347)\n- android: give addons Discord's context while the app still starts (#2333)\n- studio: repeat bugs that depend on random numbers (#2329)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.91.0/astral-0.91.0-slim.ipa",
-          "size": 84234395
         }
       ]
     },
@@ -12160,17 +12160,17 @@
       "iconURL": "https://avatars.githubusercontent.com/u/60165378?v=4",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-11-27T16:35:49Z",
+      "versionDate": "2027-01-01T07:03:11Z",
       "versionDescription": "",
       "downloadURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
-      "size": 2449921,
+      "size": 2483990,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-11-27T16:35:49Z",
+          "date": "2027-01-01T07:03:11Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
-          "size": 2449921
+          "size": 2483990
         },
         {
           "version": "1.0",
