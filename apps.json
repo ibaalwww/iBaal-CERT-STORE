@@ -9949,12 +9949,19 @@
       "localizedDescription": "Neroli by JMillz269\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "6f2155e008b83bdd0072bd2327d9df4300e4a9ce",
-      "versionDate": "2027-01-01T03:24:31Z",
+      "version": "3e3a7f87f9774404118771860d2fb1e54e3bba96",
+      "versionDate": "2027-01-01T22:18:26Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-6f2155e008b83bdd0072bd2327d9df4300e4a9ce-e842b14c5693.ipa",
-      "size": 12696036,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-3e3a7f87f9774404118771860d2fb1e54e3bba96-dfec7011a1ea.ipa",
+      "size": 12711109,
       "versions": [
+        {
+          "version": "3e3a7f87f9774404118771860d2fb1e54e3bba96",
+          "date": "2027-01-01T22:18:26Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-3e3a7f87f9774404118771860d2fb1e54e3bba96-dfec7011a1ea.ipa",
+          "size": 12711109
+        },
         {
           "version": "6f2155e008b83bdd0072bd2327d9df4300e4a9ce",
           "date": "2027-01-01T03:24:31Z",
@@ -10017,13 +10024,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a56df626bc93a5113406797ad9f1315e0bc9354b-a81e8485ba51.ipa",
           "size": 12550348
-        },
-        {
-          "version": "709bba2a0effbb2fb9f3220c29023f3eddc7da25",
-          "date": "2026-12-20T00:29:55Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-709bba2a0effbb2fb9f3220c29023f3eddc7da25-143d497c49cb.ipa",
-          "size": 12550481
         }
       ]
     },
