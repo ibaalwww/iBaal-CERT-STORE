@@ -3108,12 +3108,19 @@
       "localizedDescription": "Open-source integration of roothide and Dopamine 3.x\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/roothide-dopamine-roothide.png",
       "tintColor": "#007AFF",
-      "version": "30",
-      "versionDate": "2026-11-06T02:18:04Z",
-      "versionDescription": "bug fixes and stability enhancements",
-      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
-      "size": 55348740,
+      "version": "31",
+      "versionDate": "2027-01-01T04:28:29Z",
+      "versionDescription": "1: add new year icons\r\n\r\n2: bug fixes and stability enhancements",
+      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+      "size": 57269007,
       "versions": [
+        {
+          "version": "31",
+          "date": "2027-01-01T04:28:29Z",
+          "localizedDescription": "1: add new year icons\r\n\r\n2: bug fixes and stability enhancements",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+          "size": 57269007
+        },
         {
           "version": "30",
           "date": "2026-11-06T02:18:04Z",
@@ -12562,17 +12569,17 @@
       "iconURL": "https://repo.getzeus.app/assets/apps/ipogo/icon.jpg",
       "tintColor": "#007AFF",
       "version": "0.441.2",
-      "versionDate": "2026-12-31T00:00:00Z",
+      "versionDate": "2027-01-01T00:00:00Z",
       "versionDescription": "",
-      "downloadURL": "https://ipogo.app/download/ipogo-4.8.6.ipa",
-      "size": 148747658,
+      "downloadURL": "https://ipogo.app/download/ipogo-4.8.7.ipa",
+      "size": 148747257,
       "versions": [
         {
           "version": "0.441.2",
-          "date": "2026-12-31T00:00:00Z",
+          "date": "2027-01-01T00:00:00Z",
           "localizedDescription": "",
-          "downloadURL": "https://ipogo.app/download/ipogo-4.8.6.ipa",
-          "size": 148747658
+          "downloadURL": "https://ipogo.app/download/ipogo-4.8.7.ipa",
+          "size": 148747257
         },
         {
           "version": "0.441.1",
