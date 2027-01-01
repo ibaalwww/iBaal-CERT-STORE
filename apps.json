@@ -7091,12 +7091,19 @@
       "localizedDescription": "a random injection tool for sb and apps\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "2.3.2",
-      "versionDate": "2026-12-31T22:20:58Z",
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T05:08:17Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
-      "size": 3764999,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+      "size": 3972490,
       "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2027-01-01T05:08:17Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+          "size": 3972490
+        },
         {
           "version": "2.3.2",
           "date": "2026-12-31T22:20:58Z",
@@ -7159,13 +7166,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1/jinsb.ipa",
           "size": 3818325
-        },
-        {
-          "version": "2.0.6",
-          "date": "2026-12-31T09:28:25Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.6/jinsb.ipa",
-          "size": 3770707
         }
       ]
     },
@@ -7177,12 +7177,26 @@
       "localizedDescription": "hitode by hitode-project\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.hitode.launcher-7075691abee0.png",
       "tintColor": "#007AFF",
-      "version": "0.3.6",
-      "versionDate": "2026-12-26T21:01:13Z",
+      "version": "5aa83484d809903ede8628f221d7dbe456049704",
+      "versionDate": "2027-01-01T04:53:23Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios.ipa",
-      "size": 73711024,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-d1c68eb222b0.ipa",
+      "size": 64402739,
       "versions": [
+        {
+          "version": "5aa83484d809903ede8628f221d7dbe456049704",
+          "date": "2027-01-01T04:53:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-d1c68eb222b0.ipa",
+          "size": 64402739
+        },
+        {
+          "version": "5aa83484d809903ede8628f221d7dbe456049704",
+          "date": "2027-01-01T04:53:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-6f34cf69083e.ipa",
+          "size": 64402811
+        },
         {
           "version": "0.3.6",
           "date": "2026-12-26T21:01:13Z",
