@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.94.2",
-      "versionDate": "2026-12-31T22:23:26Z",
-      "versionDescription": "astral 0.94.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: count the server Discord opens in among the others (#2381)\n\n### Faster\n\n- core: search messages for an emoji in the background (#2382)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.2/astral-0.94.2-slim.ipa",
-      "size": 84317590,
+      "version": "0.95.0",
+      "versionDate": "2026-12-31T23:53:07Z",
+      "versionDescription": "astral 0.95.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: show what an addon does (#2383)\n\n### Fixed\n\n- see every shader that flashes, keep old addon data, stop late bans (#2385)\n- studio: play what an addon does in the open channel (#2384)\n\n1 internal change (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.0/astral-0.95.0-slim.ipa",
+      "size": 84314962,
       "versions": [
+        {
+          "version": "0.95.0",
+          "date": "2026-12-31T23:53:07Z",
+          "localizedDescription": "astral 0.95.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: show what an addon does (#2383)\n\n### Fixed\n\n- see every shader that flashes, keep old addon data, stop late bans (#2385)\n- studio: play what an addon does in the open channel (#2384)\n\n1 internal change (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.0/astral-0.95.0-slim.ipa",
+          "size": 84314962
+        },
         {
           "version": "0.94.2",
           "date": "2026-12-31T22:23:26Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.88.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: lock synced data with a key only the user has (#2271)\n- ios: leave Phoenix's tables open in test builds (#2273)\n- android: compare Phoenix's bridge with the network hooks (#2272)\n- android: update astral's own part of the app alone (#2270)\n- core: find the addon that crashes Discord by testing halves (#2269)\n- sdk: give inserted views the fingers on them (#2275)\n- sdk: play notes and chords without a sound file (#2268)\n- sdk: wait for an element or a condition with ui.wait_for (#2267)\n- sdk: let send and request hooks wait for an answer (#2265)\n- judge an addon by what people see, read and feel (#2217)\n\n### Fixed\n\n- sdk: count what 0.87.0 does not have as API 0.37.0 (#2294)\n- core: keep addons whole when Discord is killed during an install (#2274)\n- android: let addons see events that other addons dispatch (#2276)\n\n6 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.88.0/astral-0.88.0-slim.ipa",
           "size": 83989714
-        },
-        {
-          "version": "0.87.0",
-          "date": "2026-12-31T04:08:20Z",
-          "localizedDescription": "astral 0.87.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let Discord open without astral when astral keeps crashing it (#2266)\n- shaders: let shaders follow the chat and rest until a message arrives (#2278)\n- studio: simulate Discord and phones more truly (#2237)\n- marketplace: warn about addons that copy a trusted name (#2253)\n- plugins: keep mentions, emoji, code and fixed words whole in Translate (#2249)\n- addons: put saved data back when a crash takes an update back (#2254)\n- core: turn off only the part of astral that breaks a screen (#2251)\n- core: tell whether a signed iPhone app is really astral (#2243)\n- core: open astral.llc addon pages in the patched Android app (#2242)\n\n### Fixed\n\n- tests: give the same results on a busy machine (#2283)\n- studio: keep the simulated phone when only astral's version changed (#2260)\n- ios: ship the on-device AI in released builds (#2258)\n- core: leave out only the property a Discord update renamed (#2252)\n- core",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.87.0/astral-0.87.0-slim.ipa",
-          "size": 83864663
         }
       ]
     },
@@ -7276,12 +7276,19 @@
       "localizedDescription": "iCube • Dolphin for iOS, iPadOS and tvOS. Nightly builds, previous IPAs and AltStore / SideStore sources ↓\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1923",
-      "versionDate": "2026-12-31T23:00:17Z",
+      "version": "alpha-1926",
+      "versionDate": "2026-12-31T23:52:04Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1923/Non-Jailbroken.ipa",
-      "size": 146253447,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1926/Non-Jailbroken.ipa",
+      "size": 146256603,
       "versions": [
+        {
+          "version": "alpha-1926",
+          "date": "2026-12-31T23:52:04Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1926/Non-Jailbroken.ipa",
+          "size": 146256603
+        },
         {
           "version": "alpha-1923",
           "date": "2026-12-31T23:00:17Z",
@@ -7344,13 +7351,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1865/Non-Jailbroken.ipa",
           "size": 146107629
-        },
-        {
-          "version": "alpha-1862",
-          "date": "2026-12-30T17:55:45Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1862/Non-Jailbroken.ipa",
-          "size": 146101082
         }
       ]
     },
