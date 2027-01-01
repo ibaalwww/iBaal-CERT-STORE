@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.4.10-60000047",
-      "versionDate": "2026-12-31T23:29:17Z",
-      "versionDescription": "6.4.10 测试版（60000047）：按 6.4.9 真机反馈修复十六项。云备份自检门按签名线组家族口径判定；新增权限总览与全功能支持徽标；首页改版（核心三件套加常用带、单色墨线图标）；一键解锁可自由选地区；拨号键盘主题容器发现修复；IPA 审计改流式、单项上限放开到 2 GiB；多描述文件 ZIP 批量导入按组件匹配；开屏广告全机扫描加一键锁定；掉帧治理。本版经全面审计与本地回归，未经真机验收，仅通过 OTA beta 通道推送，不转正式版。\n\nBeta build 60000047: sixteen feedback-driven fixes. Not device-verified yet; distributed via the OTA beta channel only.",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.10-60000047/LilaShift_Full_6.4.10_60000047_resign.ipa",
-      "size": 43310871,
+      "version": "6.4.11-60000048",
+      "versionDate": "2027-01-01T10:25:44Z",
+      "versionDescription": "紫序 LilaShift 6.4.11 · 60000048\n\n- 首页排版回到 6.4.9 的紧凑单分区秩序（主要功能紧凑行、英雄卡与主要功能并排），6.4.10 的功能与改名全部保留：Apple 智能（国行强开）、伪装机型、权限总览、支持徽标都在。\n- 云备份修复：待核实记录在云端无对应版本时不再楔死，清记录后自动续传；「核对待核实记录」先向服务器核实，已在云端只完成核实、不清除不重复上传；自动备份失败的原因会留痕并在页面展示。\n- 节点名修复：结构化格式（vmess、sing-box、SIP008、Clash）导入的名称字段做百分号解码并回写入库配置，显示、导出与分享链接一致，不再出现 %20 字面与二次编码。\n- 应用签名新增出路：扩展与描述文件不匹配时可逐项确认后剥离不匹配的扩展、只签主程序（网络隧道扩展不可剥离）；剥离集会记入签名记录，续签自动复现。\n- 共享组口径收尾：归档源、持久化指纹与诊断面改走真实授予组路由，指纹旧数据一次性迁移（含源声明组套件的历史记录），诊断面不再误报组不可用。\n- 支持徽标做真聚合：首页 Apple 智能与一键解锁汇聚逐项资格判定，eSIM 徽标与写卡向导同款判定，资格判定补设备语言封顶，页面讲明「未验证不代表不可用」。\n- 跟进上游：壁纸包跳过 macOS 元数据文件夹并补写描述标记；个别诊断文案改中性表述。\n\n已知事项：本版尚未完成真机逐项验证。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.11-60000048/LilaShift_Full_6.4.11_60000048_resign.ipa",
+      "size": 43333429,
       "versions": [
+        {
+          "version": "6.4.11-60000048",
+          "date": "2027-01-01T10:25:44Z",
+          "localizedDescription": "紫序 LilaShift 6.4.11 · 60000048\n\n- 首页排版回到 6.4.9 的紧凑单分区秩序（主要功能紧凑行、英雄卡与主要功能并排），6.4.10 的功能与改名全部保留：Apple 智能（国行强开）、伪装机型、权限总览、支持徽标都在。\n- 云备份修复：待核实记录在云端无对应版本时不再楔死，清记录后自动续传；「核对待核实记录」先向服务器核实，已在云端只完成核实、不清除不重复上传；自动备份失败的原因会留痕并在页面展示。\n- 节点名修复：结构化格式（vmess、sing-box、SIP008、Clash）导入的名称字段做百分号解码并回写入库配置，显示、导出与分享链接一致，不再出现 %20 字面与二次编码。\n- 应用签名新增出路：扩展与描述文件不匹配时可逐项确认后剥离不匹配的扩展、只签主程序（网络隧道扩展不可剥离）；剥离集会记入签名记录，续签自动复现。\n- 共享组口径收尾：归档源、持久化指纹与诊断面改走真实授予组路由，指纹旧数据一次性迁移（含源声明组套件的历史记录），诊断面不再误报组不可用。\n- 支持徽标做真聚合：首页 Apple 智能与一键解锁汇聚逐项资格判定，eSIM 徽标与写卡向导同款判定，资格判定补设备语言封顶，页面讲明「未验证不代表不可用」。\n- 跟进上游：壁纸包跳过 macOS 元数据文件夹并补写描述标记；个别诊断文案改中性表述。\n\n已知事项：本版尚未完成真机逐项验证。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.11-60000048/LilaShift_Full_6.4.11_60000048_resign.ipa",
+          "size": 43333429
+        },
         {
           "version": "6.4.10-60000047",
           "date": "2026-12-31T23:29:17Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "## LilaShift 6.2.1（60000035）\n\n基于 6.2.0（60000034）正式线。修复版，只含 Siri 资格修复三项，其余与 6.2.0 一致。完整验证：Codemagic lilashift-ios #108，XCTest 2133 条全过；打包 lilashift-ios-package #46 成功。\n\n### 修复内容\n- 伪装同批暂存地区码：以前用伪装开启 Apple Intelligence 时，紫序只改设备身份，不动地区码；而 Siri 的资格校验有一道硬门槛——地区码是中国区就过不去。只走伪装的用户，资格永远算不过，表现就是 Siri 一直显示「更新中」、长按说话没有反应。现在开启伪装时，如果地区码还是中国区，会在同一批里自动改成 LL（美国），不用再单独去一键解锁里改；还原身份时地区码保留（资格要靠它持续成立），原始值记在身份备份里，整表还原时能找回\n- 伪装页新增「Siri 资格自检」（只读）：地区码、设备语言、AI 组开关现值与类型逐项列出，按资格判定的门槛逐项标明过没过；Siri 语言程序读不到可靠值，列为去系统设置核对的一项。哪里没过一眼就能看到，不再是改完了没反应、也不知道差在哪\n- 文案纠偏：模型下载完成后 Siri 仍无反应时，页面提示先看自检区，不再一律说「还没下完，再等等」\n\n### 验证状态\n- 自动化测试 2133 项全过（Codemagic lilashift-ios #108，证据包已核）\n- Siri 修复的真机端到端效果待用户按自检指引确认：已伪装的用户更新后打开伪装页看自检区，地区码应为 LL；设备语言与 Siri 语言需为 English (US)，资格判定才会通过\n\n### 说明\n- 本版为定向修复版，不含其他新功能；如遇异常请在官方群反馈功能名与现象，可回退 6.2.0（60000034）",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.2.1-60000035/LilaShift_Full_6.2.1_60000035_resign.ipa",
           "size": 37526953
-        },
-        {
-          "version": "6.2.0-60000034",
-          "date": "2026-12-28T02:59:27Z",
-          "localizedDescription": "## LilaShift 6.2.0（60000034）\n\n基于 6.1.8（60000033）正式线。完整验证：Codemagic lilashift-ios #104，XCTest 2120 条全过（逻辑 2104 + UI 16）；打包 lilashift-ios-package #43 成功。\n\n### 新功能\n- 应用源首启内置六个官方源（AltStore / SideStore 官方、SideStore 精选、UTM、Provenance、DolphiniOS），用户删除后不复活\n- 伪装三模式自选（完整 / 轻伪装 / 仅能力保面容）+ 按真实机型自动推荐\n- 一键解锁小白清单：逐项开关、人话说明、推荐标签，支持子集暂存\n- 解锁向导第二、三步：同卡连接 VPN（AI 下载专用分流规则）下载模型\n- 钥匙串设备锚点：删 App 重装后识别设备、找回伪装身份备份\n- 一键还原补齐：UIKit 偏好键补原值记录并纳入；锁屏/动态壁纸、屏幕使用时间纳入；其余如实披露\n- Live Update 资源热更新引擎（首期内容随后经 beta 通道验证后推送）\n\n### 说明\n- 本版未经逐项真机验证，问题请在官方群反馈\n- Live Update 的玻璃键集热更新尚未包含在内，玻璃配置仍随版本内置",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.2.0-60000034/LilaShift_Full_6.2.0_60000034_resign.ipa",
-          "size": 37515342
         }
       ]
     },
