@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.100.0",
-      "versionDate": "2027-01-01T20:38:12Z",
-      "versionDescription": "astral 0.100.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: warn before a Cloudflare limit is reached (#2427)\n\n### Fixed\n\n- core: count only recent addon errors and split the notification log by account (#2422)\n\n4 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.100.0/astral-0.100.0-slim.ipa",
-      "size": 84460403,
+      "version": "0.101.0",
+      "versionDate": "2027-01-01T22:07:20Z",
+      "versionDescription": "astral 0.101.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: ship the author tools for ARM Linux (#2449)\n- phone: look for bugs in every addon at night (#2445)\n- studio: a debugger that stops where you need it, kept web answers and redraw reasons (#2432)\n- api: draw a message again once Discord has stored it (#2434)\n- studio: one page that says whether an addon is ready to publish (#2443)\n- marketplace: a second address for the signed catalog (#2441)\n- sync: keep earlier versions of the cloud data and go back to one (#2435)\n- addons: keep files and databases through rollbacks, backups and damage (#2430)\n- studio: use the simulator with your own editor (#2440)\n- lint: follow values that may be missing into your own functions (#2436)\n- dev: keep the working version when a pushed one does not start (#2431)\n\n### Fixed\n\n- web: send the security headers from the website's own server (#2433)\n\n9 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.101.0/astral-0.101.0-slim.ipa",
+      "size": 84518130,
       "versions": [
+        {
+          "version": "0.101.0",
+          "date": "2027-01-01T22:07:20Z",
+          "localizedDescription": "astral 0.101.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: ship the author tools for ARM Linux (#2449)\n- phone: look for bugs in every addon at night (#2445)\n- studio: a debugger that stops where you need it, kept web answers and redraw reasons (#2432)\n- api: draw a message again once Discord has stored it (#2434)\n- studio: one page that says whether an addon is ready to publish (#2443)\n- marketplace: a second address for the signed catalog (#2441)\n- sync: keep earlier versions of the cloud data and go back to one (#2435)\n- addons: keep files and databases through rollbacks, backups and damage (#2430)\n- studio: use the simulator with your own editor (#2440)\n- lint: follow values that may be missing into your own functions (#2436)\n- dev: keep the working version when a pushed one does not start (#2431)\n\n### Fixed\n\n- web: send the security headers from the website's own server (#2433)\n\n9 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.101.0/astral-0.101.0-slim.ipa",
+          "size": 84518130
+        },
         {
           "version": "0.100.0",
           "date": "2027-01-01T20:38:12Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.95.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- addons: keep Declutter from running out of memory on long answers (#2390)\n- studio: name the answered call when two phones differ (#2386)\n\n2 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.1/astral-0.95.1-slim.ipa",
           "size": 84318264
-        },
-        {
-          "version": "0.95.0",
-          "date": "2026-12-31T23:53:07Z",
-          "localizedDescription": "astral 0.95.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: show what an addon does (#2383)\n\n### Fixed\n\n- see every shader that flashes, keep old addon data, stop late bans (#2385)\n- studio: play what an addon does in the open channel (#2384)\n\n1 internal change (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.0/astral-0.95.0-slim.ipa",
-          "size": 84314962
         }
       ]
     },
@@ -1536,12 +1536,19 @@
       "localizedDescription": "YTMACE is a free, open-source YouTube Music enhancer and downloader for iOS with background playback, no ads, SponsorBlock, Return YouTube Dislike, and Liquid Glass.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/itzzace-ytmace.png",
       "tintColor": "#007AFF",
-      "version": "0.2.1",
-      "versionDate": "2026-12-23T18:08:05Z",
-      "versionDescription": "What's new:\n• iOS 15 and 16 support: the tweak now works on YouTube Music 8.21.3 (the last version for iOS 15) and 9.39.2 (the last for iOS 16)\n• iOS 16 IPA built on YouTube Music 9.39.2\n• Translate Lyrics: the Translate button in Lyrics works without Premium, with romanization for Korean, Japanese and other scripts (Player)\n\nFixed:\n• Tapping the lock screen player or Dynamic Island not opening the app when sideloaded\n• Now Playing showing in the Dynamic Island while the app is open with Background Play on\n• Speed button always showing 1x\n• Mini player sitting too high on some layouts\n\nTwo IPAs are published. Use the 9.51.1 one unless you're on iOS 16. On iOS 15, use the tweak package with YouTube Music 8.21.3.",
-      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
-      "size": 106355420,
+      "version": "0.2.2",
+      "versionDate": "2027-01-01T22:01:43Z",
+      "versionDescription": "What's new:\n• Apple Watch: use the YouTube Music Watch app without Premium. Browse Home, your Library, playlists and downloads, and control the music playing on your phone. Needs the Watch IPA, then turn on Apple Watch App (Playback & Ads)\n• Audio Quality: pick Best, Medium or Low for downloads, or Ask to choose each time. Low makes files much smaller (Downloads)\n• Top Bar Buttons: Grouped or Individual Liquid Glass (iOS 26 and newer)\n• Playlist downloads try failed songs again, and tell you if part of the playlist didn't load\n• The download bar no longer covers the player controls or mini player. Swipe it away and it stays hidden until the playlist is done\n\nFixed:\n• Download button doing nothing on some accounts\n• Long playlists stopping early or missing songs\n• Podcasts and some songs missing when downloading private playlists\n• Mini player sitting too high with Display Zoom on\n• Glass disappearing from the mini player and tab bar after pulling the player up and letting go\n• Lock scr",
+      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.2/YTMACE_0.2.2_YouTubeMusic_9.51.1.ipa",
+      "size": 106407798,
       "versions": [
+        {
+          "version": "0.2.2",
+          "date": "2027-01-01T22:01:43Z",
+          "localizedDescription": "What's new:\n• Apple Watch: use the YouTube Music Watch app without Premium. Browse Home, your Library, playlists and downloads, and control the music playing on your phone. Needs the Watch IPA, then turn on Apple Watch App (Playback & Ads)\n• Audio Quality: pick Best, Medium or Low for downloads, or Ask to choose each time. Low makes files much smaller (Downloads)\n• Top Bar Buttons: Grouped or Individual Liquid Glass (iOS 26 and newer)\n• Playlist downloads try failed songs again, and tell you if part of the playlist didn't load\n• The download bar no longer covers the player controls or mini player. Swipe it away and it stays hidden until the playlist is done\n\nFixed:\n• Download button doing nothing on some accounts\n• Long playlists stopping early or missing songs\n• Podcasts and some songs missing when downloading private playlists\n• Mini player sitting too high with Display Zoom on\n• Glass disappearing from the mini player and tab bar after pulling the player up and letting go\n• Lock scr",
+          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.2/YTMACE_0.2.2_YouTubeMusic_9.51.1.ipa",
+          "size": 106407798
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-23T18:08:05Z",
@@ -7213,12 +7220,19 @@
       "localizedDescription": "iSH is a project to get a Linux shell environment running locally on your iOS device, using a usermode x86 emulator.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.ish.iSH-74b22a209340.png",
       "tintColor": "#007AFF",
-      "version": "Build 482",
-      "versionDate": "2023-04-23T04:37:22Z",
+      "version": "Build 484",
+      "versionDate": "2023-04-23T10:05:03Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/482/iSH.ipa",
-      "size": 4183791,
+      "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/484/iSH.ipa",
+      "size": 4225426,
       "versions": [
+        {
+          "version": "Build 484",
+          "date": "2023-04-23T10:05:03Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/484/iSH.ipa",
+          "size": 4225426
+        },
         {
           "version": "Build 482",
           "date": "2023-04-23T04:37:22Z",
