@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.96.3",
-      "versionDate": "2027-01-01T08:35:31Z",
-      "versionDescription": "astral 0.96.3 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- tools: ten small fixes to checks, pushes, search and the editor (#2403)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.3/astral-0.96.3-slim.ipa",
-      "size": 84362151,
+      "version": "0.97.0",
+      "versionDate": "2027-01-01T11:55:59Z",
+      "versionDescription": "astral 0.97.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: change a recording's timing on a strip (#2412)\n- studio: show one tap as a chain of callbacks, calls and screen changes (#2411)\n- core: one page for the space astral and its addons take up (#2407)\n- lua: astral.each, checked gateway events, faster watching (#2406)\n\n### Fixed\n\n- studio: build the phone for the browser again (#2409)\n- service: ten fixes to the servers, rooms, the bot and search (#2404)\n\n### Faster\n\n- studio: a new engine in seconds, smaller downloads and rules for the bug finder (#2410)\n- lua: take the addon lock less often and for shorter (#2405)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.97.0/astral-0.97.0-slim.ipa",
+      "size": 84417261,
       "versions": [
+        {
+          "version": "0.97.0",
+          "date": "2027-01-01T11:55:59Z",
+          "localizedDescription": "astral 0.97.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: change a recording's timing on a strip (#2412)\n- studio: show one tap as a chain of callbacks, calls and screen changes (#2411)\n- core: one page for the space astral and its addons take up (#2407)\n- lua: astral.each, checked gateway events, faster watching (#2406)\n\n### Fixed\n\n- studio: build the phone for the browser again (#2409)\n- service: ten fixes to the servers, rooms, the bot and search (#2404)\n\n### Faster\n\n- studio: a new engine in seconds, smaller downloads and rules for the bug finder (#2410)\n- lua: take the addon lock less often and for shorter (#2405)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.97.0/astral-0.97.0-slim.ipa",
+          "size": 84417261
+        },
         {
           "version": "0.96.3",
           "date": "2027-01-01T08:35:31Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.94.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: find old information on the screen (#2364)\n- studio: show where a word on the phone came from (#2362)\n\n### Fixed\n\n- pluto-vm: keep the marks of private text that a replacement hands back (#2365)\n- ios: restyle the icons that only Phoenix's own bundle has (#2361)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.0/astral-0.94.0-slim.ipa",
           "size": 84303901
-        },
-        {
-          "version": "0.93.0",
-          "date": "2026-12-31T15:59:15Z",
-          "localizedDescription": "astral 0.93.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- icons: restyle Discord's icons with a recipe (#2353)\n- studio: look for bugs quietly while you think (#2359)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.93.0/astral-0.93.0-slim.ipa",
-          "size": 84309473
         }
       ]
     },
@@ -737,12 +737,19 @@
       "localizedDescription": "An iOS port of iLoader, but fully on-device on iOS 27\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/frizzlem-sideinstaller.png",
       "tintColor": "#007AFF",
-      "version": "2.7.4",
-      "versionDate": "2026-12-29T17:56:23Z",
-      "versionDescription": "## v2.7.4: Very large sources no longer hang Sources\n\n### Fixed\n- **A very large source no longer hangs Sources** (#280). With a source of some 11,000 apps the page built a row for every app at once and decoded every icon at full size, so iOS closed SideInstaller a few seconds after the page was opened, every time, and the source could not be removed. The list now builds only the rows on screen, icons are decoded at the size they are drawn, off the main thread, and the list of apps is sorted once per change, not on every redraw.",
-      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
-      "size": 14075619,
+      "version": "2.7.5",
+      "versionDate": "2027-01-01T11:43:39Z",
+      "versionDescription": "## v2.7.5: Sign-in gets past Apple's error -20970\n\n### Fixed\n- **Sign-in gets past Apple's error -20970**, \"Your account information was entered incorrectly\". Since 1 January 2027 Apple refuses the serial number SideInstaller 2.7.3 and 2.7.4 signed in with, whatever the address, so your account and your password are fine. SideInstaller now uses another one, as iLoader 2.4.9 does. Apple may ask for a verification code again.\n- **SideStore gets the new number too.** Installing it again with SideInstaller replaces the old one, also in a SideStore you've already opened.\n- With the old number typed by hand in Settings › Anisette Server › Client config, the error now points there.\n\n### Updating from 2.7.2, 2.7.3 or 2.7.4\nThese versions can't sign in to sign their own update until you change the number by hand: open Settings › Anisette Server › Client config, enter `C02000010000` as the serial number, save, and sign in again. Or install 2.7.5 from [sideinstaller.net](https://sideinstaller.net",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
+      "size": 14078940,
       "versions": [
+        {
+          "version": "2.7.5",
+          "date": "2027-01-01T11:43:39Z",
+          "localizedDescription": "## v2.7.5: Sign-in gets past Apple's error -20970\n\n### Fixed\n- **Sign-in gets past Apple's error -20970**, \"Your account information was entered incorrectly\". Since 1 January 2027 Apple refuses the serial number SideInstaller 2.7.3 and 2.7.4 signed in with, whatever the address, so your account and your password are fine. SideInstaller now uses another one, as iLoader 2.4.9 does. Apple may ask for a verification code again.\n- **SideStore gets the new number too.** Installing it again with SideInstaller replaces the old one, also in a SideStore you've already opened.\n- With the old number typed by hand in Settings › Anisette Server › Client config, the error now points there.\n\n### Updating from 2.7.2, 2.7.3 or 2.7.4\nThese versions can't sign in to sign their own update until you change the number by hand: open Settings › Anisette Server › Client config, enter `C02000010000` as the serial number, save, and sign in again. Or install 2.7.5 from [sideinstaller.net](https://sideinstaller.net",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
+          "size": 14078940
+        },
         {
           "version": "2.7.4",
           "date": "2026-12-29T17:56:23Z",
@@ -805,13 +812,6 @@
           "localizedDescription": "## v2.4.1 fixes\n\n- Signing in works with an Apple ID typed with a capital letter (Name@icloud.com used to fail as a wrong password).\n- Every custom IPA is kept, one per app, so My apps and Shortcuts can refresh all your custom apps, not only the last one imported (#192, #194). Settings › Downloaded IPAs lists them.\n- SideInstaller shows in My apps after it installs itself (#194).\n- Apps that carry an Apple Watch app install without deleting its folder by hand, and so do IPAs zipped on a Mac (`._` files).\n- The Device IP set under Settings › Advanced is kept between launches, for example a reflector's over Tailscale (#198).\n\n## siboot 2.1.0\n\n- `siboot refresh` refreshes the apps siboot installed, so a Shortcut can keep them going ([how](https://github.com/FrizzleM/siboot/tree/main/ashell#refreshing-from-shortcuts)).\n- Pairing recovers after the Picture in Picture was closed, and the pairing popup lists what to check when \"Pair with siboot\" doesn't show.\n- Apps that carry an Apple Watch ",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
           "size": 11996821
-        },
-        {
-          "version": "2.4.0",
-          "date": "2026-11-30T22:11:26Z",
-          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
-          "size": 11989802
         }
       ]
     },
