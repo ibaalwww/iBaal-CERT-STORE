@@ -7276,12 +7276,19 @@
       "localizedDescription": "iCube • Dolphin for iOS, iPadOS and tvOS. Nightly builds, previous IPAs and AltStore / SideStore sources ↓\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1931",
-      "versionDate": "2027-01-01T02:27:02Z",
+      "version": "alpha-1933",
+      "versionDate": "2027-01-01T03:01:47Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1931/Non-Jailbroken.ipa",
-      "size": 146253859,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
+      "size": 146255146,
       "versions": [
+        {
+          "version": "alpha-1933",
+          "date": "2027-01-01T03:01:47Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
+          "size": 146255146
+        },
         {
           "version": "alpha-1931",
           "date": "2027-01-01T02:27:02Z",
@@ -7344,13 +7351,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1903/Non-Jailbroken.ipa",
           "size": 146181035
-        },
-        {
-          "version": "alpha-1869",
-          "date": "2026-12-31T08:46:33Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1869/Non-Jailbroken.ipa",
-          "size": 146133083
         }
       ]
     },
@@ -9218,12 +9218,19 @@
       "localizedDescription": "Neroli by JMillz269\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "c523694167b0010464f457798181a20552f8961d",
-      "versionDate": "2026-12-26T07:20:54Z",
+      "version": "d776ba6a48949e6fc7bd5485080219aaff350aad",
+      "versionDate": "2027-01-01T02:48:40Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c523694167b0010464f457798181a20552f8961d-dbcaaa86d4e0.ipa",
-      "size": 12567642,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d776ba6a48949e6fc7bd5485080219aaff350aad-b512969a4790.ipa",
+      "size": 12693794,
       "versions": [
+        {
+          "version": "d776ba6a48949e6fc7bd5485080219aaff350aad",
+          "date": "2027-01-01T02:48:40Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d776ba6a48949e6fc7bd5485080219aaff350aad-b512969a4790.ipa",
+          "size": 12693794
+        },
         {
           "version": "c523694167b0010464f457798181a20552f8961d",
           "date": "2026-12-26T07:20:54Z",
@@ -9286,13 +9293,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-fd8d9cd27a3a34758b8be45f4fd69f72e920ccb5-f83b470fdca8.ipa",
           "size": 12544814
-        },
-        {
-          "version": "9e8498c112f5222759dca0fa16be800d635d0ba1",
-          "date": "2026-12-19T22:57:40Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-9e8498c112f5222759dca0fa16be800d635d0ba1-7b5291012dab.ipa",
-          "size": 12545693
         }
       ]
     },
@@ -13832,12 +13832,19 @@
       "localizedDescription": "使用 SwiftUI 构建的 Hanime1 客户端，面向 iOS、iPadOS 与 macOS。\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://sideload.celia.sh/assets/apps/hana.png",
       "tintColor": "#007AFF",
-      "version": "1.1.1",
-      "versionDate": "2026-12-31T09:40:01Z",
+      "version": "1.2.0",
+      "versionDate": "2026-12-31T19:15:54Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
-      "size": 5196659,
+      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
+      "size": 8292933,
       "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-31T19:15:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
+          "size": 8292933
+        },
         {
           "version": "1.1.1",
           "date": "2026-12-31T09:40:01Z",
