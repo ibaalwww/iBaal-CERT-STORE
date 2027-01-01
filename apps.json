@@ -13945,12 +13945,19 @@
       "localizedDescription": "使用 SwiftUI 构建的 Hanime1 客户端，面向 iOS、iPadOS 与 macOS。\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://sideload.celia.sh/assets/apps/hana.png",
       "tintColor": "#007AFF",
-      "version": "1.2.0",
-      "versionDate": "2026-12-31T19:15:54Z",
+      "version": "1.2.1",
+      "versionDate": "2027-01-01T10:56:20Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
-      "size": 8292933,
+      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.1/Hana-iOS-1.2.1-93-unsigned.ipa",
+      "size": 8292014,
       "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2027-01-01T10:56:20Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.1/Hana-iOS-1.2.1-93-unsigned.ipa",
+          "size": 8292014
+        },
         {
           "version": "1.2.0",
           "date": "2026-12-31T19:15:54Z",
@@ -27378,25 +27385,25 @@
       ]
     },
     {
-      "name": "iOS ONLY!! OpenTubeX (0.38.5)",
+      "name": "iOS ONLY!! OpenTubeX (0.39.2)",
       "bundleIdentifier": "org.opentubex.app",
       "developerName": "TubeVault",
       "subtitle": "Mod by OpenTubeX Team.",
       "localizedDescription": "OpenTubeX is an open-source, highly customizable, privacy-focused YouTube client. Builds for iOS and iPadOS 17.4 and later are experimental. OpenTubeX plays YouTube videos without ads, and you don't need a Google account. Subscriptions, playlists and history stay on your device unless you turn on sync.\nRead more about it at https://github.com/OpenTubeX/OpenTubeX and https://opentubex.org/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://repo.ballermc.com/tubevault/OpenTubeX-logo.png",
       "tintColor": "#848ef9",
-      "version": "0.38.5",
-      "versionDate": "2026-12-05T00:00:00Z",
-      "versionDescription": "This uses version 0.38.5 of OpenTubeX.",
-      "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.38.5-ios.ipa",
-      "size": 57408582,
+      "version": "0.39.2",
+      "versionDate": "2027-01-02T00:00:00Z",
+      "versionDescription": "This uses version 0.39.2 of OpenTubeX.",
+      "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.39.2-ios.ipa",
+      "size": 59508602,
       "versions": [
         {
-          "version": "0.38.5",
-          "date": "2026-12-05T00:00:00Z",
-          "localizedDescription": "This uses version 0.38.5 of OpenTubeX.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.38.5-ios.ipa",
-          "size": 57408582
+          "version": "0.39.2",
+          "date": "2027-01-02T00:00:00Z",
+          "localizedDescription": "This uses version 0.39.2 of OpenTubeX.",
+          "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.39.2-ios.ipa",
+          "size": 59508602
         }
       ]
     }
