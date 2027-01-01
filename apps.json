@@ -7160,12 +7160,19 @@
       "localizedDescription": "a random injection tool for sb and apps\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "2.5.0",
-      "versionDate": "2027-01-01T08:31:02Z",
+      "version": "2.6.0",
+      "versionDate": "2027-01-01T09:00:08Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa",
-      "size": 4084382,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+      "size": 4102203,
       "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2027-01-01T09:00:08Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "size": 4102203
+        },
         {
           "version": "2.5.0",
           "date": "2027-01-01T08:31:02Z",
@@ -7228,13 +7235,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.2/jinsb.ipa",
           "size": 3830075
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-31T10:31:55Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.1/jinsb.ipa",
-          "size": 3823799
         }
       ]
     },
