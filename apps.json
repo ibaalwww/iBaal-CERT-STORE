@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.95.1",
-      "versionDate": "2027-01-01T02:46:53Z",
-      "versionDescription": "astral 0.95.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- addons: keep Declutter from running out of memory on long answers (#2390)\n- studio: name the answered call when two phones differ (#2386)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.1/astral-0.95.1-slim.ipa",
-      "size": 84318264,
+      "version": "0.96.0",
+      "versionDate": "2027-01-01T04:12:05Z",
+      "versionDescription": "astral 0.96.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: add Pin DMs (#2327)\n- plugins: add Tap Tap (#2326)\n- plugins: add Picture Links (#2325)\n- core: let addons order the rows of Discord's lists (#2322)\n- core: let addons reply to and edit messages, and send events on iOS (#2320)\n- core: let addons follow a held node as it is dragged (#2323)\n- core: let menu rows follow one of Discord's rows (#2324)\n- core: let the input of an addon's sheet start with text (#2321)\n\n### Fixed\n\n- core: reach rows that Discord drew before the addon started (#2394)\n- core: open sheets from menu rows and finish loading swapped pictures on Android (#2392)\n- core: know which direct message is open or held (#2318)\n- core: keep an element's patches by path when it is also patched by id (#2319)\n- ios: deliver a press from astral.ui.press to Discord once (#2391)\n\n3 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.0/astral-0.96.0-slim.ipa",
+      "size": 84358005,
       "versions": [
+        {
+          "version": "0.96.0",
+          "date": "2027-01-01T04:12:05Z",
+          "localizedDescription": "astral 0.96.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: add Pin DMs (#2327)\n- plugins: add Tap Tap (#2326)\n- plugins: add Picture Links (#2325)\n- core: let addons order the rows of Discord's lists (#2322)\n- core: let addons reply to and edit messages, and send events on iOS (#2320)\n- core: let addons follow a held node as it is dragged (#2323)\n- core: let menu rows follow one of Discord's rows (#2324)\n- core: let the input of an addon's sheet start with text (#2321)\n\n### Fixed\n\n- core: reach rows that Discord drew before the addon started (#2394)\n- core: open sheets from menu rows and finish loading swapped pictures on Android (#2392)\n- core: know which direct message is open or held (#2318)\n- core: keep an element's patches by path when it is also patched by id (#2319)\n- ios: deliver a press from astral.ui.press to Discord once (#2391)\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.96.0/astral-0.96.0-slim.ipa",
+          "size": 84358005
+        },
         {
           "version": "0.95.1",
           "date": "2027-01-01T02:46:53Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.90.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- core: let settings have exceptions by place, time and phone state (#2310)\n- sdk: tell addons which messages are on screen (#2317)\n- sdk: follow relationships, servers and private channels as live rows (#2312)\n- studio: find lost text and dead buttons behind an addon's settings (#2313)\n- studio: load messages, profiles, pins and search results as they are opened (#2288)\n- studio: move the matrix's phones together and name where an addon differs (#2286)\n- sdk: let addons use Discord's buttons, menus and forms in chat (#2301)\n- studio: find dead buttons, hidden settings, lost drafts and floods (#2295)\n- sdk: read message formatting with astral.text.markdown (#2299)\n\n### Fixed\n\n- tools: import a constant from where it is defined now (#2315)\n- tools: show a new thread on the message it started from (#2290)\n- core: hide logins in recorded host calls (#2311)\n\n### Faster\n\n- tools: keep astral's texts and API des",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.90.0/astral-0.90.0-slim.ipa",
           "size": 84098920
-        },
-        {
-          "version": "0.89.0",
-          "date": "2026-12-31T07:43:51Z",
-          "localizedDescription": "astral 0.89.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: let Cloudflare serve the website without a server (#2298)\n- studio: run an addon's phone tests on the phone, line by line (#2285)\n- core: let a held request go on without keeping a thread (#2282)\n- tools: give links in simulated chats a preview card (#2281)\n\n### Fixed\n\n- core: open settings links on slow phones (#2293)\n\n### Faster\n\n- tools: swap a phone's library without compiling the tool again (#2279)\n- ci: start builds from the target folder main saved (#2289)\n\n3 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.89.0/astral-0.89.0-slim.ipa",
-          "size": 84023870
         }
       ]
     },
@@ -3176,13 +3176,6 @@
           "localizedDescription": "1: fixed an issue where web pages might fail to load in Lockdown Mode\r\n\r\n2: add DarkSword kernel exploit to support for iOS 15.8.7 (A9-A10) and iOS 16.7 - 16.7.15 (arm64)\r\n\r\n3: Installation via non-TrollStore methods (signed IPA file) is now supported\r\n\r\n4: fix an issue where `frida -f` might not work correctly on iOS 15.\r\n\r\n5: update built-in sileo and roothide manager packages\r\n\r\n6: other optimizations and improvements\r\n\r\n7: hide more jailbreak traces",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/22/Dopamine.ipa",
           "size": 54798530
-        },
-        {
-          "version": "21",
-          "date": "2026-02-03T10:43:01Z",
-          "localizedDescription": "fix bugs and hide more jailbreak traces",
-          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/21/Dopamine.tipa",
-          "size": 54409665
         }
       ]
     },
