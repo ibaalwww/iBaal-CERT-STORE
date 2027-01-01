@@ -449,12 +449,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.99.0",
-      "versionDate": "2027-01-01T19:53:44Z",
-      "versionDescription": "astral 0.99.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: start and lint every addon type from the command line (#2424)\n- web: security headers, a sitemap and security.txt (#2423)\n\n### Fixed\n\n- ci: only warn in the nightly while the servers have no GitHub key (#2426)\n- plugins: keep Message Latency running when a message is not stored (#2421)\n\n2 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.99.0/astral-0.99.0-slim.ipa",
-      "size": 84483105,
+      "version": "0.100.0",
+      "versionDate": "2027-01-01T20:38:12Z",
+      "versionDescription": "astral 0.100.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: warn before a Cloudflare limit is reached (#2427)\n\n### Fixed\n\n- core: count only recent addon errors and split the notification log by account (#2422)\n\n4 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.100.0/astral-0.100.0-slim.ipa",
+      "size": 84460403,
       "versions": [
+        {
+          "version": "0.100.0",
+          "date": "2027-01-01T20:38:12Z",
+          "localizedDescription": "astral 0.100.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- tools: warn before a Cloudflare limit is reached (#2427)\n\n### Fixed\n\n- core: count only recent addon errors and split the notification log by account (#2422)\n\n4 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.100.0/astral-0.100.0-slim.ipa",
+          "size": 84460403
+        },
         {
           "version": "0.99.0",
           "date": "2027-01-01T19:53:44Z",
@@ -517,13 +524,6 @@
           "localizedDescription": "astral 0.95.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: show what an addon does (#2383)\n\n### Fixed\n\n- see every shader that flashes, keep old addon data, stop late bans (#2385)\n- studio: play what an addon does in the open channel (#2384)\n\n1 internal change (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.95.0/astral-0.95.0-slim.ipa",
           "size": 84314962
-        },
-        {
-          "version": "0.94.2",
-          "date": "2026-12-31T22:23:26Z",
-          "localizedDescription": "astral 0.94.2 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- core: count the server Discord opens in among the others (#2381)\n\n### Faster\n\n- core: search messages for an emoji in the background (#2382)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.94.2/astral-0.94.2-slim.ipa",
-          "size": 84317590
         }
       ]
     },
@@ -7080,6 +7080,262 @@
           "localizedDescription": "### 新增\n- 首页新增「真人剧」频道，发现页可左右滑动切换短剧、漫剧和 AI 剧。\n- 片单新增「概览」和「追更」，可查看连载更新、批量取消追更，并自定义四个频道的顺序。\n- 「我的」新增观看统计，可查看每日观看时长、连续观看天数和近 16 周热力图。\n- 播放器支持 0.5× 至 3× 无级调速，可按 0.01× 微调，并提供三种倍速面板。\n- 播放时可切换「原始比例」和「等比铺满」，下次播放沿用上次选择。\n- 支持境外手机号验证码登录，可直接粘贴带国际区号的号码。\n\n### 优化\n- 沉浸暗场首页可按观看进度续播，开启自动连播后可接着看下一集。推荐预加载可单独关闭。\n- 优化首页竖屏试看画幅。横屏时评论从右侧展开，按住亮度或音量按钮上下滑动即可调节。\n- 改进云端收藏和取消收藏，支持在预约榜直接预约或取消预约真人剧，也可从新剧日历、剧集详情和「我的预约」取消预约。\n- 提升深色模式下搜索框、上新日历和热门榜单的文字辨识度。\n\n### 修复\n- 修复部分分集因播放信息为空而无法开始播放的问题。\n- 修复部分剧集在首页试看和正片播放时声音偏小的问题。\n- 修复返回首页后试看进度丢失、顶部频道偶尔无法点击的问题。",
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
           "size": 4545893
+        }
+      ]
+    },
+    {
+      "name": "Firebird Emu",
+      "bundleIdentifier": "com.adriweb.firebird-emu",
+      "developerName": "nspire-emus",
+      "subtitle": "Third-party multi-platform emulator of the ARM-based TI-Nspire calculators.",
+      "localizedDescription": "Third-party multi-platform emulator of the ARM-based TI-Nspire calculators.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.adriweb.firebird-emu-54166448ccd9.png",
+      "tintColor": "#007AFF",
+      "version": "1.5",
+      "versionDate": "2023-01-07T16:36:46Z",
+      "versionDescription": "# New year, new version: Firebird 1.6 **New features:** * New dialog for creating Flash images, which is also available in the Mobile UI! (#262) * Running as 64bit application on Windows is supported now (#234) * Polish translation is available now (#207) * CX II (/-T/CAS) calculators can now be emulated (#165)! However, with the current dumping programs you will not get a complete bootrom and booting the OS will fail. **Improvements:** * Multiple files can be sent in the Mobile UI and by dropping them into the main window on desktop (#279) Reimplemented emulation speed control: Now it's more accurate, especially on Windows * GitHub actions now performs automated builds for Android (armeabi-v7a and arm64-v8a in one APK), macOS and Windows (32bit and 64bit) on releases and pull requests (#283, #284, #285) * The \"installer\" for OS 4.5.3.14 (and later?) works now. It requires [fastboot RAM](https://hackspire.org/index.php?title=Memory-mapped_I/O_ports_on_CX#90030000_-_Fastboot_RAM) to persist state across reboots, which is now implemented. * More accurate emulation of the On button: It's now possible to enter Press-To-Test mode (#271) * Faster saving and loading of snapshots (#231) * More reliable USB file transfers * The debugger console now includes entered commands in the log * Support for PIE (position-independent executables) on x86_64. Previously, care needed to be taken that PIE was disabled, otherwise it would crash on start. (#211) * Building the JIT is disabled automatically if the platform does not support it (#197) * Firebird builds on FreeBSD now (#228, #248) **Bugfixes:** * File access on Android got fixed (#202 and its various duplicates) * Fix placement of keypad buttons in the touchpad area (#41) * Various fixes for the Mobile UI layout (#201) * The kit configuration page in the Mobile UI no longer causes the keyboard to pop up by default (#257) * Connecting with GDB on windows works now (#259, #260) * Some shades of grey were not displayed properly when emulating pre-CX models (#270) * Fix crash on AArch64/arm64 when executing certain instructions * The keypad reacts to touch events in the desktop version as well now (#292, #293) * Some places were no longer translated correctly after the introduction of language switching in 1.5 * Keys could get stuck on focus changes. Now they're all released when the keypad loses focus (#287) * The Ctrl key now changes color when pressed * Emulation speed no longer remains unlimited after a failed file transfer _Repo for Arch, Debian, Fedora, Ubuntu and openSUSE: [via OBS](https://software.opensuse.org/download.html?project=home%3AVogtinator%3Afirebird-emu&package=firebird-emu&locale=en)._ There is work in progress to implement and improve support for running in the browser on Qt for WebAssembly (#294). A preview is available on https://nspire-emus.github.io/firebird/wasm/ NOTE: BundleIdentifier changed in this version and automatic updates have been disabled until manual install occurs.",
+      "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+      "size": 9953289,
+      "versions": [
+        {
+          "version": "1.5",
+          "date": "2023-01-07T16:36:46Z",
+          "localizedDescription": "# New year, new version: Firebird 1.6 **New features:** * New dialog for creating Flash images, which is also available in the Mobile UI! (#262) * Running as 64bit application on Windows is supported now (#234) * Polish translation is available now (#207) * CX II (/-T/CAS) calculators can now be emulated (#165)! However, with the current dumping programs you will not get a complete bootrom and booting the OS will fail. **Improvements:** * Multiple files can be sent in the Mobile UI and by dropping them into the main window on desktop (#279) Reimplemented emulation speed control: Now it's more accurate, especially on Windows * GitHub actions now performs automated builds for Android (armeabi-v7a and arm64-v8a in one APK), macOS and Windows (32bit and 64bit) on releases and pull requests (#283, #284, #285) * The \"installer\" for OS 4.5.3.14 (and later?) works now. It requires [fastboot RAM](https://hackspire.org/index.php?title=Memory-mapped_I/O_ports_on_CX#90030000_-_Fastboot_RAM) to persist state across reboots, which is now implemented. * More accurate emulation of the On button: It's now possible to enter Press-To-Test mode (#271) * Faster saving and loading of snapshots (#231) * More reliable USB file transfers * The debugger console now includes entered commands in the log * Support for PIE (position-independent executables) on x86_64. Previously, care needed to be taken that PIE was disabled, otherwise it would crash on start. (#211) * Building the JIT is disabled automatically if the platform does not support it (#197) * Firebird builds on FreeBSD now (#228, #248) **Bugfixes:** * File access on Android got fixed (#202 and its various duplicates) * Fix placement of keypad buttons in the touchpad area (#41) * Various fixes for the Mobile UI layout (#201) * The kit configuration page in the Mobile UI no longer causes the keyboard to pop up by default (#257) * Connecting with GDB on windows works now (#259, #260) * Some shades of grey were not displayed properly when emulating pre-CX models (#270) * Fix crash on AArch64/arm64 when executing certain instructions * The keypad reacts to touch events in the desktop version as well now (#292, #293) * Some places were no longer translated correctly after the introduction of language switching in 1.5 * Keys could get stuck on focus changes. Now they're all released when the keypad loses focus (#287) * The Ctrl key now changes color when pressed * Emulation speed no longer remains unlimited after a failed file transfer _Repo for Arch, Debian, Fedora, Ubuntu and openSUSE: [via OBS](https://software.opensuse.org/download.html?project=home%3AVogtinator%3Afirebird-emu&package=firebird-emu&locale=en)._ There is work in progress to implement and improve support for running in the browser on Qt for WebAssembly (#294). A preview is available on https://nspire-emus.github.io/firebird/wasm/ NOTE: BundleIdentifier changed in this version and automatic updates have been disabled until manual install occurs.",
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+          "size": 9953289
+        }
+      ]
+    },
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "developerName": "VCMI Team",
+      "subtitle": "VCMI is a open source cross-platform HoMM3 engine written from scratch. You need data copied from original game to play. Follow instructions from https://wiki.vcmi.eu/Installation_on_iOS",
+      "localizedDescription": "VCMI is a open source cross-platform HoMM3 engine written from scratch. You need data copied from original game to play. Follow instructions from https://wiki.vcmi.eu/Installation_on_iOS\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/eu.vcmi.vcmiclient-fa07a827210a.png",
+      "tintColor": "#007AFF",
+      "version": "1.6.7",
+      "versionDate": "2025-02-28T12:00:00+04:00",
+      "versionDescription": "Stability improvements and fixes for issues found in 1.6 release",
+      "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.6.7/VCMI-iOS.ipa",
+      "size": 20863158,
+      "versions": [
+        {
+          "version": "1.6.7",
+          "date": "2025-02-28T12:00:00+04:00",
+          "localizedDescription": "Stability improvements and fixes for issues found in 1.6 release",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.6.7/VCMI-iOS.ipa",
+          "size": 20863158
+        },
+        {
+          "version": "1.3.2",
+          "date": "2023-09-15T08:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.3.2/VCMI-1.3.2-iOS.ipa",
+          "size": 27910340
+        },
+        {
+          "version": "1.3.1",
+          "date": "2023-08-18T08:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.3.1/VCMI-1.3.1-iOS.ipa",
+          "size": 27943336
+        },
+        {
+          "version": "1.2.1",
+          "date": "2023-04-28T08:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.2.1/VCMI-1.2.1-iOS.ipa",
+          "size": 26347869
+        },
+        {
+          "version": "1.2.0",
+          "date": "2023-04-14T08:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.2.0/VCMI-1.2.0-iOS.ipa",
+          "size": 26346303
+        }
+      ]
+    },
+    {
+      "name": "Play!",
+      "bundleIdentifier": "com.virtualapplications.play",
+      "developerName": "Jean-Philip Desjardins",
+      "subtitle": "Play! is a portable PlayStation2 emulator. The focus of the project is on making PlayStation2 emulation easy and accessible. Just pop in your favorite game's disc and have fun! • No BIOS required. Play! is an high-level emulator. • Easy configuration. No custom settings to fix specific games. • Available on many platforms, making sure the experience is the same quality everywhere.",
+      "localizedDescription": "Play! is a portable PlayStation2 emulator. The focus of the project is on making PlayStation2 emulation easy and accessible. Just pop in your favorite game's disc and have fun! • No BIOS required. Play! is an high-level emulator. • Easy configuration. No custom settings to fix specific games. • Available on many platforms, making sure the experience is the same quality everywhere.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.virtualapplications.play-6194b764a2bc.png",
+      "tintColor": "#007AFF",
+      "version": "0.58-8-g70a126e3",
+      "versionDate": "2023-01-10",
+      "versionDescription": "Update submodules. [70a126e3]",
+      "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/70a126e3/Play.ipa",
+      "size": 13389192,
+      "versions": [
+        {
+          "version": "0.58-8-g70a126e3",
+          "date": "2023-01-10",
+          "localizedDescription": "Update submodules. [70a126e3]",
+          "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/70a126e3/Play.ipa",
+          "size": 13389192
+        },
+        {
+          "version": "0.58-7-gdf46379d",
+          "date": "2023-01-03T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/df46379d/Play.ipa",
+          "size": 33200000
+        },
+        {
+          "version": "0.57-22-g1126c39c",
+          "date": "2022-10-17T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/1126c39c/Play.ipa",
+          "size": 13371703
+        },
+        {
+          "version": "0.5",
+          "date": "2022-03-07T00:00:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Play.ipa",
+          "size": 12346902
+        }
+      ]
+    },
+    {
+      "name": "Rewound",
+      "bundleIdentifier": "com.louisanslow.record",
+      "developerName": "Louis Anslow",
+      "subtitle": "Rewound uses your Apple Music library and displays it in the nostalgic style of an old spin-wheel iPod.",
+      "localizedDescription": "Rewound uses your Apple Music library and displays it in the nostalgic style of an old spin-wheel iPod.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.louisanslow.record-6fe3f0e30e23.png",
+      "tintColor": "#007AFF",
+      "version": "2019.7",
+      "versionDate": "2019-12-09",
+      "versionDescription": "Small fixes.",
+      "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Rewound.ipa",
+      "size": 5589504,
+      "versions": [
+        {
+          "version": "2019.7",
+          "date": "2019-12-09",
+          "localizedDescription": "Small fixes.",
+          "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Rewound.ipa",
+          "size": 5589504
+        }
+      ]
+    },
+    {
+      "name": "XPatcher",
+      "bundleIdentifier": "com.wh0ba.xpatcher",
+      "developerName": "Wh0ba",
+      "subtitle": "XPatcher is a GUI front-end for flips, libppf, xdelta, and libRUP patching libraries. This app allows you to apply patches to files on your iOS devices, mostly used to apply rom hacks to video game roms with a simple to use interface to make it as user-friendly as possible.",
+      "localizedDescription": "XPatcher is a GUI front-end for flips, libppf, xdelta, and libRUP patching libraries. This app allows you to apply patches to files on your iOS devices, mostly used to apply rom hacks to video game roms with a simple to use interface to make it as user-friendly as possible.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.wh0ba.xpatcher-0f2bf920c676.png",
+      "tintColor": "#007AFF",
+      "version": "2.2",
+      "versionDate": "2022-01-07T10:15:55Z",
+      "versionDescription": "# File hashes when selecting files ### XPatcher 2.2 ### A small updated with a little feature Now when you select a file in the Documents tab, it will show SHA1, MD5, and CRC32 hashes of the selected file. closing #5 other changes might be adding .vcdiff to the recognized patch formats (XDelta) but so far it seems kinda broken as stated in #6 . **Full Changelog**: https://github.com/Wh0ba/XPatcher/compare/2.0...v2.2",
+      "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
+      "size": 357189,
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2022-01-07T10:15:55Z",
+          "localizedDescription": "# File hashes when selecting files ### XPatcher 2.2 ### A small updated with a little feature Now when you select a file in the Documents tab, it will show SHA1, MD5, and CRC32 hashes of the selected file. closing #5 other changes might be adding .vcdiff to the recognized patch formats (XDelta) but so far it seems kinda broken as stated in #6 . **Full Changelog**: https://github.com/Wh0ba/XPatcher/compare/2.0...v2.2",
+          "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
+          "size": 357189
+        }
+      ]
+    },
+    {
+      "name": "Countdown",
+      "bundleIdentifier": "com.neo.countdown",
+      "developerName": "neoarz",
+      "subtitle": "This app is purely for entertainment purposes and is not intended to predict or influence real-life events. Any countdown generated by the app is entirely fictional and should not be taken seriously. I am not affiliated with the creators of the movie Countdown and is not responsible for any emotional, psychological, or other effects caused by the use of this app. By using this app, you agree to do so at your own discretion and risk.",
+      "localizedDescription": "This app is purely for entertainment purposes and is not intended to predict or influence real-life events. Any countdown generated by the app is entirely fictional and should not be taken seriously. I am not affiliated with the creators of the movie Countdown and is not responsible for any emotional, psychological, or other effects caused by the use of this app. By using this app, you agree to do so at your own discretion and risk.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.neo.countdown-e40de990dbfe.png",
+      "tintColor": "#007AFF",
+      "version": "1.6",
+      "versionDate": "2025-02-22T21:37:29-05:00",
+      "versionDescription": "Added new animation!",
+      "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.6/Countdown.ipa",
+      "size": 715711,
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2025-02-22T21:37:29-05:00",
+          "localizedDescription": "Added new animation!",
+          "downloadURL": "https://github.com/neoarz/Countdown-App/releases/download/1.6/Countdown.ipa",
+          "size": 715711
+        }
+      ]
+    },
+    {
+      "name": "iNDS",
+      "bundleIdentifier": "net.nerd.iNDS",
+      "developerName": "iNDS Team",
+      "subtitle": "iNDS is a derivation of the previous Nintendo DS emulator apps for iOS: nds4ios and Nitrogen. The iNDS Team release of iNDS is a fork of the original iNDS emulator by William Cobb. The iNDS Team aims to create a version that is driven by support from the community, adding trusted contributors to the team over time so that pull requests and issues do not sit untouched. Currently, emulation is powered by the DeSmuME threaded ARM interpreter and runs at nearly full speed on the iPhone 5 and above. Due to the need to mmap the entire ROM into memory, older devices with only 256MB of RAM are not supported. These devices include the iPod Touch 4, iPad 1, iPhone 3GS, and anything below those devices.",
+      "localizedDescription": "iNDS is a derivation of the previous Nintendo DS emulator apps for iOS: nds4ios and Nitrogen. The iNDS Team release of iNDS is a fork of the original iNDS emulator by William Cobb. The iNDS Team aims to create a version that is driven by support from the community, adding trusted contributors to the team over time so that pull requests and issues do not sit untouched. Currently, emulation is powered by the DeSmuME threaded ARM interpreter and runs at nearly full speed on the iPhone 5 and above. Due to the need to mmap the entire ROM into memory, older devices with only 256MB of RAM are not supported. These devices include the iPod Touch 4, iPad 1, iPhone 3GS, and anything below those devices.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/net.nerd.iNDS-795253059e78.png",
+      "tintColor": "#007AFF",
+      "version": "1.10.8",
+      "versionDate": "2021-03-01T22:39:20Z",
+      "versionDescription": "Version 1.10.8 fixes the cover art system, thus closing #190. ~~There also appears to be an issue with the previous Cydia release being corrupted, so hopefully, that is fixed in this version.~~ **Full Changelog** - Fixed cover art system (#203). Thanks, @unlmtd. - Fixed compilation errors (#191). Thanks, @jdkula.",
+      "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
+      "size": 8553596,
+      "versions": [
+        {
+          "version": "1.10.8",
+          "date": "2021-03-01T22:39:20Z",
+          "localizedDescription": "Version 1.10.8 fixes the cover art system, thus closing #190. ~~There also appears to be an issue with the previous Cydia release being corrupted, so hopefully, that is fixed in this version.~~ **Full Changelog** - Fixed cover art system (#203). Thanks, @unlmtd. - Fixed compilation errors (#191). Thanks, @jdkula.",
+          "downloadURL": "https://github.com/iNDS-Team/iNDS/releases/download/v1.10.8/iNDS.ipa",
+          "size": 8553596
+        }
+      ]
+    },
+    {
+      "name": "Appwright",
+      "bundleIdentifier": "studio.blackpaw.appwright",
+      "developerName": "Blackpaw Studio",
+      "subtitle": "Appwright builds SwiftUI apps on your iPhone. Write Swift in the editor, compile it on the device with the real Swift compiler, and run the result as its own app. An optional AI agent can write, build and fix the code for you; it uses your own API key (Anthropic, OpenAI, DeepSeek, OpenRouter or a server you run), and the key stays in the Keychain. On first run Appwright downloads Apple's iOS SDK from Apple with your Apple ID (about 309 MB), and apps you build are signed with a certificate you import from SideStore, AltStore or a .p12 file. Open source under AGPL-3.0: https://github.com/blackpaw-studio/appwright",
+      "localizedDescription": "Appwright builds SwiftUI apps on your iPhone. Write Swift in the editor, compile it on the device with the real Swift compiler, and run the result as its own app. An optional AI agent can write, build and fix the code for you; it uses your own API key (Anthropic, OpenAI, DeepSeek, OpenRouter or a server you run), and the key stays in the Keychain. On first run Appwright downloads Apple's iOS SDK from Apple with your Apple ID (about 309 MB), and apps you build are signed with a certificate you import from SideStore, AltStore or a .p12 file. Open source under AGPL-3.0: https://github.com/blackpaw-studio/appwright\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/studio.blackpaw.appwright-5e0e3c031d0b.png",
+      "tintColor": "#007AFF",
+      "version": "1.0",
+      "versionDate": "2026-12-21T01:59:42Z",
+      "versionDescription": "Every public iOS framework in the SDK index can now be imported, including AppIntents, StoreKit and Intents. Fixes CommonCrypto and CryptoKit imports.",
+      "downloadURL": "https://apps.blackpaw.studio/ipa/Appwright-1.0-59.ipa",
+      "size": 63934941,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-21T01:59:42Z",
+          "localizedDescription": "Every public iOS framework in the SDK index can now be imported, including AppIntents, StoreKit and Intents. Fixes CommonCrypto and CryptoKit imports.",
+          "downloadURL": "https://apps.blackpaw.studio/ipa/Appwright-1.0-59.ipa",
+          "size": 63934941
+        }
+      ]
+    },
+    {
+      "name": "Prism",
+      "bundleIdentifier": "app.prism.mobile",
+      "developerName": "FortoGraphy",
+      "subtitle": "Prism downloads files, videos, music and torrents and keeps going when the connection drops. • Share a link to Prism from any app and the download starts • Prism Browser finds the files and videos on a page • Prism Tube plays and downloads videos • Prism Send moves files between your phone, tablet and computer Free and open source, without ads and without collecting data. This is a beta: please tell us what doesn't work on your device. Keep the app extensions when AltStore or SideStore asks, sharing to Prism needs them.",
+      "localizedDescription": "Prism downloads files, videos, music and torrents and keeps going when the connection drops. • Share a link to Prism from any app and the download starts • Prism Browser finds the files and videos on a page • Prism Tube plays and downloads videos • Prism Send moves files between your phone, tablet and computer Free and open source, without ads and without collecting data. This is a beta: please tell us what doesn't work on your device. Keep the app extensions when AltStore or SideStore asks, sharing to Prism needs them.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.prism.mobile-bc9048150ce8.png",
+      "tintColor": "#007AFF",
+      "version": "0.1.0",
+      "versionDate": "2027-01-01",
+      "versionDescription": "The first public beta of Prism for phones. Share a link to Prism from any app, download files, videos and torrents, browse with Prism Browser and Prism Tube, and send files between your devices with Prism Send. Please tell us how it works on your device, good or bad: Settings, About Prism, Report a problem.",
+      "downloadURL": "https://github.com/FortoGraphy/prism-download-manager/releases/download/mobile-v0.1.0-beta.1/Prism-0.1.0-beta.1.ipa",
+      "size": 44364018,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2027-01-01",
+          "localizedDescription": "The first public beta of Prism for phones. Share a link to Prism from any app, download files, videos and torrents, browse with Prism Browser and Prism Tube, and send files between your devices with Prism Send. Please tell us how it works on your device, good or bad: Settings, About Prism, Report a problem.",
+          "downloadURL": "https://github.com/FortoGraphy/prism-download-manager/releases/download/mobile-v0.1.0-beta.1/Prism-0.1.0-beta.1.ipa",
+          "size": 44364018
         }
       ]
     },
