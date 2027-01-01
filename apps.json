@@ -2725,12 +2725,19 @@
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/pxx917144686-app.png",
       "tintColor": "#007AFF",
-      "version": "3.3.9",
-      "versionDate": "2026-12-31T08:32:46Z",
-      "versionDescription": "```js\r\n\r\n1.修改：找了找 bug\r\n2.改进：Rust下载器，修改了lib.rs文件\r\n\r\n```",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-      "size": 69424428,
+      "version": "3.4.0",
+      "versionDate": "2027-01-01T07:40:02Z",
+      "versionDescription": "```js\r\n\r\n1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小\r\n\r\n```\r\n<img width=\"1320\" height=\"2357\" alt=\"image\" src=\"https://github.com/user-attachments/assets/dd96127c-cb58-496e-bdfb-c0967641f9d2\" />\r\n<img width=\"1320\" height=\"2720\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d8fa3f80-9802-4c34-badd-f5ab39c5ba93\" />\r\n<img width=\"1320\" height=\"2728\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cc4c2d5b-8bc7-4284-89d1-6120a6b54299\" />",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+      "size": 69461021,
       "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2027-01-01T07:40:02Z",
+          "localizedDescription": "```js\r\n\r\n1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小\r\n\r\n```\r\n<img width=\"1320\" height=\"2357\" alt=\"image\" src=\"https://github.com/user-attachments/assets/dd96127c-cb58-496e-bdfb-c0967641f9d2\" />\r\n<img width=\"1320\" height=\"2720\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d8fa3f80-9802-4c34-badd-f5ab39c5ba93\" />\r\n<img width=\"1320\" height=\"2728\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cc4c2d5b-8bc7-4284-89d1-6120a6b54299\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+          "size": 69461021
+        },
         {
           "version": "3.3.9",
           "date": "2026-12-31T08:32:46Z",
@@ -2793,13 +2800,6 @@
           "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
           "size": 70117452
-        },
-        {
-          "version": "3.3.0",
-          "date": "2026-12-22T09:21:21Z",
-          "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-          "size": 70074513
         }
       ]
     },
