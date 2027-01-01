@@ -654,15 +654,15 @@
       "version": "6.4.11-60000048",
       "versionDate": "2027-01-01T10:25:44Z",
       "versionDescription": "紫序 LilaShift 6.4.11 · 60000048\n\n- 首页排版回到 6.4.9 的紧凑单分区秩序（主要功能紧凑行、英雄卡与主要功能并排），6.4.10 的功能与改名全部保留：Apple 智能（国行强开）、伪装机型、权限总览、支持徽标都在。\n- 云备份修复：待核实记录在云端无对应版本时不再楔死，清记录后自动续传；「核对待核实记录」先向服务器核实，已在云端只完成核实、不清除不重复上传；自动备份失败的原因会留痕并在页面展示。\n- 节点名修复：结构化格式（vmess、sing-box、SIP008、Clash）导入的名称字段做百分号解码并回写入库配置，显示、导出与分享链接一致，不再出现 %20 字面与二次编码。\n- 应用签名新增出路：扩展与描述文件不匹配时可逐项确认后剥离不匹配的扩展、只签主程序（网络隧道扩展不可剥离）；剥离集会记入签名记录，续签自动复现。\n- 共享组口径收尾：归档源、持久化指纹与诊断面改走真实授予组路由，指纹旧数据一次性迁移（含源声明组套件的历史记录），诊断面不再误报组不可用。\n- 支持徽标做真聚合：首页 Apple 智能与一键解锁汇聚逐项资格判定，eSIM 徽标与写卡向导同款判定，资格判定补设备语言封顶，页面讲明「未验证不代表不可用」。\n- 跟进上游：壁纸包跳过 macOS 元数据文件夹并补写描述标记；个别诊断文案改中性表述。\n\n已知事项：本版尚未完成真机逐项验证。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.11-60000048/LilaShift_Full_6.4.11_60000048_resign.ipa",
-      "size": 43333429,
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.11-60000048/LilaShift_Aurora_6.4.11_60000048_resign.ipa",
+      "size": 33666027,
       "versions": [
         {
           "version": "6.4.11-60000048",
           "date": "2027-01-01T10:25:44Z",
           "localizedDescription": "紫序 LilaShift 6.4.11 · 60000048\n\n- 首页排版回到 6.4.9 的紧凑单分区秩序（主要功能紧凑行、英雄卡与主要功能并排），6.4.10 的功能与改名全部保留：Apple 智能（国行强开）、伪装机型、权限总览、支持徽标都在。\n- 云备份修复：待核实记录在云端无对应版本时不再楔死，清记录后自动续传；「核对待核实记录」先向服务器核实，已在云端只完成核实、不清除不重复上传；自动备份失败的原因会留痕并在页面展示。\n- 节点名修复：结构化格式（vmess、sing-box、SIP008、Clash）导入的名称字段做百分号解码并回写入库配置，显示、导出与分享链接一致，不再出现 %20 字面与二次编码。\n- 应用签名新增出路：扩展与描述文件不匹配时可逐项确认后剥离不匹配的扩展、只签主程序（网络隧道扩展不可剥离）；剥离集会记入签名记录，续签自动复现。\n- 共享组口径收尾：归档源、持久化指纹与诊断面改走真实授予组路由，指纹旧数据一次性迁移（含源声明组套件的历史记录），诊断面不再误报组不可用。\n- 支持徽标做真聚合：首页 Apple 智能与一键解锁汇聚逐项资格判定，eSIM 徽标与写卡向导同款判定，资格判定补设备语言封顶，页面讲明「未验证不代表不可用」。\n- 跟进上游：壁纸包跳过 macOS 元数据文件夹并补写描述标记；个别诊断文案改中性表述。\n\n已知事项：本版尚未完成真机逐项验证。",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.11-60000048/LilaShift_Full_6.4.11_60000048_resign.ipa",
-          "size": 43333429
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.11-60000048/LilaShift_Aurora_6.4.11_60000048_resign.ipa",
+          "size": 33666027
         },
         {
           "version": "6.4.10-60000047",
@@ -10931,12 +10931,19 @@
       "localizedDescription": "GitHub project request: impin2rex/Laya.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.music.laya-c820009ce869.png",
       "tintColor": "#007AFF",
-      "version": "1.10.1",
-      "versionDate": "2026-12-19T10:54:07Z",
+      "version": "1.10.2",
+      "versionDate": "2027-01-01T10:31:56Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
-      "size": 58150512,
+      "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.2/Laya-1.10.2-ios.ipa",
+      "size": 58505987,
       "versions": [
+        {
+          "version": "1.10.2",
+          "date": "2027-01-01T10:31:56Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.2/Laya-1.10.2-ios.ipa",
+          "size": 58505987
+        },
         {
           "version": "1.10.1",
           "date": "2026-12-19T10:54:07Z",
@@ -10999,13 +11006,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.2/Laya-1.9.2-ios.ipa",
           "size": 86724710
-        },
-        {
-          "version": "1.9.1",
-          "date": "2026-10-30T18:54:11Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.1/Laya-1.9.1-ios.ipa",
-          "size": 86541580
         }
       ]
     },
