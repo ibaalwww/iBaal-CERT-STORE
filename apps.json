@@ -3332,17 +3332,17 @@
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/swipt-automation-swipterm.png",
       "tintColor": "#007AFF",
       "version": "nightly",
-      "versionDate": "2026-12-31T07:46:24Z",
-      "versionDescription": "* Remove Homebrew-installable tools from the macOS base system\n* Fix errors that were only logged or shown inline instead of in alerts\n* Fix screen staying awake during unrelated background tasks\n* Show deletion, revocation, and sign-out confirmations as alerts\n* Fix Xcode installation log not updating and going blank after canceling\n* Stop asking for SwipDebug in Devices until connecting to this device\n* Fix device pairing reopening the code screen for each attempt\n* Remove Retry from the alert for ended terminal sessions\n* Remove edit mode and reordering from the shortcuts screen\n* Remove the option to delete the developer certificate\n* Add a command to build, install, and launch Swipterm on a device\n* Fix nightly releases failing on anonymous GitHub rate limits\n* Fix signal deadlocks, direct system calls, and descriptor handling in macOS containers\n* Fix JIT detection on arm64 Dopamine jailbreaks and enable JIT without a child process\n* Enable ad-hoc signed code cache for jailbroken",
+      "versionDate": "2027-01-02T15:15:34Z",
+      "versionDescription": "* Fix shared file mappings and descriptor passing in macOS containers\n* Fix compiler cache address space exhaustion on the iOS runner\n* Prepare Xcode component dependencies per container with installation progress\n* Keep macOS caches and the command socket out of the home directory\n* Harden container volume migration concurrency and retry handling\n* Add macOS SwiptermHost/swipterm-cli backend and wire ExtensionJIT page preparation\n* Pass required signer directly to DarwinRuntime\n* Remove Homebrew-installable tools from the macOS base system\n* Fix errors that were only logged or shown inline instead of in alerts\n* Fix screen staying awake during unrelated background tasks\n* Show deletion, revocation, and sign-out confirmations as alerts\n* Fix Xcode installation log not updating and going blank after canceling\n* Stop asking for SwipDebug in Devices until connecting to this device\n* Fix device pairing reopening the code screen for each attempt\n* Remove Retry from the alert for ended termi",
       "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-      "size": 59621175,
+      "size": 58528679,
       "versions": [
         {
           "version": "nightly",
-          "date": "2026-12-31T07:46:24Z",
-          "localizedDescription": "* Remove Homebrew-installable tools from the macOS base system\n* Fix errors that were only logged or shown inline instead of in alerts\n* Fix screen staying awake during unrelated background tasks\n* Show deletion, revocation, and sign-out confirmations as alerts\n* Fix Xcode installation log not updating and going blank after canceling\n* Stop asking for SwipDebug in Devices until connecting to this device\n* Fix device pairing reopening the code screen for each attempt\n* Remove Retry from the alert for ended terminal sessions\n* Remove edit mode and reordering from the shortcuts screen\n* Remove the option to delete the developer certificate\n* Add a command to build, install, and launch Swipterm on a device\n* Fix nightly releases failing on anonymous GitHub rate limits\n* Fix signal deadlocks, direct system calls, and descriptor handling in macOS containers\n* Fix JIT detection on arm64 Dopamine jailbreaks and enable JIT without a child process\n* Enable ad-hoc signed code cache for jailbroken",
+          "date": "2027-01-02T15:15:34Z",
+          "localizedDescription": "* Fix shared file mappings and descriptor passing in macOS containers\n* Fix compiler cache address space exhaustion on the iOS runner\n* Prepare Xcode component dependencies per container with installation progress\n* Keep macOS caches and the command socket out of the home directory\n* Harden container volume migration concurrency and retry handling\n* Add macOS SwiptermHost/swipterm-cli backend and wire ExtensionJIT page preparation\n* Pass required signer directly to DarwinRuntime\n* Remove Homebrew-installable tools from the macOS base system\n* Fix errors that were only logged or shown inline instead of in alerts\n* Fix screen staying awake during unrelated background tasks\n* Show deletion, revocation, and sign-out confirmations as alerts\n* Fix Xcode installation log not updating and going blank after canceling\n* Stop asking for SwipDebug in Devices until connecting to this device\n* Fix device pairing reopening the code screen for each attempt\n* Remove Retry from the alert for ended termi",
           "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/nightly/Swipterm.ipa",
-          "size": 59621175
+          "size": 58528679
         },
         {
           "version": "0.2.5",
@@ -7064,6 +7064,29 @@
           "localizedDescription": "### 新增\n- 首页新增「真人剧」频道，发现页可左右滑动切换短剧、漫剧和 AI 剧。\n- 片单新增「概览」和「追更」，可查看连载更新、批量取消追更，并自定义四个频道的顺序。\n- 「我的」新增观看统计，可查看每日观看时长、连续观看天数和近 16 周热力图。\n- 播放器支持 0.5× 至 3× 无级调速，可按 0.01× 微调，并提供三种倍速面板。\n- 播放时可切换「原始比例」和「等比铺满」，下次播放沿用上次选择。\n- 支持境外手机号验证码登录，可直接粘贴带国际区号的号码。\n\n### 优化\n- 沉浸暗场首页可按观看进度续播，开启自动连播后可接着看下一集。推荐预加载可单独关闭。\n- 优化首页竖屏试看画幅。横屏时评论从右侧展开，按住亮度或音量按钮上下滑动即可调节。\n- 改进云端收藏和取消收藏，支持在预约榜直接预约或取消预约真人剧，也可从新剧日历、剧集详情和「我的预约」取消预约。\n- 提升深色模式下搜索框、上新日历和热门榜单的文字辨识度。\n\n### 修复\n- 修复部分分集因播放信息为空而无法开始播放的问题。\n- 修复部分剧集在首页试看和正片播放时声音偏小的问题。\n- 修复返回首页后试看进度丢失、顶部频道偶尔无法点击的问题。",
           "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.2/Hongguo-iOS-0.2.2-unsigned.ipa",
           "size": 4545893
+        }
+      ]
+    },
+    {
+      "name": "solen",
+      "bundleIdentifier": "com.solen.browser",
+      "developerName": "barismd",
+      "subtitle": "solen by barismd",
+      "localizedDescription": "solen by barismd\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.solen.browser-f6b0ee689e61.png",
+      "tintColor": "#007AFF",
+      "version": "0.6.1",
+      "versionDate": "2027-01-01T15:49:10Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa",
+      "size": 81692332,
+      "versions": [
+        {
+          "version": "0.6.1",
+          "date": "2027-01-01T15:49:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa",
+          "size": 81692332
         }
       ]
     },
