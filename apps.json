@@ -7755,12 +7755,19 @@
       "localizedDescription": "a random injection tool for sb and apps\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.jinsb-e8a5990e3a3f.png",
       "tintColor": "#007AFF",
-      "version": "2.6.0",
-      "versionDate": "2027-01-01T09:00:08Z",
+      "version": "2.7.0",
+      "versionDate": "2027-01-02T10:24:28Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
-      "size": 4102203,
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+      "size": 6046494,
       "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2027-01-02T10:24:28Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+          "size": 6046494
+        },
         {
           "version": "2.6.0",
           "date": "2027-01-01T09:00:08Z",
@@ -7823,13 +7830,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
           "size": 3708668
-        },
-        {
-          "version": "2.1.2",
-          "date": "2026-12-31T11:48:39Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.2/jinsb.ipa",
-          "size": 3830075
         }
       ]
     },
@@ -8998,12 +8998,19 @@
       "localizedDescription": "ALink Apps+ install packages (iOS). https://alinkgram.com/apps/plus/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.4.9-build369",
-      "versionDate": "2027-01-02T09:19:54Z",
+      "version": "1.4.9-build370",
+      "versionDate": "2027-01-02T10:21:23Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build369/ALink-Apps-Plus-1.4.9-build369.ipa",
-      "size": 579617895,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build370/ALink-Apps-Plus-1.4.9-build370.ipa",
+      "size": 579620996,
       "versions": [
+        {
+          "version": "1.4.9-build370",
+          "date": "2027-01-02T10:21:23Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build370/ALink-Apps-Plus-1.4.9-build370.ipa",
+          "size": 579620996
+        },
         {
           "version": "1.4.9-build369",
           "date": "2027-01-02T09:19:54Z",
@@ -9066,13 +9073,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
           "size": 580167337
-        },
-        {
-          "version": "1.4.2-build324",
-          "date": "2026-12-26T12:23:40Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.2-build324/ALink-Apps-Plus-1.4.2-build324.ipa",
-          "size": 580172949
         }
       ]
     },
