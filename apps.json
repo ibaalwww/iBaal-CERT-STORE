@@ -988,12 +988,19 @@
       "localizedDescription": "Unlock the fullest potential of your device, without PC. Powered by simpleidevice\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/goldenshq-goldennugget-mobile.png",
       "tintColor": "#007AFF",
-      "version": "10.3",
-      "versionDate": "2027-01-01T13:03:25Z",
-      "versionDescription": "# GoldenNugget Mobile 10.3\r\n**Happy new year!**\r\n## General\r\n- Rename Crash Reporter into Error Reporter\r\n- Remove AFC media backup/restore (Deprecated in 9.7.12)\r\n- Drop xtool suport for building\r\n- Remove Presets Version 1 and 2 support (Deprecated in 10.0)\r\n- Stop creating Last Apply and Rollback presets\r\n- Add \"Remove All Media from phone\" after backup done (opt in)\r\n- Make media backup run parallel with protective\r\n- Prevent segfaults in simpleidevice C code\r\n- Remove backupd daemon\r\n- Remove not working tweaks\r\n## Bug Fixes\r\n- Stop error reporter from counting everything as critical error",
-      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3/GoldenNuggetMobile.ipa",
-      "size": 10788516,
+      "version": "10.3.1",
+      "versionDate": "2027-01-02T17:14:09Z",
+      "versionDescription": "# GoldenNugget Mobile 10.3.1\r\n## General\r\n- Add UI for iPads\r\n- Optimize apply speed\r\n- Make setup screen directly call clash mi",
+      "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3.1/GoldenNuggetMobile.ipa",
+      "size": 10822650,
       "versions": [
+        {
+          "version": "10.3.1",
+          "date": "2027-01-02T17:14:09Z",
+          "localizedDescription": "# GoldenNugget Mobile 10.3.1\r\n## General\r\n- Add UI for iPads\r\n- Optimize apply speed\r\n- Make setup screen directly call clash mi",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3.1/GoldenNuggetMobile.ipa",
+          "size": 10822650
+        },
         {
           "version": "10.3",
           "date": "2027-01-01T13:03:25Z",
@@ -1056,13 +1063,6 @@
           "localizedDescription": "# GoldenNugget Mobile 9.7.5\r\n## Fixes\r\nmake «Select Pairing File» and «Pair Wirelessly» not be in same VStack",
           "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.5/GoldenNuggetMobile.ipa",
           "size": 14891809
-        },
-        {
-          "version": "9.7.4",
-          "date": "2026-10-31T18:03:55Z",
-          "localizedDescription": "# GoldenNugget Mobile 9.7.4\r\n## General\r\nRework setup\r\nRework UI\r\n## Fixes\r\nFix posterboard via protective\r\n\r\n**Full Changelog**: https://github.com/GoldenNugget-Team/GoldenNugget-mobile/compare/9.7.3...9.7.4",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/9.7.4/GoldenNuggetMobile.ipa",
-          "size": 14876811
         }
       ]
     },
