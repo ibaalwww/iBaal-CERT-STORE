@@ -8014,12 +8014,19 @@
       "localizedDescription": "iCube • Dolphin for iOS, iPadOS and tvOS. Nightly builds, previous IPAs and AltStore / SideStore sources ↓\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
       "tintColor": "#007AFF",
-      "version": "alpha-1937",
-      "versionDate": "2027-01-02T01:06:07Z",
+      "version": "alpha-1939",
+      "versionDate": "2027-01-02T01:46:55Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1937/Non-Jailbroken.ipa",
-      "size": 146253170,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1939/Non-Jailbroken.ipa",
+      "size": 146254551,
       "versions": [
+        {
+          "version": "alpha-1939",
+          "date": "2027-01-02T01:46:55Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1939/Non-Jailbroken.ipa",
+          "size": 146254551
+        },
         {
           "version": "alpha-1937",
           "date": "2027-01-02T01:06:07Z",
@@ -8082,13 +8089,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1912/Non-Jailbroken.ipa",
           "size": 146235452
-        },
-        {
-          "version": "alpha-1905",
-          "date": "2026-12-31T13:27:40Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1905/Non-Jailbroken.ipa",
-          "size": 146189450
         }
       ]
     },
@@ -27812,121 +27812,6 @@
           "localizedDescription": "No changes recorded",
           "downloadURL": "https://bunduuk.github.io/altstore-source/ipa/Lensa/Lensa2.0.7.ipa?raw=true",
           "size": 49208000
-        }
-      ]
-    },
-    {
-      "name": "iOS ONLY!! TwitchUnblock (v1.7.5)",
-      "bundleIdentifier": "com.mxfia19.twitchunblock",
-      "developerName": "TubeVault",
-      "subtitle": "Mod by MXFia19, iOS Build!! Does not work on tvOS!!",
-      "localizedDescription": "TwitchUnblock is an open-source Twitch client that lets you watch VODs and live streams without a subscription, at full quality.\nSee more about this mod here: https://github.com/MXFia19/TwitchUnblock\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
-      "iconURL": "https://repo.ballermc.com/tubevault/TwitchUnblock-Icon.png",
-      "tintColor": "#848ef9",
-      "version": "1.7.5",
-      "versionDate": "2026-12-18T00:00:00Z",
-      "versionDescription": "This uses 1.7.5 version of TwitchUnblock.",
-      "downloadURL": "https://repo.ballermc.com/tubevault/TwitchUnblock-1.7.5.ipa",
-      "size": 5447989,
-      "versions": [
-        {
-          "version": "1.7.5",
-          "date": "2026-12-18T00:00:00Z",
-          "localizedDescription": "This uses 1.7.5 version of TwitchUnblock.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/TwitchUnblock-1.7.5.ipa",
-          "size": 5447989
-        }
-      ]
-    },
-    {
-      "name": "tvOS ONLY!! - MuTube (v4.51.01) - TubeVault/BallerMC",
-      "bundleIdentifier": "com.google.tvos.youtube",
-      "developerName": "TubeVault",
-      "subtitle": "Mod by Exaphis, Build by TubeVault/BallerMC, tvOS Build! Does not work on iOS!!!",
-      "localizedDescription": "MuTube enhances YouTube on Apple TV with TizenTube Cobalt's userscript, which removes ads and adds support for features like SponsorBlock.\nSee more about this mod here: https://github.com/Exaphis/mutube \ntvOS Build! Does not work on iOS!!!\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
-      "iconURL": "https://static.vecteezy.com/system/resources/previews/023/986/704/non_2x/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png",
-      "tintColor": "#848ef9",
-      "version": "4.54.01",
-      "versionDate": "2026-12-02T00:00:00Z",
-      "versionDescription": "This uses 4.54.01 version of YouTube for Apple TV.",
-      "downloadURL": "https://repo.ballermc.com/tubevault/mutube_updated%5Btg%40tubevault%5D.ipa",
-      "size": 42511990,
-      "versions": [
-        {
-          "version": "4.54.01",
-          "date": "2026-12-02T00:00:00Z",
-          "localizedDescription": "This uses 4.54.01 version of YouTube for Apple TV.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/mutube_updated%5Btg%40tubevault%5D.ipa",
-          "size": 42511990
-        }
-      ]
-    },
-    {
-      "name": "KickUnblock (1.0 Build 1) IPAVault",
-      "bundleIdentifier": "dev.ismaeltech.kickunblock",
-      "developerName": "TubeVault",
-      "subtitle": "Mod by swiftfreakdeer, Build by IPAVault",
-      "localizedDescription": "KickUnblock is an ad-free, open-source Kick viewer. It uses the same Amazon IVS player as Kick for livestreams. It uses Apple's player for VODs and clips. It keeps your follows and saved clips on your device. No account is needed to watch.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
-      "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
-      "tintColor": "#848ef9",
-      "version": "1.0",
-      "versionDate": "2026-12-05T00:00:00Z",
-      "versionDescription": "This uses version 1.0 Build 1 of KickUnblock.",
-      "downloadURL": "https://repo.ballermc.com/tubevault/KickUnblock%20b1.ipa",
-      "size": 2923150,
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-05T00:00:00Z",
-          "localizedDescription": "This uses version 1.0 Build 1 of KickUnblock.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/KickUnblock%20b1.ipa",
-          "size": 2923150
-        }
-      ]
-    },
-    {
-      "name": "Unbound 1.13.0 (Discord 357.0 - TestFlight)",
-      "bundleIdentifier": "com.hammerandchisel.discord.testflight",
-      "developerName": "TubeVault",
-      "subtitle": "Mod by marioparaschiv",
-      "localizedDescription": "This is modded Discord TestFlight with Unbound 1.13.0 Injected.\nBuilt on Discord's TestFlight, beta and alpha. Expect breakage.\nRead more about the mod here: https://unbound.rip/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
-      "iconURL": "https://repo.ballermc.com/tubevault/discord-logo.jpg",
-      "tintColor": "#848ef9",
-      "version": "357.0",
-      "versionDate": "2026-11-29T00:00:00Z",
-      "versionDescription": "This uses version 357.0 of Discord TestFlight Build with Unbound 1.13.0 injected.",
-      "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.0%20-%20Discord%20357.0-TestFlight.ipa",
-      "size": 105907762,
-      "versions": [
-        {
-          "version": "357.0",
-          "date": "2026-11-29T00:00:00Z",
-          "localizedDescription": "This uses version 357.0 of Discord TestFlight Build with Unbound 1.13.0 injected.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/Unbound%201.13.0%20-%20Discord%20357.0-TestFlight.ipa",
-          "size": 105907762
-        }
-      ]
-    },
-    {
-      "name": "iOS ONLY!! OpenTubeX (0.39.2)",
-      "bundleIdentifier": "org.opentubex.app",
-      "developerName": "TubeVault",
-      "subtitle": "Mod by OpenTubeX Team.",
-      "localizedDescription": "OpenTubeX is an open-source, highly customizable, privacy-focused YouTube client. Builds for iOS and iPadOS 17.4 and later are experimental. OpenTubeX plays YouTube videos without ads, and you don't need a Google account. Subscriptions, playlists and history stay on your device unless you turn on sync.\nRead more about it at https://github.com/OpenTubeX/OpenTubeX and https://opentubex.org/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
-      "iconURL": "https://repo.ballermc.com/tubevault/OpenTubeX-logo.png",
-      "tintColor": "#848ef9",
-      "version": "0.39.2",
-      "versionDate": "2027-01-02T00:00:00Z",
-      "versionDescription": "This uses version 0.39.2 of OpenTubeX.",
-      "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.39.2-ios.ipa",
-      "size": 59508602,
-      "versions": [
-        {
-          "version": "0.39.2",
-          "date": "2027-01-02T00:00:00Z",
-          "localizedDescription": "This uses version 0.39.2 of OpenTubeX.",
-          "downloadURL": "https://repo.ballermc.com/tubevault/OpenTubeX-0.39.2-ios.ipa",
-          "size": 59508602
         }
       ]
     }
