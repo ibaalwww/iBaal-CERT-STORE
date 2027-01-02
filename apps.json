@@ -1392,12 +1392,19 @@
       "localizedDescription": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/ichitaso-regitela.png",
       "tintColor": "#007AFF",
-      "version": "1.2.0",
-      "versionDate": "2026-12-30T01:15:35Z",
-      "versionDescription": "- **Supervised Mode without the Unlock**: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\r\n- **iOS 27.3 - 27.4 beta 1**: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\r\n- **Call Recording Tone**: now also on iOS 27.4 beta 1\r\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\r\n- How to Use and the README are updated for the new support range\r\n\r\nInstall the IPA with iLoader or AltStore Classic.",
-      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
-      "size": 4153776,
+      "version": "1.2.1",
+      "versionDate": "2027-01-02T07:32:16Z",
+      "versionDescription": "- **iOS 27.3 and later**: Region, Charge Limit, Always On Display and Tap to Wake are more reliable and no longer freeze the app while they work\n- **Containers**: most Data/Application containers now show their bundle ID and app name instead of only the UUID\n\nInstall the IPA with iLoader or AltStore Classic.",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.1/Regitela_1.2.1.ipa",
+      "size": 4160966,
       "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2027-01-02T07:32:16Z",
+          "localizedDescription": "- **iOS 27.3 and later**: Region, Charge Limit, Always On Display and Tap to Wake are more reliable and no longer freeze the app while they work\n- **Containers**: most Data/Application containers now show their bundle ID and app name instead of only the UUID\n\nInstall the IPA with iLoader or AltStore Classic.",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.1/Regitela_1.2.1.ipa",
+          "size": 4160966
+        },
         {
           "version": "1.2.0",
           "date": "2026-12-30T01:15:35Z",
@@ -1460,13 +1467,6 @@
           "localizedDescription": "Kernel access now reaches iOS 17 and 18: on a supported device without a jailbreak, Unlock once and the Tweaks, Browse and Advanced all work.\r\n\r\n## What's New\r\n\r\n### iOS 17 / 18\r\n- **Kernel Unlock on iOS 17 and 18**: worse_query and geod don't work below iOS 26, so Regitela now routes every path through the kernel after you Unlock. Supervised Mode, Region, the MobileGestalt tweaks, Browse and Advanced all become available.\r\n- Before Unlock, features that can't work yet are hidden instead of failing.\r\n- **Jailbroken devices**: Unlock is turned off, because running the exploit on top of a jailbreak can panic or hang the device. A short note on the Home screen explains this.\r\n- **A10 on iOS 17** is not supported: the exploit hangs on that combination. A10 on iOS 18 works (Unlock takes 1–2 minutes).\r\n\r\n### Fixes\r\n- **iPadOS 18**: Pushed screens no longer shift under the tab bar when you scroll.\r\n- Included a fix from ClearSword that keeps the kernel route from reading past its mapping.\r\n\r\n",
           "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.4/Regitela_1.0.4.ipa",
           "size": 3782768
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-11-14T16:29:35Z",
-          "localizedDescription": "Regitela v1.0.3\r\n\r\nKernel access for iOS 26.0.x - Supervised Mode and Region now work without iOS 27 or a jailbreak.\r\n\r\nWhat's new\r\n\r\n- Kernel access backend. On iOS 26.0.x, Supervised Mode, Region, and the MobileGestalt tweaks (Charge Limit, Always On Display, Tap to Wake) now work through a one-time kernel unlock. Previously these needed iOS 27 or a jailbreak. Built on darksword-kexploit-fun (https://github.com/wh1te4ever/darksword-kexploit-fun) by wh1te4ever, used with permission.\r\n- Unlock screen. A dedicated screen runs the exploit up front with a live log, so tapping a tweak no longer triggers it silently. Unlock once per launch; the tweaks then apply instantly.\r\n- UI. Larger, rounded icons in the container list; Return now dismisses the keyboard in the Target Path field.\r\n- Localization. The Unlock screen and How to Use are translated into all 17 languages.\r\n\r\nSupported\r\n\r\n- iOS 27: Tweaks and Browse (worse_query).\r\n- iOS 26.0.x: Tweaks after Unlock (kernel). Not on A18 / A18 Pr",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.3/Regitela_1.0.3.ipa",
-          "size": 3777792
         }
       ]
     },
@@ -2734,14 +2734,14 @@
       "tintColor": "#007AFF",
       "version": "3.4.1",
       "versionDate": "2027-01-02T07:21:00Z",
-      "versionDescription": "## Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970 \r\n\r\n```js\r\n1.修复：Apple ID 登录\r\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\r\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮\r\n```\r\n\r\n\r\n<img width=\"445\" height=\"874\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1704a121-dbe4-49d6-a96f-5ac413ce8d21\" />\r\n<img width=\"449\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b947954f-c084-4c03-b590-13499a23e47d\" />\r\n\r\n<img width=\"445\" height=\"874\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec85e533-f679-4542-a36d-415d5d956b55\" />",
+      "versionDescription": "## Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970 \r\n\r\n```js\r\n1.修复：Apple ID 登录\r\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\r\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮\r\n```\r\n\r\n\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1704a121-dbe4-49d6-a96f-5ac413ce8d21\" />\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b947954f-c084-4c03-b590-13499a23e47d\" />\r\n\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec85e533-f679-4542-a36d-415d5d956b55\" />\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1041566d-f8e2-43b3-a795-91ab8f756e56\" />\r\n\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bd1111b5-4d73-42b3-be24-d5a3d19a11f7\" />\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7cf99396-0de1-4362-a1c8-275fc83f94cf\" />",
       "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
       "size": 69492440,
       "versions": [
         {
           "version": "3.4.1",
           "date": "2027-01-02T07:21:00Z",
-          "localizedDescription": "## Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970 \r\n\r\n```js\r\n1.修复：Apple ID 登录\r\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\r\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮\r\n```\r\n\r\n\r\n<img width=\"445\" height=\"874\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1704a121-dbe4-49d6-a96f-5ac413ce8d21\" />\r\n<img width=\"449\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b947954f-c084-4c03-b590-13499a23e47d\" />\r\n\r\n<img width=\"445\" height=\"874\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec85e533-f679-4542-a36d-415d5d956b55\" />",
+          "localizedDescription": "## Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970 \r\n\r\n```js\r\n1.修复：Apple ID 登录\r\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\r\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮\r\n```\r\n\r\n\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1704a121-dbe4-49d6-a96f-5ac413ce8d21\" />\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b947954f-c084-4c03-b590-13499a23e47d\" />\r\n\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec85e533-f679-4542-a36d-415d5d956b55\" />\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1041566d-f8e2-43b3-a795-91ab8f756e56\" />\r\n\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bd1111b5-4d73-42b3-be24-d5a3d19a11f7\" />\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7cf99396-0de1-4362-a1c8-275fc83f94cf\" />",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
           "size": 69492440
         },
