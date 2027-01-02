@@ -7098,12 +7098,26 @@
       "localizedDescription": "solen by barismd\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.solen.browser-f6b0ee689e61.png",
       "tintColor": "#007AFF",
-      "version": "0.6.1",
-      "versionDate": "2027-01-01T15:49:10Z",
-      "versionDescription": "Fixes the crash at the start of 0.6.",
-      "downloadURL": "https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa",
-      "size": 81692332,
+      "version": "0.7",
+      "versionDate": "2027-01-02T16:12:29Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/barismd/solen/releases/download/v0.7/Solen.ipa",
+      "size": 81886842,
       "versions": [
+        {
+          "version": "0.7",
+          "date": "2027-01-02T16:12:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/barismd/solen/releases/download/v0.7/Solen.ipa",
+          "size": 81886842
+        },
+        {
+          "version": "0.7",
+          "date": "2027-01-02T16:12:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/barismd/solen/releases/download/v0.7/Solen.tipa",
+          "size": 81887463
+        },
         {
           "version": "0.6.1",
           "date": "2027-01-01T15:49:10Z",
@@ -9021,12 +9035,19 @@
       "localizedDescription": "ALink Apps+ install packages (iOS). https://alinkgram.com/apps/plus/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.4.9-build370",
-      "versionDate": "2027-01-02T10:21:23Z",
+      "version": "1.4.9-build375",
+      "versionDate": "2027-01-02T15:33:18Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build370/ALink-Apps-Plus-1.4.9-build370.ipa",
-      "size": 579620996,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build375/ALink-Apps-Plus-1.4.9-build375.ipa",
+      "size": 579640983,
       "versions": [
+        {
+          "version": "1.4.9-build375",
+          "date": "2027-01-02T15:33:18Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build375/ALink-Apps-Plus-1.4.9-build375.ipa",
+          "size": 579640983
+        },
         {
           "version": "1.4.9-build370",
           "date": "2027-01-02T10:21:23Z",
@@ -9089,13 +9110,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
           "size": 580236864
-        },
-        {
-          "version": "1.4.3-build325",
-          "date": "2026-12-26T20:45:57Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
-          "size": 580167337
         }
       ]
     },
@@ -11178,12 +11192,19 @@
       "localizedDescription": "ARMSX3 by ARMSX2\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.armsx3.ARMSX3-3b24dd12022d.png",
       "tintColor": "#007AFF",
-      "version": "6247d87da42bbc2d2eb79dd858d81e551c9e45e7",
-      "versionDate": "2026-12-27T11:59:18Z",
+      "version": "9c12b989572b61090afc6e59ad44dfb2abfa91b6",
+      "versionDate": "2027-01-02T15:14:19Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-6247d87da42bbc2d2eb79dd858d81e551c9e45e7-2f317a7dd8c5.ipa",
-      "size": 47548330,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-9c12b989572b61090afc6e59ad44dfb2abfa91b6-31592c9f1c0d.ipa",
+      "size": 47491234,
       "versions": [
+        {
+          "version": "9c12b989572b61090afc6e59ad44dfb2abfa91b6",
+          "date": "2027-01-02T15:14:19Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-9c12b989572b61090afc6e59ad44dfb2abfa91b6-31592c9f1c0d.ipa",
+          "size": 47491234
+        },
         {
           "version": "6247d87da42bbc2d2eb79dd858d81e551c9e45e7",
           "date": "2026-12-27T11:59:18Z",
@@ -11246,13 +11267,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-b32ae171e1cbab549bb2555ae361c5c4717ba5e9-f391c66aed81.ipa",
           "size": 47261614
-        },
-        {
-          "version": "2321631ae361135a926995c890c4ffd436e5fec2",
-          "date": "2026-12-05T20:41:44Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-2321631ae361135a926995c890c4ffd436e5fec2-1e499727a9da.ipa",
-          "size": 47260718
         }
       ]
     },
