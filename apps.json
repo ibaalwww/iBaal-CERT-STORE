@@ -9035,12 +9035,19 @@
       "localizedDescription": "ALink Apps+ install packages (iOS). https://alinkgram.com/apps/plus/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.4.9-build379",
-      "versionDate": "2027-01-02T19:17:02Z",
+      "version": "1.4.9-build380",
+      "versionDate": "2027-01-02T19:41:04Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build379/ALink-Apps-Plus-1.4.9-build379.ipa",
-      "size": 579689016,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build380/ALink-Apps-Plus-1.4.9-build380.ipa",
+      "size": 579673396,
       "versions": [
+        {
+          "version": "1.4.9-build380",
+          "date": "2027-01-02T19:41:04Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build380/ALink-Apps-Plus-1.4.9-build380.ipa",
+          "size": 579673396
+        },
         {
           "version": "1.4.9-build379",
           "date": "2027-01-02T19:17:02Z",
@@ -9103,13 +9110,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.7-build358/ALink-Apps-Plus-1.4.7-build358.ipa",
           "size": 580351931
-        },
-        {
-          "version": "1.4.6-build348",
-          "date": "2026-12-29T01:10:35Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.6-build348/ALink-Apps-Plus-1.4.6-build348.ipa",
-          "size": 580293844
         }
       ]
     },
@@ -9954,12 +9954,19 @@
       "localizedDescription": "Neroli by JMillz269\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.jmillz269.neroli-35cc3c5d4b77.png",
       "tintColor": "#007AFF",
-      "version": "3e3a7f87f9774404118771860d2fb1e54e3bba96",
-      "versionDate": "2027-01-01T22:18:26Z",
+      "version": "10fc1e043ee86ea9794f2b40b873f8585cbcd4d5",
+      "versionDate": "2027-01-02T19:11:11Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-3e3a7f87f9774404118771860d2fb1e54e3bba96-dfec7011a1ea.ipa",
-      "size": 12711109,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-10fc1e043ee86ea9794f2b40b873f8585cbcd4d5-7465832c9098.ipa",
+      "size": 12717715,
       "versions": [
+        {
+          "version": "10fc1e043ee86ea9794f2b40b873f8585cbcd4d5",
+          "date": "2027-01-02T19:11:11Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-10fc1e043ee86ea9794f2b40b873f8585cbcd4d5-7465832c9098.ipa",
+          "size": 12717715
+        },
         {
           "version": "3e3a7f87f9774404118771860d2fb1e54e3bba96",
           "date": "2027-01-01T22:18:26Z",
@@ -10022,13 +10029,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-43dd41d5b1875ded4cab11632e2990d77b9f3ea0-86b8012ca4a4.ipa",
           "size": 12551997
-        },
-        {
-          "version": "a56df626bc93a5113406797ad9f1315e0bc9354b",
-          "date": "2026-12-20T01:01:08Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a56df626bc93a5113406797ad9f1315e0bc9354b-a81e8485ba51.ipa",
-          "size": 12550348
         }
       ]
     },
