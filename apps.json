@@ -651,12 +651,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.4.11-60000048",
-      "versionDate": "2027-01-01T10:25:44Z",
-      "versionDescription": "紫序 LilaShift 6.4.11 · 60000048\n\n- 首页排版回到 6.4.9 的紧凑单分区秩序（主要功能紧凑行、英雄卡与主要功能并排），6.4.10 的功能与改名全部保留：Apple 智能（国行强开）、伪装机型、权限总览、支持徽标都在。\n- 云备份修复：待核实记录在云端无对应版本时不再楔死，清记录后自动续传；「核对待核实记录」先向服务器核实，已在云端只完成核实、不清除不重复上传；自动备份失败的原因会留痕并在页面展示。\n- 节点名修复：结构化格式（vmess、sing-box、SIP008、Clash）导入的名称字段做百分号解码并回写入库配置，显示、导出与分享链接一致，不再出现 %20 字面与二次编码。\n- 应用签名新增出路：扩展与描述文件不匹配时可逐项确认后剥离不匹配的扩展、只签主程序（网络隧道扩展不可剥离）；剥离集会记入签名记录，续签自动复现。\n- 共享组口径收尾：归档源、持久化指纹与诊断面改走真实授予组路由，指纹旧数据一次性迁移（含源声明组套件的历史记录），诊断面不再误报组不可用。\n- 支持徽标做真聚合：首页 Apple 智能与一键解锁汇聚逐项资格判定，eSIM 徽标与写卡向导同款判定，资格判定补设备语言封顶，页面讲明「未验证不代表不可用」。\n- 跟进上游：壁纸包跳过 macOS 元数据文件夹并补写描述标记；个别诊断文案改中性表述。\n\n已知事项：本版尚未完成真机逐项验证。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.11-60000048/LilaShift_Aurora_6.4.11_60000048_resign.ipa",
-      "size": 33666027,
+      "version": "6.4.13-60000050",
+      "versionDate": "2027-01-02T06:17:11Z",
+      "versionDescription": "紫序 LilaShift 6.4.13 测试版 · 60000050\n\n本版为测试版（beta），尚未完成真机逐项验证，请测试用户先行体验并反馈。\n\n本版内容（均已实现并通过源码审核与自动化回归）：\n\n1. 签名链修复：绑定描述文件签带扩展应用时，签后回读校验口径修正，此前「预检全绿、签名完成却报描述文件与证书不匹配」的失败已定案修复；剥离扩展的签名流程补齐去重与幂等处理。\n2. 云备份：列表请求超时自动重试一次；失败原因统一改成可读文案（例如网络响应慢会明确提示本次结果未确认），不再直出系统原始错误。\n3. 应用液态玻璃页：支持判定改为实测口径，横幅与按钮状态联动——不支持时按钮禁用并写明原因；「候选键已全部存在」改为只认真实回读结果。\n4. 空白页修复：「设置与电话隐藏选项」等页面内容被压没的问题已定位并修复，同类页面补齐空状态与加载失败提示。\n5. App 内更新：证书团队一致性校验前置到下载之前，不一致时提前拦住并给出正确下一步；必须走官网直装站的情况，失败页可一键跳转到本站对应落点。\n6. 内核实验通道：活证补齐已验证机型构建的静态参数行并按定点复核口径采用，失败原因拆分并带计数，诊断信息可读性提升。\n7. 全量审核修复批：节点转换、数据层写后回读、失败文案按原因分流、本地化补齐等多项细节修复，自动化回归全量通过。\n\n已知事项：本版尚未完成真机逐项验证；已安装 6.4.12 的设备可直接向上升级到本版。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.13-60000050/LilaShift_Aurora_6.4.13_60000050_resign.ipa",
+      "size": 34304029,
       "versions": [
+        {
+          "version": "6.4.13-60000050",
+          "date": "2027-01-02T06:17:11Z",
+          "localizedDescription": "紫序 LilaShift 6.4.13 测试版 · 60000050\n\n本版为测试版（beta），尚未完成真机逐项验证，请测试用户先行体验并反馈。\n\n本版内容（均已实现并通过源码审核与自动化回归）：\n\n1. 签名链修复：绑定描述文件签带扩展应用时，签后回读校验口径修正，此前「预检全绿、签名完成却报描述文件与证书不匹配」的失败已定案修复；剥离扩展的签名流程补齐去重与幂等处理。\n2. 云备份：列表请求超时自动重试一次；失败原因统一改成可读文案（例如网络响应慢会明确提示本次结果未确认），不再直出系统原始错误。\n3. 应用液态玻璃页：支持判定改为实测口径，横幅与按钮状态联动——不支持时按钮禁用并写明原因；「候选键已全部存在」改为只认真实回读结果。\n4. 空白页修复：「设置与电话隐藏选项」等页面内容被压没的问题已定位并修复，同类页面补齐空状态与加载失败提示。\n5. App 内更新：证书团队一致性校验前置到下载之前，不一致时提前拦住并给出正确下一步；必须走官网直装站的情况，失败页可一键跳转到本站对应落点。\n6. 内核实验通道：活证补齐已验证机型构建的静态参数行并按定点复核口径采用，失败原因拆分并带计数，诊断信息可读性提升。\n7. 全量审核修复批：节点转换、数据层写后回读、失败文案按原因分流、本地化补齐等多项细节修复，自动化回归全量通过。\n\n已知事项：本版尚未完成真机逐项验证；已安装 6.4.12 的设备可直接向上升级到本版。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.13-60000050/LilaShift_Aurora_6.4.13_60000050_resign.ipa",
+          "size": 34304029
+        },
         {
           "version": "6.4.11-60000048",
           "date": "2027-01-01T10:25:44Z",
@@ -719,13 +726,6 @@
           "localizedDescription": "# 紫序 LilaShift 6.3 测试版（60000036）\n\n**未真机验收**：本包通过云端全量测试（XCTest 2224/2224 全绿、Python 仓库套件 973 全绿），全部新功能待真机逐项验收后再转正式版。\n\n## 本期内容（全量集成）\n- 工具箱差距审计约 130 项主题逐项销账：14 条施工线全部合入（键批目录扩至 227 键、美化全集、文件管理、Watch 配对、APFS 暂存舱、载体四件、签名多身份重试、重启持久性三件等）\n- VPN 自动重连修复：连接意图改为持久化存储（App 重启后可复装按需连接规则），保存失败有界重试，断睡不拆隧道，单节点健康检查\n- OTA 交接变体判定与现行组件集对齐（旧组合继续失败关闭）\n- Lara 谱系对账 28 项（新做 4 项，其余为已有或附硬证据排除）\n- 版本号校验对两段版本号（6.3）的适配\n\n## 包信息\n- 版本 6.3 / 构建 60000036，Full 包（主 App + 分享扩展 + 隧道扩展 + Widgets 扩展）\n- SHA-256：8eace7cbea9bba87e5e7ecf4d010b56c5676719ee44eb1779fe85b481993aff0\n- 云端构建：验证 #136 全绿 + 打包 #49 验包通过；源码提交 76a89053\n\n## 已知口径\n- 全部功能未真机验收，问题请附机型与 iOS 版本反馈\n- 本测试版不替换正式版 6.2.1（60000035）",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.3-60000036/LilaShift_Full_6.3_60000036_resign.ipa",
           "size": 42355185
-        },
-        {
-          "version": "6.2.1-60000035",
-          "date": "2026-12-28T16:56:04Z",
-          "localizedDescription": "## LilaShift 6.2.1（60000035）\n\n基于 6.2.0（60000034）正式线。修复版，只含 Siri 资格修复三项，其余与 6.2.0 一致。完整验证：Codemagic lilashift-ios #108，XCTest 2133 条全过；打包 lilashift-ios-package #46 成功。\n\n### 修复内容\n- 伪装同批暂存地区码：以前用伪装开启 Apple Intelligence 时，紫序只改设备身份，不动地区码；而 Siri 的资格校验有一道硬门槛——地区码是中国区就过不去。只走伪装的用户，资格永远算不过，表现就是 Siri 一直显示「更新中」、长按说话没有反应。现在开启伪装时，如果地区码还是中国区，会在同一批里自动改成 LL（美国），不用再单独去一键解锁里改；还原身份时地区码保留（资格要靠它持续成立），原始值记在身份备份里，整表还原时能找回\n- 伪装页新增「Siri 资格自检」（只读）：地区码、设备语言、AI 组开关现值与类型逐项列出，按资格判定的门槛逐项标明过没过；Siri 语言程序读不到可靠值，列为去系统设置核对的一项。哪里没过一眼就能看到，不再是改完了没反应、也不知道差在哪\n- 文案纠偏：模型下载完成后 Siri 仍无反应时，页面提示先看自检区，不再一律说「还没下完，再等等」\n\n### 验证状态\n- 自动化测试 2133 项全过（Codemagic lilashift-ios #108，证据包已核）\n- Siri 修复的真机端到端效果待用户按自检指引确认：已伪装的用户更新后打开伪装页看自检区，地区码应为 LL；设备语言与 Siri 语言需为 English (US)，资格判定才会通过\n\n### 说明\n- 本版为定向修复版，不含其他新功能；如遇异常请在官方群反馈功能名与现象，可回退 6.2.0（60000034）",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.2.1-60000035/LilaShift_Full_6.2.1_60000035_resign.ipa",
-          "size": 37526953
         }
       ]
     },
@@ -8998,12 +8998,19 @@
       "localizedDescription": "ALink Apps+ install packages (iOS). https://alinkgram.com/apps/plus/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.4.8-build366",
-      "versionDate": "2026-12-31T01:17:45Z",
+      "version": "1.4.9-build368",
+      "versionDate": "2027-01-02T06:18:04Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
-      "size": 580419455,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build368/ALink-Apps-Plus-1.4.9-build368.ipa",
+      "size": 579591765,
       "versions": [
+        {
+          "version": "1.4.9-build368",
+          "date": "2027-01-02T06:18:04Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build368/ALink-Apps-Plus-1.4.9-build368.ipa",
+          "size": 579591765
+        },
         {
           "version": "1.4.8-build366",
           "date": "2026-12-31T01:17:45Z",
@@ -9066,13 +9073,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.1-build323/ALink-Apps-Plus-1.4.1-build323.ipa",
           "size": 577802268
-        },
-        {
-          "version": "1.4.0-build322",
-          "date": "2026-12-26T09:22:04Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.0-build322/ALink-Apps-Plus-1.4.0-build322.ipa",
-          "size": 580143476
         }
       ]
     },
