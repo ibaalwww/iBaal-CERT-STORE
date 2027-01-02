@@ -8998,12 +8998,19 @@
       "localizedDescription": "ALink Apps+ install packages (iOS). https://alinkgram.com/apps/plus/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.4.9-build368",
-      "versionDate": "2027-01-02T06:18:04Z",
+      "version": "1.4.9-build369",
+      "versionDate": "2027-01-02T09:19:54Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build368/ALink-Apps-Plus-1.4.9-build368.ipa",
-      "size": 579591765,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build369/ALink-Apps-Plus-1.4.9-build369.ipa",
+      "size": 579617895,
       "versions": [
+        {
+          "version": "1.4.9-build369",
+          "date": "2027-01-02T09:19:54Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build369/ALink-Apps-Plus-1.4.9-build369.ipa",
+          "size": 579617895
+        },
         {
           "version": "1.4.9-build368",
           "date": "2027-01-02T06:18:04Z",
@@ -9066,13 +9073,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.2-build324/ALink-Apps-Plus-1.4.2-build324.ipa",
           "size": 580172949
-        },
-        {
-          "version": "1.4.1-build323",
-          "date": "2026-12-26T11:24:07Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.1-build323/ALink-Apps-Plus-1.4.1-build323.ipa",
-          "size": 577802268
         }
       ]
     },
