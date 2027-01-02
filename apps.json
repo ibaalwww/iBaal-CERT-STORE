@@ -644,12 +644,19 @@
       "localizedDescription": "紫序 LilaShift 当前主线：面向 iPhone 和 iPad 的开源工具箱，可制作壁纸与启动图、检查 IPA 签名和诊断网络。\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/fafa888uk-lilashift-3.0.png",
       "tintColor": "#007AFF",
-      "version": "6.4.13-60000050",
-      "versionDate": "2027-01-02T06:17:11Z",
-      "versionDescription": "紫序 LilaShift 6.4.13 测试版 · 60000050\n\n本版为测试版（beta），尚未完成真机逐项验证，请测试用户先行体验并反馈。\n\n本版内容（均已实现并通过源码审核与自动化回归）：\n\n1. 签名链修复：绑定描述文件签带扩展应用时，签后回读校验口径修正，此前「预检全绿、签名完成却报描述文件与证书不匹配」的失败已定案修复；剥离扩展的签名流程补齐去重与幂等处理。\n2. 云备份：列表请求超时自动重试一次；失败原因统一改成可读文案（例如网络响应慢会明确提示本次结果未确认），不再直出系统原始错误。\n3. 应用液态玻璃页：支持判定改为实测口径，横幅与按钮状态联动——不支持时按钮禁用并写明原因；「候选键已全部存在」改为只认真实回读结果。\n4. 空白页修复：「设置与电话隐藏选项」等页面内容被压没的问题已定位并修复，同类页面补齐空状态与加载失败提示。\n5. App 内更新：证书团队一致性校验前置到下载之前，不一致时提前拦住并给出正确下一步；必须走官网直装站的情况，失败页可一键跳转到本站对应落点。\n6. 内核实验通道：活证补齐已验证机型构建的静态参数行并按定点复核口径采用，失败原因拆分并带计数，诊断信息可读性提升。\n7. 全量审核修复批：节点转换、数据层写后回读、失败文案按原因分流、本地化补齐等多项细节修复，自动化回归全量通过。\n\n已知事项：本版尚未完成真机逐项验证；已安装 6.4.12 的设备可直接向上升级到本版。",
-      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.13-60000050/LilaShift_Aurora_6.4.13_60000050_resign.ipa",
-      "size": 34304029,
+      "version": "6.4.14-60000051",
+      "versionDate": "2027-01-02T19:03:46Z",
+      "versionDescription": "紫序 LilaShift 6.4.14（60000051）— 3.0 系列最终版本\n本版修复：本机服务检查改为有界检查，45 秒内必出结果并给出完整诊断；修复首页打开卡顿；App 内签名新增覆盖预检，描述文件覆盖不了的包会在签名前拦下并说明原因；修复 Duo 全屏适配打不开；修复美化中心死循环并完成改版。\n这是紫序 3.0 系列的最终版本。后续将上线全新开发的紫序 4.0，预计 3 天左右上线，敬请期待。",
+      "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.14-60000051/LilaShift_Aurora_6.4.14_60000051_resign.ipa",
+      "size": 34337217,
       "versions": [
+        {
+          "version": "6.4.14-60000051",
+          "date": "2027-01-02T19:03:46Z",
+          "localizedDescription": "紫序 LilaShift 6.4.14（60000051）— 3.0 系列最终版本\n本版修复：本机服务检查改为有界检查，45 秒内必出结果并给出完整诊断；修复首页打开卡顿；App 内签名新增覆盖预检，描述文件覆盖不了的包会在签名前拦下并说明原因；修复 Duo 全屏适配打不开；修复美化中心死循环并完成改版。\n这是紫序 3.0 系列的最终版本。后续将上线全新开发的紫序 4.0，预计 3 天左右上线，敬请期待。",
+          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4.14-60000051/LilaShift_Aurora_6.4.14_60000051_resign.ipa",
+          "size": 34337217
+        },
         {
           "version": "6.4.13-60000050",
           "date": "2027-01-02T06:17:11Z",
@@ -712,13 +719,6 @@
           "localizedDescription": "紫序 LilaShift 6.4 正式版 · 60000037\n\n主要更新：\n- 台前调度：关闭与还原的问题修好了，改完能正常关、还原也回得来。\n- 新增 TikTok 玻璃效果。\n- QQ、小红书、企业微信的玻璃效果改为精确还原，和原版对得上。\n- 新增云备份：重要数据可以备份到云端，换机、重装不怕丢。\n- 换了新图标。\n\n质量：本版已通过全部 2261 项自动化测试（XCTest 2261/2261 全绿）。\n\n已知事项：本版尚未完成真机逐项验收，真机验收还在进行中；如遇异常请反馈功能名与现象，可回退 6.3（60000036）。\n\n下载：LilaShift_Full_6.4_60000037_resign.ipa（40,867,004 字节）\nSHA-256：faf3fe09219fb9637984eb31ab90f80d5d6ea3d3c5971fb108b28e5443fdfb5a",
           "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.4-60000037/LilaShift_Full_6.4_60000037_resign.ipa",
           "size": 40867004
-        },
-        {
-          "version": "6.3-60000036",
-          "date": "2026-12-29T14:59:26Z",
-          "localizedDescription": "# 紫序 LilaShift 6.3 测试版（60000036）\n\n**未真机验收**：本包通过云端全量测试（XCTest 2224/2224 全绿、Python 仓库套件 973 全绿），全部新功能待真机逐项验收后再转正式版。\n\n## 本期内容（全量集成）\n- 工具箱差距审计约 130 项主题逐项销账：14 条施工线全部合入（键批目录扩至 227 键、美化全集、文件管理、Watch 配对、APFS 暂存舱、载体四件、签名多身份重试、重启持久性三件等）\n- VPN 自动重连修复：连接意图改为持久化存储（App 重启后可复装按需连接规则），保存失败有界重试，断睡不拆隧道，单节点健康检查\n- OTA 交接变体判定与现行组件集对齐（旧组合继续失败关闭）\n- Lara 谱系对账 28 项（新做 4 项，其余为已有或附硬证据排除）\n- 版本号校验对两段版本号（6.3）的适配\n\n## 包信息\n- 版本 6.3 / 构建 60000036，Full 包（主 App + 分享扩展 + 隧道扩展 + Widgets 扩展）\n- SHA-256：8eace7cbea9bba87e5e7ecf4d010b56c5676719ee44eb1779fe85b481993aff0\n- 云端构建：验证 #136 全绿 + 打包 #49 验包通过；源码提交 76a89053\n\n## 已知口径\n- 全部功能未真机验收，问题请附机型与 iOS 版本反馈\n- 本测试版不替换正式版 6.2.1（60000035）",
-          "downloadURL": "https://github.com/fafa888uk/LilaShift-3.0/releases/download/v6.3-60000036/LilaShift_Full_6.3_60000036_resign.ipa",
-          "size": 42355185
         }
       ]
     },
@@ -9035,12 +9035,26 @@
       "localizedDescription": "ALink Apps+ install packages (iOS). https://alinkgram.com/apps/plus/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.4.9-build376",
-      "versionDate": "2027-01-02T16:34:55Z",
+      "version": "1.4.9-build379",
+      "versionDate": "2027-01-02T19:17:02Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build376/ALink-Apps-Plus-1.4.9-build376.ipa",
-      "size": 579645538,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build379/ALink-Apps-Plus-1.4.9-build379.ipa",
+      "size": 579689016,
       "versions": [
+        {
+          "version": "1.4.9-build379",
+          "date": "2027-01-02T19:17:02Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build379/ALink-Apps-Plus-1.4.9-build379.ipa",
+          "size": 579689016
+        },
+        {
+          "version": "1.4.9-build378",
+          "date": "2027-01-02T18:33:06Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build378/ALink-Apps-Plus-1.4.9-build378.ipa",
+          "size": 579641462
+        },
         {
           "version": "1.4.9-build376",
           "date": "2027-01-02T16:34:55Z",
@@ -9096,20 +9110,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.6-build348/ALink-Apps-Plus-1.4.6-build348.ipa",
           "size": 580293844
-        },
-        {
-          "version": "1.4.5-build338",
-          "date": "2026-12-27T22:37:28Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build338/ALink-Apps-Plus-1.4.5-build338.ipa",
-          "size": 580246319
-        },
-        {
-          "version": "1.4.5-build333",
-          "date": "2026-12-27T07:30:29Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
-          "size": 580241076
         }
       ]
     },
