@@ -442,12 +442,19 @@
       "localizedDescription": "🌌 Native client mod for modern Discord on iOS and Android, with Lua plugins.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/ibaalwww/iBaal-CERT-STORE/main/icons/astral-app-astral.png",
       "tintColor": "#007AFF",
-      "version": "0.105.0",
-      "versionDate": "2027-01-02T06:42:57Z",
-      "versionDescription": "astral 0.105.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- plugins: add Timezones (#2460)\n- addons: add Freedom Units, the US meme bundle (#2477)\n\n### Fixed\n\n- addons: show Freedom Units' poster font on titles and bold text (#2483)\n- tools: refuse a catalog that misses plugins (#2482)\n- theme: keep dark grey buttons dark under themes that change white (#2480)\n- catalog: restore the addon list (#2481)\n- sticker-preview: send the picked sticker when its button is tapped (#2476)\n- core: let addons share one element, and press buttons named with a value (#2478)\n\n7 internal changes (refactors, builds, CI, docs).",
-      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.105.0/astral-0.105.0-slim.ipa",
-      "size": 84618030,
+      "version": "0.105.1",
+      "versionDate": "2027-01-02T18:19:44Z",
+      "versionDescription": "astral 0.105.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- android: finish handled presses on the main thread (#2491)\n\n2 internal changes (refactors, builds, CI, docs).",
+      "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.105.1/astral-0.105.1-slim.ipa",
+      "size": 84744219,
       "versions": [
+        {
+          "version": "0.105.1",
+          "date": "2027-01-02T18:19:44Z",
+          "localizedDescription": "astral 0.105.1 beta. astral is below 1.0, so every release is a beta.\n\n### Fixed\n\n- android: finish handled presses on the main thread (#2491)\n\n2 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.105.1/astral-0.105.1-slim.ipa",
+          "size": 84744219
+        },
         {
           "version": "0.105.0",
           "date": "2027-01-02T06:42:57Z",
@@ -510,13 +517,6 @@
           "localizedDescription": "astral 0.98.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: shape an animation by hand (#2413)\n\n### Fixed\n\n- core: let addons wait and register while their element is drawn (#2418)\n- core: explain addons that stayed off after background starts (#2416)\n- core: write each log line once (#2414)\n\n3 internal changes (refactors, builds, CI, docs).",
           "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.98.0/astral-0.98.0-slim.ipa",
           "size": 84414725
-        },
-        {
-          "version": "0.97.0",
-          "date": "2027-01-01T11:55:59Z",
-          "localizedDescription": "astral 0.97.0 beta. astral is below 1.0, so every release is a beta.\n\n### Added\n\n- studio: change a recording's timing on a strip (#2412)\n- studio: show one tap as a chain of callbacks, calls and screen changes (#2411)\n- core: one page for the space astral and its addons take up (#2407)\n- lua: astral.each, checked gateway events, faster watching (#2406)\n\n### Fixed\n\n- studio: build the phone for the browser again (#2409)\n- service: ten fixes to the servers, rooms, the bot and search (#2404)\n\n### Faster\n\n- studio: a new engine in seconds, smaller downloads and rules for the bug finder (#2410)\n- lua: take the addon lock less often and for shorter (#2405)\n\n2 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.97.0/astral-0.97.0-slim.ipa",
-          "size": 84417261
         }
       ]
     },
