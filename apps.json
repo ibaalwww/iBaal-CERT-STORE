@@ -243,13 +243,6 @@
           "localizedDescription": "# 果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n## 账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n## 关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.2.0/GuoDuo-1.2.0-unsigned.ipa",
           "size": 10929187
-        },
-        {
-          "version": "1.1.8",
-          "date": "2026-12-05T20:24:48Z",
-          "localizedDescription": "# 果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n## 更名\n- GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n- 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n## 图标\n- 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n## 播放\n- 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n- 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n## 详情与类别\n- 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n- 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
-          "size": 10461903
         }
       ]
     },
@@ -9005,12 +8998,19 @@
       "localizedDescription": "A cross-platform music app using YouTube Music for backend\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.maxrave.simpmusic-febd13a14e62.png",
       "tintColor": "#007AFF",
-      "version": "2.9.0",
-      "versionDate": "2026-12-19T06:24:45Z",
+      "version": "3.0.0",
+      "versionDate": "2027-01-02T16:12:34Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
-      "size": 34695327,
+      "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v3.0.0/SimpMusic-3.0.0-589dd7e-unsigned.ipa",
+      "size": 36326029,
       "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2027-01-02T16:12:34Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v3.0.0/SimpMusic-3.0.0-589dd7e-unsigned.ipa",
+          "size": 36326029
+        },
         {
           "version": "2.9.0",
           "date": "2026-12-19T06:24:45Z",
@@ -9035,12 +9035,19 @@
       "localizedDescription": "ALink Apps+ install packages (iOS). https://alinkgram.com/apps/plus/\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "tintColor": "#007AFF",
-      "version": "1.4.9-build375",
-      "versionDate": "2027-01-02T15:33:18Z",
+      "version": "1.4.9-build376",
+      "versionDate": "2027-01-02T16:34:55Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build375/ALink-Apps-Plus-1.4.9-build375.ipa",
-      "size": 579640983,
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build376/ALink-Apps-Plus-1.4.9-build376.ipa",
+      "size": 579645538,
       "versions": [
+        {
+          "version": "1.4.9-build376",
+          "date": "2027-01-02T16:34:55Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build376/ALink-Apps-Plus-1.4.9-build376.ipa",
+          "size": 579645538
+        },
         {
           "version": "1.4.9-build375",
           "date": "2027-01-02T15:33:18Z",
@@ -9103,13 +9110,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
           "size": 580241076
-        },
-        {
-          "version": "1.4.4-build332",
-          "date": "2026-12-27T04:33:06Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
-          "size": 580236864
         }
       ]
     },
@@ -17269,12 +17269,19 @@
       "localizedDescription": "Nightly builds from 8 Oct 2026 use a new iOS app identifier and install alongside older ARMSX2 iOS nightlies. Copy your saves to ARMSX2 Nightly with the Files app.\n\nNeed a certificate? 🔐\n🌐 ibaal.my.id\n📱 WA: +62 853-5922-0642\n✈️ TG: @meugom",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ARMSX2-icon.png",
       "tintColor": "#1B1280",
-      "version": "Nightly-2026.12.20",
-      "versionDate": "2026-12-20T11:08:48Z",
+      "version": "Nightly-2027.01.02",
+      "versionDate": "2027-01-02T16:21:39Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.12.20-81ef4afd57a9.ipa",
-      "size": 43185569,
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2027.01.02-bf2e9449c641.ipa",
+      "size": 53977178,
       "versions": [
+        {
+          "version": "Nightly-2027.01.02",
+          "date": "2027-01-02T16:21:39Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2027.01.02-bf2e9449c641.ipa",
+          "size": 53977178
+        },
         {
           "version": "Nightly-2026.12.20",
           "date": "2026-12-20T11:08:48Z",
@@ -17337,13 +17344,6 @@
           "localizedDescription": "",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.11.29-9dd2ab8a9512.ipa",
           "size": 41401946
-        },
-        {
-          "version": "Nightly-2026.11.20",
-          "date": "2026-11-20T02:24:38Z",
-          "localizedDescription": "",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/armsx2-nightly-Nightly-2026.11.20-73c26362521f.ipa",
-          "size": 40427581
         }
       ]
     },
